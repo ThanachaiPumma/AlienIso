@@ -1,12 +1,31 @@
 <#
 .SYNOPSIS
-  Apply or roll back ALIA Patch A on AlienLAN V70.2 (any-save host join).
+  Apply or roll back ALIA Patch A + Patch C on AlienLAN V70.2 (any-save host join,
+  checkpoint-spawn mission detection).
 
 .DESCRIPTION
   Patch A NOPs the two conditional skips around the driver's session state machine
   in bin\alienlan-driver.exe (file offsets 0x0FB2C4 and 0x0FB2D9, six 0x90 bytes each)
   so the host leaves WAITING_FOR_MISSION after loading any save, not only the
   mission-start saves.
+
+  Patch C makes the mission detector accept checkpoint-spawn saves (ALIA-13). It
+  changes two instructions in the same driver:
+    0x2E799B  74 48              -> EB 48                 (je -> jmp into the scan path)
+    0x2E7A32  0F 87 88 15 00 00  -> 0F 87 09 14 00 00     (ja abort -> ja take-newest)
+
+  The first site is the branch at VA 0x1402e859b that skips the 3-second nearest-row
+  scan whenever a checkpoint player character (id54 0xB222F72F) exists. With the
+  branch forced to always enter the scan path, the first pass still goes straight to
+  the direct id58 match (unchanged behavior for mission-start saves), and if that
+  match is empty the driver falls back to the scan: it resolves the local player via
+  0x14016dbe0, measures distances to the id54 0x30A66052 row candidates, emits
+  V98_B_NEAREST and sets the match id58 to the nearest row. In a checkpoint save the
+  player id58 (0x9E631DCB) differs from the row NPC id58 (0x2E4BC649), which is why
+  the original direct-only filter never matched and the driver looped until abort.
+  The second site replaces the "duplicate B creations" abort with the driver's own
+  take-newest path (0x1402e9a41) for the case where the created-character ring holds
+  the same row NPC from more than one reload epoch.
 
   It also updates the driver's [size, SHA-256] entry in ALIENLAN_PACKAGE.json so the
   launcher's "Identite du kit" check stays green, and removes stale driver entries
@@ -19,6 +38,10 @@
   file order, no whitespace). The script recomputes it and stores it in the manifest's
   "kit_id" field, so the launcher's "Payload du kit" check passes again. The field
   itself is not part of the hash, so the value is stable. AlienLAN.exe is not modified.
+
+  The script accepts the pristine driver, the Patch A-only driver and the final
+  Patch A + Patch C driver (apply is idempotent). Rollback restores the pristine
+  driver and manifest from the backup directory, removing both patches.
 
   Works for any kit root that contains AlienLAN.exe, ALIENLAN_PACKAGE.json and
   bin\alienlan-driver.exe (IAMANIGGER: E:\Games\AlienIsolation; v3yr: the
@@ -60,13 +83,18 @@ $ManifestName = "ALIENLAN_PACKAGE.json"
 $ManifestKey = "bin/alienlan-driver.exe"
 
 $OrigDriverSha = "2539F7F5D243FFE881F7B7BBBACDF738E59AEBD002E78869D1FF92851FC706E5"
-$PatchedDriverSha = "D571B018B6ECD6436E9F8E93D9DF37A0F61BDA3B17CC3F257F7A528D6CAFC521"
+$PatchADriverSha = "D571B018B6ECD6436E9F8E93D9DF37A0F61BDA3B17CC3F257F7A528D6CAFC521"
+$PatchedDriverSha = "BD8B91789191EF7DB6AB40576C3FC21EAC02BAAD29C7FE2346F072BB0FA22188"
+$PatchDescription = "ALIA Patch A (NOP 0x0FB2C4, 0x0FB2D9) + Patch C (0x2E799B 74 48 to EB 48, 0x2E7A32 0F 87 88 15 00 00 to 0F 87 09 14 00 00) in bin/alienlan-driver.exe"
 
-$PatchSites = @(
-    @{ Offset = 0x0FB2C4; Old = [byte[]](0x0F, 0x85, 0x99, 0x06, 0x00, 0x00) },
-    @{ Offset = 0x0FB2D9; Old = [byte[]](0x0F, 0x85, 0x84, 0x06, 0x00, 0x00) }
+$PatchASites = @(
+    @{ Offset = 0x0FB2C4; Old = [byte[]](0x0F, 0x85, 0x99, 0x06, 0x00, 0x00); New = [byte[]](0x90, 0x90, 0x90, 0x90, 0x90, 0x90) },
+    @{ Offset = 0x0FB2D9; Old = [byte[]](0x0F, 0x85, 0x84, 0x06, 0x00, 0x00); New = [byte[]](0x90, 0x90, 0x90, 0x90, 0x90, 0x90) }
 )
-$NopBytes = [byte[]](0x90, 0x90, 0x90, 0x90, 0x90, 0x90)
+$PatchCSites = @(
+    @{ Offset = 0x2E799B; Old = [byte[]](0x74, 0x48); New = [byte[]](0xEB, 0x48) },
+    @{ Offset = 0x2E7A32; Old = [byte[]](0x0F, 0x87, 0x88, 0x15, 0x00, 0x00); New = [byte[]](0x0F, 0x87, 0x09, 0x14, 0x00, 0x00) }
+)
 $Utf8NoBom = New-Object System.Text.UTF8Encoding($false)
 
 function Get-Sha256Hex {
@@ -252,25 +280,49 @@ function Get-DriverCacheCount {
     return $n
 }
 
-function Get-SiteState {
-    param([byte[]]$Bytes)
+function Get-SiteGroupState {
+    param([byte[]]$Bytes, [array]$Sites)
     $allOld = $true
     $allNew = $true
-    foreach ($site in $PatchSites) {
+    foreach ($site in $Sites) {
         $o = [int]$site.Offset
-        if ($o + 6 -gt $Bytes.Length) { throw "Driver is too short for patch site $o" }
+        $len = $site.Old.Length
+        if ($o + $len -gt $Bytes.Length) { throw "Driver is too short for patch site 0x$($o.ToString('X'))" }
         $isOld = $true
         $isNew = $true
-        for ($i = 0; $i -lt 6; $i++) {
+        for ($i = 0; $i -lt $len; $i++) {
             if ($Bytes[$o + $i] -ne $site.Old[$i]) { $isOld = $false }
-            if ($Bytes[$o + $i] -ne $NopBytes[$i]) { $isNew = $false }
+            if ($Bytes[$o + $i] -ne $site.New[$i]) { $isNew = $false }
         }
         if (-not $isOld) { $allOld = $false }
         if (-not $isNew) { $allNew = $false }
     }
     if ($allOld) { return "original" }
-    if ($allNew) { return "nop" }
+    if ($allNew) { return "patched" }
     return "mixed"
+}
+
+function Invoke-PatchGroup {
+    param([byte[]]$Bytes, [array]$Sites)
+    foreach ($site in $Sites) {
+        $o = [int]$site.Offset
+        for ($i = 0; $i -lt $site.New.Length; $i++) {
+            $Bytes[$o + $i] = $site.New[$i]
+        }
+    }
+}
+
+function Write-PatchMeta {
+    param([string]$MetaPath, [string]$KitRootPath, [string]$OrigManifestSha, [string]$Created)
+    $meta = [ordered]@{
+        kit_root                = $KitRootPath
+        orig_driver_sha256      = $OrigDriverSha
+        patched_driver_sha256   = $PatchedDriverSha
+        orig_manifest_sha256    = $OrigManifestSha
+        created                 = $Created
+        patch                   = $PatchDescription
+    }
+    [System.IO.File]::WriteAllText($MetaPath, ($meta | ConvertTo-Json), $Utf8NoBom)
 }
 
 if (-not (Test-Path -LiteralPath $KitRoot)) {
@@ -305,12 +357,14 @@ if ($Action -eq "status") {
     if (-not (Test-Path -LiteralPath $manifestPath)) { throw "Manifest not found: $manifestPath" }
     $sha = Get-Sha256Hex $driverPath
     $bytes = [System.IO.File]::ReadAllBytes($driverPath)
-    $siteState = Get-SiteState $bytes
+    $aState = Get-SiteGroupState $bytes $PatchASites
+    $cState = Get-SiteGroupState $bytes $PatchCSites
     $entry = Get-ManifestDriverEntry $manifestPath
     Write-Host "Driver SHA-256 : $sha"
-    Write-Host "Patch sites    : $siteState"
+    Write-Host "Patch sites    : A=$aState C=$cState"
     if ($sha -eq $OrigDriverSha) { Write-Host "Driver state   : original (unpatched)" }
-    elseif ($sha -eq $PatchedDriverSha) { Write-Host "Driver state   : Patch A applied" }
+    elseif ($sha -eq $PatchADriverSha) { Write-Host "Driver state   : Patch A only" }
+    elseif ($sha -eq $PatchedDriverSha) { Write-Host "Driver state   : Patch A + Patch C applied" }
     else { Write-Host "Driver state   : UNKNOWN build" }
     Write-Host "Manifest entry : [$($entry[0]), $($entry[1])]"
     $storedKitId = Get-ManifestKitId $manifestPath
@@ -382,31 +436,49 @@ if (-not (Test-Path -LiteralPath $manifestPath)) { throw "Manifest not found: $m
 
 $bytes = [System.IO.File]::ReadAllBytes($driverPath)
 $curSha = Get-Sha256Hex $driverPath
-$siteState = Get-SiteState $bytes
-$needPatch = $false
+$aState = Get-SiteGroupState $bytes $PatchASites
+$cState = Get-SiteGroupState $bytes $PatchCSites
+$needA = $false
+$needC = $false
+$knownSource = $false
 
 if ($curSha -eq $OrigDriverSha) {
-    if ($siteState -ne "original") {
-        throw "Driver matches the original SHA-256 but patch-site bytes are '$siteState'; refusing to patch"
+    if ($aState -ne "original" -or $cState -ne "original") {
+        throw "Driver matches the original SHA-256 but patch-site bytes are A=$aState C=$cState; refusing to patch"
     }
-    $needPatch = $true
+    $needA = $true
+    $needC = $true
+    $knownSource = $true
+} elseif ($curSha -eq $PatchADriverSha) {
+    if ($aState -ne "patched" -or $cState -ne "original") {
+        throw "Driver matches the Patch A SHA-256 but patch-site bytes are A=$aState C=$cState; refusing to continue"
+    }
+    $needC = $true
+    $knownSource = $true
+    Write-Host "Driver has Patch A only; applying Patch C."
 } elseif ($curSha -eq $PatchedDriverSha) {
-    if ($siteState -ne "nop") {
-        throw "Driver matches the patched SHA-256 but patch-site bytes are '$siteState'; refusing to continue"
+    if ($aState -ne "patched" -or $cState -ne "patched") {
+        throw "Driver matches the patched SHA-256 but patch-site bytes are A=$aState C=$cState; refusing to continue"
     }
-    $needPatch = $false
-    Write-Host "Driver already patched (Patch A)."
-} elseif ($siteState -eq "original") {
-    $needPatch = $true
-    Write-Host "WARNING: driver SHA-256 is not the known original ($curSha) but both patch sites match; patching anyway."
-} elseif ($siteState -eq "nop") {
-    throw "Driver already has NOPs at both sites but its SHA-256 ($curSha) is not the expected patched hash; refusing to continue"
+    Write-Host "Driver already patched (Patch A + Patch C)."
+} elseif ($aState -eq "original" -and $cState -eq "original") {
+    $needA = $true
+    $needC = $true
+    Write-Host "WARNING: driver SHA-256 is not the known original ($curSha) but both patch site groups match; patching anyway."
+} elseif ($aState -eq "patched" -and $cState -eq "original") {
+    $needC = $true
+    Write-Host "WARNING: driver SHA-256 is not the known Patch A build ($curSha) but both patch site groups match; applying Patch C anyway."
+} elseif ($aState -eq "patched" -and $cState -eq "patched") {
+    throw "Driver already has both patch groups applied but its SHA-256 ($curSha) is not the expected patched hash; refusing to continue"
 } else {
-    throw "Driver is neither the original nor a known patched build (SHA-256 $curSha, sites '$siteState'); refusing to patch"
+    throw "Driver is neither the original nor a known patched build (SHA-256 $curSha, sites A=$aState C=$cState); refusing to patch"
 }
 
 New-Item -ItemType Directory -Force -Path $BackupDir | Out-Null
 if (-not (Test-Path -LiteralPath $bakDriver)) {
+    if ($curSha -ne $OrigDriverSha) {
+        throw "No pristine backup at $bakDriver and the installed driver is not the original ($curSha); refusing to patch without a rollback point. Pass -BackupDir with a directory holding the original alienlan-driver.exe.orig + ALIENLAN_PACKAGE.json.orig, or restore the original driver first."
+    }
     Copy-Item -LiteralPath $driverPath -Destination $bakDriver -Force
     $bakSha = Get-Sha256Hex $bakDriver
     if ($bakSha -ne $OrigDriverSha) {
@@ -427,32 +499,36 @@ if (-not (Test-Path -LiteralPath $bakManifest)) {
     Copy-Item -LiteralPath $manifestPath -Destination $bakManifest -Force
 }
 if (-not (Test-Path -LiteralPath $metaPath)) {
-    $meta = [ordered]@{
-        kit_root                = $kit
-        orig_driver_sha256      = $OrigDriverSha
-        patched_driver_sha256   = $PatchedDriverSha
-        orig_manifest_sha256    = (Get-Sha256Hex $bakManifest)
-        created                 = (Get-Date).ToString("o")
-        patch                   = "ALIA Patch A: NOP 0x0FB2C4 and 0x0FB2D9 in bin/alienlan-driver.exe"
-    }
-    [System.IO.File]::WriteAllText($metaPath, ($meta | ConvertTo-Json), $Utf8NoBom)
+    Write-PatchMeta $metaPath $kit (Get-Sha256Hex $bakManifest) ((Get-Date).ToString("o"))
 }
 
+$needPatch = $needA -or $needC
 if ($needPatch) {
-    foreach ($site in $PatchSites) {
-        $o = [int]$site.Offset
-        for ($i = 0; $i -lt 6; $i++) {
-            $bytes[$o + $i] = 0x90
+    if ($needA) { Invoke-PatchGroup $bytes $PatchASites }
+    if ($needC) { Invoke-PatchGroup $bytes $PatchCSites }
+    [System.IO.File]::WriteAllBytes($driverPath, $bytes)
+    if (Test-Path -LiteralPath $metaPath) {
+        try {
+            $meta = [System.IO.File]::ReadAllText($metaPath, [System.Text.Encoding]::UTF8) | ConvertFrom-Json
+            $origManifestSha = [string]$meta.orig_manifest_sha256
+            if ($origManifestSha -eq "") { $origManifestSha = Get-Sha256Hex $bakManifest }
+            $created = [string]$meta.created
+            if ($created -eq "") { $created = (Get-Date).ToString("o") }
+            Write-PatchMeta $metaPath $kit $origManifestSha $created
+        } catch {
+            Write-Host "WARNING: could not update $metaPath : $($_.Exception.Message)"
         }
     }
-    [System.IO.File]::WriteAllBytes($driverPath, $bytes)
 }
 
 $newSha = Get-Sha256Hex $driverPath
 $newBytes = [System.IO.File]::ReadAllBytes($driverPath)
-$newSiteState = Get-SiteState $newBytes
-if ($newSiteState -ne "nop") { throw "Post-patch verification failed: patch sites are '$newSiteState'" }
-if ($curSha -eq $OrigDriverSha -and $newSha -ne $PatchedDriverSha) {
+$newA = Get-SiteGroupState $newBytes $PatchASites
+$newC = Get-SiteGroupState $newBytes $PatchCSites
+if ($newA -ne "patched" -or $newC -ne "patched") {
+    throw "Post-patch verification failed: patch sites are A=$newA C=$newC"
+}
+if ($knownSource -and $newSha -ne $PatchedDriverSha) {
     throw "Patched driver SHA-256 $newSha != expected $PatchedDriverSha"
 }
 $newSize = (Get-Item -LiteralPath $driverPath).Length
@@ -483,7 +559,7 @@ foreach ($r in $roots) {
 Write-Host "Apply OK."
 Write-Host "Driver SHA-256 : $newSha"
 Write-Host "Driver size    : $newSize"
-Write-Host "Patch sites    : $newSiteState"
+Write-Host "Patch sites    : A=$newA C=$newC"
 Write-Host "Manifest entry : [$newSize, $newSha]"
 Write-Host "Kit id         : $finalKitId (computed match)"
 Write-Host "Cache entries removed: $removedTotal"
