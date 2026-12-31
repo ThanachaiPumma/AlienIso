@@ -1,4 +1,4 @@
-# AlienLAN V70.2 any-save host join + checkpoint spawn detection + teleport — Patch A + Patch C + Patch D tooling
+# AlienLAN V70.2 any-save host join + checkpoint spawn detection + teleport + crash guard — Patch A + Patch C + Patch D + Patch E tooling
 
 Patch A makes the AlienLAN V70.2 host leave `WAITING_FOR_MISSION` and become joinable
 after loading **any** save (Continue / checkpoint `CHSVxx.ais` / own saves), not only the
@@ -13,12 +13,19 @@ directory for a key-press file written by the patched overlay (`bin\alienlan-ove
 ALIA-17) and moves the local player next to the remote avatar with the driver's own
 `place_local_player` helper.
 
+Patch E (ALIA-26) stops the AI.exe `0xc0000005` crash on co-op checkpoint loads: the
+character-command follow update (`CMD_FollowUsingJobs`, Steam RVA `0x12D8B0` / Epic RVA
+`0x13DBB0`) writes the follow transform through `[character+0x34EC]` without a null check.
+The driver hooks the function in the game process at start-up with a small guard stub that
+returns without writing when the follow-data pointer is null.
+
 ## What it changes
 
 Targets:
 
 - `bin\alienlan-driver.exe` (original 16,181,760 bytes; image base `0x140000000`, file
-  offset = RVA - `0xC00`; patched build 16,184,320 bytes with a new `.aliad` section).
+  offset = RVA - `0xC00`; patched build 16,186,368 bytes with new `.aliad` and `.aliae`
+  sections).
 - `bin\alienlan-overlay.exe` (518,144 bytes; image base `0x140000000`, `.text` VA
   `0x140001000` <-> file `0x400`, `.rdata` VA `0x140064000` <-> file `0x62a00`).
 
@@ -139,6 +146,100 @@ fallback, repeated `n` (no second teleport), missing file, missing `n`, missing 
 (logged `ok=0 why=1`), large `n`, plus register/stack restoration on every tick. It has
 not been exercised in a live game session yet (see Caveats).
 
+### Patch E — AI.exe CMD_FollowUsingJobs null follow-data guard (ALIA-26)
+
+Background (see `reports/ALIA-25.md` and the v3yr minidumps): the crashing co-op
+checkpoint saves (`CHSV00`/`CHSV01`, written 08:00:11 / 08:05:27) lost the character
+`30A66052:2E4BC649` from the roster while job/command records still reference it, and the
+hidden co-op B character gained ~20-25 command records. On load the game recreates
+`B222F72F:9E631DCB` + 3 roster NPCs and then faults in the character-command follow
+update method:
+
+- Steam AI.exe RVA `0x12D8B0` (fault `0x12D8E5`), Epic AI.exe RVA `0x13DBB0` (fault
+  `0x13DBE5`); vtable entry at handler vtable offset `+0x3BC`; `ret 0xC` thiscall
+  `(arg1, arg2, arg3)`.
+- It reads `arg3` = follow-command instance (`[esp+0xC]`), `ctx = [arg3+0x34]` (character
+  object), `follow = [ctx+0x34EC]` (follow-data sub-object), builds a matrix from `arg1`
+  and writes 16 bytes (x, y, z, w) through `follow` with **no null check**. With
+  `follow == 0` the store `movss dword ptr [esi], xmm0` faults at `fn+0x35`.
+- The sibling method at Steam `0x12D860` / Epic `0x13DB60` (vtable `+0x3B8`) checks both
+  pointers and logs `Missing character for CMD_FollowUsingJobs` / `Missing follow data for
+  CMD_FollowUsingJobs`, so the engine already treats missing follow data as an expected
+  state; only the transform-sync method lacks the guard.
+- Skipping the write is safe: the method returns void, the caller (`Steam RVA 0x12CC20` /
+  `Epic RVA 0x13CC20`, call site `call [esi+0x3BC]`) ignores `eax`, and the write is the
+  method's only side effect.
+
+Why a driver hook instead of patching AI.exe: AI.exe is one of the launcher's 6 hardcoded
+A10 files (SHA-256 prefix `CB8A688E`, `game_delta/AI.exe`) and is listed in
+`ALIENLAN_PACKAGE.json`; patching it would break the launcher check on every kit and need
+an A10/manifest change. The driver hook touches only `bin\alienlan-driver.exe`.
+
+| Site | VA | File offset | Old bytes | New bytes |
+|---|---|---|---|---|
+| hook site (after GVA hook install `FlushInstructionCache`) | `0x1402e4dc5` | `0x2E41C5` | `8B 05 DD 3A C6 00` (`mov eax, [0x140f488a8]`) | `E9 36 F2 C8 00 90` (`jmp 0x140f74000` + nop) |
+| new section `.aliae` | `0x140f74000` | `0xF6F400` (appended, `0x800` bytes) | (end of file) | cave code (987 bytes) + data at `0x140f74400` |
+| PE header `NumberOfSections` | header `0x7E` | `0x7E` | `08 00` | `09 00` |
+| PE header `SizeOfImage` | header `0xC8` | `0xC8` | `00 40 F7 00` (`0xF74000`) | `00 50 F7 00` (`0xF75000`) |
+| PE section table entry 9 | header `0x2C0` | `0x2C0` | 40 zero bytes | `.aliae`, vsize `0x800`, RVA `0xF74000`, raw `0x800` @ `0xF6F400`, characteristics `0xE0000060` |
+
+The hook site runs at driver start-up on every run (t = 0.0, right after the driver's own
+GVA hook install; `HOOK_INSTALLED` is logged from the same function). The cave saves all
+registers and flags, reads `S = [rsp_entry+0x40]` (session state, set at `0x1402e3ee7`),
+`base = [S+0xB4C]` (game module base), `W = [rsp_entry+0x270]` and
+`handle = [W+0x48]` (game process handle), then:
+
+1. Calls the driver's own GVA map helper `0x1406D4E90` with the canonical Steam static VA
+   `0x52D8B0` (`0x400000 + 0x12D8B0`). It returns `0x400000 + edition RVA` (Epic
+   `0x53DBB0`, Steam `0x52D8B0`), so `fn = (ret - 0x400000) + base` resolves the function
+   in both editions (Epic base `0x320000` -> `0x45DBB0`, Steam base `0x8F0000` ->
+   `0xA1D8B0`).
+2. Validates `0x10000 <= fn < 0x7FFF0000`, reads 8 bytes at `fn` with
+   `ReadProcessMemory` and requires `8B 44 24 0C 8B 40 34 83` (identical in both
+   editions). Any mismatch (unknown build, already patched, map not ready) exits silently
+   without touching the game.
+3. Allocates a page in the game process (`VirtualAllocEx` `0x1000`, `PAGE_EXECUTE_READWRITE`),
+   writes the 28-byte x86 guard stub there and patches the first 7 bytes of the function
+   with `E9 <stub - (fn+5)> 90 90`, restores the original page protection, flushes the
+   instruction cache and reads the 7 bytes back to verify.
+4. Logs one line to the driver's stdout (recorded in `driver_<pid>.log.gz`):
+
+```
+V70_FOLLOW_GUARD ok=1 site=0x0045dbb0 stub=0x03c50000
+```
+
+5. Restores every register and flag, executes the displaced `mov eax, [0x140f488a8]` and
+   jumps back to `0x1402e4dcb`.
+
+The guard stub (28 bytes, position independent):
+
+```
+8B 44 24 0C              mov  eax, [esp+0xC]        ; arg3 = follow-command instance
+8B 40 34                 mov  eax, [eax+0x34]       ; ctx = character object
+85 C0                    test eax, eax
+74 09                    jz   +9                    ; ctx == 0 -> original code
+83 B8 EC 34 00 00 00     cmp  dword [eax+0x34EC], 0 ; follow-data pointer
+74 05                    jz   +5                    ; null -> skip write
+E9 <rel32 to fn+7>       jmp  fn+7                   ; original prologue
+C2 0C 00                 ret  0xC                    ; return void
+```
+
+So a missing follow data sub-object turns the crashing store into a plain `ret 0xC`
+(`ctx == 0` keeps the original behavior, which already handles it). The command itself is
+not removed; only the transform-sync write is skipped.
+
+The cave is position independent (all calls are `rel32`, data/IAT/global references are
+RIP-relative), so it is safe under ASLR. The appended section is inside `SizeOfImage`
+(`0xF75000`) and has no relocations.
+
+Verified statically (capstone disassembly of the cave and all targets, PE header checks)
+and by emulating the x86 guard stub (Unicorn: `ctx == 0` original path, `follow == 0` skip
+with balanced `ret 0xC`, normal 16-byte write) and the full x64 cave entry (Unicorn with
+stubbed driver/Win32 calls: Epic base and Steam base resolve the right `fn`, patch and stub
+bytes and log line match, all registers/flags/stack restored and `eax` reloaded from
+`0x140f488a8`; GVA-map failure, `S == 0` and an already-patched function bail out with no
+write and no log). It has not been exercised in a live game session yet (see Caveats).
+
 ### Overlay patch — teleport key trigger (ALIA-17)
 
 The patched overlay writes `<run dir>\v70_tp_key.json` when the teleport key is pressed
@@ -186,7 +287,8 @@ Behavior:
 | driver | original | `2539F7F5D243FFE881F7B7BBBACDF738E59AEBD002E78869D1FF92851FC706E5` |
 | driver | Patch A only | `D571B018B6ECD6436E9F8E93D9DF37A0F61BDA3B17CC3F257F7A528D6CAFC521` |
 | driver | Patch A + Patch C | `BD8B91789191EF7DB6AB40576C3FC21EAC02BAAD29C7FE2346F072BB0FA22188` |
-| driver | Patch A + Patch C + Patch D (current) | `B5E4BE28D3705287F12809B0C39770D193AFB7142B1B891A59320F7D24EB56B2` (16,184,320 bytes) |
+| driver | Patch A + Patch C + Patch D | `B5E4BE28D3705287F12809B0C39770D193AFB7142B1B891A59320F7D24EB56B2` (16,184,320 bytes) |
+| driver | Patch A + Patch C + Patch D + Patch E (current) | `0DD80E0ECE2D798C2DAC2E4FC6ED75DDB1FBEDD5CAFB5EBDE13B1C15961914CE` (16,186,368 bytes) |
 | overlay | original | `20BB72C0CF805FDB022578A162C8A4A5843E6F265F792D4993CAB17866E1BCF9` |
 | overlay | teleport key trigger patch, broken ALIA-17 build (writer call targets wrong) | `FE193D0A1E1926E62B53AFADE3B9C19BDEEA448A5D4E4632D0CA857B4E1D4F25` (518,144 bytes) |
 | overlay | teleport key trigger patch, fixed (current, ALIA-20) | `6D415A191C3D27ADE472C20335B76177C6B4C23500845B30AAD70FF6098DFE8E` (518,144 bytes) |
@@ -232,13 +334,14 @@ changes too:
 | Patch A only | `lanv2-69d0b150bebb` | |
 | Patch A + Patch C | `lanv2-d6b893db194b` | `5F2B0AA576C73E0D51AE4B11053B7C11689A45622E5D1765419FEF4BC36A1921` |
 | Patch A + C + D + broken ALIA-17 overlay | `lanv2-7a2ced3e50fb` | `A5D473B3850E464B4935A4B5B7B27183994E2BEC4D4190437F01EBEB16421B15` |
-| Patch A + C + D + fixed overlay patch (current) | `lanv2-0496bd85fc12` | `75AC0955F8EF77D0C2D8D433DFBB22938C148FC9619BD667E54FCF7060E27DFF` |
+| Patch A + C + D + fixed overlay patch | `lanv2-0496bd85fc12` | `75AC0955F8EF77D0C2D8D433DFBB22938C148FC9619BD667E54FCF7060E27DFF` |
+| Patch A + C + D + E + fixed overlay patch (current) | `lanv2-1cdd1d1d03d1` | `BCE64B8C4E68893518859761A8C356CCA943D0112F5951414D8589446FBC19C1` |
 
 The script rewrites `kit_id` in `ALIENLAN_PACKAGE.json` to the new value. `kit_id` itself
 is not part of the hash, so the value is stable. `AlienLAN.exe` is **not** modified.
 
 The advertised HOST/JOIN compatibility id (`Compatibilité HOST / JOIN` and `Identifiant
-du kit` in `launcher.log`) becomes `lanv2-0496bd85fc12` with all patches applied. Both PCs
+du kit` in `launcher.log`) becomes `lanv2-1cdd1d1d03d1` with all patches applied. Both PCs
 must run the same patched kit (same driver + overlay + manifest entries) for their ids to
 match.
 
@@ -273,9 +376,9 @@ powershell -NoProfile -ExecutionPolicy Bypass -File patch\any-save-join\apply_pa
 auto-detects `kit_state\*\hash_cache.json` / `kit_state\*\patch_backup` under the kit
 root. Optional `-BackupDir` and `-StateRoot` override the defaults.
 
-Apply is idempotent and accepts four known driver states (original -> Patch A + C + D,
-Patch A only -> Patch C + D, Patch A + C -> Patch D, final -> no-op) and three overlay
-states (original -> patched, fixed -> no-op, broken ALIA-17 build -> writer call targets
+Apply is idempotent and accepts five known driver states (original -> Patch A + C + D + E,
+Patch A only -> Patch C + D + E, Patch A + C -> Patch D + E, Patch A + C + D -> Patch E,
+final -> no-op) and three overlay states (original -> patched, fixed -> no-op, broken ALIA-17 build -> writer call targets
 repaired in place). It refuses to patch any other driver or overlay build, or a file
 whose patch-site bytes are mixed. It requires pristine backups
 of the original driver, overlay and manifest in `kit_state\<PC>\patch_backup\`
@@ -289,8 +392,8 @@ entries / `kit_id` if needed and purges stale hash-cache entries.
 ## Rollback
 
 `-Action rollback` restores the three backups (driver, overlay, manifest), which also
-restores the original `kit_id` `lanv2-6940a9d801a3` and removes Patch A, Patch C, Patch D
-and the overlay patch; it verifies the original driver and overlay SHA-256, the restored
+restores the original `kit_id` `lanv2-6940a9d801a3` and removes Patch A, Patch C, Patch D,
+Patch E and the overlay patch; it verifies the original driver and overlay SHA-256, the restored
 manifest entries and that the restored `kit_id` matches its computed id (and the original
 `lanv2-6940a9d801a3`), and purges driver/overlay entries from `hash_cache.json`. Manual
 fallback: copy `kit_state\<PC>\patch_backup\alienlan-driver.exe.orig` over
@@ -301,7 +404,7 @@ rebuilt).
 
 ## Testing the teleport in game
 
-1. Apply the script on both PCs (kit id must read `lanv2-0496bd85fc12` on both), start a
+1. Apply the script on both PCs (kit id must read `lanv2-1cdd1d1d03d1` on both), start a
    LAN host/join session until both players are in the level (driver log shows
    `NET_BOOT_APPLIED` / the launcher shows the session running).
 2. Optional: set `ALIENLAN_TP_KEY` (e.g. `ALIENLAN_TP_KEY=G`) in the environment that
@@ -320,17 +423,42 @@ V70_TP_REMOTE ok=1 why=0 tx_cm=... ty_cm=... tz_cm=... err_cm=... n=1
    current position. If the session is not live (no remote avatar / no game handle yet),
    the log shows `ok=0 why=1` and nothing moves.
 
+## Testing the crash fix (Patch E)
+
+1. Apply the script on both PCs (kit id `lanv2-1cdd1d1d03d1` on both). The driver log of
+   every run should contain one line near the top:
+   `V70_FOLLOW_GUARD ok=1 site=0x0045dbb0 stub=0x...` (Epic: `site=0x0045dbb0`, Steam:
+   `site=0x00a1d8b0`). If that line is missing, the hook did not install (unknown
+   AI.exe build, map not ready) and the game behaves exactly as before.
+2. Load a co-op checkpoint save that used to crash (`CHSV00`/`CHSV01`). The load should
+   proceed past the previous fault point (no `0xc0000005` in AI.exe at `0x45dbe5` /
+   `0xa1d8e5`).
+3. If a follow command has no follow-data sub-object, its transform-sync update is skipped
+   for that tick (the command stays in the queue; the sibling `CMD_FollowUsingJobs` method
+   already handles the same missing data and logs `Missing follow data for
+   CMD_FollowUsingJobs`).
+
 ## Caveats
 
 - `AlienLAN.exe` is not modified. The only files touched are `bin\alienlan-driver.exe`,
   `bin\alienlan-overlay.exe`, `ALIENLAN_PACKAGE.json` (the two size/SHA-256 entries and
   `kit_id`), and the driver/overlay entries in `kit_state\*\hash_cache.json`.
-- Patches C and D are verified statically (byte sites, disassembly, script round-trip on
-  copies; Patch D also emulated end to end with Unicorn) and installed on IAMANIGGER. The
-  in-game behaviour of the teleport (whether the game accepts a target 0.8 m from the
-  remote avatar without a physics/navmesh correction, and whether a single
+- Patches C, D and E are verified statically (byte sites, disassembly, script round-trip on
+  copies; Patch D and Patch E also emulated end to end with Unicorn) and installed on
+  IAMANIGGER. The in-game behaviour of the teleport (whether the game accepts a target
+  0.8 m from the remote avatar without a physics/navmesh correction, and whether a single
   `place_local_player` call is enough outside the spawn/park paths) is still to be
   confirmed live by Thana with the key press described above.
+- Patch E is a guard, not a save repair: it stops the crash by skipping the transform write
+  when the follow-data pointer is null, so the corrupted co-op checkpoint should load, but
+  the follow command for the missing character will not sync its transform until the game
+  recreates the character/follow data (or never, if the save stays inconsistent). Whether
+  the game behaves acceptably afterwards (no later crash from the same dangling command
+  records) is to be confirmed live. The hook is installed in the game process at driver
+  start-up, not in the save; if the driver fails to resolve/patch the function the game
+  behaves as before (crashes on those saves).
+- Patch E does not patch AI.exe, so the A10 hardcoded hashes (`game_delta/AI.exe`
+  `CB8A688E...`) and the manifest's AI.exe entry stay valid.
 - The teleport target is the remote avatar's *current* game position (read from the same
   base the driver uses for its `B_after_apply` diagnostics), so it follows the other
   player as they move; it is not the last received network snapshot.
@@ -338,7 +466,7 @@ V70_TP_REMOTE ok=1 why=0 tx_cm=... ty_cm=... tz_cm=... err_cm=... n=1
   one match for the row NPC, the driver now takes the newest match and emits `B_FOUND`
   instead of logging `ABORT ... duplicate B creations` and stopping. Mission-start saves
   (single match) are unaffected.
-- Both PCs must run the same patched kit (`lanv2-0496bd85fc12`) for the HOST/JOIN
+- Both PCs must run the same patched kit (`lanv2-1cdd1d1d03d1`) for the HOST/JOIN
   compatibility ids to match.
 - A+C-only state (no Patch D, original overlay, for isolating load crashes): restore
   the pristine driver, overlay and manifest from `kit_state\<PC>\patch_backup\`
@@ -353,4 +481,5 @@ V70_TP_REMOTE ok=1 why=0 tx_cm=... ty_cm=... tz_cm=... err_cm=... n=1
 - Launcher "Repair" / "Restore" actions may reinstall the original driver, overlay and
   manifest; re-run `-Action apply` afterwards.
 - Do not commit binaries or game files; this folder contains text tooling only (the
-  patcher carries the Patch D cave and overlay patch bytes as hex constants).
+  patcher carries the Patch D cave, the Patch E cave and the overlay patch bytes as hex
+  constants).
