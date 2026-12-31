@@ -148,9 +148,9 @@ inside a live session. `<run dir>` is the same directory the overlay already use
 | # | Site | VA | File offset | Old bytes | New bytes |
 |---|---|---|---|---|---|
 | 1 | env parse hook | `0x140002562` | `0x1962` | `BA 0D 00 00 00` | `E9 4F 0F 06 00` |
-| 2 | name1 call | `0x140005915` | `0x4D15` | `48 8D 15 46 EA 05 00` | `E8 0E DC 05 00 90 90` |
+| 2 | name1 call | `0x140005915` | `0x4D15` | `48 8D 15 46 EA 05 00` | `E8 96 DC 05 00 90 90` (`call cave_name1` `0x1400635B0`) |
 | 3 | name1 length | `0x140005921` | `0x4D21` | `41 B8 11 00 00 00` | `90 90 90 90 90 90` |
-| 4 | name2 call | `0x14000598F` | `0x4D8F` | `48 8D 15 DD E9 05 00` | `E8 1C DC 05 00 90 90` |
+| 4 | name2 call | `0x14000598F` | `0x4D8F` | `48 8D 15 DD E9 05 00` | `E8 44 DC 05 00 90 90` (`call cave_name2` `0x1400635D8`) |
 | 5 | name2 length | `0x14000599B` | `0x4D9B` | `41 B8 15 00 00 00` | `90 90 90 90 90 90` |
 | 6 | key dispatcher check | `0x14001410B` | `0x1350B` | `0F B6 84 24 C8 00 00 00 44 8B 94 24 C0 00 00 00` | `E9 18 F4 04 00` + 11 nop |
 | 7 | spectator key branch | `0x1400141A9` | `0x135A9` | `44 3B 4A 04 74 14` | `E9 DA F3 04 00 90` |
@@ -170,6 +170,14 @@ Behavior:
 - No file is written until the first teleport key press; `n` starts at 1.
 - The overlay patch is position independent as well (all RIP-relative / `rel32`, no new
   relocations, same file size 518,144 bytes).
+- ALIA-20 fix: the first ALIA-17 build (`FE193D0A...`) encoded the two writer call sites
+  one cave block early — site 2 called `cave_entry` (`0x140063528`) instead of
+  `cave_name1` (`0x1400635B0`) and site 4 called `cave_name1` instead of `cave_name2`
+  (`0x1400635D8`). The overlay still ran normally while no trigger key was pressed, but
+  the first teleport/spectator key press would have jumped into the key dispatcher body
+  from the writer instead of returning the file name and length. The fixed build calls
+  `cave_name1` / `cave_name2`; `-Action apply` repairs an installed broken build in
+  place (the other sites and the cave are identical).
 
 ### Driver and overlay hashes
 
@@ -180,7 +188,8 @@ Behavior:
 | driver | Patch A + Patch C | `BD8B91789191EF7DB6AB40576C3FC21EAC02BAAD29C7FE2346F072BB0FA22188` |
 | driver | Patch A + Patch C + Patch D (current) | `B5E4BE28D3705287F12809B0C39770D193AFB7142B1B891A59320F7D24EB56B2` (16,184,320 bytes) |
 | overlay | original | `20BB72C0CF805FDB022578A162C8A4A5843E6F265F792D4993CAB17866E1BCF9` |
-| overlay | teleport key trigger patch (current) | `FE193D0A1E1926E62B53AFADE3B9C19BDEEA448A5D4E4632D0CA857B4E1D4F25` (518,144 bytes) |
+| overlay | teleport key trigger patch, broken ALIA-17 build (writer call targets wrong) | `FE193D0A1E1926E62B53AFADE3B9C19BDEEA448A5D4E4632D0CA857B4E1D4F25` (518,144 bytes) |
+| overlay | teleport key trigger patch, fixed (current, ALIA-20) | `6D415A191C3D27ADE472C20335B76177C6B4C23500845B30AAD70FF6098DFE8E` (518,144 bytes) |
 
 ### Launcher kit identity
 
@@ -222,13 +231,14 @@ changes too:
 | original | `lanv2-6940a9d801a3` | `AA0FD1218B68A7FBD886F3B5408A2FEBB568945AD059A78CF81376F7616D7155` |
 | Patch A only | `lanv2-69d0b150bebb` | |
 | Patch A + Patch C | `lanv2-d6b893db194b` | `5F2B0AA576C73E0D51AE4B11053B7C11689A45622E5D1765419FEF4BC36A1921` |
-| Patch A + C + D + overlay patch (current) | `lanv2-7a2ced3e50fb` | `A5D473B3850E464B4935A4B5B7B27183994E2BEC4D4190437F01EBEB16421B15` |
+| Patch A + C + D + broken ALIA-17 overlay | `lanv2-7a2ced3e50fb` | `A5D473B3850E464B4935A4B5B7B27183994E2BEC4D4190437F01EBEB16421B15` |
+| Patch A + C + D + fixed overlay patch (current) | `lanv2-0496bd85fc12` | `75AC0955F8EF77D0C2D8D433DFBB22938C148FC9619BD667E54FCF7060E27DFF` |
 
 The script rewrites `kit_id` in `ALIENLAN_PACKAGE.json` to the new value. `kit_id` itself
 is not part of the hash, so the value is stable. `AlienLAN.exe` is **not** modified.
 
 The advertised HOST/JOIN compatibility id (`Compatibilité HOST / JOIN` and `Identifiant
-du kit` in `launcher.log`) becomes `lanv2-7a2ced3e50fb` with all patches applied. Both PCs
+du kit` in `launcher.log`) becomes `lanv2-0496bd85fc12` with all patches applied. Both PCs
 must run the same patched kit (same driver + overlay + manifest entries) for their ids to
 match.
 
@@ -264,9 +274,10 @@ auto-detects `kit_state\*\hash_cache.json` / `kit_state\*\patch_backup` under th
 root. Optional `-BackupDir` and `-StateRoot` override the defaults.
 
 Apply is idempotent and accepts four known driver states (original -> Patch A + C + D,
-Patch A only -> Patch C + D, Patch A + C -> Patch D, final -> no-op) and two overlay
-states (original -> patched, patched -> no-op). It refuses to patch any other driver or
-overlay build, or a file whose patch-site bytes are mixed. It requires pristine backups
+Patch A only -> Patch C + D, Patch A + C -> Patch D, final -> no-op) and three overlay
+states (original -> patched, fixed -> no-op, broken ALIA-17 build -> writer call targets
+repaired in place). It refuses to patch any other driver or overlay build, or a file
+whose patch-site bytes are mixed. It requires pristine backups
 of the original driver, overlay and manifest in `kit_state\<PC>\patch_backup\`
 (`alienlan-driver.exe.orig`, `alienlan-overlay.exe.orig`,
 `ALIENLAN_PACKAGE.json.orig`, `patch_meta.json`) before changing anything: if a backup is
@@ -290,7 +301,7 @@ rebuilt).
 
 ## Testing the teleport in game
 
-1. Apply the script on both PCs (kit id must read `lanv2-7a2ced3e50fb` on both), start a
+1. Apply the script on both PCs (kit id must read `lanv2-0496bd85fc12` on both), start a
    LAN host/join session until both players are in the level (driver log shows
    `NET_BOOT_APPLIED` / the launcher shows the session running).
 2. Optional: set `ALIENLAN_TP_KEY` (e.g. `ALIENLAN_TP_KEY=G`) in the environment that
@@ -327,8 +338,16 @@ V70_TP_REMOTE ok=1 why=0 tx_cm=... ty_cm=... tz_cm=... err_cm=... n=1
   one match for the row NPC, the driver now takes the newest match and emits `B_FOUND`
   instead of logging `ABORT ... duplicate B creations` and stopping. Mission-start saves
   (single match) are unaffected.
-- Both PCs must run the same patched kit (`lanv2-7a2ced3e50fb`) for the HOST/JOIN
+- Both PCs must run the same patched kit (`lanv2-0496bd85fc12`) for the HOST/JOIN
   compatibility ids to match.
+- A+C-only state (no Patch D, original overlay, for isolating load crashes): restore
+  the pristine driver, overlay and manifest from `kit_state\<PC>\patch_backup\`
+  (`alienlan-driver.exe.orig`, `alienlan-overlay.exe.orig`,
+  `ALIENLAN_PACKAGE.json.orig`), then apply the Patch A + C script from commit
+  `dc9c1a5` (`git show dc9c1a5:patch/any-save-join/apply_patch_a.ps1 > apply_ac.ps1`
+  and run it with `-Action apply`). Result: driver `BD8B9178...`, original overlay
+  `20BB72C0...`, `kit_id` `lanv2-d6b893db194b` — the kit used for the last known-good
+  runs on 2026-12-31 07:34-07:56.
 - The pristine kit copy in this repository (`AlienLAN_V70_r102_S120B_19_Missions_Steam_Epic\`)
   is **not** modified; only the installed kit root is patched.
 - Launcher "Repair" / "Restore" actions may reinstall the original driver, overlay and
