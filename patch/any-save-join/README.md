@@ -28,13 +28,38 @@ The script also keeps the launcher's kit identity check green:
   (the cache key is `sha256|<path>|<size>|<mtime_ns>`; rewriting the driver changes the
   mtime, and purging also covers any preserved-timestamp copy).
 
+- Recomputes the launcher's kit/build identifier and stores it in the manifest's
+  `kit_id` field (see below).
+
 The launcher's check (`AlienLAN.exe` `0x1400c4f00`, called from `0x1400da920`) verifies all
 311 manifest entries by size + SHA-256, then checks 6 A10 files against hardcoded SHA-256
 prefixes (`game_delta/AI.exe`, `tools/world_manifest_TECH_COMMS.json`,
 `candidate/TECH_COMMS/WORLD/COMMANDS.PAK`, `tools/scene_catalog_TECH_COMMS.json`,
 `tools/eyes_catalog_TECH_COMMS.json`, `tools/c3_android_catalog_TECH_COMMS.json`). The
 driver is not one of those 6, and `ALIENLAN_PACKAGE.json` itself is not checked against a
-hardcoded digest (no hardcoded hash matches it; `kit_id` is left unchanged).
+hardcoded digest.
+
+### Kit identifier (`kit_id`)
+
+The launcher also checks the payload's build identifier (`AlienLAN.exe` `0x140207210`,
+`Payload du kit - build identifier mismatch`): it compares the manifest's `kit_id` string
+with an identifier computed in `0x14022bd10`. That computed id is:
+
+```
+"lanv2-" + first 12 lowercase hex chars of SHA-256(compact JSON of ALIENLAN_PACKAGE.json
+           with the top-level "kit_id" member removed, keys in file order, no whitespace)
+```
+
+Because updating the driver's manifest entry changes those hashed bytes, the computed id
+changes too (original `lanv2-6940a9d801a3` -> patched `lanv2-69d0b150bebb`), so the script
+rewrites `kit_id` in `ALIENLAN_PACKAGE.json` to the new value. `kit_id` itself is not part
+of the hash, so the value is stable. `AlienLAN.exe` is **not** modified.
+
+The advertised HOST/JOIN compatibility id (`Compatibilité HOST / JOIN` and `Identifiant
+du kit` in `launcher.log`) becomes `lanv2-69d0b150bebb` with Patch A applied. Both PCs must
+run the same patched kit (same driver + same manifest entry) for their ids to match.
+
+The script's `status` action prints the stored and computed ids and whether they match.
 
 ## Usage
 
@@ -67,19 +92,25 @@ auto-detects `kit_state\*\hash_cache.json` under the kit root. Optional `-Backup
 Apply is idempotent and refuses to patch an unknown driver build. It backs up the
 original driver and manifest to `kit_state\<PC>\patch_backup\`
 (`alienlan-driver.exe.orig`, `ALIENLAN_PACKAGE.json.orig`, `patch_meta.json`) before
-changing anything.
+changing anything. Re-running apply on a kit that already has the driver patch and the
+manifest driver entry (e.g. one patched by the earlier script that left the old
+`kit_id`) only updates `kit_id` and purges driver hash-cache entries.
 
 ## Rollback
 
-`-Action rollback` restores both backups, verifies the original driver SHA-256 and the
-restored manifest entry, and purges driver entries from `hash_cache.json`. Manual
-fallback: copy `kit_state\<PC>\patch_backup\alienlan-driver.exe.orig` over
-`bin\alienlan-driver.exe` and `ALIENLAN_PACKAGE.json.orig` over `ALIENLAN_PACKAGE.json`,
-then delete the driver key(s) from `kit_state\<PC>\hash_cache.json` (or delete the cache
-file; it is rebuilt).
+`-Action rollback` restores both backups (which also restores the original `kit_id`
+`lanv2-6940a9d801a3`), verifies the original driver SHA-256, the restored manifest entry
+and that the restored `kit_id` matches its computed id, and purges driver entries from
+`hash_cache.json`. Manual fallback: copy
+`kit_state\<PC>\patch_backup\alienlan-driver.exe.orig` over `bin\alienlan-driver.exe`
+and `ALIENLAN_PACKAGE.json.orig` over `ALIENLAN_PACKAGE.json`, then delete the driver
+key(s) from `kit_state\<PC>\hash_cache.json` (or delete the cache file; it is rebuilt).
 
 ## Caveats
 
+- `AlienLAN.exe` is not modified. The only files touched are `bin\alienlan-driver.exe`,
+  `ALIENLAN_PACKAGE.json` (the driver's size/SHA-256 entry and `kit_id`), and the
+  driver's stale entries in `kit_state\*\hash_cache.json`.
 - Patch A only unblocks the host session state machine. On checkpoint saves the driver
   still does not emit `B_FOUND`, so the remote player B / `Mission chargée, joueur distant
   créé` path may still need Patch B or the resolver fix.

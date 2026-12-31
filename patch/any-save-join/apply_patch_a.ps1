@@ -13,6 +13,13 @@
   from hash_cache.json (the cache key includes the file mtime, so a rewritten driver
   would miss anyway; purging keeps the cache tidy and covers preserved timestamps).
 
+  Because the manifest changed, the launcher's computed kit/build identifier changes
+  too. That identifier is "lanv2-" + the first 12 hex chars of SHA-256 over the compact
+  JSON of ALIENLAN_PACKAGE.json with the top-level "kit_id" member removed (keys in
+  file order, no whitespace). The script recomputes it and stores it in the manifest's
+  "kit_id" field, so the launcher's "Payload du kit" check passes again. The field
+  itself is not part of the hash, so the value is stable. AlienLAN.exe is not modified.
+
   Works for any kit root that contains AlienLAN.exe, ALIENLAN_PACKAGE.json and
   bin\alienlan-driver.exe (IAMANIGGER: E:\Games\AlienIsolation; v3yr: the
   AlienLAN_V70_r102_S120B_19_Missions_Steam_Epic folder in Downloads).
@@ -73,6 +80,84 @@ function Get-Sha256Hex {
         $sha.Dispose()
     }
     return ([System.BitConverter]::ToString($hash)).Replace("-", "")
+}
+
+function Get-ManifestKitId {
+    param([string]$ManifestPath)
+    $txt = [System.IO.File]::ReadAllText($ManifestPath, [System.Text.Encoding]::UTF8)
+    $obj = $txt | ConvertFrom-Json
+    $prop = $obj.PSObject.Properties["kit_id"]
+    if ($null -eq $prop -or $prop.Value -isnot [string]) {
+        throw "Manifest $ManifestPath has no string kit_id"
+    }
+    return [string]$prop.Value
+}
+
+function Get-ComputedKitId {
+    param([string]$ManifestText)
+    $obj = $ManifestText | ConvertFrom-Json
+    $names = @($obj.PSObject.Properties.Name)
+    if ($names.Count -lt 1 -or $names[0] -ne "kit_id") {
+        throw "Manifest layout unexpected: first top-level key is not kit_id"
+    }
+    $rx = New-Object System.Text.RegularExpressions.Regex('\A(\s*\{\s*)"kit_id"\s*:\s*"(?:[^"\\]|\\.)*"\s*,\s*')
+    $without = $rx.Replace($ManifestText, '${1}', 1)
+    if ($without -eq $ManifestText) {
+        throw "Could not remove top-level kit_id from manifest text"
+    }
+    $sb = New-Object System.Text.StringBuilder
+    $inString = $false
+    $escape = $false
+    foreach ($ch in $without.ToCharArray()) {
+        if ($inString) {
+            [void]$sb.Append($ch)
+            if ($escape) { $escape = $false }
+            elseif ($ch -eq '\') { $escape = $true }
+            elseif ($ch -eq '"') { $inString = $false }
+        } else {
+            if ($ch -eq '"') {
+                $inString = $true
+                [void]$sb.Append($ch)
+            } elseif ($ch -eq ' ' -or $ch -eq "`t" -or $ch -eq "`r" -or $ch -eq "`n") {
+            } else {
+                [void]$sb.Append($ch)
+            }
+        }
+    }
+    $compact = $sb.ToString()
+    $check = $compact | ConvertFrom-Json
+    if ($null -ne $check.PSObject.Properties["kit_id"]) {
+        throw "Computed-id input still contains kit_id"
+    }
+    $bytes = [System.Text.Encoding]::UTF8.GetBytes($compact)
+    $sha = [System.Security.Cryptography.SHA256]::Create()
+    try {
+        $hash = $sha.ComputeHash($bytes)
+    } finally {
+        $sha.Dispose()
+    }
+    $hex = ([System.BitConverter]::ToString($hash)).Replace("-", "").ToLowerInvariant()
+    return "lanv2-" + $hex.Substring(0, 12)
+}
+
+function Set-ManifestKitId {
+    param([string]$ManifestPath, [string]$KitId)
+    $txt = [System.IO.File]::ReadAllText($ManifestPath, [System.Text.Encoding]::UTF8)
+    $rx = New-Object System.Text.RegularExpressions.Regex('("kit_id"\s*:\s*")[^"]*(")')
+    $found = $rx.Matches($txt)
+    if ($found.Count -ne 1) {
+        throw "Expected exactly one kit_id field in manifest, found $($found.Count)"
+    }
+    $newTxt = $rx.Replace($txt, ('${1}' + $KitId + '${2}'))
+    $obj = $newTxt | ConvertFrom-Json
+    if ([string]$obj.kit_id -ne $KitId) {
+        throw "Manifest verification failed after kit_id update"
+    }
+    $recomputed = Get-ComputedKitId $newTxt
+    if ($recomputed -ne $KitId) {
+        throw "Computed kit id changed after update ($recomputed != $KitId); refusing to write"
+    }
+    [System.IO.File]::WriteAllText($ManifestPath, $newTxt, $Utf8NoBom)
 }
 
 function Get-StateRoots {
@@ -228,6 +313,15 @@ if ($Action -eq "status") {
     elseif ($sha -eq $PatchedDriverSha) { Write-Host "Driver state   : Patch A applied" }
     else { Write-Host "Driver state   : UNKNOWN build" }
     Write-Host "Manifest entry : [$($entry[0]), $($entry[1])]"
+    $storedKitId = Get-ManifestKitId $manifestPath
+    $computedKitId = Get-ComputedKitId ([System.IO.File]::ReadAllText($manifestPath, [System.Text.Encoding]::UTF8))
+    Write-Host "Kit id stored  : $storedKitId"
+    Write-Host "Kit id computed: $computedKitId"
+    if ($storedKitId -eq $computedKitId) {
+        Write-Host "Kit id state   : MATCH"
+    } else {
+        Write-Host "Kit id state   : MISMATCH (launcher would report 'Payload du kit - build identifier mismatch')"
+    }
     $roots = @(Get-StateRoots $kit $StateRoot)
     foreach ($r in $roots) {
         $c = Join-Path $r "hash_cache.json"
@@ -262,6 +356,12 @@ if ($Action -eq "rollback") {
         throw "Restored manifest driver entry does not match original hash"
     }
 
+    $restoredKitId = Get-ManifestKitId $manifestPath
+    $restoredComputed = Get-ComputedKitId ([System.IO.File]::ReadAllText($manifestPath, [System.Text.Encoding]::UTF8))
+    if ($restoredKitId -ne $restoredComputed) {
+        throw "Restored manifest kit_id $restoredKitId != computed $restoredComputed"
+    }
+
     $roots = @(Get-StateRoots $kit $StateRoot)
     $removedTotal = 0
     foreach ($r in $roots) {
@@ -271,6 +371,7 @@ if ($Action -eq "rollback") {
     Write-Host "Rollback OK."
     Write-Host "Driver SHA-256 : $restoredSha (original)"
     Write-Host "Manifest entry : [$($restoredEntry[0]), $($restoredEntry[1])]"
+    Write-Host "Kit id         : $restoredKitId (computed match)"
     Write-Host "Cache entries removed: $removedTotal"
     exit 0
 }
@@ -358,6 +459,21 @@ $newSize = (Get-Item -LiteralPath $driverPath).Length
 
 Set-ManifestDriverEntry $manifestPath $newSize $newSha
 
+$manifestTxt = [System.IO.File]::ReadAllText($manifestPath, [System.Text.Encoding]::UTF8)
+$computedKitId = Get-ComputedKitId $manifestTxt
+$storedKitId = Get-ManifestKitId $manifestPath
+if ($storedKitId -ne $computedKitId) {
+    Set-ManifestKitId $manifestPath $computedKitId
+    Write-Host "Kit id updated  : $storedKitId -> $computedKitId"
+} else {
+    Write-Host "Kit id already matches: $computedKitId"
+}
+$finalKitId = Get-ManifestKitId $manifestPath
+$finalComputed = Get-ComputedKitId ([System.IO.File]::ReadAllText($manifestPath, [System.Text.Encoding]::UTF8))
+if ($finalKitId -ne $finalComputed) {
+    throw "Post-apply verification failed: kit_id $finalKitId != computed $finalComputed"
+}
+
 $roots = @(Get-StateRoots $kit $StateRoot)
 $removedTotal = 0
 foreach ($r in $roots) {
@@ -369,5 +485,6 @@ Write-Host "Driver SHA-256 : $newSha"
 Write-Host "Driver size    : $newSize"
 Write-Host "Patch sites    : $newSiteState"
 Write-Host "Manifest entry : [$newSize, $newSha]"
+Write-Host "Kit id         : $finalKitId (computed match)"
 Write-Host "Cache entries removed: $removedTotal"
 exit 0
