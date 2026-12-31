@@ -1,0 +1,165 @@
+{
+ "source": "tmp70/s114e/s114e_leases_gen.py (CAGEAnimation start links of USE.used, CathodeLib scan)",
+ "levels": {
+  "HAB_AIRPORT": [
+   {
+    "name": "M04_Pt01/Use_take_troch_from_axel",
+    "gate": [
+     "AC2955A0",
+     "5F472BEB",
+     "start"
+    ],
+    "gates": [
+     [
+      "AC2955A0",
+      "5F472BEB",
+      "start"
+     ]
+    ],
+    "use": [
+     "60AA315A",
+     "5F472BEB"
+    ],
+    "stop": null,
+    "done": null,
+    "once": true
+   },
+   {
+    "name": "Terminal_Section_1/Use_1",
+    "gate": [
+     "CBE88315",
+     "F113E696",
+     "start"
+    ],
+    "gates": [
+     [
+      "CBE88315",
+      "F113E696",
+      "start"
+     ]
+    ],
+    "use": [
+     "245519E7",
+     "F113E696"
+    ],
+    "stop": null,
+    "done": null,
+    "once": true
+   }
+  ],
+  "SCI_HOSPITALLOWER": [
+   {
+    "name": "Staff_Section_1/Use_A1",
+    "gate": [
+     "03C5C5F3",
+     "D4355329",
+     "start"
+    ],
+    "gates": [
+     [
+      "03C5C5F3",
+      "D4355329",
+      "start"
+     ]
+    ],
+    "use": [
+     "54819128",
+     "D4355329"
+    ],
+    "stop": null,
+    "done": null,
+    "once": true
+   },
+   {
+    "name": "Staff_Section_1/Use_B1",
+    "gate": [
+     "C38E012F",
+     "D4355329",
+     "start"
+    ],
+    "gates": [
+     [
+      "C38E012F",
+      "D4355329",
+      "start"
+     ]
+    ],
+    "use": [
+     "9F085D16",
+     "D4355329"
+    ],
+    "stop": null,
+    "done": null,
+    "once": true
+   },
+   {
+    "name": "Staff_Section_1/Use_B2",
+    "gate": [
+     "8FBB3E99",
+     "D4355329",
+     "start"
+    ],
+    "gates": [
+     [
+      "8FBB3E99",
+      "D4355329",
+      "start"
+     ]
+    ],
+    "use": [
+     "22BB3C6A",
+     "D4355329"
+    ],
+    "stop": null,
+    "done": null,
+    "once": true
+   },
+   {
+    "name": "Staff_Section_1/Use_A2",
+    "gate": [
+     "F78CFE48",
+     "D4355329",
+     "start"
+    ],
+    "gates": [
+     [
+      "F78CFE48",
+      "D4355329",
+      "start"
+     ]
+    ],
+    "use": [
+     "F5D6F216",
+     "D4355329"
+    ],
+    "stop": null,
+    "done": null,
+    "once": true
+   }
+  ],
+  "HAB_SHOPPINGCENTRE": [
+   {
+    "name": "Shopping_Center_1/Use_ActivateSweeper",
+    "gate": [
+     "BB0A0F07",
+     "97BE8809",
+     "start"
+    ],
+    "gates": [
+     [
+      "BB0A0F07",
+      "97BE8809",
+      "start"
+     ]
+    ],
+    "use": [
+     "AD2C0278",
+     "97BE8809"
+    ],
+    "stop": null,
+    "done": null,
+    "once": true
+   }
+  ]
+ }
+}

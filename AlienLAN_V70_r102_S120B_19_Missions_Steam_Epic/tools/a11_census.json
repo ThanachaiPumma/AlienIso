@@ -1,0 +1,1652 @@
+{
+ "schema": 1,
+ "runs_scanned": 137,
+ "rows": [
+  {
+   "name": "Worker_NPC_David",
+   "guid": "FF20A82E",
+   "key": "B360341C:87640475",
+   "id58": "87640475",
+   "arch": "WORKER_NPC",
+   "zone": "downstairs",
+   "pos": [
+    5.24,
+    8.81,
+    -47.59
+   ],
+   "spawn": [
+    {
+     "src": "SetPlayerInventory.on_allowed",
+     "by": "script"
+    }
+   ],
+   "despawn": [
+    {
+     "src": "CMD_GoTo_David.succeeded",
+     "by": "npc_event"
+    }
+   ],
+   "spawn_player_triggers": [],
+   "despawn_player_triggers": [],
+   "despawn_lower": false,
+   "flags": [
+    "local_position_triggers",
+    "position_volume_world_effects",
+    "shared_gates"
+   ],
+   "scene": [],
+   "hold": true,
+   "phase": "intro worker walk-off then despawn (CMD_GoTo_David.succeeded)",
+   "created_runs": 130,
+   "idx_seen": [
+    0,
+    1,
+    2,
+    8,
+    21
+   ],
+   "ctrl_seen": [
+    0,
+    1,
+    8,
+    11
+   ],
+   "phys_v33": {
+    "HOST": {
+     "i": 1,
+     "ctrl": 1,
+     "char": "0x2aba53f0",
+     "meta64": "0x891e330",
+     "t_local": 52.52
+    },
+    "JOIN": {
+     "i": 1,
+     "ctrl": 1,
+     "char": "0x2b45e3c0",
+     "meta64": "0x91dd330",
+     "t_local": 75.96
+    }
+   },
+   "owner": "replicate"
+  },
+  {
+   "name": "Worker_NPC_Davey",
+   "guid": "959332C2",
+   "key": "B360341C:05D870DC",
+   "id58": "05D870DC",
+   "arch": "WORKER_NPC",
+   "zone": "downstairs",
+   "pos": [
+    5.1,
+    8.75,
+    -48.52
+   ],
+   "spawn": [
+    {
+     "src": "SetPlayerInventory.on_allowed",
+     "by": "script"
+    }
+   ],
+   "despawn": [
+    {
+     "src": "CMD_GoTo_Davey.succeeded",
+     "by": "npc_event"
+    }
+   ],
+   "spawn_player_triggers": [],
+   "despawn_player_triggers": [],
+   "despawn_lower": false,
+   "flags": [
+    "local_position_triggers",
+    "position_volume_world_effects",
+    "shared_gates"
+   ],
+   "scene": [],
+   "hold": true,
+   "phase": "intro worker walk-off then despawn (CMD_GoTo_Davey.succeeded)",
+   "created_runs": 130,
+   "idx_seen": [
+    1,
+    2,
+    3,
+    9,
+    22
+   ],
+   "ctrl_seen": [
+    1,
+    2,
+    9
+   ],
+   "phys_v33": {
+    "HOST": {
+     "i": 2,
+     "ctrl": 2,
+     "char": "0x2aba96c0",
+     "meta64": "0x891e500",
+     "t_local": 52.52
+    },
+    "JOIN": {
+     "i": 2,
+     "ctrl": 2,
+     "char": "0x2b462690",
+     "meta64": "0x91dd500",
+     "t_local": 76.16
+    }
+   },
+   "owner": "replicate"
+  },
+  {
+   "name": "Hughes_Comms_Officer",
+   "guid": "A5871195",
+   "key": "B360341C:F9E9A9FB",
+   "id58": "F9E9A9FB",
+   "arch": "WORKER_NPC_PISTOL",
+   "zone": "downstairs",
+   "pos": [
+    -7.24,
+    12.75,
+    0.36
+   ],
+   "spawn": [
+    {
+     "src": "Bind_SHORTCUT_BeforeBensonScene.bound_trigger",
+     "by": "debug_only"
+    },
+    {
+     "src": "MotionTracker_Tut.on_entered",
+     "by": "local_player"
+    }
+   ],
+   "despawn": [],
+   "spawn_player_triggers": [
+    "MotionTracker_Tut:PlayerTriggerBox"
+   ],
+   "despawn_player_triggers": [],
+   "despawn_lower": false,
+   "flags": [
+    "local_position_triggers",
+    "scene_actor",
+    "speech"
+   ],
+   "scene": [
+    "Convo_1",
+    "M07_Scene01"
+   ],
+   "hold": false,
+   "phase": "Hughes scene actor (Convo_1, M07_Scene01; dies in scene) - scene-owned, hold excluded (A6 O10)",
+   "created_runs": 9,
+   "idx_seen": [
+    13
+   ],
+   "ctrl_seen": [
+    13
+   ],
+   "phys_v33": {
+    "HOST": {
+     "i": 13,
+     "ctrl": 13,
+     "char": "0x2abd75b0",
+     "meta64": "0x891e330",
+     "t_local": 700.16
+    },
+    "JOIN": {
+     "i": 13,
+     "ctrl": 13,
+     "char": "0x2b490580",
+     "meta64": "0x91dd500",
+     "t_local": 367.06
+    }
+   },
+   "owner": "scene_native"
+  },
+  {
+   "name": "NPC_Monitoring_rm2_droid_2",
+   "guid": "A401A2F7",
+   "key": "B360341C:4727195B",
+   "id58": "4727195B",
+   "arch": "ANDROID_NPC",
+   "zone": "downstairs",
+   "pos": [
+    -33.01,
+    7.25,
+    -59.22
+   ],
+   "spawn": [
+    {
+     "src": "Friendly_Droids.on_success",
+     "by": "local_player"
+    },
+    {
+     "src": "LogicOnce_RespawnLower.on_success",
+     "by": "local_player"
+    }
+   ],
+   "despawn": [
+    {
+     "src": "LogicOnce_DespawnLower.on_success",
+     "by": "local_player"
+    }
+   ],
+   "spawn_player_triggers": [
+    "Trigger_Open_Downstairs:PlayerTriggerBox",
+    "Trigger_RespawnDownstairs:PlayerTriggerBox",
+    "Trigger_Spawn_Upstairs_Droids:PlayerTriggerBox"
+   ],
+   "despawn_player_triggers": [
+    "Trigger_RespawnDownstairs:PlayerTriggerBox",
+    "Trigger_Spawn_Upstairs_Droids:PlayerTriggerBox"
+   ],
+   "despawn_lower": true,
+   "flags": [
+    "jobs_from_spawn",
+    "local_position_triggers",
+    "perception_monitor_world_effects",
+    "shared_gates",
+    "speech"
+   ],
+   "scene": [],
+   "hold": true,
+   "phase": "TRACKER FALLBACK (TBC_21, when 8065D711 is dead) + jobs_from_spawn",
+   "created_runs": 130,
+   "idx_seen": [
+    1,
+    2,
+    3,
+    4,
+    14
+   ],
+   "ctrl_seen": [
+    1,
+    2,
+    3,
+    13
+   ],
+   "phys_v33": {
+    "HOST": {
+     "i": 3,
+     "ctrl": 3,
+     "char": "0x2abad990",
+     "meta64": "0x891e6d0",
+     "t_local": 52.52
+    },
+    "JOIN": {
+     "i": 3,
+     "ctrl": 3,
+     "char": "0x2b466960",
+     "meta64": "0x91dd6d0",
+     "t_local": 76.16
+    }
+   },
+   "owner": "replicate"
+  },
+  {
+   "name": "NPC_Droid_corpse_trap",
+   "guid": "482E2B36",
+   "key": "B360341C:4B199578",
+   "id58": "4B199578",
+   "arch": "ANDROID_NPC",
+   "zone": "upstairs",
+   "pos": [
+    47.13,
+    23.25,
+    24.71
+   ],
+   "spawn": [
+    {
+     "src": "Bind_SHORTCUT_BeforeCutscene.bound_trigger",
+     "by": "debug_only"
+    },
+    {
+     "src": "LogicOnce_SpawnUpper.on_success",
+     "by": "local_player"
+    }
+   ],
+   "despawn": [
+    {
+     "src": "Angry_Droids.on_success",
+     "by": "local_player"
+    },
+    {
+     "src": "LogicOnce_DespawnUpper.on_success",
+     "by": "local_player"
+    },
+    {
+     "src": "Open_Downstairs_Doors.on_success",
+     "by": "local_player"
+    }
+   ],
+   "spawn_player_triggers": [
+    "Trigger_RespawnDownstairs:PlayerTriggerBox",
+    "Trigger_Spawn_Upstairs_Droids:PlayerTriggerBox"
+   ],
+   "despawn_player_triggers": [
+    "Trigger_Open_Downstairs:PlayerTriggerBox",
+    "Trigger_RespawnDownstairs:PlayerTriggerBox",
+    "Trigger_Spawn_Upstairs_Droids:PlayerTriggerBox"
+   ],
+   "despawn_lower": false,
+   "flags": [],
+   "scene": [],
+   "hold": true,
+   "phase": "CORPSE TRAP (is_corpse_trap_on_start) upstairs",
+   "created_runs": 2,
+   "idx_seen": [
+    14,
+    16
+   ],
+   "ctrl_seen": [
+    14,
+    16
+   ],
+   "phys_v33": {
+    "HOST": {
+     "i": 14,
+     "ctrl": 14,
+     "char": "0x2abdb880",
+     "meta64": "0x891ea70",
+     "t_local": 880.1
+    },
+    "JOIN": {
+     "i": 16,
+     "ctrl": 16,
+     "char": "0x2b49cdf0",
+     "meta64": "0x91de1b0",
+     "t_local": 683.82
+    }
+   },
+   "owner": "replicate"
+  },
+  {
+   "name": "NPC_Monitoring_rm1_droid_2",
+   "guid": "CBB09D48",
+   "key": "B360341C:315B6826",
+   "id58": "315B6826",
+   "arch": "ANDROID_NPC",
+   "zone": "downstairs",
+   "pos": [
+    -21.14,
+    6.75,
+    -67.05
+   ],
+   "spawn": [
+    {
+     "src": "Friendly_Droids.on_success",
+     "by": "local_player"
+    },
+    {
+     "src": "LogicOnce_RespawnLower.on_success",
+     "by": "local_player"
+    }
+   ],
+   "despawn": [
+    {
+     "src": "LogicOnce_DespawnLower.on_success",
+     "by": "local_player"
+    }
+   ],
+   "spawn_player_triggers": [
+    "Trigger_Open_Downstairs:PlayerTriggerBox",
+    "Trigger_RespawnDownstairs:PlayerTriggerBox",
+    "Trigger_Spawn_Upstairs_Droids:PlayerTriggerBox"
+   ],
+   "despawn_player_triggers": [
+    "Trigger_RespawnDownstairs:PlayerTriggerBox",
+    "Trigger_Spawn_Upstairs_Droids:PlayerTriggerBox"
+   ],
+   "despawn_lower": true,
+   "flags": [
+    "jobs_from_spawn",
+    "master_shared",
+    "shared_gates"
+   ],
+   "scene": [],
+   "hold": true,
+   "phase": "",
+   "created_runs": 130,
+   "idx_seen": [
+    2,
+    3,
+    4,
+    5,
+    15
+   ],
+   "ctrl_seen": [
+    2,
+    3,
+    4,
+    14
+   ],
+   "phys_v33": {
+    "HOST": {
+     "i": 4,
+     "ctrl": 4,
+     "char": "0x2abb1c60",
+     "meta64": "0x891e8a0",
+     "t_local": 52.52
+    },
+    "JOIN": {
+     "i": 4,
+     "ctrl": 4,
+     "char": "0x2b46ac30",
+     "meta64": "0x91dd8a0",
+     "t_local": 76.16
+    }
+   },
+   "owner": "replicate"
+  },
+  {
+   "name": "NPC_Human_killer_droid",
+   "guid": "B648E794",
+   "key": "B360341C:D626D13D",
+   "id58": "D626D13D",
+   "arch": "ANDROID_NPC",
+   "zone": "downstairs",
+   "pos": [
+    -6.4,
+    13.77,
+    -16.38
+   ],
+   "spawn": [
+    {
+     "src": "Bind_SHORTCUT_BeforeBensonScene.bound_trigger",
+     "by": "debug_only"
+    },
+    {
+     "src": "MotionTracker_Tut.on_entered",
+     "by": "local_player"
+    }
+   ],
+   "despawn": [],
+   "spawn_player_triggers": [
+    "MotionTracker_Tut:PlayerTriggerBox"
+   ],
+   "despawn_player_triggers": [],
+   "despawn_lower": false,
+   "flags": [
+    "audio_monitor",
+    "death_outputs",
+    "local_position_triggers",
+    "position_volume_world_effects",
+    "scene_actor",
+    "speech"
+   ],
+   "scene": [
+    "CMD_Die_3",
+    "Convo_1"
+   ],
+   "hold": false,
+   "phase": "Hughes scene killer droid (Convo_1, CMD_Die_3); later teleports to the lift - scene-owned",
+   "created_runs": 9,
+   "idx_seen": [
+    12
+   ],
+   "ctrl_seen": [
+    12
+   ],
+   "phys_v33": {
+    "HOST": {
+     "i": 12,
+     "ctrl": 12,
+     "char": "0x2abd32e0",
+     "meta64": "0x891e500",
+     "t_local": 699.96
+    },
+    "JOIN": {
+     "i": 12,
+     "ctrl": 12,
+     "char": "0x2b48c2b0",
+     "meta64": "0x91dd330",
+     "t_local": 366.83
+    }
+   },
+   "owner": "scene_native"
+  },
+  {
+   "name": "NPC_Monitoring_rm1_droid_1",
+   "guid": "FA736757",
+   "key": "B360341C:5665D18F",
+   "id58": "5665D18F",
+   "arch": "ANDROID_NPC",
+   "zone": "downstairs",
+   "pos": [
+    -13.25,
+    7.25,
+    -66.25
+   ],
+   "spawn": [
+    {
+     "src": "Friendly_Droids.on_success",
+     "by": "local_player"
+    },
+    {
+     "src": "LogicOnce_RespawnLower.on_success",
+     "by": "local_player"
+    }
+   ],
+   "despawn": [
+    {
+     "src": "LogicOnce_DespawnLower.on_success",
+     "by": "local_player"
+    }
+   ],
+   "spawn_player_triggers": [
+    "Trigger_Open_Downstairs:PlayerTriggerBox",
+    "Trigger_RespawnDownstairs:PlayerTriggerBox",
+    "Trigger_Spawn_Upstairs_Droids:PlayerTriggerBox"
+   ],
+   "despawn_player_triggers": [
+    "Trigger_RespawnDownstairs:PlayerTriggerBox",
+    "Trigger_Spawn_Upstairs_Droids:PlayerTriggerBox"
+   ],
+   "despawn_lower": true,
+   "flags": [
+    "jobs_from_spawn",
+    "master_shared",
+    "shared_gates"
+   ],
+   "scene": [],
+   "hold": true,
+   "phase": "",
+   "created_runs": 130,
+   "idx_seen": [
+    3,
+    4,
+    5,
+    6,
+    16
+   ],
+   "ctrl_seen": [
+    3,
+    4,
+    5,
+    15
+   ],
+   "phys_v33": {
+    "HOST": {
+     "i": 5,
+     "ctrl": 5,
+     "char": "0x2abb5f30",
+     "meta64": "0x891ea70",
+     "t_local": 52.52
+    },
+    "JOIN": {
+     "i": 5,
+     "ctrl": 5,
+     "char": "0x2b46ef00",
+     "meta64": "0x91dda70",
+     "t_local": 76.34
+    }
+   },
+   "owner": "replicate"
+  },
+  {
+   "name": "NPC_Monitoring_rm2_droid_1",
+   "guid": "4A1A783D",
+   "key": "B360341C:3FB677DF",
+   "id58": "3FB677DF",
+   "arch": "ANDROID_NPC",
+   "zone": "downstairs",
+   "pos": [
+    -42.19,
+    6.75,
+    -53.68
+   ],
+   "spawn": [
+    {
+     "src": "Friendly_Droids.on_success",
+     "by": "local_player"
+    },
+    {
+     "src": "LogicOnce_RespawnLower.on_success",
+     "by": "local_player"
+    }
+   ],
+   "despawn": [
+    {
+     "src": "LogicOnce_DespawnLower.on_success",
+     "by": "local_player"
+    }
+   ],
+   "spawn_player_triggers": [
+    "Trigger_Open_Downstairs:PlayerTriggerBox",
+    "Trigger_RespawnDownstairs:PlayerTriggerBox",
+    "Trigger_Spawn_Upstairs_Droids:PlayerTriggerBox"
+   ],
+   "despawn_player_triggers": [
+    "Trigger_RespawnDownstairs:PlayerTriggerBox",
+    "Trigger_Spawn_Upstairs_Droids:PlayerTriggerBox"
+   ],
+   "despawn_lower": true,
+   "flags": [
+    "jobs_from_spawn",
+    "master_shared",
+    "perception_monitor_world_effects",
+    "shared_gates"
+   ],
+   "scene": [],
+   "hold": true,
+   "phase": "",
+   "created_runs": 130,
+   "idx_seen": [
+    4,
+    5,
+    6,
+    7,
+    17
+   ],
+   "ctrl_seen": [
+    4,
+    5,
+    6,
+    16
+   ],
+   "phys_v33": {
+    "HOST": {
+     "i": 6,
+     "ctrl": 6,
+     "char": "0x2abba200",
+     "meta64": "0x891ec40",
+     "t_local": 52.52
+    },
+    "JOIN": {
+     "i": 6,
+     "ctrl": 6,
+     "char": "0x2b4731d0",
+     "meta64": "0x91ddc40",
+     "t_local": 76.34
+    }
+   },
+   "owner": "replicate"
+  },
+  {
+   "name": "NPC_Android_Array_2",
+   "guid": "35C82791",
+   "key": "B360341C:2C0CE658",
+   "id58": "2C0CE658",
+   "arch": "ANDROID_NPC",
+   "zone": "upstairs",
+   "pos": [
+    -0.3,
+    25.75,
+    49.06
+   ],
+   "spawn": [
+    {
+     "src": "Bind_SHORTCUT_BeforeCutscene.bound_trigger",
+     "by": "debug_only"
+    },
+    {
+     "src": "LogicOnce_SpawnUpper.on_success",
+     "by": "local_player"
+    }
+   ],
+   "despawn": [
+    {
+     "src": "Angry_Droids.on_success",
+     "by": "local_player"
+    },
+    {
+     "src": "LogicOnce_DespawnUpper.on_success",
+     "by": "local_player"
+    },
+    {
+     "src": "Open_Downstairs_Doors.on_success",
+     "by": "local_player"
+    }
+   ],
+   "spawn_player_triggers": [
+    "Trigger_RespawnDownstairs:PlayerTriggerBox",
+    "Trigger_Spawn_Upstairs_Droids:PlayerTriggerBox"
+   ],
+   "despawn_player_triggers": [
+    "Trigger_Open_Downstairs:PlayerTriggerBox",
+    "Trigger_RespawnDownstairs:PlayerTriggerBox",
+    "Trigger_Spawn_Upstairs_Droids:PlayerTriggerBox"
+   ],
+   "despawn_lower": false,
+   "flags": [
+    "audio_monitor",
+    "jobs_from_spawn",
+    "local_position_triggers",
+    "shared_gates"
+   ],
+   "scene": [],
+   "hold": true,
+   "phase": "Array room patrol/console, teleports after Samuels",
+   "created_runs": 2,
+   "idx_seen": [
+    15
+   ],
+   "ctrl_seen": [
+    15
+   ],
+   "phys_v33": {
+    "HOST": {
+     "i": 15,
+     "ctrl": 15,
+     "char": "0x2abdfb50",
+     "meta64": "0x891e8a0",
+     "t_local": 880.1
+    },
+    "JOIN": {
+     "i": 15,
+     "ctrl": 15,
+     "char": "0x2b498b20",
+     "meta64": "0x91dd8a0",
+     "t_local": 683.82
+    }
+   },
+   "owner": "replicate"
+  },
+  {
+   "name": "NPC_Android_Array_1",
+   "guid": "E429DA05",
+   "key": "B360341C:DE5526BB",
+   "id58": "DE5526BB",
+   "arch": "ANDROID_NPC",
+   "zone": "upstairs",
+   "pos": [
+    -0.56,
+    26.75,
+    36.03
+   ],
+   "spawn": [
+    {
+     "src": "Bind_SHORTCUT_BeforeCutscene.bound_trigger",
+     "by": "debug_only"
+    },
+    {
+     "src": "LogicGate_Android_Array.on_disallowed",
+     "by": "cutscene"
+    },
+    {
+     "src": "LogicOnce_SpawnUpper.on_success",
+     "by": "local_player"
+    }
+   ],
+   "despawn": [
+    {
+     "src": "Angry_Droids.on_success",
+     "by": "local_player"
+    },
+    {
+     "src": "LogicGate_Android_Array.on_disallowed",
+     "by": "cutscene"
+    },
+    {
+     "src": "LogicOnce_DespawnUpper.on_success",
+     "by": "local_player"
+    },
+    {
+     "src": "Open_Downstairs_Doors.on_success",
+     "by": "local_player"
+    }
+   ],
+   "spawn_player_triggers": [
+    "Trigger_RespawnDownstairs:PlayerTriggerBox",
+    "Trigger_Spawn_Upstairs_Droids:PlayerTriggerBox"
+   ],
+   "despawn_player_triggers": [
+    "Trigger_Open_Downstairs:PlayerTriggerBox",
+    "Trigger_RespawnDownstairs:PlayerTriggerBox",
+    "Trigger_Spawn_Upstairs_Droids:PlayerTriggerBox"
+   ],
+   "despawn_lower": false,
+   "flags": [
+    "audio_monitor",
+    "death_outputs",
+    "local_position_triggers",
+    "perception_monitor_world_effects",
+    "position_volume_world_effects",
+    "shared_gates"
+   ],
+   "scene": [],
+   "hold": true,
+   "phase": "Array room patrol/console (+LogicGate_Android_Array), teleports after Samuels",
+   "created_runs": 2,
+   "idx_seen": [
+    19
+   ],
+   "ctrl_seen": [
+    1,
+    2
+   ],
+   "phys_v33": {
+    "HOST": {
+     "i": 19,
+     "ctrl": 1,
+     "char": "0x2aba53f0",
+     "meta64": "0x891ec40",
+     "t_local": 880.7
+    },
+    "JOIN": {
+     "i": 19,
+     "ctrl": 2,
+     "char": "0x2b462690",
+     "meta64": "0x91dde10",
+     "t_local": 684.22
+    }
+   },
+   "owner": "replicate"
+  },
+  {
+   "name": "NPC_Android_Monitoring_room",
+   "guid": "744FF0C3",
+   "key": "B360341C:8C32ECA4",
+   "id58": "8C32ECA4",
+   "arch": "ANDROID_NPC",
+   "zone": "upstairs",
+   "pos": [
+    24.99,
+    24.75,
+    29.38
+   ],
+   "spawn": [
+    {
+     "src": "Bind_SHORTCUT_BeforeCutscene.bound_trigger",
+     "by": "debug_only"
+    },
+    {
+     "src": "LogicGate_Android_Monitoring.on_disallowed",
+     "by": "cutscene"
+    },
+    {
+     "src": "LogicOnce_SpawnUpper.on_success",
+     "by": "local_player"
+    },
+    {
+     "src": "Trigger_Spawn_Upstairs_Droids.on_entered",
+     "by": "local_player"
+    }
+   ],
+   "despawn": [
+    {
+     "src": "Angry_Droids.on_success",
+     "by": "local_player"
+    },
+    {
+     "src": "LogicGate_Android_Monitoring.on_disallowed",
+     "by": "cutscene"
+    },
+    {
+     "src": "LogicOnce_DespawnUpper.on_success",
+     "by": "local_player"
+    },
+    {
+     "src": "Open_Downstairs_Doors.on_success",
+     "by": "local_player"
+    },
+    {
+     "src": "Trigger_Open_Downstairs.on_entered",
+     "by": "local_player"
+    }
+   ],
+   "spawn_player_triggers": [
+    "Trigger_RespawnDownstairs:PlayerTriggerBox",
+    "Trigger_Spawn_Upstairs_Droids:PlayerTriggerBox"
+   ],
+   "despawn_player_triggers": [
+    "Trigger_Open_Downstairs:PlayerTriggerBox",
+    "Trigger_RespawnDownstairs:PlayerTriggerBox",
+    "Trigger_Spawn_Upstairs_Droids:PlayerTriggerBox"
+   ],
+   "despawn_lower": false,
+   "flags": [
+    "death_outputs",
+    "jobs_from_spawn",
+    "local_position_triggers",
+    "perception_monitor_world_effects",
+    "position_volume_world_effects",
+    "shared_gates",
+    "speech"
+   ],
+   "scene": [],
+   "hold": true,
+   "phase": "Upstairs monitoring room (4 SetStartPos), spawned by Trigger_Spawn_Upstairs_Droids, despawned by Trigger_Open_Downstairs",
+   "created_runs": 2,
+   "idx_seen": [
+    18
+   ],
+   "ctrl_seen": [
+    1,
+    2
+   ],
+   "phys_v33": {
+    "HOST": {
+     "i": 18,
+     "ctrl": 2,
+     "char": "0x2aba96c0",
+     "meta64": "0x891efe0",
+     "t_local": 880.7
+    },
+    "JOIN": {
+     "i": 18,
+     "ctrl": 1,
+     "char": "0x2b45e3c0",
+     "meta64": "0x91dda70",
+     "t_local": 684.22
+    }
+   },
+   "owner": "replicate"
+  },
+  {
+   "name": "NPC_Static_Corr_downstairs_droid",
+   "guid": "CCB941E5",
+   "key": "B360341C:85A95F62",
+   "id58": "85A95F62",
+   "arch": "ANDROID_NPC",
+   "zone": "downstairs",
+   "pos": [
+    2.56,
+    7.75,
+    -68.78
+   ],
+   "spawn": [
+    {
+     "src": "Angry_Droids.on_success",
+     "by": "local_player"
+    }
+   ],
+   "despawn": [],
+   "spawn_player_triggers": [
+    "Trigger_Open_Downstairs:PlayerTriggerBox"
+   ],
+   "despawn_player_triggers": [],
+   "despawn_lower": false,
+   "flags": [
+    "shared_gates"
+   ],
+   "scene": [],
+   "hold": true,
+   "phase": "hostile phase only (Angry_Droids), CMD_Idle_*WaitSeen",
+   "created_runs": 0,
+   "idx_seen": [],
+   "ctrl_seen": [],
+   "phys_v33": {},
+   "owner": "replicate"
+  },
+  {
+   "name": "NPC_Droid_Manny",
+   "guid": "37A52ECF",
+   "key": "B360341C:CA8A8E88",
+   "id58": "CA8A8E88",
+   "arch": "ANDROID_NPC",
+   "zone": "upstairs",
+   "pos": [
+    46.67,
+    22.23,
+    48.16
+   ],
+   "spawn": [
+    {
+     "src": "LogicOnce_SpawnUpper.on_success",
+     "by": "local_player"
+    }
+   ],
+   "despawn": [
+    {
+     "src": "LogicOnce_DespawnUpper.on_success",
+     "by": "local_player"
+    }
+   ],
+   "spawn_player_triggers": [
+    "Trigger_RespawnDownstairs:PlayerTriggerBox",
+    "Trigger_Spawn_Upstairs_Droids:PlayerTriggerBox"
+   ],
+   "despawn_player_triggers": [
+    "Trigger_RespawnDownstairs:PlayerTriggerBox",
+    "Trigger_Spawn_Upstairs_Droids:PlayerTriggerBox"
+   ],
+   "despawn_lower": false,
+   "flags": [],
+   "scene": [],
+   "hold": true,
+   "phase": "MANNY showroom dummy (inert, idle_deactivated) upstairs",
+   "created_runs": 2,
+   "idx_seen": [
+    16,
+    17
+   ],
+   "ctrl_seen": [
+    16,
+    17
+   ],
+   "phys_v33": {
+    "HOST": {
+     "i": 16,
+     "ctrl": 16,
+     "char": "0x2abe3e20",
+     "meta64": "0x891ee10",
+     "t_local": 880.1
+    },
+    "JOIN": {
+     "i": 17,
+     "ctrl": 17,
+     "char": "0x2b4a10c0",
+     "meta64": "0x91ddc40",
+     "t_local": 683.82
+    }
+   },
+   "owner": "replicate_static"
+  },
+  {
+   "name": "NPC_Corridor_droid",
+   "guid": "03B98110",
+   "key": "B360341C:8065D711",
+   "id58": "8065D711",
+   "arch": "ANDROID_NPC",
+   "zone": "downstairs",
+   "pos": [
+    -26.31,
+    7.75,
+    -76.36
+   ],
+   "spawn": [
+    {
+     "src": "Friendly_Droids.on_success",
+     "by": "local_player"
+    },
+    {
+     "src": "LogicOnce_RespawnLower.on_success",
+     "by": "local_player"
+    }
+   ],
+   "despawn": [
+    {
+     "src": "Angry_Droids.on_success",
+     "by": "local_player"
+    },
+    {
+     "src": "LogicOnce_DespawnLower.on_success",
+     "by": "local_player"
+    },
+    {
+     "src": "Open_Downstairs_Doors.on_success",
+     "by": "local_player"
+    }
+   ],
+   "spawn_player_triggers": [
+    "Trigger_Open_Downstairs:PlayerTriggerBox",
+    "Trigger_RespawnDownstairs:PlayerTriggerBox",
+    "Trigger_Spawn_Upstairs_Droids:PlayerTriggerBox"
+   ],
+   "despawn_player_triggers": [
+    "Trigger_Open_Downstairs:PlayerTriggerBox",
+    "Trigger_RespawnDownstairs:PlayerTriggerBox",
+    "Trigger_Spawn_Upstairs_Droids:PlayerTriggerBox"
+   ],
+   "despawn_lower": true,
+   "flags": [
+    "audio_monitor",
+    "death_outputs",
+    "local_position_triggers",
+    "perception_monitor_world_effects",
+    "shared_gates",
+    "speech"
+   ],
+   "scene": [],
+   "hold": true,
+   "phase": "TRACKER droid: TBC_50 -> CMD_Idle_PauseBeforeTracker 3A6E1AF7 -> CMD_GoTo_Motion_Teleport (PositionMarker_40) -> RUN PositionMarker_41 -> TrackerIdle 7 s -> jobs; scare walk to PositionMarker_11 (TBC_72/73). Corridor release TBC_43.",
+   "created_runs": 130,
+   "idx_seen": [
+    5,
+    6,
+    7,
+    8,
+    18
+   ],
+   "ctrl_seen": [
+    5,
+    6,
+    7,
+    17
+   ],
+   "phys_v33": {
+    "HOST": {
+     "i": 7,
+     "ctrl": 7,
+     "char": "0x2abbe4d0",
+     "meta64": "0x891ee10",
+     "t_local": 52.52
+    },
+    "JOIN": {
+     "i": 7,
+     "ctrl": 7,
+     "char": "0x2b4774a0",
+     "meta64": "0x91dde10",
+     "t_local": 76.34
+    }
+   },
+   "owner": "replicate"
+  },
+  {
+   "name": "NPC_Security_checkpoint_droid",
+   "guid": "399F51C0",
+   "key": "B360341C:4E04F71A",
+   "id58": "4E04F71A",
+   "arch": "ANDROID_NPC",
+   "zone": "downstairs",
+   "pos": [
+    -11.62,
+    13.76,
+    -21.29
+   ],
+   "spawn": [
+    {
+     "src": "Bind_SHORTCUT_BeforeCutscene.bound_trigger",
+     "by": "debug_only"
+    },
+    {
+     "src": "ExclusiveMaster_State_Change.activated",
+     "by": "script"
+    },
+    {
+     "src": "LogicOnce_RespawnLower.on_success",
+     "by": "local_player"
+    },
+    {
+     "src": "MissionLoadedin.on_allowed",
+     "by": "mission_load"
+    },
+    {
+     "src": "Open_Downstairs_Doors.on_success",
+     "by": "local_player"
+    }
+   ],
+   "despawn": [
+    {
+     "src": "LogicOnce_DespawnLower.on_success",
+     "by": "local_player"
+    }
+   ],
+   "spawn_player_triggers": [
+    "Trigger_Open_Downstairs:PlayerTriggerBox",
+    "Trigger_RespawnDownstairs:PlayerTriggerBox",
+    "Trigger_Spawn_Upstairs_Droids:PlayerTriggerBox"
+   ],
+   "despawn_player_triggers": [
+    "Trigger_RespawnDownstairs:PlayerTriggerBox",
+    "Trigger_Spawn_Upstairs_Droids:PlayerTriggerBox"
+   ],
+   "despawn_lower": true,
+   "flags": [
+    "audio_monitor",
+    "jobs_from_spawn",
+    "perception_monitor_world_effects",
+    "scene_actor",
+    "shared_gates",
+    "speech"
+   ],
+   "scene": [
+    "FrontDesk_1"
+   ],
+   "hold": false,
+   "phase": "Security checkpoint droid: FrontDesk_1 convo scene actor, office chair task",
+   "created_runs": 130,
+   "idx_seen": [
+    6,
+    7,
+    8,
+    9,
+    19
+   ],
+   "ctrl_seen": [
+    2,
+    6,
+    7,
+    8
+   ],
+   "phys_v33": {
+    "HOST": {
+     "i": 8,
+     "ctrl": 8,
+     "char": "0x2abc27a0",
+     "meta64": "0x891efe0",
+     "t_local": 52.52
+    },
+    "JOIN": {
+     "i": 8,
+     "ctrl": 8,
+     "char": "0x2b47b770",
+     "meta64": "0x91ddfe0",
+     "t_local": 76.34
+    }
+   },
+   "owner": "scene_native"
+  },
+  {
+   "name": "NPC_Front_desk_Droid",
+   "guid": "096D32DA",
+   "key": "B360341C:21052983",
+   "id58": "21052983",
+   "arch": "ANDROID_NPC",
+   "zone": "downstairs",
+   "pos": [
+    10.75,
+    8.76,
+    -61.31
+   ],
+   "spawn": [
+    {
+     "src": "Friendly_Droids.on_success",
+     "by": "local_player"
+    },
+    {
+     "src": "LogicOnce_RespawnLower.on_success",
+     "by": "local_player"
+    }
+   ],
+   "despawn": [
+    {
+     "src": "CMD_Runaway_1.succeeded",
+     "by": "npc_event"
+    },
+    {
+     "src": "LogicOnce_DespawnLower.on_success",
+     "by": "local_player"
+    }
+   ],
+   "spawn_player_triggers": [
+    "Trigger_Open_Downstairs:PlayerTriggerBox",
+    "Trigger_RespawnDownstairs:PlayerTriggerBox",
+    "Trigger_Spawn_Upstairs_Droids:PlayerTriggerBox"
+   ],
+   "despawn_player_triggers": [
+    "Trigger_RespawnDownstairs:PlayerTriggerBox",
+    "Trigger_Spawn_Upstairs_Droids:PlayerTriggerBox"
+   ],
+   "despawn_lower": true,
+   "flags": [
+    "death_outputs",
+    "local_position_triggers",
+    "perception_monitor_world_effects",
+    "scene_actor",
+    "speech"
+   ],
+   "scene": [
+    "FrontDesk"
+   ],
+   "hold": false,
+   "phase": "Front desk droid: FrontDesk reception dialogue scene actor, CMD_Runaway_1 then despawn",
+   "created_runs": 130,
+   "idx_seen": [
+    7,
+    8,
+    9,
+    10,
+    20
+   ],
+   "ctrl_seen": [
+    1,
+    7,
+    8,
+    9
+   ],
+   "phys_v33": {
+    "HOST": {
+     "i": 9,
+     "ctrl": 9,
+     "char": "0x2abc6a70",
+     "meta64": "0x891f1b0",
+     "t_local": 52.52
+    },
+    "JOIN": {
+     "i": 9,
+     "ctrl": 9,
+     "char": "0x2b47fa40",
+     "meta64": "0x91de1b0",
+     "t_local": 76.34
+    }
+   },
+   "owner": "scene_native"
+  },
+  {
+   "name": "NPC_Corridor_to_room_droid",
+   "guid": "1D1C6D44",
+   "key": "B360341C:B793D5EF",
+   "id58": "B793D5EF",
+   "arch": "ANDROID_NPC",
+   "zone": "downstairs",
+   "pos": [
+    -27.15,
+    7.75,
+    -75.56
+   ],
+   "spawn": [
+    {
+     "src": "LogicOnce_RespawnLower.on_success",
+     "by": "local_player"
+    },
+    {
+     "src": "MissionLoadedin.on_allowed",
+     "by": "mission_load"
+    }
+   ],
+   "despawn": [
+    {
+     "src": "Angry_Droids.on_success",
+     "by": "local_player"
+    },
+    {
+     "src": "LogicOnce_DespawnLower.on_success",
+     "by": "local_player"
+    },
+    {
+     "src": "Open_Downstairs_Doors.on_success",
+     "by": "local_player"
+    }
+   ],
+   "spawn_player_triggers": [
+    "Trigger_RespawnDownstairs:PlayerTriggerBox",
+    "Trigger_Spawn_Upstairs_Droids:PlayerTriggerBox"
+   ],
+   "despawn_player_triggers": [
+    "Trigger_Open_Downstairs:PlayerTriggerBox",
+    "Trigger_RespawnDownstairs:PlayerTriggerBox",
+    "Trigger_Spawn_Upstairs_Droids:PlayerTriggerBox"
+   ],
+   "despawn_lower": true,
+   "flags": [
+    "audio_monitor",
+    "local_position_triggers",
+    "perception_monitor_world_effects",
+    "position_volume_world_effects",
+    "shared_gates"
+   ],
+   "scene": [],
+   "hold": true,
+   "phase": "corridor release (TBC_10 -> GoTo_Behind_Door -> CollisionBarrier_1 latch) then idle-job rotation (Master 81A5CFF9)",
+   "created_runs": 130,
+   "idx_seen": [
+    10,
+    11,
+    23
+   ],
+   "ctrl_seen": [
+    3,
+    10
+   ],
+   "phys_v33": {
+    "HOST": {
+     "i": 10,
+     "ctrl": 10,
+     "char": "0x2abcad40",
+     "meta64": "0x891f380",
+     "t_local": 53.13
+    },
+    "JOIN": {
+     "i": 10,
+     "ctrl": 10,
+     "char": "0x2b483d10",
+     "meta64": "0x91de380",
+     "t_local": 76.94
+    }
+   },
+   "owner": "replicate"
+  },
+  {
+   "name": "NPC_Monitoring_rm2_droid_3",
+   "guid": "E41DD6B9",
+   "key": "B360341C:6D6709B0",
+   "id58": "6D6709B0",
+   "arch": "ANDROID_NPC",
+   "zone": "downstairs",
+   "pos": [
+    -38.88,
+    5.75,
+    -77.09
+   ],
+   "spawn": [],
+   "despawn": [],
+   "spawn_player_triggers": [],
+   "despawn_player_triggers": [],
+   "despawn_lower": false,
+   "flags": [
+    "never_spawned_by_script"
+   ],
+   "scene": [],
+   "hold": true,
+   "phase": "unused (never spawned by script)",
+   "created_runs": 0,
+   "idx_seen": [],
+   "ctrl_seen": [],
+   "phys_v33": {},
+   "owner": "ignore"
+  },
+  {
+   "name": "NPC_Corridor_2_droid",
+   "guid": "E0FF3E62",
+   "key": "B360341C:D29F3F43",
+   "id58": "D29F3F43",
+   "arch": "ANDROID_NPC",
+   "zone": "downstairs",
+   "pos": [
+    -12.14,
+    7.75,
+    -75.3
+   ],
+   "spawn": [
+    {
+     "src": "Angry_Droids.on_success",
+     "by": "local_player"
+    }
+   ],
+   "despawn": [],
+   "spawn_player_triggers": [
+    "Trigger_Open_Downstairs:PlayerTriggerBox"
+   ],
+   "despawn_player_triggers": [],
+   "despawn_lower": false,
+   "flags": [
+    "local_position_triggers",
+    "master_shared",
+    "shared_gates"
+   ],
+   "scene": [],
+   "hold": true,
+   "phase": "hostile phase only (Angry_Droids)",
+   "created_runs": 0,
+   "idx_seen": [],
+   "ctrl_seen": [],
+   "phys_v33": {},
+   "owner": "replicate"
+  },
+  {
+   "name": "NPC_Corridor_1_droid",
+   "guid": "FB8AD2BD",
+   "key": "B360341C:286BECEB",
+   "id58": "286BECEB",
+   "arch": "ANDROID_NPC",
+   "zone": "downstairs",
+   "pos": [
+    -28.36,
+    7.75,
+    -53.98
+   ],
+   "spawn": [
+    {
+     "src": "Angry_Droids.on_success",
+     "by": "local_player"
+    }
+   ],
+   "despawn": [],
+   "spawn_player_triggers": [
+    "Trigger_Open_Downstairs:PlayerTriggerBox"
+   ],
+   "despawn_player_triggers": [],
+   "despawn_lower": false,
+   "flags": [
+    "local_position_triggers",
+    "master_shared",
+    "shared_gates"
+   ],
+   "scene": [],
+   "hold": true,
+   "phase": "hostile phase only (Angry_Droids)",
+   "created_runs": 0,
+   "idx_seen": [],
+   "ctrl_seen": [],
+   "phys_v33": {},
+   "owner": "replicate"
+  },
+  {
+   "name": "NPC_Internal_Corridor_Droid",
+   "guid": "B589C6B3",
+   "key": "B360341C:D36924E9",
+   "id58": "D36924E9",
+   "arch": "ANDROID_NPC",
+   "zone": "upstairs",
+   "pos": [
+    37.36,
+    25.75,
+    49.56
+   ],
+   "spawn": [
+    {
+     "src": "Cutscene_15.end",
+     "by": "cutscene"
+    },
+    {
+     "src": "Cutscene_15.skipped",
+     "by": "cutscene"
+    }
+   ],
+   "despawn": [],
+   "spawn_player_triggers": [],
+   "despawn_player_triggers": [],
+   "despawn_lower": false,
+   "flags": [],
+   "scene": [],
+   "hold": true,
+   "phase": "post Cutscene_15 internal corridor droid",
+   "created_runs": 0,
+   "idx_seen": [],
+   "ctrl_seen": [],
+   "phys_v33": {},
+   "owner": "replicate"
+  },
+  {
+   "name": "NPC_Droid_Manny_2",
+   "guid": "AA257894",
+   "key": "B360341C:93A99084",
+   "id58": "93A99084",
+   "arch": "ANDROID_NPC",
+   "zone": "upstairs",
+   "pos": [
+    46.67,
+    22.23,
+    43.92
+   ],
+   "spawn": [
+    {
+     "src": "LogicOnce_SpawnUpper.on_success",
+     "by": "local_player"
+    }
+   ],
+   "despawn": [
+    {
+     "src": "LogicOnce_DespawnUpper.on_success",
+     "by": "local_player"
+    }
+   ],
+   "spawn_player_triggers": [
+    "Trigger_RespawnDownstairs:PlayerTriggerBox",
+    "Trigger_Spawn_Upstairs_Droids:PlayerTriggerBox"
+   ],
+   "despawn_player_triggers": [
+    "Trigger_RespawnDownstairs:PlayerTriggerBox",
+    "Trigger_Spawn_Upstairs_Droids:PlayerTriggerBox"
+   ],
+   "despawn_lower": false,
+   "flags": [],
+   "scene": [],
+   "hold": true,
+   "phase": "MANNY_2 showroom dummy (inert, idle_deactivated) upstairs",
+   "created_runs": 2,
+   "idx_seen": [
+    14,
+    17
+   ],
+   "ctrl_seen": [
+    14,
+    17
+   ],
+   "phys_v33": {
+    "HOST": {
+     "i": 17,
+     "ctrl": 17,
+     "char": "0x2abe80f0",
+     "meta64": "0x891e6d0",
+     "t_local": 880.1
+    },
+    "JOIN": {
+     "i": 14,
+     "ctrl": 14,
+     "char": "0x2b494850",
+     "meta64": "0x91dd6d0",
+     "t_local": 683.82
+    }
+   },
+   "owner": "replicate_static"
+  },
+  {
+   "name": "Android_NPC_Lift_Killer",
+   "guid": "35787403",
+   "key": "B360341C:DFACACDA",
+   "id58": "DFACACDA",
+   "arch": "ANDROID_NPC",
+   "zone": "downstairs",
+   "pos": [
+    -6.2,
+    12.72,
+    13.89
+   ],
+   "spawn": [
+    {
+     "src": "LogicOnce_57.on_success",
+     "by": "mission_load"
+    }
+   ],
+   "despawn": [],
+   "spawn_player_triggers": [],
+   "despawn_player_triggers": [],
+   "despawn_lower": false,
+   "flags": [],
+   "scene": [],
+   "hold": true,
+   "phase": "LIFT KILLER: LogicGate_63 (Lift_Call_lift_bottom) -> LogicOnce_57 spawn; CMD_Idle_PauseBeforeGoto_1 11 s, hidden from tracker",
+   "created_runs": 1,
+   "idx_seen": [
+    14
+   ],
+   "ctrl_seen": [
+    14
+   ],
+   "phys_v33": {},
+   "owner": "replicate"
+  }
+ ],
+ "ctrl_hist": {
+  "0": 5,
+  "1": 136,
+  "2": 139,
+  "3": 138,
+  "4": 137,
+  "5": 137,
+  "6": 137,
+  "7": 137,
+  "8": 137,
+  "9": 131,
+  "10": 130,
+  "11": 1,
+  "12": 9,
+  "13": 10,
+  "14": 4,
+  "15": 3,
+  "16": 3,
+  "17": 3
+ },
+ "char_reuse_rows": 10,
+ "rule": "bind JOIN Character <-> HOST NPC by key B360341C:id58 + HOST generation (W_LC_EV gen); never by creation index, Character pointer, meta64 or controller slot",
+ "streaming": "no NPC sits in a Zone composite in M07_PT1: zone streaming never creates/removes an android (V32 A3 H8, static). Presence changes only through spawn_npc E94736B2 / despawn_npc 818F1479 deliveries; Zone_Motion_Tracker_Pickup unloads only the pickup CAGE."
+}

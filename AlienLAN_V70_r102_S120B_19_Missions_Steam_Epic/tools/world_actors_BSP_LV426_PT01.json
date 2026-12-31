@@ -1,0 +1,289 @@
+{
+ "level": "BSP_LV426_PT01",
+ "source": "section 98 tools/build_actor_catalogue.py (CathodeLib walk from the entry point, Steam original)",
+ "actors": [
+  {
+   "id": "MISSIONS_LV426_Pt1/M13_Pt01/Heyst",
+   "key": [
+    "B360341C",
+    "8183CB77"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\SPACESUIT_HEYST",
+   "category": "human",
+   "control": "actor",
+   "mission": "M13_Pt01",
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "SPACESUIT_HEYST",
+     "anim_set": "SPACESUIT_HEYST",
+     "attribute_set": "CIVILIAN",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    -42.12,
+    -21.589,
+    -17.75
+   ]
+  },
+  {
+   "id": "MISSIONS_LV426_Pt1/M13_Pt01/Meeks",
+   "key": [
+    "B360341C",
+    "81B0186C"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\SPACESUIT_MEEKS",
+   "category": "human",
+   "control": "actor",
+   "mission": "M13_Pt01",
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "SPACESUIT_MEEKS",
+     "anim_set": "SPACESUIT_MEEKS",
+     "attribute_set": "CIVILIAN",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    -38.647,
+    -21.51,
+    -17.071
+   ]
+  },
+  {
+   "id": "MISSIONS_LV426_Pt1/M13_Pt01/Foster",
+   "key": [
+    "B360341C",
+    "866F5E8C"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\SPACESUIT_FOSTER",
+   "category": "human",
+   "control": "actor",
+   "mission": "M13_Pt01",
+   "characters": [],
+   "pos": [
+    -40.221,
+    -21.589,
+    -19.877
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_LV426_Pt_1/cutscene_22_1/SPACESUIT_HEYST_1",
+   "key": [
+    "B360341C",
+    "04037EEA"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\SPACESUIT_HEYST",
+   "category": "human",
+   "control": "actor",
+   "mission": null,
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "SPACESUIT_HEYST",
+     "anim_set": "SPACESUIT_HEYST",
+     "attribute_set": "CIVILIAN",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    82.517,
+    -12.569,
+    34.808
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_LV426_Pt_1/cutscene_22_1/SPACESUIT_HEYST_2",
+   "key": [
+    "B360341C",
+    "7F3B4E8B"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\SPACESUIT_HEYST",
+   "category": "human",
+   "control": "actor",
+   "mission": null,
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "SPACESUIT_HEYST",
+     "anim_set": "SPACESUIT_HEYST",
+     "attribute_set": "CIVILIAN",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    81.923,
+    -12.569,
+    35.151
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_LV426_Pt_1/cutscene_22_1/SPACESUIT_LEWIS_1",
+   "key": [
+    "B360341C",
+    "2EC9F6A3"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\SPACESUIT_LEWIS",
+   "category": "human",
+   "control": "actor",
+   "mission": null,
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "SPACESUIT_LEWIS",
+     "anim_set": "SPACESUIT_LEWIS",
+     "attribute_set": "CIVILIAN",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    80.738,
+    -12.776,
+    35.161
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_LV426_Pt_1/cutscene_22_1/SPACESUIT_LEWIS_2",
+   "key": [
+    "B360341C",
+    "A58DA999"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\SPACESUIT_LEWIS",
+   "category": "human",
+   "control": "actor",
+   "mission": null,
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "SPACESUIT_LEWIS",
+     "anim_set": "SPACESUIT_LEWIS",
+     "attribute_set": "CIVILIAN",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    80.159,
+    -12.776,
+    35.495
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_LV426_Pt_1/cutscene_22_1/SPACESUIT_MEEKS_1",
+   "key": [
+    "B360341C",
+    "3B5988B2"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\SPACESUIT_MEEKS",
+   "category": "human",
+   "control": "actor",
+   "mission": null,
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "SPACESUIT_MEEKS",
+     "anim_set": "SPACESUIT_MEEKS",
+     "attribute_set": "CIVILIAN",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    81.146,
+    -13.568,
+    32.576
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_LV426_Pt_1/cutscene_22_1/SPACESUIT_MEEKS_2",
+   "key": [
+    "B360341C",
+    "77255FB5"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\SPACESUIT_MEEKS",
+   "category": "human",
+   "control": "actor",
+   "mission": null,
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "SPACESUIT_MEEKS",
+     "anim_set": "SPACESUIT_MEEKS",
+     "attribute_set": "CIVILIAN",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    80.564,
+    -13.568,
+    32.912
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_LV426_Pt_1/cutscene_22_1/SPACESUIT_MARLOW_1",
+   "key": [
+    "B360341C",
+    "89E69791"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\SPACESUIT_MARLOW",
+   "category": "human",
+   "control": "actor",
+   "mission": null,
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "SPACESUIT_MARLOW",
+     "anim_set": "SPACESUIT_MARLOW",
+     "attribute_set": "CUTSCENE",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    82.656,
+    -13.567,
+    32.255
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_LV426_Pt_1/cutscene_22_1/SPACESUIT_MARLOW_2",
+   "key": [
+    "B360341C",
+    "4DC3DAA4"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\SPACESUIT_MARLOW",
+   "category": "human",
+   "control": "actor",
+   "mission": null,
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "SPACESUIT_MARLOW",
+     "anim_set": "SPACESUIT_MARLOW",
+     "attribute_set": "CUTSCENE",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    82.071,
+    -13.567,
+    32.593
+   ]
+  }
+ ],
+ "summary": {
+  "M13_Pt01|human|actor": 3,
+  "None|human|actor": 8
+ },
+ "secs": 3.4
+}

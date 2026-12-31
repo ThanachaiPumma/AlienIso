@@ -1,0 +1,37 @@
+{
+ "level": "BSP_LV426_PT01",
+ "source": "section 98 tools/build_campaign_catalogue.py (generated, no hand-written mission list)",
+ "phases": {
+  "M13": {
+   "campaign_mission": 9,
+   "systems": [
+    "scripted_actors",
+    "native_cinematics",
+    "dialogues",
+    "objectives",
+    "progress_volumes",
+    "native_interactions"
+   ],
+   "humans_ai": 0,
+   "androids_ai": 0,
+   "xenomorphs_ai": 0,
+   "facehuggers": 0,
+   "actors_human": 3,
+   "actors_android": 0,
+   "helpers": 0,
+   "cinematics": 4,
+   "videos": 0,
+   "dialogues": 28,
+   "objectives": 4,
+   "keycards": 0,
+   "player_volumes": 31,
+   "ui_interactions": 2,
+   "scripted_commands": 391,
+   "actor_names": [
+    "Foster",
+    "Heyst",
+    "Meeks"
+   ]
+  }
+ }
+}

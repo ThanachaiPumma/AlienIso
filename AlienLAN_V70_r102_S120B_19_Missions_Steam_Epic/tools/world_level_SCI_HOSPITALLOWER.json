@@ -1,0 +1,1649 @@
+{
+ "level": "SCI_HOSPITALLOWER",
+ "source": "section 101 tools/build_level_world.py (section 47 / 76 rule: CathodeLib walk of the level COMMANDS.PAK, TECH_COMMS templates) ; section 104: lockers marked Is_decoration by the native script left out (hiding_decoration)",
+ "commands_sha256": "A9F023E1F5C6427999ED219C1328C8AE07960CDF81C872213ACCBB784044C744",
+ "saves": [
+  "E1221625",
+  "E97EC6EA",
+  "A9198204"
+ ],
+ "saves_pos": [
+  [
+   -5.94,
+   -12.39,
+   -5.08
+  ],
+  [
+   61.02,
+   0.49,
+   17.15
+  ],
+  [
+   3.17,
+   0.52,
+   -28.02
+  ]
+ ],
+ "saves_name": [
+  "ENVIRONMENT_HospitalLower_1/Save_Terminal_3",
+  "ENVIRONMENT_HospitalLower_1/Save_Terminal_2",
+  "ENVIRONMENT_HospitalLower_1/Save_Terminal_1"
+ ],
+ "hiding": [
+  {
+   "id": "Hiding_Cupboard_3/Hiding_Cupboard_Freestanding/Hiding_Door#50836FCA",
+   "pos": [
+    23.93,
+    -0.04,
+    -33.49
+   ],
+   "gate": [
+    "2BB02854",
+    "50836FCA"
+   ],
+   "enter": [
+    "45A72956",
+    "50836FCA"
+   ],
+   "exits": [
+    [
+     "3911F0F0",
+     "50836FCA"
+    ],
+    [
+     "547ADF04",
+     "50836FCA"
+    ],
+    [
+     "A8165FE8",
+     "50836FCA"
+    ],
+    [
+     "23153066",
+     "50836FCA"
+    ],
+    [
+     "6730EDAB",
+     "50836FCA"
+    ],
+    [
+     "76DE7AF4",
+     "50836FCA"
+    ]
+   ]
+  },
+  {
+   "id": "Hiding_Cupboard_7/Hiding_Cupboard_Freestanding/Hiding_Door#AA266E16",
+   "pos": [
+    13.92,
+    -0.03,
+    -18.23
+   ],
+   "gate": [
+    "2BB02854",
+    "AA266E16"
+   ],
+   "enter": [
+    "45A72956",
+    "AA266E16"
+   ],
+   "exits": [
+    [
+     "3911F0F0",
+     "AA266E16"
+    ],
+    [
+     "547ADF04",
+     "AA266E16"
+    ],
+    [
+     "A8165FE8",
+     "AA266E16"
+    ],
+    [
+     "23153066",
+     "AA266E16"
+    ],
+    [
+     "6730EDAB",
+     "AA266E16"
+    ],
+    [
+     "76DE7AF4",
+     "AA266E16"
+    ]
+   ]
+  },
+  {
+   "id": "Hiding_Cupboard_17/Hiding_Cupboard_Freestanding/Hiding_Door#E1996D51",
+   "pos": [
+    14.31,
+    0.0,
+    1.83
+   ],
+   "gate": [
+    "2BB02854",
+    "E1996D51"
+   ],
+   "enter": [
+    "45A72956",
+    "E1996D51"
+   ],
+   "exits": [
+    [
+     "3911F0F0",
+     "E1996D51"
+    ],
+    [
+     "547ADF04",
+     "E1996D51"
+    ],
+    [
+     "A8165FE8",
+     "E1996D51"
+    ],
+    [
+     "23153066",
+     "E1996D51"
+    ],
+    [
+     "6730EDAB",
+     "E1996D51"
+    ],
+    [
+     "76DE7AF4",
+     "E1996D51"
+    ]
+   ]
+  },
+  {
+   "id": "Hiding_Cupboard_10/Hiding_Cupboard_Freestanding/Hiding_Door#7FE1D057",
+   "pos": [
+    10.84,
+    -0.02,
+    9.69
+   ],
+   "gate": [
+    "2BB02854",
+    "7FE1D057"
+   ],
+   "enter": [
+    "45A72956",
+    "7FE1D057"
+   ],
+   "exits": [
+    [
+     "3911F0F0",
+     "7FE1D057"
+    ],
+    [
+     "547ADF04",
+     "7FE1D057"
+    ],
+    [
+     "A8165FE8",
+     "7FE1D057"
+    ],
+    [
+     "23153066",
+     "7FE1D057"
+    ],
+    [
+     "6730EDAB",
+     "7FE1D057"
+    ],
+    [
+     "76DE7AF4",
+     "7FE1D057"
+    ]
+   ]
+  },
+  {
+   "id": "Hiding_Cupboard_13/Hiding_Cupboard_Freestanding/Hiding_Door#4DAD7890",
+   "pos": [
+    34.33,
+    -0.02,
+    9.68
+   ],
+   "gate": [
+    "2BB02854",
+    "4DAD7890"
+   ],
+   "enter": [
+    "45A72956",
+    "4DAD7890"
+   ],
+   "exits": [
+    [
+     "3911F0F0",
+     "4DAD7890"
+    ],
+    [
+     "547ADF04",
+     "4DAD7890"
+    ],
+    [
+     "A8165FE8",
+     "4DAD7890"
+    ],
+    [
+     "23153066",
+     "4DAD7890"
+    ],
+    [
+     "6730EDAB",
+     "4DAD7890"
+    ],
+    [
+     "76DE7AF4",
+     "4DAD7890"
+    ]
+   ]
+  },
+  {
+   "id": "Hiding_Cupboard_14/Hiding_Cupboard_Freestanding/Hiding_Door#FFCE1829",
+   "pos": [
+    32.83,
+    -0.02,
+    -20.3
+   ],
+   "gate": [
+    "2BB02854",
+    "FFCE1829"
+   ],
+   "enter": [
+    "45A72956",
+    "FFCE1829"
+   ],
+   "exits": [
+    [
+     "3911F0F0",
+     "FFCE1829"
+    ],
+    [
+     "547ADF04",
+     "FFCE1829"
+    ],
+    [
+     "A8165FE8",
+     "FFCE1829"
+    ],
+    [
+     "23153066",
+     "FFCE1829"
+    ],
+    [
+     "6730EDAB",
+     "FFCE1829"
+    ],
+    [
+     "76DE7AF4",
+     "FFCE1829"
+    ]
+   ]
+  },
+  {
+   "id": "Hiding_Cupboard_16/Hiding_Cupboard_Freestanding/Hiding_Door#901CB9D2",
+   "pos": [
+    26.83,
+    -0.02,
+    -18.81
+   ],
+   "gate": [
+    "2BB02854",
+    "901CB9D2"
+   ],
+   "enter": [
+    "45A72956",
+    "901CB9D2"
+   ],
+   "exits": [
+    [
+     "3911F0F0",
+     "901CB9D2"
+    ],
+    [
+     "547ADF04",
+     "901CB9D2"
+    ],
+    [
+     "A8165FE8",
+     "901CB9D2"
+    ],
+    [
+     "23153066",
+     "901CB9D2"
+    ],
+    [
+     "6730EDAB",
+     "901CB9D2"
+    ],
+    [
+     "76DE7AF4",
+     "901CB9D2"
+    ]
+   ]
+  },
+  {
+   "id": "Hiding_Cupboard_17/Hiding_Cupboard_Freestanding/Hiding_Door#12AFDE5B",
+   "pos": [
+    32.92,
+    0.01,
+    -12.2
+   ],
+   "gate": [
+    "2BB02854",
+    "12AFDE5B"
+   ],
+   "enter": [
+    "45A72956",
+    "12AFDE5B"
+   ],
+   "exits": [
+    [
+     "3911F0F0",
+     "12AFDE5B"
+    ],
+    [
+     "547ADF04",
+     "12AFDE5B"
+    ],
+    [
+     "A8165FE8",
+     "12AFDE5B"
+    ],
+    [
+     "23153066",
+     "12AFDE5B"
+    ],
+    [
+     "6730EDAB",
+     "12AFDE5B"
+    ],
+    [
+     "76DE7AF4",
+     "12AFDE5B"
+    ]
+   ]
+  },
+  {
+   "id": "Hiding_Cupboard_16/Hiding_Cupboard_Freestanding/Hiding_Door#CC5BCA1F",
+   "pos": [
+    26.17,
+    0.0,
+    3.17
+   ],
+   "gate": [
+    "2BB02854",
+    "CC5BCA1F"
+   ],
+   "enter": [
+    "45A72956",
+    "CC5BCA1F"
+   ],
+   "exits": [
+    [
+     "3911F0F0",
+     "CC5BCA1F"
+    ],
+    [
+     "547ADF04",
+     "CC5BCA1F"
+    ],
+    [
+     "A8165FE8",
+     "CC5BCA1F"
+    ],
+    [
+     "23153066",
+     "CC5BCA1F"
+    ],
+    [
+     "6730EDAB",
+     "CC5BCA1F"
+    ],
+    [
+     "76DE7AF4",
+     "CC5BCA1F"
+    ]
+   ]
+  },
+  {
+   "id": "Hiding_Cupboard_15/Hiding_Cupboard_Freestanding/Hiding_Door#3E57B833",
+   "pos": [
+    42.56,
+    0.01,
+    -20.68
+   ],
+   "gate": [
+    "2BB02854",
+    "3E57B833"
+   ],
+   "enter": [
+    "45A72956",
+    "3E57B833"
+   ],
+   "exits": [
+    [
+     "3911F0F0",
+     "3E57B833"
+    ],
+    [
+     "547ADF04",
+     "3E57B833"
+    ],
+    [
+     "A8165FE8",
+     "3E57B833"
+    ],
+    [
+     "23153066",
+     "3E57B833"
+    ],
+    [
+     "6730EDAB",
+     "3E57B833"
+    ],
+    [
+     "76DE7AF4",
+     "3E57B833"
+    ]
+   ]
+  },
+  {
+   "id": "Hiding_Cupboard_14/Hiding_Cupboard_Freestanding/Hiding_Door#1B7BECEF",
+   "pos": [
+    42.56,
+    0.01,
+    -21.68
+   ],
+   "gate": [
+    "2BB02854",
+    "1B7BECEF"
+   ],
+   "enter": [
+    "45A72956",
+    "1B7BECEF"
+   ],
+   "exits": [
+    [
+     "3911F0F0",
+     "1B7BECEF"
+    ],
+    [
+     "547ADF04",
+     "1B7BECEF"
+    ],
+    [
+     "A8165FE8",
+     "1B7BECEF"
+    ],
+    [
+     "23153066",
+     "1B7BECEF"
+    ],
+    [
+     "6730EDAB",
+     "1B7BECEF"
+    ],
+    [
+     "76DE7AF4",
+     "1B7BECEF"
+    ]
+   ]
+  },
+  {
+   "id": "Hiding_Cupboard_13/Hiding_Cupboard_Freestanding/Hiding_Door#7873A47D",
+   "pos": [
+    53.45,
+    0.01,
+    -15.84
+   ],
+   "gate": [
+    "2BB02854",
+    "7873A47D"
+   ],
+   "enter": [
+    "45A72956",
+    "7873A47D"
+   ],
+   "exits": [
+    [
+     "3911F0F0",
+     "7873A47D"
+    ],
+    [
+     "547ADF04",
+     "7873A47D"
+    ],
+    [
+     "A8165FE8",
+     "7873A47D"
+    ],
+    [
+     "23153066",
+     "7873A47D"
+    ],
+    [
+     "6730EDAB",
+     "7873A47D"
+    ],
+    [
+     "76DE7AF4",
+     "7873A47D"
+    ]
+   ]
+  },
+  {
+   "id": "Emergency_Section_1/Hiding_Cupboard_Freestanding_1/Hiding_Door#1C8D7907",
+   "pos": [
+    31.08,
+    -0.0,
+    -34.63
+   ],
+   "gate": [
+    "2BB02854",
+    "1C8D7907"
+   ],
+   "enter": [
+    "45A72956",
+    "1C8D7907"
+   ],
+   "exits": [
+    [
+     "3911F0F0",
+     "1C8D7907"
+    ],
+    [
+     "547ADF04",
+     "1C8D7907"
+    ],
+    [
+     "A8165FE8",
+     "1C8D7907"
+    ],
+    [
+     "23153066",
+     "1C8D7907"
+    ],
+    [
+     "6730EDAB",
+     "1C8D7907"
+    ],
+    [
+     "76DE7AF4",
+     "1C8D7907"
+    ]
+   ]
+  },
+  {
+   "id": "Emergency_Section_1/Emergency_Section_Dressing_1/Hiding_Trolley_3#FD085E42",
+   "pos": [
+    7.35,
+    0.51,
+    7.47
+   ],
+   "gate": [
+    "06B90B3E",
+    "FD085E42"
+   ],
+   "enter": [
+    "68FA9398",
+    "FD085E42"
+   ],
+   "exits": [
+    [
+     "4492B8E9",
+     "FD085E42"
+    ],
+    [
+     "8ACCFBD1",
+     "FD085E42"
+    ],
+    [
+     "DCA0734B",
+     "FD085E42"
+    ],
+    [
+     "629A8A21",
+     "FD085E42"
+    ],
+    [
+     "44F76F5E",
+     "FD085E42"
+    ],
+    [
+     "648FFA65",
+     "FD085E42"
+    ],
+    [
+     "B83BDAE0",
+     "FD085E42"
+    ]
+   ]
+  },
+  {
+   "id": "MainReception_Section_1/Hiding_Cupboard_Freestanding_1/Hiding_Door#896B73C8",
+   "pos": [
+    86.03,
+    0.01,
+    -58.36
+   ],
+   "gate": [
+    "2BB02854",
+    "896B73C8"
+   ],
+   "enter": [
+    "45A72956",
+    "896B73C8"
+   ],
+   "exits": [
+    [
+     "3911F0F0",
+     "896B73C8"
+    ],
+    [
+     "547ADF04",
+     "896B73C8"
+    ],
+    [
+     "A8165FE8",
+     "896B73C8"
+    ],
+    [
+     "23153066",
+     "896B73C8"
+    ],
+    [
+     "6730EDAB",
+     "896B73C8"
+    ],
+    [
+     "76DE7AF4",
+     "896B73C8"
+    ]
+   ]
+  },
+  {
+   "id": "Hiding_Cupboard_10/Hiding_Cupboard_Freestanding/Hiding_Door#B9E74940",
+   "pos": [
+    -13.42,
+    -0.0,
+    -16.21
+   ],
+   "gate": [
+    "2BB02854",
+    "B9E74940"
+   ],
+   "enter": [
+    "45A72956",
+    "B9E74940"
+   ],
+   "exits": [
+    [
+     "3911F0F0",
+     "B9E74940"
+    ],
+    [
+     "547ADF04",
+     "B9E74940"
+    ],
+    [
+     "A8165FE8",
+     "B9E74940"
+    ],
+    [
+     "23153066",
+     "B9E74940"
+    ],
+    [
+     "6730EDAB",
+     "B9E74940"
+    ],
+    [
+     "76DE7AF4",
+     "B9E74940"
+    ]
+   ]
+  },
+  {
+   "id": "Hiding_Cupboard_3/Hiding_Cupboard_Freestanding/Hiding_Door#075A4C01",
+   "pos": [
+    -19.06,
+    0.0,
+    1.17
+   ],
+   "gate": [
+    "2BB02854",
+    "075A4C01"
+   ],
+   "enter": [
+    "45A72956",
+    "075A4C01"
+   ],
+   "exits": [
+    [
+     "3911F0F0",
+     "075A4C01"
+    ],
+    [
+     "547ADF04",
+     "075A4C01"
+    ],
+    [
+     "A8165FE8",
+     "075A4C01"
+    ],
+    [
+     "23153066",
+     "075A4C01"
+    ],
+    [
+     "6730EDAB",
+     "075A4C01"
+    ],
+    [
+     "76DE7AF4",
+     "075A4C01"
+    ]
+   ]
+  },
+  {
+   "id": "Hiding_Cupboard_2/Hiding_Cupboard_Freestanding/Hiding_Door#B7B23B08",
+   "pos": [
+    1.67,
+    -0.0,
+    -31.45
+   ],
+   "gate": [
+    "2BB02854",
+    "B7B23B08"
+   ],
+   "enter": [
+    "45A72956",
+    "B7B23B08"
+   ],
+   "exits": [
+    [
+     "3911F0F0",
+     "B7B23B08"
+    ],
+    [
+     "547ADF04",
+     "B7B23B08"
+    ],
+    [
+     "A8165FE8",
+     "B7B23B08"
+    ],
+    [
+     "23153066",
+     "B7B23B08"
+    ],
+    [
+     "6730EDAB",
+     "B7B23B08"
+    ],
+    [
+     "76DE7AF4",
+     "B7B23B08"
+    ]
+   ]
+  },
+  {
+   "id": "Hiding_Cupboard_1/Hiding_Cupboard_Freestanding/Hiding_Door#5D4BC129",
+   "pos": [
+    -17.7,
+    0.0,
+    -35.17
+   ],
+   "gate": [
+    "2BB02854",
+    "5D4BC129"
+   ],
+   "enter": [
+    "45A72956",
+    "5D4BC129"
+   ],
+   "exits": [
+    [
+     "3911F0F0",
+     "5D4BC129"
+    ],
+    [
+     "547ADF04",
+     "5D4BC129"
+    ],
+    [
+     "A8165FE8",
+     "5D4BC129"
+    ],
+    [
+     "23153066",
+     "5D4BC129"
+    ],
+    [
+     "6730EDAB",
+     "5D4BC129"
+    ],
+    [
+     "76DE7AF4",
+     "5D4BC129"
+    ]
+   ]
+  },
+  {
+   "id": "Hiding_Cupboard_4/Hiding_Cupboard_Freestanding/Hiding_Door#3CFE7B6C",
+   "pos": [
+    -7.06,
+    0.0,
+    -21.58
+   ],
+   "gate": [
+    "2BB02854",
+    "3CFE7B6C"
+   ],
+   "enter": [
+    "45A72956",
+    "3CFE7B6C"
+   ],
+   "exits": [
+    [
+     "3911F0F0",
+     "3CFE7B6C"
+    ],
+    [
+     "547ADF04",
+     "3CFE7B6C"
+    ],
+    [
+     "A8165FE8",
+     "3CFE7B6C"
+    ],
+    [
+     "23153066",
+     "3CFE7B6C"
+    ],
+    [
+     "6730EDAB",
+     "3CFE7B6C"
+    ],
+    [
+     "76DE7AF4",
+     "3CFE7B6C"
+    ]
+   ]
+  },
+  {
+   "id": "Hiding_Cupboard_7/Hiding_Cupboard_Freestanding/Hiding_Door#41AF250F",
+   "pos": [
+    3.94,
+    -0.0,
+    -16.33
+   ],
+   "gate": [
+    "2BB02854",
+    "41AF250F"
+   ],
+   "enter": [
+    "45A72956",
+    "41AF250F"
+   ],
+   "exits": [
+    [
+     "3911F0F0",
+     "41AF250F"
+    ],
+    [
+     "547ADF04",
+     "41AF250F"
+    ],
+    [
+     "A8165FE8",
+     "41AF250F"
+    ],
+    [
+     "23153066",
+     "41AF250F"
+    ],
+    [
+     "6730EDAB",
+     "41AF250F"
+    ],
+    [
+     "76DE7AF4",
+     "41AF250F"
+    ]
+   ]
+  },
+  {
+   "id": "Hiding_Cupboard05/Hiding_Cupboard_Freestanding/Hiding_Door#BB76B1D8",
+   "pos": [
+    -30.16,
+    -0.0,
+    -24.54
+   ],
+   "gate": [
+    "2BB02854",
+    "BB76B1D8"
+   ],
+   "enter": [
+    "45A72956",
+    "BB76B1D8"
+   ],
+   "exits": [
+    [
+     "3911F0F0",
+     "BB76B1D8"
+    ],
+    [
+     "547ADF04",
+     "BB76B1D8"
+    ],
+    [
+     "A8165FE8",
+     "BB76B1D8"
+    ],
+    [
+     "23153066",
+     "BB76B1D8"
+    ],
+    [
+     "6730EDAB",
+     "BB76B1D8"
+    ],
+    [
+     "76DE7AF4",
+     "BB76B1D8"
+    ]
+   ]
+  },
+  {
+   "id": "Hiding_Cupboard07/Hiding_Cupboard_Freestanding/Hiding_Door#491E0F16",
+   "pos": [
+    -25.66,
+    0.0,
+    -10.67
+   ],
+   "gate": [
+    "2BB02854",
+    "491E0F16"
+   ],
+   "enter": [
+    "45A72956",
+    "491E0F16"
+   ],
+   "exits": [
+    [
+     "3911F0F0",
+     "491E0F16"
+    ],
+    [
+     "547ADF04",
+     "491E0F16"
+    ],
+    [
+     "A8165FE8",
+     "491E0F16"
+    ],
+    [
+     "23153066",
+     "491E0F16"
+    ],
+    [
+     "6730EDAB",
+     "491E0F16"
+    ],
+    [
+     "76DE7AF4",
+     "491E0F16"
+    ]
+   ]
+  },
+  {
+   "id": "Hiding_Cupboard01/Hiding_Cupboard_Freestanding/Hiding_Door#4CE9A348",
+   "pos": [
+    -19.06,
+    0.0,
+    0.17
+   ],
+   "gate": [
+    "2BB02854",
+    "4CE9A348"
+   ],
+   "enter": [
+    "45A72956",
+    "4CE9A348"
+   ],
+   "exits": [
+    [
+     "3911F0F0",
+     "4CE9A348"
+    ],
+    [
+     "547ADF04",
+     "4CE9A348"
+    ],
+    [
+     "A8165FE8",
+     "4CE9A348"
+    ],
+    [
+     "23153066",
+     "4CE9A348"
+    ],
+    [
+     "6730EDAB",
+     "4CE9A348"
+    ],
+    [
+     "76DE7AF4",
+     "4CE9A348"
+    ]
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_HospitalLower_1/Staff_Section_1/Hiding_Trolley_1#BC1D9C4B",
+   "pos": [
+    -12.49,
+    0.5,
+    -34.77
+   ],
+   "gate": [
+    "06B90B3E",
+    "BC1D9C4B"
+   ],
+   "enter": [
+    "68FA9398",
+    "BC1D9C4B"
+   ],
+   "exits": [
+    [
+     "4492B8E9",
+     "BC1D9C4B"
+    ],
+    [
+     "8ACCFBD1",
+     "BC1D9C4B"
+    ],
+    [
+     "DCA0734B",
+     "BC1D9C4B"
+    ],
+    [
+     "629A8A21",
+     "BC1D9C4B"
+    ],
+    [
+     "44F76F5E",
+     "BC1D9C4B"
+    ],
+    [
+     "648FFA65",
+     "BC1D9C4B"
+    ],
+    [
+     "B83BDAE0",
+     "BC1D9C4B"
+    ]
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_HospitalLower_1/Staff_Section_1/Hiding_Trolley_2#594D621F",
+   "pos": [
+    0.6,
+    0.5,
+    -16.47
+   ],
+   "gate": [
+    "06B90B3E",
+    "594D621F"
+   ],
+   "enter": [
+    "68FA9398",
+    "594D621F"
+   ],
+   "exits": [
+    [
+     "4492B8E9",
+     "594D621F"
+    ],
+    [
+     "8ACCFBD1",
+     "594D621F"
+    ],
+    [
+     "DCA0734B",
+     "594D621F"
+    ],
+    [
+     "629A8A21",
+     "594D621F"
+    ],
+    [
+     "44F76F5E",
+     "594D621F"
+    ],
+    [
+     "648FFA65",
+     "594D621F"
+    ],
+    [
+     "B83BDAE0",
+     "594D621F"
+    ]
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_HospitalLower_1/Staff_Section_1/Hiding_Trolley_3#B03498CE",
+   "pos": [
+    -14.78,
+    -12.27,
+    -2.14
+   ],
+   "gate": [
+    "06B90B3E",
+    "B03498CE"
+   ],
+   "enter": [
+    "68FA9398",
+    "B03498CE"
+   ],
+   "exits": [
+    [
+     "4492B8E9",
+     "B03498CE"
+    ],
+    [
+     "8ACCFBD1",
+     "B03498CE"
+    ],
+    [
+     "DCA0734B",
+     "B03498CE"
+    ],
+    [
+     "629A8A21",
+     "B03498CE"
+    ],
+    [
+     "44F76F5E",
+     "B03498CE"
+    ],
+    [
+     "648FFA65",
+     "B03498CE"
+    ],
+    [
+     "B83BDAE0",
+     "B03498CE"
+    ]
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_HospitalLower_1/Staff_Section_1/Hiding_Trolley#78FF5F7B",
+   "pos": [
+    -27.12,
+    -12.21,
+    -8.32
+   ],
+   "gate": [
+    "06B90B3E",
+    "78FF5F7B"
+   ],
+   "enter": [
+    "68FA9398",
+    "78FF5F7B"
+   ],
+   "exits": [
+    [
+     "4492B8E9",
+     "78FF5F7B"
+    ],
+    [
+     "8ACCFBD1",
+     "78FF5F7B"
+    ],
+    [
+     "DCA0734B",
+     "78FF5F7B"
+    ],
+    [
+     "629A8A21",
+     "78FF5F7B"
+    ],
+    [
+     "44F76F5E",
+     "78FF5F7B"
+    ],
+    [
+     "648FFA65",
+     "78FF5F7B"
+    ],
+    [
+     "B83BDAE0",
+     "78FF5F7B"
+    ]
+   ]
+  }
+ ],
+ "alien_vents": [
+  {
+   "inst": "7829FDF7",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    47.54,
+    3.35,
+    40.61
+   ],
+   "name": "Emergency_Section_1/Lifeboat_Dock_Ceiling_1/Vent_T_Alien"
+  },
+  {
+   "inst": "A4E025EA",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    43.71,
+    3.43,
+    27.18
+   ],
+   "name": "Emergency_Section_1/Lifeboat_Dock_Ceiling_1/Vent_T_Alien01"
+  },
+  {
+   "inst": "98765019",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    51.29,
+    3.43,
+    27.18
+   ],
+   "name": "Emergency_Section_1/Lifeboat_Dock_Ceiling_1/Vent_T_Alien02"
+  },
+  {
+   "inst": "BB37C877",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN_02",
+   "pos": [
+    43.0,
+    3.24,
+    -1.5
+   ],
+   "name": "ENVIRONMENT_HospitalLower_1/Emergency_Section_1/Vent_T_Alien_02_2"
+  },
+  {
+   "inst": "707C7309",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN_02",
+   "pos": [
+    68.25,
+    3.25,
+    -6.75
+   ],
+   "name": "ENVIRONMENT_HospitalLower_1/Emergency_Section_1/Vent_T_Alien_02_1"
+  },
+  {
+   "inst": "CE332578",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    8.0,
+    2.76,
+    -24.0
+   ],
+   "name": "ENVIRONMENT_HospitalLower_1/Emergency_Section_1/Vent_T_Alien_15"
+  },
+  {
+   "inst": "6D4F338C",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    29.68,
+    3.01,
+    -7.49
+   ],
+   "name": "ENVIRONMENT_HospitalLower_1/Emergency_Section_1/Vent_T_Alien_16"
+  },
+  {
+   "inst": "8995D913",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    20.25,
+    3.0,
+    -0.26
+   ],
+   "name": "ENVIRONMENT_HospitalLower_1/Emergency_Section_1/Vent_T_Alien_17"
+  },
+  {
+   "inst": "9F2FFB6F",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    51.51,
+    3.26,
+    -12.43
+   ],
+   "name": "ENVIRONMENT_HospitalLower_1/Emergency_Section_1/Vent_T_Alien_14"
+  },
+  {
+   "inst": "F5D629D8",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    20.25,
+    3.0,
+    -7.89
+   ],
+   "name": "ENVIRONMENT_HospitalLower_1/Emergency_Section_1/Vent_T_Alien_13"
+  },
+  {
+   "inst": "A8D870B6",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    8.0,
+    2.76,
+    -8.25
+   ],
+   "name": "ENVIRONMENT_HospitalLower_1/Emergency_Section_1/Vent_T_Alien_12"
+  },
+  {
+   "inst": "A77B7A1E",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    17.75,
+    2.75,
+    6.75
+   ],
+   "name": "ENVIRONMENT_HospitalLower_1/Emergency_Section_1/Vent_T_Alien_11"
+  },
+  {
+   "inst": "2738E45A",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    35.5,
+    2.75,
+    6.75
+   ],
+   "name": "ENVIRONMENT_HospitalLower_1/Emergency_Section_1/Vent_T_Alien_10"
+  },
+  {
+   "inst": "FD87E9AC",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    30.43,
+    3.01,
+    1.76
+   ],
+   "name": "ENVIRONMENT_HospitalLower_1/Emergency_Section_1/Vent_T_Alien_9"
+  },
+  {
+   "inst": "33FAD251",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    47.5,
+    2.75,
+    -2.74
+   ],
+   "name": "ENVIRONMENT_HospitalLower_1/Emergency_Section_1/Vent_T_Alien_8"
+  },
+  {
+   "inst": "7B3ED5C0",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    14.75,
+    2.75,
+    -30.5
+   ],
+   "name": "ENVIRONMENT_HospitalLower_1/Emergency_Section_1/Vent_T_Alien_7"
+  },
+  {
+   "inst": "E9B1076E",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    33.0,
+    2.75,
+    -30.58
+   ],
+   "name": "ENVIRONMENT_HospitalLower_1/Emergency_Section_1/Vent_T_Alien_6"
+  },
+  {
+   "inst": "68B3EF5B",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    27.5,
+    2.76,
+    -15.25
+   ],
+   "name": "ENVIRONMENT_HospitalLower_1/Emergency_Section_1/Vent_T_Alien_5"
+  },
+  {
+   "inst": "CF476F5C",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    55.75,
+    3.49,
+    3.5
+   ],
+   "name": "ENVIRONMENT_HospitalLower_1/Emergency_Section_1/Vent_T_Alien_4"
+  },
+  {
+   "inst": "A5F8DA6A",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    55.75,
+    3.49,
+    10.0
+   ],
+   "name": "ENVIRONMENT_HospitalLower_1/Emergency_Section_1/Vent_T_Alien_3"
+  },
+  {
+   "inst": "83F6E272",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    26.0,
+    3.48,
+    -23.25
+   ],
+   "name": "ENVIRONMENT_HospitalLower_1/Emergency_Section_1/Vent_T_Alien_2"
+  },
+  {
+   "inst": "5AFEF12C",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    44.44,
+    3.26,
+    -17.08
+   ],
+   "name": "ENVIRONMENT_HospitalLower_1/Emergency_Section_1/Vent_T_Alien_1"
+  },
+  {
+   "inst": "8665BA0F",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    30.83,
+    3.12,
+    -41.09
+   ],
+   "name": "Emergency_Section_1/Ceiling_Lab_Smaill_1/Vent_T_Alien_1"
+  },
+  {
+   "inst": "0D12AC12",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN_02",
+   "pos": [
+    61.5,
+    2.75,
+    -31.0
+   ],
+   "name": "ENVIRONMENT_HospitalLower_1/MainReception_Section_1/Vent_T_Alien_02"
+  },
+  {
+   "inst": "97AF3EDE",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN_02",
+   "pos": [
+    61.25,
+    3.5,
+    -21.63
+   ],
+   "name": "ENVIRONMENT_HospitalLower_1/MainReception_Section_1/Vent_T_Alien_02_2"
+  },
+  {
+   "inst": "420A0CB2",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN_02",
+   "pos": [
+    73.88,
+    3.49,
+    -46.25
+   ],
+   "name": "ENVIRONMENT_HospitalLower_1/MainReception_Section_1/Vent_T_Alien_03"
+  },
+  {
+   "inst": "06408458",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    66.49,
+    14.5,
+    -45.1
+   ],
+   "name": "ENVIRONMENT_HospitalLower_1/MainReception_Section_1/Vent_T_Alien"
+  },
+  {
+   "inst": "652F9EE6",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    61.67,
+    14.5,
+    -40.19
+   ],
+   "name": "ENVIRONMENT_HospitalLower_1/MainReception_Section_1/Vent_T_Alien01"
+  },
+  {
+   "inst": "BF844E51",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    37.75,
+    2.75,
+    -38.25
+   ],
+   "name": "ENVIRONMENT_HospitalLower_1/MainReception_Section_1/Vent_T_Alien02"
+  },
+  {
+   "inst": "BB0CFA84",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    79.26,
+    3.0,
+    -34.25
+   ],
+   "name": "ENVIRONMENT_HospitalLower_1/MainReception_Section_1/Vent_T_Alien03"
+  },
+  {
+   "inst": "29213791",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    78.43,
+    2.5,
+    -19.09
+   ],
+   "name": "ENVIRONMENT_HospitalLower_1/MainReception_Section_1/Vent_T_Alien04"
+  },
+  {
+   "inst": "5F7B72AC",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -14.0,
+    3.25,
+    -33.25
+   ],
+   "name": "ENVIRONMENT_HospitalLower_1/Staff_Section_1/Vent_T_Alien01"
+  },
+  {
+   "inst": "3D92C378",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -15.25,
+    -10.0,
+    -17.0
+   ],
+   "name": "ENVIRONMENT_HospitalLower_1/Staff_Section_1/Vent_T_Alien_9"
+  },
+  {
+   "inst": "1AFA4188",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    0.5,
+    3.5,
+    -20.13
+   ],
+   "name": "ENVIRONMENT_HospitalLower_1/Staff_Section_1/Vent_T_Alien02"
+  },
+  {
+   "inst": "32C205BC",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    0.25,
+    3.5,
+    -28.0
+   ],
+   "name": "ENVIRONMENT_HospitalLower_1/Staff_Section_1/Vent_T_Alien03"
+  },
+  {
+   "inst": "4A639685",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -7.5,
+    2.63,
+    -34.25
+   ],
+   "name": "ENVIRONMENT_HospitalLower_1/Staff_Section_1/Vent_T_Alien04"
+  },
+  {
+   "inst": "1799712C",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -16.25,
+    3.75,
+    -21.75
+   ],
+   "name": "ENVIRONMENT_HospitalLower_1/Staff_Section_1/Vent_T_Alien05"
+  },
+  {
+   "inst": "1688EC21",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -27.0,
+    3.25,
+    -27.25
+   ],
+   "name": "ENVIRONMENT_HospitalLower_1/Staff_Section_1/Vent_T_Alien06"
+  },
+  {
+   "inst": "2DCE6CC0",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -31.0,
+    3.25,
+    -15.25
+   ],
+   "name": "ENVIRONMENT_HospitalLower_1/Staff_Section_1/Vent_T_Alien07"
+  },
+  {
+   "inst": "F99071B7",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -12.75,
+    2.75,
+    -10.0
+   ],
+   "name": "ENVIRONMENT_HospitalLower_1/Staff_Section_1/Vent_T_Alien08"
+  }
+ ],
+ "hiding_decoration": [
+  "Hiding_Cupboard_11/Hiding_Cupboard_Freestanding/Hiding_Door#0172A1C1",
+  "Hiding_Cupboard_15/Hiding_Cupboard_Freestanding/Hiding_Door#2FA99BBD",
+  "Hiding_Cupboard_2/Hiding_Cupboard_Freestanding/Hiding_Door#542E4F4D",
+  "Hiding_Cupboard_1/Hiding_Cupboard_Freestanding/Hiding_Door#914DD28B",
+  "Hiding_Cupboard_4/Hiding_Cupboard_Freestanding/Hiding_Door#36FC95FF",
+  "Hiding_Cupboard_6/Hiding_Cupboard_Freestanding/Hiding_Door#AE7D4648",
+  "Hiding_Cupboard_8/Hiding_Cupboard_Freestanding/Hiding_Door#4AEA291F",
+  "Hiding_Cupboard_9/Hiding_Cupboard_Freestanding/Hiding_Door#5AF7FCAE",
+  "Hiding_Cupboard_12/Hiding_Cupboard_Freestanding/Hiding_Door#B61F7390",
+  "Emergency_Section_1/Hiding_Cupboard_Freestanding_2/Hiding_Door#0CBB1464",
+  "Hiding_Cupboard_6/Hiding_Cupboard_Freestanding/Hiding_Door#FE0F40FE",
+  "Hiding_Cupboard_5/Hiding_Cupboard_Freestanding/Hiding_Door#5D560B5E",
+  "Hiding_Cupboard06/Hiding_Cupboard_Freestanding/Hiding_Door#5113F912",
+  "Hiding_Cupboard02/Hiding_Cupboard_Freestanding/Hiding_Door#442AA47C",
+  "Hiding_Cupboard03/Hiding_Cupboard_Freestanding/Hiding_Door#3B4B1F31"
+ ]
+}

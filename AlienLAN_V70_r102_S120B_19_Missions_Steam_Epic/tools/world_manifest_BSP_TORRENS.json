@@ -1,0 +1,4418 @@
+{
+"level": "BSP_TORRENS",
+"source": "section 75 tools/build_level_manifest.py: RemoteBBody --world-manifest / --flag-list / --subtree-keys MISSIONS_, build_world_scripts.py (same CathodeLib rules as world_manifest_TECH_COMMS.json and section 65)",
+"commands_sha256_level": "71451758042AE61E0F7F2F6A7C1565992A6B2BBF510C068E15AA43C4FDB933E5",
+"doors": [
+{
+"id": "D11C160BD1116938A",
+"kind": "ARCHETYPES\\MISC_SUBARCHETYPES\\DOOR_PACKAGE",
+"door": [
+"11C160BD",
+"1116938A"
+],
+"lock": [
+"2DFF01B2",
+"1116938A"
+],
+"is_auto": true,
+"pos": [
+21.94,
+7.104,
+15.809
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"32C8B78C",
+"1116938A",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"1116938A",
+"5EB0E648",
+"IsOpen:set_true"
+],
+[
+"A1F4BEAE",
+"1116938A",
+"1BF58EB1",
+"LockStatus_Lights_Front:finished_waiting"
+],
+[
+"4C9DC3E0",
+"1116938A",
+"1BF58EB1",
+"LockStatus_Lights_Rear:finished_waiting"
+],
+[
+"105CE735",
+"1116938A",
+"300D495E",
+"ClosingBarrier:disable"
+]
+],
+"finished_opening": [
+[
+"4C9DC3E0",
+"1116938A",
+"914BC214",
+"LockStatus_Lights_Rear:finished_opening"
+],
+[
+"2F0ACC6B",
+"1116938A",
+"5EB0E648",
+"IsFullyOpen:set_true"
+],
+[
+"A1F4BEAE",
+"1116938A",
+"914BC214",
+"LockStatus_Lights_Front:finished_opening"
+],
+[
+"FC88C96B",
+"1116938A",
+"300D495E",
+"Door_Mechanism_Front:disable"
+],
+[
+"22032089",
+"1116938A",
+"300D495E",
+"Door_Mechanism_Back:disable"
+]
+],
+"started_closing": [
+[
+"4C9DC3E0",
+"1116938A",
+"934CE6E9",
+"LockStatus_Lights_Rear:started_closing"
+],
+[
+"A1F4BEAE",
+"1116938A",
+"934CE6E9",
+"LockStatus_Lights_Front:started_closing"
+],
+[
+"FC88C96B",
+"1116938A",
+"2B1E8456",
+"Door_Mechanism_Front:enable"
+],
+[
+"22032089",
+"1116938A",
+"2B1E8456",
+"Door_Mechanism_Back:enable"
+],
+[
+"2F0ACC6B",
+"1116938A",
+"D2B3CC2B",
+"IsFullyOpen:set_false"
+],
+[
+"105CE735",
+"1116938A",
+"2B1E8456",
+"ClosingBarrier:enable"
+]
+],
+"finished_closing": [
+[
+"32C8B78C",
+"1116938A",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"1116938A",
+"D2B3CC2B",
+"IsOpen:set_false"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"auto_close_delay": "F(5)",
+"request_close": "F(0.3)",
+"request_open": "F(0.3)",
+"is_auto": "B(True)"
+},
+"placement": {
+"Lock": "F(0.1)",
+"Unlock": "F(0.1)"
+},
+"parent_kind": "AYZ\\DOORS\\DOOR_SML_SCI",
+"path": "ENVIRONMENT_Torrens_1 / Torrens_1 / Bunk_Room_1 / Door_SML_SCI_1 / Door_Package_1"
+},
+{
+"id": "D11C160BDDAD140C7",
+"kind": "ARCHETYPES\\MISC_SUBARCHETYPES\\DOOR_PACKAGE",
+"door": [
+"11C160BD",
+"DAD140C7"
+],
+"lock": [
+"2DFF01B2",
+"DAD140C7"
+],
+"is_auto": true,
+"pos": [
+-25.109,
+7.608,
+5.753
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"32C8B78C",
+"DAD140C7",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"DAD140C7",
+"5EB0E648",
+"IsOpen:set_true"
+],
+[
+"A1F4BEAE",
+"DAD140C7",
+"1BF58EB1",
+"LockStatus_Lights_Front:finished_waiting"
+],
+[
+"4C9DC3E0",
+"DAD140C7",
+"1BF58EB1",
+"LockStatus_Lights_Rear:finished_waiting"
+],
+[
+"105CE735",
+"DAD140C7",
+"300D495E",
+"ClosingBarrier:disable"
+]
+],
+"finished_opening": [
+[
+"4C9DC3E0",
+"DAD140C7",
+"914BC214",
+"LockStatus_Lights_Rear:finished_opening"
+],
+[
+"2F0ACC6B",
+"DAD140C7",
+"5EB0E648",
+"IsFullyOpen:set_true"
+],
+[
+"A1F4BEAE",
+"DAD140C7",
+"914BC214",
+"LockStatus_Lights_Front:finished_opening"
+],
+[
+"FC88C96B",
+"DAD140C7",
+"300D495E",
+"Door_Mechanism_Front:disable"
+],
+[
+"22032089",
+"DAD140C7",
+"300D495E",
+"Door_Mechanism_Back:disable"
+]
+],
+"started_closing": [
+[
+"4C9DC3E0",
+"DAD140C7",
+"934CE6E9",
+"LockStatus_Lights_Rear:started_closing"
+],
+[
+"A1F4BEAE",
+"DAD140C7",
+"934CE6E9",
+"LockStatus_Lights_Front:started_closing"
+],
+[
+"FC88C96B",
+"DAD140C7",
+"2B1E8456",
+"Door_Mechanism_Front:enable"
+],
+[
+"22032089",
+"DAD140C7",
+"2B1E8456",
+"Door_Mechanism_Back:enable"
+],
+[
+"2F0ACC6B",
+"DAD140C7",
+"D2B3CC2B",
+"IsFullyOpen:set_false"
+],
+[
+"105CE735",
+"DAD140C7",
+"2B1E8456",
+"ClosingBarrier:enable"
+]
+],
+"finished_closing": [
+[
+"32C8B78C",
+"DAD140C7",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"DAD140C7",
+"D2B3CC2B",
+"IsOpen:set_false"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"auto_close_delay": "F(5)",
+"request_close": "F(0.3)",
+"request_open": "F(0.3)",
+"is_auto": "B(True)"
+},
+"placement": {
+"Lock": "F(0.1)",
+"Unlock": "F(0.1)"
+},
+"parent_kind": "AYZ\\DOORS\\DOOR_MOTHER_ROOM",
+"path": "ENVIRONMENT_Torrens_1 / Torrens_1 / Door_Mother_Room_1 / Door_Package_1"
+},
+{
+"id": "D11C160BD05D43BFA",
+"kind": "ARCHETYPES\\MISC_SUBARCHETYPES\\DOOR_PACKAGE",
+"door": [
+"11C160BD",
+"05D43BFA"
+],
+"lock": [
+"2DFF01B2",
+"05D43BFA"
+],
+"is_auto": true,
+"pos": [
+7.503,
+7.103,
+13.484
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"32C8B78C",
+"05D43BFA",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"05D43BFA",
+"5EB0E648",
+"IsOpen:set_true"
+],
+[
+"A1F4BEAE",
+"05D43BFA",
+"1BF58EB1",
+"LockStatus_Lights_Front:finished_waiting"
+],
+[
+"4C9DC3E0",
+"05D43BFA",
+"1BF58EB1",
+"LockStatus_Lights_Rear:finished_waiting"
+],
+[
+"105CE735",
+"05D43BFA",
+"300D495E",
+"ClosingBarrier:disable"
+]
+],
+"finished_opening": [
+[
+"4C9DC3E0",
+"05D43BFA",
+"914BC214",
+"LockStatus_Lights_Rear:finished_opening"
+],
+[
+"2F0ACC6B",
+"05D43BFA",
+"5EB0E648",
+"IsFullyOpen:set_true"
+],
+[
+"A1F4BEAE",
+"05D43BFA",
+"914BC214",
+"LockStatus_Lights_Front:finished_opening"
+],
+[
+"FC88C96B",
+"05D43BFA",
+"300D495E",
+"Door_Mechanism_Front:disable"
+],
+[
+"22032089",
+"05D43BFA",
+"300D495E",
+"Door_Mechanism_Back:disable"
+]
+],
+"started_closing": [
+[
+"4C9DC3E0",
+"05D43BFA",
+"934CE6E9",
+"LockStatus_Lights_Rear:started_closing"
+],
+[
+"A1F4BEAE",
+"05D43BFA",
+"934CE6E9",
+"LockStatus_Lights_Front:started_closing"
+],
+[
+"FC88C96B",
+"05D43BFA",
+"2B1E8456",
+"Door_Mechanism_Front:enable"
+],
+[
+"22032089",
+"05D43BFA",
+"2B1E8456",
+"Door_Mechanism_Back:enable"
+],
+[
+"2F0ACC6B",
+"05D43BFA",
+"D2B3CC2B",
+"IsFullyOpen:set_false"
+],
+[
+"105CE735",
+"05D43BFA",
+"2B1E8456",
+"ClosingBarrier:enable"
+]
+],
+"finished_closing": [
+[
+"32C8B78C",
+"05D43BFA",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"05D43BFA",
+"D2B3CC2B",
+"IsOpen:set_false"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"auto_close_delay": "F(5)",
+"request_close": "F(0.3)",
+"request_open": "F(0.3)",
+"is_auto": "B(True)"
+},
+"placement": {
+"Lock": "F(0.1)",
+"Unlock": "F(0.1)"
+},
+"parent_kind": "AYZ\\DOORS\\DOOR_SML_SCI",
+"path": "ENVIRONMENT_Torrens_1 / Torrens_1 / Door_SML_SCI_3 / Door_Package_1"
+},
+{
+"id": "D11C160BD44B3DE81",
+"kind": "ARCHETYPES\\MISC_SUBARCHETYPES\\DOOR_PACKAGE",
+"door": [
+"11C160BD",
+"44B3DE81"
+],
+"lock": [
+"2DFF01B2",
+"44B3DE81"
+],
+"is_auto": true,
+"pos": [
+17.486,
+7.102,
+-4.488
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"32C8B78C",
+"44B3DE81",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"44B3DE81",
+"5EB0E648",
+"IsOpen:set_true"
+],
+[
+"A1F4BEAE",
+"44B3DE81",
+"1BF58EB1",
+"LockStatus_Lights_Front:finished_waiting"
+],
+[
+"4C9DC3E0",
+"44B3DE81",
+"1BF58EB1",
+"LockStatus_Lights_Rear:finished_waiting"
+],
+[
+"105CE735",
+"44B3DE81",
+"300D495E",
+"ClosingBarrier:disable"
+]
+],
+"finished_opening": [
+[
+"4C9DC3E0",
+"44B3DE81",
+"914BC214",
+"LockStatus_Lights_Rear:finished_opening"
+],
+[
+"2F0ACC6B",
+"44B3DE81",
+"5EB0E648",
+"IsFullyOpen:set_true"
+],
+[
+"A1F4BEAE",
+"44B3DE81",
+"914BC214",
+"LockStatus_Lights_Front:finished_opening"
+],
+[
+"FC88C96B",
+"44B3DE81",
+"300D495E",
+"Door_Mechanism_Front:disable"
+],
+[
+"22032089",
+"44B3DE81",
+"300D495E",
+"Door_Mechanism_Back:disable"
+]
+],
+"started_closing": [
+[
+"4C9DC3E0",
+"44B3DE81",
+"934CE6E9",
+"LockStatus_Lights_Rear:started_closing"
+],
+[
+"A1F4BEAE",
+"44B3DE81",
+"934CE6E9",
+"LockStatus_Lights_Front:started_closing"
+],
+[
+"FC88C96B",
+"44B3DE81",
+"2B1E8456",
+"Door_Mechanism_Front:enable"
+],
+[
+"22032089",
+"44B3DE81",
+"2B1E8456",
+"Door_Mechanism_Back:enable"
+],
+[
+"2F0ACC6B",
+"44B3DE81",
+"D2B3CC2B",
+"IsFullyOpen:set_false"
+],
+[
+"105CE735",
+"44B3DE81",
+"2B1E8456",
+"ClosingBarrier:enable"
+]
+],
+"finished_closing": [
+[
+"32C8B78C",
+"44B3DE81",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"44B3DE81",
+"D2B3CC2B",
+"IsOpen:set_false"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"auto_close_delay": "F(5)",
+"request_close": "F(0.3)",
+"request_open": "F(0.3)",
+"is_auto": "B(True)"
+},
+"placement": {
+"Lock": "F(0.1)",
+"Unlock": "F(0.1)"
+},
+"parent_kind": "AYZ\\DOORS\\DOOR_SML_SCI",
+"path": "ENVIRONMENT_Torrens_1 / Torrens_1 / Door_SML_SCI_2 / Door_Package_1"
+},
+{
+"id": "D11C160BD9B92F698",
+"kind": "ARCHETYPES\\MISC_SUBARCHETYPES\\DOOR_PACKAGE",
+"door": [
+"11C160BD",
+"9B92F698"
+],
+"lock": [
+"2DFF01B2",
+"9B92F698"
+],
+"is_auto": true,
+"pos": [
+-0.482,
+7.103,
+-15.775
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"32C8B78C",
+"9B92F698",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"9B92F698",
+"5EB0E648",
+"IsOpen:set_true"
+],
+[
+"A1F4BEAE",
+"9B92F698",
+"1BF58EB1",
+"LockStatus_Lights_Front:finished_waiting"
+],
+[
+"4C9DC3E0",
+"9B92F698",
+"1BF58EB1",
+"LockStatus_Lights_Rear:finished_waiting"
+],
+[
+"105CE735",
+"9B92F698",
+"300D495E",
+"ClosingBarrier:disable"
+]
+],
+"finished_opening": [
+[
+"4C9DC3E0",
+"9B92F698",
+"914BC214",
+"LockStatus_Lights_Rear:finished_opening"
+],
+[
+"2F0ACC6B",
+"9B92F698",
+"5EB0E648",
+"IsFullyOpen:set_true"
+],
+[
+"A1F4BEAE",
+"9B92F698",
+"914BC214",
+"LockStatus_Lights_Front:finished_opening"
+],
+[
+"FC88C96B",
+"9B92F698",
+"300D495E",
+"Door_Mechanism_Front:disable"
+],
+[
+"22032089",
+"9B92F698",
+"300D495E",
+"Door_Mechanism_Back:disable"
+]
+],
+"started_closing": [
+[
+"4C9DC3E0",
+"9B92F698",
+"934CE6E9",
+"LockStatus_Lights_Rear:started_closing"
+],
+[
+"A1F4BEAE",
+"9B92F698",
+"934CE6E9",
+"LockStatus_Lights_Front:started_closing"
+],
+[
+"FC88C96B",
+"9B92F698",
+"2B1E8456",
+"Door_Mechanism_Front:enable"
+],
+[
+"22032089",
+"9B92F698",
+"2B1E8456",
+"Door_Mechanism_Back:enable"
+],
+[
+"2F0ACC6B",
+"9B92F698",
+"D2B3CC2B",
+"IsFullyOpen:set_false"
+],
+[
+"105CE735",
+"9B92F698",
+"2B1E8456",
+"ClosingBarrier:enable"
+]
+],
+"finished_closing": [
+[
+"32C8B78C",
+"9B92F698",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"9B92F698",
+"D2B3CC2B",
+"IsOpen:set_false"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"auto_close_delay": "F(5)",
+"request_close": "F(0.3)",
+"request_open": "F(0.3)",
+"is_auto": "B(True)"
+},
+"placement": {
+"Lock": "F(0.1)",
+"Unlock": "F(0.1)"
+},
+"parent_kind": "AYZ\\DOORS\\DOOR_SML_SCI",
+"path": "ENVIRONMENT_Torrens_1 / Torrens_1 / Door_SML_SCI_1 / Door_Package_1"
+},
+{
+"id": "D11C160BDA82491E1",
+"kind": "ARCHETYPES\\MISC_SUBARCHETYPES\\DOOR_PACKAGE",
+"door": [
+"11C160BD",
+"A82491E1"
+],
+"lock": [
+"2DFF01B2",
+"A82491E1"
+],
+"is_auto": true,
+"pos": [
+17.518,
+7.103,
+2.985
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"32C8B78C",
+"A82491E1",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"A82491E1",
+"5EB0E648",
+"IsOpen:set_true"
+],
+[
+"A1F4BEAE",
+"A82491E1",
+"1BF58EB1",
+"LockStatus_Lights_Front:finished_waiting"
+],
+[
+"4C9DC3E0",
+"A82491E1",
+"1BF58EB1",
+"LockStatus_Lights_Rear:finished_waiting"
+],
+[
+"105CE735",
+"A82491E1",
+"300D495E",
+"ClosingBarrier:disable"
+]
+],
+"finished_opening": [
+[
+"4C9DC3E0",
+"A82491E1",
+"914BC214",
+"LockStatus_Lights_Rear:finished_opening"
+],
+[
+"2F0ACC6B",
+"A82491E1",
+"5EB0E648",
+"IsFullyOpen:set_true"
+],
+[
+"A1F4BEAE",
+"A82491E1",
+"914BC214",
+"LockStatus_Lights_Front:finished_opening"
+],
+[
+"FC88C96B",
+"A82491E1",
+"300D495E",
+"Door_Mechanism_Front:disable"
+],
+[
+"22032089",
+"A82491E1",
+"300D495E",
+"Door_Mechanism_Back:disable"
+]
+],
+"started_closing": [
+[
+"4C9DC3E0",
+"A82491E1",
+"934CE6E9",
+"LockStatus_Lights_Rear:started_closing"
+],
+[
+"A1F4BEAE",
+"A82491E1",
+"934CE6E9",
+"LockStatus_Lights_Front:started_closing"
+],
+[
+"FC88C96B",
+"A82491E1",
+"2B1E8456",
+"Door_Mechanism_Front:enable"
+],
+[
+"22032089",
+"A82491E1",
+"2B1E8456",
+"Door_Mechanism_Back:enable"
+],
+[
+"2F0ACC6B",
+"A82491E1",
+"D2B3CC2B",
+"IsFullyOpen:set_false"
+],
+[
+"105CE735",
+"A82491E1",
+"2B1E8456",
+"ClosingBarrier:enable"
+]
+],
+"finished_closing": [
+[
+"32C8B78C",
+"A82491E1",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"A82491E1",
+"D2B3CC2B",
+"IsOpen:set_false"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"auto_close_delay": "F(5)",
+"request_close": "F(0.3)",
+"request_open": "F(0.3)",
+"is_auto": "B(True)"
+},
+"placement": {
+"Lock": "F(0.1)",
+"Unlock": "F(0.1)"
+},
+"parent_kind": "AYZ\\DOORS\\DOOR_SML_SCI",
+"path": "ENVIRONMENT_Torrens_1 / Torrens_1 / Door_SML_SCI_4 / Door_Package_1"
+},
+{
+"id": "D11C160BD1E3639AF",
+"kind": "ARCHETYPES\\MISC_SUBARCHETYPES\\DOOR_PACKAGE",
+"door": [
+"11C160BD",
+"1E3639AF"
+],
+"lock": [
+"2DFF01B2",
+"1E3639AF"
+],
+"is_auto": true,
+"pos": [
+-5.048,
+7.125,
+-20.234
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"32C8B78C",
+"1E3639AF",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"1E3639AF",
+"5EB0E648",
+"IsOpen:set_true"
+],
+[
+"A1F4BEAE",
+"1E3639AF",
+"1BF58EB1",
+"LockStatus_Lights_Front:finished_waiting"
+],
+[
+"4C9DC3E0",
+"1E3639AF",
+"1BF58EB1",
+"LockStatus_Lights_Rear:finished_waiting"
+],
+[
+"105CE735",
+"1E3639AF",
+"300D495E",
+"ClosingBarrier:disable"
+]
+],
+"finished_opening": [
+[
+"4C9DC3E0",
+"1E3639AF",
+"914BC214",
+"LockStatus_Lights_Rear:finished_opening"
+],
+[
+"2F0ACC6B",
+"1E3639AF",
+"5EB0E648",
+"IsFullyOpen:set_true"
+],
+[
+"A1F4BEAE",
+"1E3639AF",
+"914BC214",
+"LockStatus_Lights_Front:finished_opening"
+],
+[
+"FC88C96B",
+"1E3639AF",
+"300D495E",
+"Door_Mechanism_Front:disable"
+],
+[
+"22032089",
+"1E3639AF",
+"300D495E",
+"Door_Mechanism_Back:disable"
+]
+],
+"started_closing": [
+[
+"4C9DC3E0",
+"1E3639AF",
+"934CE6E9",
+"LockStatus_Lights_Rear:started_closing"
+],
+[
+"A1F4BEAE",
+"1E3639AF",
+"934CE6E9",
+"LockStatus_Lights_Front:started_closing"
+],
+[
+"FC88C96B",
+"1E3639AF",
+"2B1E8456",
+"Door_Mechanism_Front:enable"
+],
+[
+"22032089",
+"1E3639AF",
+"2B1E8456",
+"Door_Mechanism_Back:enable"
+],
+[
+"2F0ACC6B",
+"1E3639AF",
+"D2B3CC2B",
+"IsFullyOpen:set_false"
+],
+[
+"105CE735",
+"1E3639AF",
+"2B1E8456",
+"ClosingBarrier:enable"
+]
+],
+"finished_closing": [
+[
+"32C8B78C",
+"1E3639AF",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"1E3639AF",
+"D2B3CC2B",
+"IsOpen:set_false"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"auto_close_delay": "F(5)",
+"request_close": "F(0.3)",
+"request_open": "F(0.3)",
+"is_auto": "B(True)"
+},
+"placement": {
+"Lock": "F(0.1)",
+"Unlock": "F(0.1)"
+},
+"parent_kind": "AYZ\\DOORS\\DOOR_SML_SCI",
+"path": "ENVIRONMENT_Torrens_1 / Torrens_1 / Door_SML_SCI_5 / Door_Package_1"
+},
+{
+"id": "D11C160BDF1B028BA",
+"kind": "ARCHETYPES\\MISC_SUBARCHETYPES\\DOOR_PACKAGE",
+"door": [
+"11C160BD",
+"F1B028BA"
+],
+"lock": [
+"2DFF01B2",
+"F1B028BA"
+],
+"is_auto": true,
+"pos": [
+13.743,
+7.103,
+-0.725
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"32C8B78C",
+"F1B028BA",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"F1B028BA",
+"5EB0E648",
+"IsOpen:set_true"
+],
+[
+"A1F4BEAE",
+"F1B028BA",
+"1BF58EB1",
+"LockStatus_Lights_Front:finished_waiting"
+],
+[
+"4C9DC3E0",
+"F1B028BA",
+"1BF58EB1",
+"LockStatus_Lights_Rear:finished_waiting"
+],
+[
+"105CE735",
+"F1B028BA",
+"300D495E",
+"ClosingBarrier:disable"
+]
+],
+"finished_opening": [
+[
+"4C9DC3E0",
+"F1B028BA",
+"914BC214",
+"LockStatus_Lights_Rear:finished_opening"
+],
+[
+"2F0ACC6B",
+"F1B028BA",
+"5EB0E648",
+"IsFullyOpen:set_true"
+],
+[
+"A1F4BEAE",
+"F1B028BA",
+"914BC214",
+"LockStatus_Lights_Front:finished_opening"
+],
+[
+"FC88C96B",
+"F1B028BA",
+"300D495E",
+"Door_Mechanism_Front:disable"
+],
+[
+"22032089",
+"F1B028BA",
+"300D495E",
+"Door_Mechanism_Back:disable"
+]
+],
+"started_closing": [
+[
+"4C9DC3E0",
+"F1B028BA",
+"934CE6E9",
+"LockStatus_Lights_Rear:started_closing"
+],
+[
+"A1F4BEAE",
+"F1B028BA",
+"934CE6E9",
+"LockStatus_Lights_Front:started_closing"
+],
+[
+"FC88C96B",
+"F1B028BA",
+"2B1E8456",
+"Door_Mechanism_Front:enable"
+],
+[
+"22032089",
+"F1B028BA",
+"2B1E8456",
+"Door_Mechanism_Back:enable"
+],
+[
+"2F0ACC6B",
+"F1B028BA",
+"D2B3CC2B",
+"IsFullyOpen:set_false"
+],
+[
+"105CE735",
+"F1B028BA",
+"2B1E8456",
+"ClosingBarrier:enable"
+]
+],
+"finished_closing": [
+[
+"32C8B78C",
+"F1B028BA",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"F1B028BA",
+"D2B3CC2B",
+"IsOpen:set_false"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"auto_close_delay": "F(5)",
+"request_close": "F(0.3)",
+"request_open": "F(0.3)",
+"is_auto": "B(True)"
+},
+"placement": {
+"Lock": "F(0.1)",
+"Unlock": "F(0.1)"
+},
+"parent_kind": "AYZ\\DOORS\\DOOR_SML",
+"path": "ENVIRONMENT_Torrens_1 / Torrens_1 / Door_SML_6 / Door_Package_1"
+},
+{
+"id": "D11C160BDB673C7EF",
+"kind": "ARCHETYPES\\MISC_SUBARCHETYPES\\DOOR_PACKAGE",
+"door": [
+"11C160BD",
+"B673C7EF"
+],
+"lock": [
+"2DFF01B2",
+"B673C7EF"
+],
+"is_auto": true,
+"pos": [
+-4.996,
+7.103,
+-0.724
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"32C8B78C",
+"B673C7EF",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"B673C7EF",
+"5EB0E648",
+"IsOpen:set_true"
+],
+[
+"A1F4BEAE",
+"B673C7EF",
+"1BF58EB1",
+"LockStatus_Lights_Front:finished_waiting"
+],
+[
+"4C9DC3E0",
+"B673C7EF",
+"1BF58EB1",
+"LockStatus_Lights_Rear:finished_waiting"
+],
+[
+"105CE735",
+"B673C7EF",
+"300D495E",
+"ClosingBarrier:disable"
+]
+],
+"finished_opening": [
+[
+"4C9DC3E0",
+"B673C7EF",
+"914BC214",
+"LockStatus_Lights_Rear:finished_opening"
+],
+[
+"2F0ACC6B",
+"B673C7EF",
+"5EB0E648",
+"IsFullyOpen:set_true"
+],
+[
+"A1F4BEAE",
+"B673C7EF",
+"914BC214",
+"LockStatus_Lights_Front:finished_opening"
+],
+[
+"FC88C96B",
+"B673C7EF",
+"300D495E",
+"Door_Mechanism_Front:disable"
+],
+[
+"22032089",
+"B673C7EF",
+"300D495E",
+"Door_Mechanism_Back:disable"
+]
+],
+"started_closing": [
+[
+"4C9DC3E0",
+"B673C7EF",
+"934CE6E9",
+"LockStatus_Lights_Rear:started_closing"
+],
+[
+"A1F4BEAE",
+"B673C7EF",
+"934CE6E9",
+"LockStatus_Lights_Front:started_closing"
+],
+[
+"FC88C96B",
+"B673C7EF",
+"2B1E8456",
+"Door_Mechanism_Front:enable"
+],
+[
+"22032089",
+"B673C7EF",
+"2B1E8456",
+"Door_Mechanism_Back:enable"
+],
+[
+"2F0ACC6B",
+"B673C7EF",
+"D2B3CC2B",
+"IsFullyOpen:set_false"
+],
+[
+"105CE735",
+"B673C7EF",
+"2B1E8456",
+"ClosingBarrier:enable"
+]
+],
+"finished_closing": [
+[
+"32C8B78C",
+"B673C7EF",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"B673C7EF",
+"D2B3CC2B",
+"IsOpen:set_false"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"auto_close_delay": "F(5)",
+"request_close": "F(0.3)",
+"request_open": "F(0.3)",
+"is_auto": "B(True)"
+},
+"placement": {
+"Lock": "F(0.1)",
+"Unlock": "F(0.1)"
+},
+"parent_kind": "AYZ\\DOORS\\DOOR_SML",
+"path": "ENVIRONMENT_Torrens_1 / Torrens_1 / Door_SML_1 / Door_Package_1"
+},
+{
+"id": "D11C160BDD615B7D0",
+"kind": "ARCHETYPES\\MISC_SUBARCHETYPES\\DOOR_PACKAGE",
+"door": [
+"11C160BD",
+"D615B7D0"
+],
+"lock": [
+"2DFF01B2",
+"D615B7D0"
+],
+"is_auto": true,
+"pos": [
+-20.492,
+7.103,
+-0.725
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"32C8B78C",
+"D615B7D0",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"D615B7D0",
+"5EB0E648",
+"IsOpen:set_true"
+],
+[
+"A1F4BEAE",
+"D615B7D0",
+"1BF58EB1",
+"LockStatus_Lights_Front:finished_waiting"
+],
+[
+"4C9DC3E0",
+"D615B7D0",
+"1BF58EB1",
+"LockStatus_Lights_Rear:finished_waiting"
+],
+[
+"105CE735",
+"D615B7D0",
+"300D495E",
+"ClosingBarrier:disable"
+]
+],
+"finished_opening": [
+[
+"4C9DC3E0",
+"D615B7D0",
+"914BC214",
+"LockStatus_Lights_Rear:finished_opening"
+],
+[
+"2F0ACC6B",
+"D615B7D0",
+"5EB0E648",
+"IsFullyOpen:set_true"
+],
+[
+"A1F4BEAE",
+"D615B7D0",
+"914BC214",
+"LockStatus_Lights_Front:finished_opening"
+],
+[
+"FC88C96B",
+"D615B7D0",
+"300D495E",
+"Door_Mechanism_Front:disable"
+],
+[
+"22032089",
+"D615B7D0",
+"300D495E",
+"Door_Mechanism_Back:disable"
+]
+],
+"started_closing": [
+[
+"4C9DC3E0",
+"D615B7D0",
+"934CE6E9",
+"LockStatus_Lights_Rear:started_closing"
+],
+[
+"A1F4BEAE",
+"D615B7D0",
+"934CE6E9",
+"LockStatus_Lights_Front:started_closing"
+],
+[
+"FC88C96B",
+"D615B7D0",
+"2B1E8456",
+"Door_Mechanism_Front:enable"
+],
+[
+"22032089",
+"D615B7D0",
+"2B1E8456",
+"Door_Mechanism_Back:enable"
+],
+[
+"2F0ACC6B",
+"D615B7D0",
+"D2B3CC2B",
+"IsFullyOpen:set_false"
+],
+[
+"105CE735",
+"D615B7D0",
+"2B1E8456",
+"ClosingBarrier:enable"
+]
+],
+"finished_closing": [
+[
+"32C8B78C",
+"D615B7D0",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"D615B7D0",
+"D2B3CC2B",
+"IsOpen:set_false"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"auto_close_delay": "F(5)",
+"request_close": "F(0.3)",
+"request_open": "F(0.3)",
+"is_auto": "B(True)"
+},
+"placement": {
+"Lock": "F(0.1)",
+"Unlock": "F(0.1)"
+},
+"parent_kind": "AYZ\\DOORS\\DOOR_SML",
+"path": "ENVIRONMENT_Torrens_1 / Torrens_1 / Door_SML_2 / Door_Package_1"
+},
+{
+"id": "D11C160BDB454E5FB",
+"kind": "ARCHETYPES\\MISC_SUBARCHETYPES\\DOOR_PACKAGE",
+"door": [
+"11C160BD",
+"B454E5FB"
+],
+"lock": [
+"2DFF01B2",
+"B454E5FB"
+],
+"is_auto": true,
+"pos": [
+-26.262,
+7.103,
+-0.725
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"32C8B78C",
+"B454E5FB",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"B454E5FB",
+"5EB0E648",
+"IsOpen:set_true"
+],
+[
+"A1F4BEAE",
+"B454E5FB",
+"1BF58EB1",
+"LockStatus_Lights_Front:finished_waiting"
+],
+[
+"4C9DC3E0",
+"B454E5FB",
+"1BF58EB1",
+"LockStatus_Lights_Rear:finished_waiting"
+],
+[
+"105CE735",
+"B454E5FB",
+"300D495E",
+"ClosingBarrier:disable"
+]
+],
+"finished_opening": [
+[
+"4C9DC3E0",
+"B454E5FB",
+"914BC214",
+"LockStatus_Lights_Rear:finished_opening"
+],
+[
+"2F0ACC6B",
+"B454E5FB",
+"5EB0E648",
+"IsFullyOpen:set_true"
+],
+[
+"A1F4BEAE",
+"B454E5FB",
+"914BC214",
+"LockStatus_Lights_Front:finished_opening"
+],
+[
+"FC88C96B",
+"B454E5FB",
+"300D495E",
+"Door_Mechanism_Front:disable"
+],
+[
+"22032089",
+"B454E5FB",
+"300D495E",
+"Door_Mechanism_Back:disable"
+]
+],
+"started_closing": [
+[
+"4C9DC3E0",
+"B454E5FB",
+"934CE6E9",
+"LockStatus_Lights_Rear:started_closing"
+],
+[
+"A1F4BEAE",
+"B454E5FB",
+"934CE6E9",
+"LockStatus_Lights_Front:started_closing"
+],
+[
+"FC88C96B",
+"B454E5FB",
+"2B1E8456",
+"Door_Mechanism_Front:enable"
+],
+[
+"22032089",
+"B454E5FB",
+"2B1E8456",
+"Door_Mechanism_Back:enable"
+],
+[
+"2F0ACC6B",
+"B454E5FB",
+"D2B3CC2B",
+"IsFullyOpen:set_false"
+],
+[
+"105CE735",
+"B454E5FB",
+"2B1E8456",
+"ClosingBarrier:enable"
+]
+],
+"finished_closing": [
+[
+"32C8B78C",
+"B454E5FB",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"B454E5FB",
+"D2B3CC2B",
+"IsOpen:set_false"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"auto_close_delay": "F(5)",
+"request_close": "F(0.3)",
+"request_open": "F(0.3)",
+"is_auto": "B(True)"
+},
+"placement": {
+"Lock": "F(0.1)",
+"Unlock": "F(0.1)"
+},
+"parent_kind": "AYZ\\DOORS\\DOOR_SML",
+"path": "ENVIRONMENT_Torrens_1 / Torrens_1 / Door_SML_7 / Door_Package_1"
+},
+{
+"id": "D11C160BDA37C86B4",
+"kind": "ARCHETYPES\\MISC_SUBARCHETYPES\\DOOR_PACKAGE",
+"door": [
+"11C160BD",
+"A37C86B4"
+],
+"lock": [
+"2DFF01B2",
+"A37C86B4"
+],
+"is_auto": true,
+"pos": [
+15.733,
+7.103,
+11.788
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"32C8B78C",
+"A37C86B4",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"A37C86B4",
+"5EB0E648",
+"IsOpen:set_true"
+],
+[
+"A1F4BEAE",
+"A37C86B4",
+"1BF58EB1",
+"LockStatus_Lights_Front:finished_waiting"
+],
+[
+"4C9DC3E0",
+"A37C86B4",
+"1BF58EB1",
+"LockStatus_Lights_Rear:finished_waiting"
+],
+[
+"105CE735",
+"A37C86B4",
+"300D495E",
+"ClosingBarrier:disable"
+]
+],
+"finished_opening": [
+[
+"4C9DC3E0",
+"A37C86B4",
+"914BC214",
+"LockStatus_Lights_Rear:finished_opening"
+],
+[
+"2F0ACC6B",
+"A37C86B4",
+"5EB0E648",
+"IsFullyOpen:set_true"
+],
+[
+"A1F4BEAE",
+"A37C86B4",
+"914BC214",
+"LockStatus_Lights_Front:finished_opening"
+],
+[
+"FC88C96B",
+"A37C86B4",
+"300D495E",
+"Door_Mechanism_Front:disable"
+],
+[
+"22032089",
+"A37C86B4",
+"300D495E",
+"Door_Mechanism_Back:disable"
+]
+],
+"started_closing": [
+[
+"4C9DC3E0",
+"A37C86B4",
+"934CE6E9",
+"LockStatus_Lights_Rear:started_closing"
+],
+[
+"A1F4BEAE",
+"A37C86B4",
+"934CE6E9",
+"LockStatus_Lights_Front:started_closing"
+],
+[
+"FC88C96B",
+"A37C86B4",
+"2B1E8456",
+"Door_Mechanism_Front:enable"
+],
+[
+"22032089",
+"A37C86B4",
+"2B1E8456",
+"Door_Mechanism_Back:enable"
+],
+[
+"2F0ACC6B",
+"A37C86B4",
+"D2B3CC2B",
+"IsFullyOpen:set_false"
+],
+[
+"105CE735",
+"A37C86B4",
+"2B1E8456",
+"ClosingBarrier:enable"
+]
+],
+"finished_closing": [
+[
+"32C8B78C",
+"A37C86B4",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"A37C86B4",
+"D2B3CC2B",
+"IsOpen:set_false"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"auto_close_delay": "F(5)",
+"request_close": "F(0.3)",
+"request_open": "F(0.3)",
+"is_auto": "B(True)"
+},
+"placement": {
+"Lock": "F(0.1)",
+"Unlock": "F(0.1)"
+},
+"parent_kind": "AYZ\\DOORS\\DOOR_SML",
+"path": "ENVIRONMENT_Torrens_1 / Torrens_1 / Door_SML_3 / Door_Package_1"
+},
+{
+"id": "D11C160BD6EE3CBB7",
+"kind": "ARCHETYPES\\MISC_SUBARCHETYPES\\DOOR_PACKAGE",
+"door": [
+"11C160BD",
+"6EE3CBB7"
+],
+"lock": [
+"2DFF01B2",
+"6EE3CBB7"
+],
+"is_auto": true,
+"pos": [
+27.225,
+7.099,
+-0.766
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"32C8B78C",
+"6EE3CBB7",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"6EE3CBB7",
+"5EB0E648",
+"IsOpen:set_true"
+],
+[
+"A1F4BEAE",
+"6EE3CBB7",
+"1BF58EB1",
+"LockStatus_Lights_Front:finished_waiting"
+],
+[
+"4C9DC3E0",
+"6EE3CBB7",
+"1BF58EB1",
+"LockStatus_Lights_Rear:finished_waiting"
+],
+[
+"105CE735",
+"6EE3CBB7",
+"300D495E",
+"ClosingBarrier:disable"
+]
+],
+"finished_opening": [
+[
+"4C9DC3E0",
+"6EE3CBB7",
+"914BC214",
+"LockStatus_Lights_Rear:finished_opening"
+],
+[
+"2F0ACC6B",
+"6EE3CBB7",
+"5EB0E648",
+"IsFullyOpen:set_true"
+],
+[
+"A1F4BEAE",
+"6EE3CBB7",
+"914BC214",
+"LockStatus_Lights_Front:finished_opening"
+],
+[
+"FC88C96B",
+"6EE3CBB7",
+"300D495E",
+"Door_Mechanism_Front:disable"
+],
+[
+"22032089",
+"6EE3CBB7",
+"300D495E",
+"Door_Mechanism_Back:disable"
+]
+],
+"started_closing": [
+[
+"4C9DC3E0",
+"6EE3CBB7",
+"934CE6E9",
+"LockStatus_Lights_Rear:started_closing"
+],
+[
+"A1F4BEAE",
+"6EE3CBB7",
+"934CE6E9",
+"LockStatus_Lights_Front:started_closing"
+],
+[
+"FC88C96B",
+"6EE3CBB7",
+"2B1E8456",
+"Door_Mechanism_Front:enable"
+],
+[
+"22032089",
+"6EE3CBB7",
+"2B1E8456",
+"Door_Mechanism_Back:enable"
+],
+[
+"2F0ACC6B",
+"6EE3CBB7",
+"D2B3CC2B",
+"IsFullyOpen:set_false"
+],
+[
+"105CE735",
+"6EE3CBB7",
+"2B1E8456",
+"ClosingBarrier:enable"
+]
+],
+"finished_closing": [
+[
+"32C8B78C",
+"6EE3CBB7",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"6EE3CBB7",
+"D2B3CC2B",
+"IsOpen:set_false"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"auto_close_delay": "F(5)",
+"request_close": "F(0.3)",
+"request_open": "F(0.3)",
+"is_auto": "B(True)"
+},
+"placement": {
+"Lock": "F(0.1)",
+"Unlock": "F(0.1)"
+},
+"parent_kind": "AYZ\\DOORS\\AIRLOCK_INT",
+"path": "ENVIRONMENT_Torrens_1 / Torrens_1 / Airlock_Int_1 / Door_Package_1"
+},
+{
+"id": "D11C160BDA46AE579",
+"kind": "ARCHETYPES\\MISC_SUBARCHETYPES\\DOOR_PACKAGE",
+"door": [
+"11C160BD",
+"A46AE579"
+],
+"lock": [
+"2DFF01B2",
+"A46AE579"
+],
+"is_auto": true,
+"pos": [
+21.475,
+7.099,
+-0.766
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"32C8B78C",
+"A46AE579",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"A46AE579",
+"5EB0E648",
+"IsOpen:set_true"
+],
+[
+"A1F4BEAE",
+"A46AE579",
+"1BF58EB1",
+"LockStatus_Lights_Front:finished_waiting"
+],
+[
+"4C9DC3E0",
+"A46AE579",
+"1BF58EB1",
+"LockStatus_Lights_Rear:finished_waiting"
+],
+[
+"105CE735",
+"A46AE579",
+"300D495E",
+"ClosingBarrier:disable"
+]
+],
+"finished_opening": [
+[
+"4C9DC3E0",
+"A46AE579",
+"914BC214",
+"LockStatus_Lights_Rear:finished_opening"
+],
+[
+"2F0ACC6B",
+"A46AE579",
+"5EB0E648",
+"IsFullyOpen:set_true"
+],
+[
+"A1F4BEAE",
+"A46AE579",
+"914BC214",
+"LockStatus_Lights_Front:finished_opening"
+],
+[
+"FC88C96B",
+"A46AE579",
+"300D495E",
+"Door_Mechanism_Front:disable"
+],
+[
+"22032089",
+"A46AE579",
+"300D495E",
+"Door_Mechanism_Back:disable"
+]
+],
+"started_closing": [
+[
+"4C9DC3E0",
+"A46AE579",
+"934CE6E9",
+"LockStatus_Lights_Rear:started_closing"
+],
+[
+"A1F4BEAE",
+"A46AE579",
+"934CE6E9",
+"LockStatus_Lights_Front:started_closing"
+],
+[
+"FC88C96B",
+"A46AE579",
+"2B1E8456",
+"Door_Mechanism_Front:enable"
+],
+[
+"22032089",
+"A46AE579",
+"2B1E8456",
+"Door_Mechanism_Back:enable"
+],
+[
+"2F0ACC6B",
+"A46AE579",
+"D2B3CC2B",
+"IsFullyOpen:set_false"
+],
+[
+"105CE735",
+"A46AE579",
+"2B1E8456",
+"ClosingBarrier:enable"
+]
+],
+"finished_closing": [
+[
+"32C8B78C",
+"A46AE579",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"A46AE579",
+"D2B3CC2B",
+"IsOpen:set_false"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"auto_close_delay": "F(5)",
+"request_close": "F(0.3)",
+"request_open": "F(0.3)",
+"is_auto": "B(True)"
+},
+"placement": {
+"Lock": "F(0.1)",
+"Unlock": "F(0.1)"
+},
+"parent_kind": "AYZ\\DOORS\\AIRLOCK_INT",
+"path": "ENVIRONMENT_Torrens_1 / Torrens_1 / Airlock_Int_3 / Door_Package_1"
+},
+{
+"id": "D11C160BD92087952",
+"kind": "ARCHETYPES\\MISC_SUBARCHETYPES\\DOOR_PACKAGE",
+"door": [
+"11C160BD",
+"92087952"
+],
+"lock": [
+"2DFF01B2",
+"92087952"
+],
+"is_auto": true,
+"pos": [
+13.443,
+7.103,
+-16.214
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"32C8B78C",
+"92087952",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"92087952",
+"5EB0E648",
+"IsOpen:set_true"
+],
+[
+"A1F4BEAE",
+"92087952",
+"1BF58EB1",
+"LockStatus_Lights_Front:finished_waiting"
+],
+[
+"4C9DC3E0",
+"92087952",
+"1BF58EB1",
+"LockStatus_Lights_Rear:finished_waiting"
+],
+[
+"105CE735",
+"92087952",
+"300D495E",
+"ClosingBarrier:disable"
+]
+],
+"finished_opening": [
+[
+"4C9DC3E0",
+"92087952",
+"914BC214",
+"LockStatus_Lights_Rear:finished_opening"
+],
+[
+"2F0ACC6B",
+"92087952",
+"5EB0E648",
+"IsFullyOpen:set_true"
+],
+[
+"A1F4BEAE",
+"92087952",
+"914BC214",
+"LockStatus_Lights_Front:finished_opening"
+],
+[
+"FC88C96B",
+"92087952",
+"300D495E",
+"Door_Mechanism_Front:disable"
+],
+[
+"22032089",
+"92087952",
+"300D495E",
+"Door_Mechanism_Back:disable"
+]
+],
+"started_closing": [
+[
+"4C9DC3E0",
+"92087952",
+"934CE6E9",
+"LockStatus_Lights_Rear:started_closing"
+],
+[
+"A1F4BEAE",
+"92087952",
+"934CE6E9",
+"LockStatus_Lights_Front:started_closing"
+],
+[
+"FC88C96B",
+"92087952",
+"2B1E8456",
+"Door_Mechanism_Front:enable"
+],
+[
+"22032089",
+"92087952",
+"2B1E8456",
+"Door_Mechanism_Back:enable"
+],
+[
+"2F0ACC6B",
+"92087952",
+"D2B3CC2B",
+"IsFullyOpen:set_false"
+],
+[
+"105CE735",
+"92087952",
+"2B1E8456",
+"ClosingBarrier:enable"
+]
+],
+"finished_closing": [
+[
+"32C8B78C",
+"92087952",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"92087952",
+"D2B3CC2B",
+"IsOpen:set_false"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"auto_close_delay": "F(5)",
+"request_close": "F(0.3)",
+"request_open": "F(0.3)",
+"is_auto": "B(True)"
+},
+"placement": {
+"Lock": "F(0.1)",
+"Unlock": "F(0.1)"
+},
+"parent_kind": "AYZ\\DOORS\\DOOR_SML_SCI_B",
+"path": "ENVIRONMENT_Torrens_1 / Torrens_1 / Door_SML_SCI_B_2 / Door_Package_1"
+}
+],
+"hatches": [],
+"flags": [
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Bunk_Room_1/Door_SML_SCI_1/Door_Package_1/IsPowered",
+"family": "DOOR_PACKAGE",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"1EAC0E52",
+"1116938A"
+],
+"init": -1,
+"pos": [
+21.94,
+7.104,
+15.809
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Bunk_Room_1/Door_SML_SCI_1/Door_Package_1/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"F1ED37B1"
+],
+"init": 0,
+"pos": [
+21.94,
+7.104,
+15.809
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Bunk_Room_1/Door_SML_SCI_1/Door_Package_1/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"3F702DD8"
+],
+"init": -1,
+"pos": [
+21.94,
+7.104,
+15.809
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Bunk_Room_1/Door_SML_SCI_1/Door_Package_1/Door_Mechanism_Back/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"8A292F65"
+],
+"init": 0,
+"pos": [
+21.977,
+7.104,
+15.845
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Bunk_Room_1/Door_SML_SCI_1/Door_Package_1/Door_Mechanism_Back/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"123BD937"
+],
+"init": -1,
+"pos": [
+21.977,
+7.104,
+15.845
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_Mother_Room_1/Door_Package_1/IsPowered",
+"family": "DOOR_PACKAGE",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"1EAC0E52",
+"DAD140C7"
+],
+"init": -1,
+"pos": [
+-25.109,
+7.608,
+5.753
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_Mother_Room_1/Door_Package_1/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"FD4D3B39"
+],
+"init": 0,
+"pos": [
+-25.109,
+7.608,
+5.753
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_Mother_Room_1/Door_Package_1/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"0CAD57C4"
+],
+"init": -1,
+"pos": [
+-25.109,
+7.608,
+5.753
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_Mother_Room_1/Door_Package_1/Door_Mechanism_Back/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"A882B20F"
+],
+"init": 0,
+"pos": [
+-25.073,
+7.608,
+5.716
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_Mother_Room_1/Door_Package_1/Door_Mechanism_Back/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"7D72790C"
+],
+"init": -1,
+"pos": [
+-25.073,
+7.608,
+5.716
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_SCI_3/Door_Package_1/IsPowered",
+"family": "DOOR_PACKAGE",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"1EAC0E52",
+"05D43BFA"
+],
+"init": -1,
+"pos": [
+7.503,
+7.103,
+13.484
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_SCI_3/Door_Package_1/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"AF783017"
+],
+"init": 0,
+"pos": [
+7.503,
+7.103,
+13.484
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_SCI_3/Door_Package_1/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"CC8C6600"
+],
+"init": -1,
+"pos": [
+7.503,
+7.103,
+13.484
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_SCI_3/Door_Package_1/Door_Mechanism_Back/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"EE201757"
+],
+"init": 0,
+"pos": [
+7.504,
+7.103,
+13.536
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_SCI_3/Door_Package_1/Door_Mechanism_Back/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"C1BC7958"
+],
+"init": -1,
+"pos": [
+7.504,
+7.103,
+13.536
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_SCI_2/Door_Package_1/IsPowered",
+"family": "DOOR_PACKAGE",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"1EAC0E52",
+"44B3DE81"
+],
+"init": -1,
+"pos": [
+17.486,
+7.102,
+-4.488
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_SCI_2/Door_Package_1/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"66E3B899"
+],
+"init": 0,
+"pos": [
+17.486,
+7.102,
+-4.488
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_SCI_2/Door_Package_1/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"E4E53180"
+],
+"init": -1,
+"pos": [
+17.486,
+7.102,
+-4.488
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_SCI_2/Door_Package_1/Door_Mechanism_Back/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"A869E7CA"
+],
+"init": 0,
+"pos": [
+17.538,
+7.102,
+-4.489
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_SCI_2/Door_Package_1/Door_Mechanism_Back/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"FCA0BB7C"
+],
+"init": -1,
+"pos": [
+17.538,
+7.102,
+-4.489
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_SCI_1/Door_Package_1/IsPowered",
+"family": "DOOR_PACKAGE",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"1EAC0E52",
+"9B92F698"
+],
+"init": -1,
+"pos": [
+-0.482,
+7.103,
+-15.775
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_SCI_1/Door_Package_1/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"AFBE20FD"
+],
+"init": 0,
+"pos": [
+-0.482,
+7.103,
+-15.775
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_SCI_1/Door_Package_1/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"36D6D9A5"
+],
+"init": -1,
+"pos": [
+-0.482,
+7.103,
+-15.775
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_SCI_1/Door_Package_1/Door_Mechanism_Back/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"F081D9B1"
+],
+"init": 0,
+"pos": [
+-0.534,
+7.103,
+-15.774
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_SCI_1/Door_Package_1/Door_Mechanism_Back/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"67EEF3E1"
+],
+"init": -1,
+"pos": [
+-0.534,
+7.103,
+-15.774
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_SCI_4/Door_Package_1/IsPowered",
+"family": "DOOR_PACKAGE",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"1EAC0E52",
+"A82491E1"
+],
+"init": -1,
+"pos": [
+17.518,
+7.103,
+2.985
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_SCI_4/Door_Package_1/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"882B18A2"
+],
+"init": 0,
+"pos": [
+17.518,
+7.103,
+2.985
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_SCI_4/Door_Package_1/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"82903FB7"
+],
+"init": -1,
+"pos": [
+17.518,
+7.103,
+2.985
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_SCI_4/Door_Package_1/Door_Mechanism_Back/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"06C0B17E"
+],
+"init": 0,
+"pos": [
+17.466,
+7.103,
+2.986
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_SCI_4/Door_Package_1/Door_Mechanism_Back/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"8A4B1DAF"
+],
+"init": -1,
+"pos": [
+17.466,
+7.103,
+2.986
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_SCI_5/Door_Package_1/IsPowered",
+"family": "DOOR_PACKAGE",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"1EAC0E52",
+"1E3639AF"
+],
+"init": -1,
+"pos": [
+-5.048,
+7.125,
+-20.234
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_SCI_5/Door_Package_1/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"0DAAFC8D"
+],
+"init": 0,
+"pos": [
+-5.048,
+7.125,
+-20.234
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_SCI_5/Door_Package_1/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"69DE1482"
+],
+"init": -1,
+"pos": [
+-5.048,
+7.125,
+-20.234
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_SCI_5/Door_Package_1/Door_Mechanism_Back/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"9EB586F5"
+],
+"init": 0,
+"pos": [
+-5.049,
+7.125,
+-20.286
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_SCI_5/Door_Package_1/Door_Mechanism_Back/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"E4D31E4A"
+],
+"init": -1,
+"pos": [
+-5.049,
+7.125,
+-20.286
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1//PoweredOff",
+"family": "TERMINAL_INTERACTION",
+"name": "PoweredOff",
+"type": "LogicSwitch",
+"key": [
+"8F56EE85",
+"31FF5926"
+],
+"init": -1,
+"pos": [
+-13.352,
+8.377,
+-7.501
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1//Locked",
+"family": "TERMINAL_INTERACTION",
+"name": "Locked",
+"type": "LogicSwitch",
+"key": [
+"5D6C779D",
+"31FF5926"
+],
+"init": 0,
+"pos": [
+-13.352,
+8.377,
+-7.501
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1//IsHackingCompleted",
+"family": "TERMINAL_INTERACTION",
+"name": "IsHackingCompleted",
+"type": "LogicSwitch",
+"key": [
+"914AD02A",
+"31FF5926"
+],
+"init": 0,
+"pos": [
+-13.352,
+8.377,
+-7.501
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1//PoweredOff_Hack",
+"family": "TERMINAL_INTERACTION",
+"name": "PoweredOff_Hack",
+"type": "LogicSwitch",
+"key": [
+"A8412912",
+"31FF5926"
+],
+"init": -1,
+"pos": [
+-13.352,
+8.377,
+-7.501
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1//HackFinished",
+"family": "TERMINAL_INTERACTION",
+"name": "HackFinished",
+"type": "LogicSwitch",
+"key": [
+"2E7A74CC",
+"31FF5926"
+],
+"init": 0,
+"pos": [
+-13.352,
+8.377,
+-7.501
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Terminal_Interaction_1/PoweredOff",
+"family": "TERMINAL_INTERACTION",
+"name": "PoweredOff",
+"type": "LogicSwitch",
+"key": [
+"8F56EE85",
+"22978CEA"
+],
+"init": -1,
+"pos": [
+21.084,
+8.38,
+13.722
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Terminal_Interaction_1/Locked",
+"family": "TERMINAL_INTERACTION",
+"name": "Locked",
+"type": "LogicSwitch",
+"key": [
+"5D6C779D",
+"22978CEA"
+],
+"init": 0,
+"pos": [
+21.084,
+8.38,
+13.722
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Terminal_Interaction_1/IsHackingCompleted",
+"family": "TERMINAL_INTERACTION",
+"name": "IsHackingCompleted",
+"type": "LogicSwitch",
+"key": [
+"914AD02A",
+"22978CEA"
+],
+"init": 0,
+"pos": [
+21.084,
+8.38,
+13.722
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Terminal_Interaction_1/PoweredOff_Hack",
+"family": "TERMINAL_INTERACTION",
+"name": "PoweredOff_Hack",
+"type": "LogicSwitch",
+"key": [
+"A8412912",
+"22978CEA"
+],
+"init": -1,
+"pos": [
+21.084,
+8.38,
+13.722
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Terminal_Interaction_1/HackFinished",
+"family": "TERMINAL_INTERACTION",
+"name": "HackFinished",
+"type": "LogicSwitch",
+"key": [
+"2E7A74CC",
+"22978CEA"
+],
+"init": 0,
+"pos": [
+21.084,
+8.38,
+13.722
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_6/Door_Package_1/IsPowered",
+"family": "DOOR_PACKAGE",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"1EAC0E52",
+"F1B028BA"
+],
+"init": -1,
+"pos": [
+13.743,
+7.103,
+-0.725
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_6/Door_Package_1/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"4AFC6394"
+],
+"init": 0,
+"pos": [
+13.743,
+7.103,
+-0.725
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_6/Door_Package_1/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"E9083253"
+],
+"init": -1,
+"pos": [
+13.743,
+7.103,
+-0.725
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_6/Door_Package_1/Door_Mechanism_Back/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"AA2EE4CD"
+],
+"init": 0,
+"pos": [
+13.742,
+7.103,
+-0.777
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_6/Door_Package_1/Door_Mechanism_Back/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"433CA211"
+],
+"init": -1,
+"pos": [
+13.742,
+7.103,
+-0.777
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_1/Door_Package_1/IsPowered",
+"family": "DOOR_PACKAGE",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"1EAC0E52",
+"B673C7EF"
+],
+"init": -1,
+"pos": [
+-4.996,
+7.103,
+-0.724
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_1/Door_Package_1/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"7E02B655"
+],
+"init": 0,
+"pos": [
+-4.996,
+7.103,
+-0.724
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_1/Door_Package_1/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"4D27F826"
+],
+"init": -1,
+"pos": [
+-4.996,
+7.103,
+-0.724
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_1/Door_Package_1/Door_Mechanism_Back/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"BA6FA689"
+],
+"init": 0,
+"pos": [
+-4.997,
+7.103,
+-0.776
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_1/Door_Package_1/Door_Mechanism_Back/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"49D42E19"
+],
+"init": -1,
+"pos": [
+-4.997,
+7.103,
+-0.776
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_2/Door_Package_1/IsPowered",
+"family": "DOOR_PACKAGE",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"1EAC0E52",
+"D615B7D0"
+],
+"init": -1,
+"pos": [
+-20.492,
+7.103,
+-0.725
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_2/Door_Package_1/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"BCF57290"
+],
+"init": 0,
+"pos": [
+-20.492,
+7.103,
+-0.725
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_2/Door_Package_1/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"643E0FFC"
+],
+"init": -1,
+"pos": [
+-20.492,
+7.103,
+-0.725
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_2/Door_Package_1/Door_Mechanism_Back/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"97A3800C"
+],
+"init": 0,
+"pos": [
+-20.493,
+7.103,
+-0.777
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_2/Door_Package_1/Door_Mechanism_Back/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"A0DDA9D8"
+],
+"init": -1,
+"pos": [
+-20.493,
+7.103,
+-0.777
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_7/Door_Package_1/IsPowered",
+"family": "DOOR_PACKAGE",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"1EAC0E52",
+"B454E5FB"
+],
+"init": -1,
+"pos": [
+-26.262,
+7.103,
+-0.725
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_7/Door_Package_1/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"0DC544E1"
+],
+"init": 0,
+"pos": [
+-26.262,
+7.103,
+-0.725
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_7/Door_Package_1/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"5623ECEC"
+],
+"init": -1,
+"pos": [
+-26.262,
+7.103,
+-0.725
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_7/Door_Package_1/Door_Mechanism_Back/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"9A0CEB42"
+],
+"init": 0,
+"pos": [
+-26.263,
+7.103,
+-0.777
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_7/Door_Package_1/Door_Mechanism_Back/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"C6F4E4A6"
+],
+"init": -1,
+"pos": [
+-26.263,
+7.103,
+-0.777
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_3/Door_Package_1/IsPowered",
+"family": "DOOR_PACKAGE",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"1EAC0E52",
+"A37C86B4"
+],
+"init": -1,
+"pos": [
+15.733,
+7.103,
+11.788
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_3/Door_Package_1/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"EE663130"
+],
+"init": 0,
+"pos": [
+15.733,
+7.103,
+11.788
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_3/Door_Package_1/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"23B9B008"
+],
+"init": -1,
+"pos": [
+15.733,
+7.103,
+11.788
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_3/Door_Package_1/Door_Mechanism_Back/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"9619E388"
+],
+"init": 0,
+"pos": [
+15.769,
+7.103,
+11.75
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_3/Door_Package_1/Door_Mechanism_Back/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"C10B124F"
+],
+"init": -1,
+"pos": [
+15.769,
+7.103,
+11.75
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Airlock_Int_1/Door_Package_1/IsPowered",
+"family": "DOOR_PACKAGE",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"1EAC0E52",
+"6EE3CBB7"
+],
+"init": -1,
+"pos": [
+27.225,
+7.099,
+-0.766
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Airlock_Int_1/Door_Package_1/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"B210CD60"
+],
+"init": 0,
+"pos": [
+27.225,
+7.099,
+-0.766
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Airlock_Int_1/Door_Package_1/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"584E0383"
+],
+"init": -1,
+"pos": [
+27.225,
+7.099,
+-0.766
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Airlock_Int_1/Door_Package_1/Door_Mechanism_Back/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"125B868C"
+],
+"init": 0,
+"pos": [
+27.226,
+7.099,
+-0.714
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Airlock_Int_1/Door_Package_1/Door_Mechanism_Back/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"6F9DA664"
+],
+"init": -1,
+"pos": [
+27.226,
+7.099,
+-0.714
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Airlock_Int_3/Door_Package_1/IsPowered",
+"family": "DOOR_PACKAGE",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"1EAC0E52",
+"A46AE579"
+],
+"init": -1,
+"pos": [
+21.475,
+7.099,
+-0.766
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Airlock_Int_3/Door_Package_1/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"3717F2EE"
+],
+"init": 0,
+"pos": [
+21.475,
+7.099,
+-0.766
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Airlock_Int_3/Door_Package_1/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"1A5CCCBD"
+],
+"init": -1,
+"pos": [
+21.475,
+7.099,
+-0.766
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Airlock_Int_3/Door_Package_1/Door_Mechanism_Back/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"790B1A54"
+],
+"init": 0,
+"pos": [
+21.476,
+7.099,
+-0.714
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Airlock_Int_3/Door_Package_1/Door_Mechanism_Back/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"5634FD5A"
+],
+"init": -1,
+"pos": [
+21.476,
+7.099,
+-0.714
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/CCTV_Camera_Passive_1/IsEnabled",
+"family": "CCTV_CAMERA_PASSIVE",
+"name": "IsEnabled",
+"type": "LogicSwitch",
+"key": [
+"F9A29977",
+"4D83B332"
+],
+"init": 1,
+"pos": [
+2.751,
+9.922,
+9.021
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/CCTV_Camera_Passive_2/IsEnabled",
+"family": "CCTV_CAMERA_PASSIVE",
+"name": "IsEnabled",
+"type": "LogicSwitch",
+"key": [
+"F9A29977",
+"CB693A79"
+],
+"init": 1,
+"pos": [
+2.751,
+9.922,
+17.979
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Torrens_Dressing_1/Boombox_1/IsOn",
+"family": "BOOMBOX",
+"name": "IsOn",
+"type": "VariableBool",
+"key": [
+"FFED9308",
+"F1C9ACC1"
+],
+"init": -1,
+"pos": [
+-6.62,
+8.02,
+-5.584
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_SCI_B_2/Door_Package_1/IsPowered",
+"family": "DOOR_PACKAGE",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"1EAC0E52",
+"92087952"
+],
+"init": -1,
+"pos": [
+13.443,
+7.103,
+-16.214
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_SCI_B_2/Door_Package_1/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"2E490751"
+],
+"init": 0,
+"pos": [
+13.443,
+7.103,
+-16.214
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_SCI_B_2/Door_Package_1/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"BC47B4E3"
+],
+"init": -1,
+"pos": [
+13.443,
+7.103,
+-16.214
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_SCI_B_2/Door_Package_1/Door_Mechanism_Back/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"849AC7A4"
+],
+"init": 0,
+"pos": [
+13.481,
+7.103,
+-16.178
+]
+},
+{
+"id": "ENVIRONMENT_Torrens_1/Torrens_1/Door_SML_SCI_B_2/Door_Package_1/Door_Mechanism_Back/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"AB2FC776"
+],
+"init": -1,
+"pos": [
+13.481,
+7.103,
+-16.178
+]
+}
+],
+"prog": [
+{
+"id": "MISSIONS_Torrens_1/MissionComplete_M01_Pt01/ClearSubObjective_1",
+"type": "ClearSubObjective",
+"key": [
+"E609F591",
+"1B002407"
+],
+"params": {}
+},
+{
+"id": "MISSIONS_Torrens_1/MissionComplete_M01_Pt01/ClearSubObjective_2",
+"type": "ClearSubObjective",
+"key": [
+"1638DAB3",
+"1B002407"
+],
+"params": {
+"slot_number": "I(1)"
+}
+},
+{
+"id": "MISSIONS_Torrens_1/MissionComplete_M01_Pt01/ClearSubObjective_3",
+"type": "ClearSubObjective",
+"key": [
+"1CBA8742",
+"1B002407"
+],
+"params": {
+"slot_number": "I(2)"
+}
+},
+{
+"id": "MISSIONS_Torrens_1/MissionComplete_M01_Pt01/ClearSubObjective_4",
+"type": "ClearSubObjective",
+"key": [
+"22538FB7",
+"1B002407"
+],
+"params": {
+"slot_number": "I(3)"
+}
+},
+{
+"id": "MISSIONS_Torrens_1/MissionComplete_M01_Pt01/ClearPrimaryObjective_1",
+"type": "ClearPrimaryObjective",
+"key": [
+"74B3F265",
+"1B002407"
+],
+"params": {}
+},
+{
+"id": "MISSIONS_Torrens_1/MissionComplete_M01_Pt_1/ClearSubObjective_1",
+"type": "ClearSubObjective",
+"key": [
+"E609F591",
+"3CE907DF"
+],
+"params": {}
+},
+{
+"id": "MISSIONS_Torrens_1/MissionComplete_M01_Pt_1/ClearSubObjective_2",
+"type": "ClearSubObjective",
+"key": [
+"1638DAB3",
+"3CE907DF"
+],
+"params": {
+"slot_number": "I(1)"
+}
+},
+{
+"id": "MISSIONS_Torrens_1/MissionComplete_M01_Pt_1/ClearSubObjective_3",
+"type": "ClearSubObjective",
+"key": [
+"1CBA8742",
+"3CE907DF"
+],
+"params": {
+"slot_number": "I(2)"
+}
+},
+{
+"id": "MISSIONS_Torrens_1/MissionComplete_M01_Pt_1/ClearSubObjective_4",
+"type": "ClearSubObjective",
+"key": [
+"22538FB7",
+"3CE907DF"
+],
+"params": {
+"slot_number": "I(3)"
+}
+},
+{
+"id": "MISSIONS_Torrens_1/MissionComplete_M01_Pt_1/ClearPrimaryObjective_1",
+"type": "ClearPrimaryObjective",
+"key": [
+"74B3F265",
+"3CE907DF"
+],
+"params": {}
+},
+{
+"id": "MISSIONS_Torrens_1/M01_Pt01/SETPRIM_GoToBriefing",
+"type": "SetPrimaryObjective",
+"key": [
+"F27B90D9",
+"2EE58F60"
+],
+"params": {
+"title": "S(A1_OBJ_M01_3468)",
+"additional_info": "S(A1_OBJ_M01_9990)"
+}
+},
+{
+"id": "MISSIONS_Torrens_1/M01_Pt01/UPDATESUB_MeetSamuels",
+"type": "UpdateSubObjective",
+"key": [
+"7365B5ED",
+"2EE58F60"
+],
+"params": {
+"slot_number": "I(3)"
+}
+},
+{
+"id": "MISSIONS_Torrens_1/M01_Pt01/UPDATESUB_GetChanged",
+"type": "UpdateSubObjective",
+"key": [
+"17F4C35F",
+"2EE58F60"
+],
+"params": {
+"slot_number": "I(1)"
+}
+},
+{
+"id": "MISSIONS_Torrens_1/M01_Pt01/UPDATESUB_MeetTaylor",
+"type": "UpdateSubObjective",
+"key": [
+"136F75CD",
+"2EE58F60"
+],
+"params": {
+"slot_number": "I(2)"
+}
+},
+{
+"id": "MISSIONS_Torrens_1/M01_Pt01/SetPlayerHasKeycard_1",
+"type": "SetPlayerHasKeycard",
+"key": [
+"E45465AA",
+"2EE58F60"
+],
+"params": {
+"card_uid": "I(100001)"
+}
+},
+{
+"id": "MISSIONS_Torrens_1/M01_Pt01/CLRSUB_GetChanged",
+"type": "ClearSubObjective",
+"key": [
+"198EBD5B",
+"2EE58F60"
+],
+"params": {
+"slot_number": "I(1)"
+}
+},
+{
+"id": "MISSIONS_Torrens_1/M01_Pt01/CLRSUB_MeetTaylor",
+"type": "ClearSubObjective",
+"key": [
+"F68C0115",
+"2EE58F60"
+],
+"params": {
+"slot_number": "I(2)"
+}
+},
+{
+"id": "MISSIONS_Torrens_1/M01_Pt01/CLRSUB_MeetSamuels",
+"type": "ClearSubObjective",
+"key": [
+"F402A249",
+"2EE58F60"
+],
+"params": {
+"slot_number": "I(3)"
+}
+},
+{
+"id": "MISSIONS_Torrens_1/M01_Pt01/SETSUB_SpeakToSamuels",
+"type": "SetSubObjective",
+"key": [
+"2ED56FD0",
+"2EE58F60"
+],
+"params": {
+"title": "S(A1_OBJ_M01_6160)",
+"show_message": "B(False)",
+"objective_type": "E(SUB_OBJECTIVE_TYPE:3)",
+"slot_number": "I(3)"
+}
+},
+{
+"id": "MISSIONS_Torrens_1/M01_Pt01/SETSUB_GetChanged",
+"type": "SetSubObjective",
+"key": [
+"7128D272",
+"2EE58F60"
+],
+"params": {
+"title": "S(A1_OBJ_M01_7530)",
+"show_message": "B(True)",
+"objective_type": "E(SUB_OBJECTIVE_TYPE:1)",
+"slot_number": "I(1)"
+}
+},
+{
+"id": "MISSIONS_Torrens_1/M01_Pt01/SETSUB_SpeakToTaylor",
+"type": "SetSubObjective",
+"key": [
+"B67AE140",
+"2EE58F60"
+],
+"params": {
+"title": "S(A1_OBJ_M01_8289)",
+"show_message": "B(False)",
+"objective_type": "E(SUB_OBJECTIVE_TYPE:3)",
+"slot_number": "I(2)"
+}
+},
+{
+"id": "MISSIONS_Torrens_1/M01_Pt01/SETSUB_GetToBriefing",
+"type": "SetSubObjective",
+"key": [
+"45EAD697",
+"2EE58F60"
+],
+"params": {
+"title": "S(A1_OBJ_M01_9045)",
+"objective_type": "E(SUB_OBJECTIVE_TYPE:3)"
+}
+},
+{
+"id": "MISSIONS_Torrens_1/M01_Pt01/SETSUB_PickupBriefing",
+"type": "SetSubObjective",
+"key": [
+"7BAFC53C",
+"2EE58F60"
+],
+"params": {
+"title": "S(A1_OBJ_M01_2017)",
+"objective_type": "E(SUB_OBJECTIVE_TYPE:1)"
+}
+},
+{
+"id": "MISSIONS_Torrens_1/M01_Pt01/CLRPRIM_GetToBriefing",
+"type": "ClearPrimaryObjective",
+"key": [
+"129AF5AC",
+"2EE58F60"
+],
+"params": {
+"trigger": "F(0)"
+}
+},
+{
+"id": "MISSIONS_Torrens_1/M34_Pt01_1/SETPRIM_MeetVerlaineOnBridge",
+"type": "SetPrimaryObjective",
+"key": [
+"3BE17A58",
+"C50AA89B"
+],
+"params": {
+"title": "S(A1_OBJ_M34_7898)",
+"additional_info": "S(A1_OBJ_M34_3351)"
+}
+},
+{
+"id": "MISSIONS_Torrens_1/M34_Pt01_1/CLRSUB_GetToBridge",
+"type": "ClearSubObjective",
+"key": [
+"0FDE76D6",
+"C50AA89B"
+],
+"params": {}
+},
+{
+"id": "MISSIONS_Torrens_1/M34_Pt01_1/SETSUB_GetToBridge",
+"type": "SetSubObjective",
+"key": [
+"54306E8F",
+"C50AA89B"
+],
+"params": {
+"title": "S(A1_OBJ_M34_3385)",
+"objective_type": "E(SUB_OBJECTIVE_TYPE:2)"
+}
+},
+{
+"id": "MISSIONS_Torrens_1/M34_Pt01_1/CLRPRIM_MeetVerlaineOnBridge",
+"type": "ClearPrimaryObjective",
+"key": [
+"0DE897D9",
+"C50AA89B"
+],
+"params": {}
+}
+],
+"scripts": [
+{
+"id": "ANIM_WakingSequence.start",
+"key": [
+"9A5D93A0",
+"2EE58F60"
+],
+"input": "start",
+"source": "native chain",
+"before": [],
+"host_only": true,
+"alien_s": 0.0
+},
+{
+"id": "PTB_PlayerBriefing>LogicOnce_3.trigger",
+"key": [
+"1E402C1D",
+"2EE58F60"
+],
+"input": "trigger",
+"source": "PTB_PlayerBriefing",
+"before": [
+{
+"name": "LogicCounter_1",
+"key": [
+"78F920E5",
+"2EE58F60"
+],
+"input": "Up"
+}
+],
+"host_only": false,
+"kind": "npc_chain"
+},
+{
+"id": "PTB_MeetSamuels>TriggerBindCharacter_1.trigger",
+"key": [
+"502F7BF3",
+"2EE58F60"
+],
+"input": "trigger",
+"source": "PTB_MeetSamuels",
+"before": [
+{
+"name": "PTB_PauseSamuelsDialogue",
+"key": [
+"DC4D529C",
+"2EE58F60"
+],
+"input": "enable"
+},
+{
+"name": "PTB_MeetSamuels",
+"key": [
+"FDA2ECCE",
+"2EE58F60"
+],
+"input": "disable"
+}
+],
+"host_only": false,
+"kind": "npc_volume",
+"s112_binds": "01B3A566"
+},
+{
+"id": "Bunk_Room_1.anim_finished>LogicDelay_1.trigger",
+"key": [
+"DC00D46F",
+"2EE58F60"
+],
+"input": "trigger",
+"source": "Bunk_Room_1",
+"before": [],
+"host_only": false,
+"kind": "event_chain"
+},
+{
+"id": "GOTO_Samuels_ToCorridor.succeeded>BIND_GoToSamuelsBriefing.trigger",
+"key": [
+"6D897C0F",
+"2EE58F60"
+],
+"input": "trigger",
+"source": "GOTO_Samuels_ToCorridor",
+"before": [],
+"host_only": true,
+"kind": "event_chain",
+"s108_npc_host": true,
+"s112_actor": "01B3A566",
+"s112_src": "cmd"
+},
+{
+"id": "IDLE_Samuels_GoToBridge.command_started>LogicOnce_2.trigger",
+"key": [
+"D49163AF",
+"2EE58F60"
+],
+"input": "trigger",
+"source": "IDLE_Samuels_GoToBridge",
+"before": [],
+"host_only": true,
+"kind": "event_chain",
+"s108_npc_host": true,
+"s112_actor": "01B3A566",
+"s112_src": "cmd"
+},
+{
+"id": "IDLE_TaylorSamuelsAtMeeting.start_applied>SetJobArea_All_Bridge.trigger",
+"key": [
+"D86DB68A",
+"2EE58F60"
+],
+"input": "trigger",
+"source": "IDLE_TaylorSamuelsAtMeeting",
+"before": [],
+"host_only": true,
+"kind": "event_chain",
+"s108_npc_host": true,
+"s112_actor": "D7CF5F59",
+"s112_src": "cmd"
+},
+{
+"id": "PTB_MeetTaylor>PTB_PauseSamuelsDialogue_1.enable",
+"key": [
+"254CA4A1",
+"2EE58F60"
+],
+"input": "enable",
+"source": "PTB_MeetTaylor",
+"before": [
+{
+"name": "TriggerBindCharacter_13",
+"key": [
+"9D960AEB",
+"2EE58F60"
+],
+"input": "trigger"
+},
+{
+"name": "PTB_MeetTaylor",
+"key": [
+"017E60BD",
+"2EE58F60"
+],
+"input": "disable"
+}
+],
+"host_only": false,
+"kind": "volume_chain",
+"s112_binds": "D7CF5F59"
+},
+{
+"id": "PTB_PauseSamuelsDialogue>SamuelsIntro.pause",
+"key": [
+"E607A9E9",
+"2EE58F60"
+],
+"input": "pause",
+"source": "PTB_PauseSamuelsDialogue",
+"before": [
+{
+"name": "Taylor_ReEnableDialogue_1",
+"key": [
+"2192E09B",
+"2EE58F60"
+],
+"input": "trigger"
+},
+{
+"name": "PTB_PauseSamuelsDialogue",
+"key": [
+"DC4D529C",
+"2EE58F60"
+],
+"input": "disable"
+}
+],
+"host_only": false,
+"kind": "volume_chain"
+},
+{
+"id": "PTB_PauseSamuelsDialogue_1>Taylor_ReEnableDialogue.trigger",
+"key": [
+"DEEB407D",
+"2EE58F60"
+],
+"input": "trigger",
+"source": "PTB_PauseSamuelsDialogue_1",
+"before": [
+{
+"name": "TaylorIntro",
+"key": [
+"3F7D6230",
+"2EE58F60"
+],
+"input": "pause"
+},
+{
+"name": "PTB_PauseSamuelsDialogue_1",
+"key": [
+"254CA4A1",
+"2EE58F60"
+],
+"input": "disable"
+}
+],
+"host_only": false,
+"kind": "volume_chain"
+},
+{
+"id": "PTB_PauseSamuelsDialogue_2>AllowLockSamuelsDoor.trigger",
+"key": [
+"EA7349A9",
+"2EE58F60"
+],
+"input": "trigger",
+"source": "PTB_PauseSamuelsDialogue_2",
+"before": [
+{
+"name": "PTB_PauseSamuelsDialogue_3",
+"key": [
+"22849A49",
+"2EE58F60"
+],
+"input": "disable"
+},
+{
+"name": "PTB_PauseSamuelsDialogue_2",
+"key": [
+"D2412CD3",
+"2EE58F60"
+],
+"input": "disable"
+}
+],
+"host_only": false,
+"kind": "volume_chain",
+"once": true
+},
+{
+"id": "PTB_PauseSamuelsDialogue_3>PTB_PauseSamuelsDialogue_2.disable",
+"key": [
+"D2412CD3",
+"2EE58F60"
+],
+"input": "disable",
+"source": "PTB_PauseSamuelsDialogue_3",
+"before": [
+{
+"name": "PTB_PauseSamuelsDialogue_3",
+"key": [
+"22849A49",
+"2EE58F60"
+],
+"input": "disable"
+}
+],
+"host_only": false,
+"kind": "volume_chain",
+"once": true
+},
+{
+"id": "USE_SignIn>PTB_InteractTutorial.disable",
+"key": [
+"455F6020",
+"2EE58F60"
+],
+"input": "disable",
+"source": "USE_SignIn",
+"before": [],
+"host_only": false,
+"kind": "use_chain"
+},
+{
+"id": "MoviePlayer_1.trigger",
+"key": [
+"D8100B34",
+"2EE58F60"
+],
+"input": "trigger",
+"source": "movie",
+"before": [],
+"host_only": false,
+"kind": "movie_start",
+"phase": "M01",
+"once": true,
+"s109b_enable_once": true
+},
+{
+"id": "PreStartMissionSetup.LevelLoaded>Samuels.spawn_npc",
+"key": [
+"DDD2F65F",
+"2EE58F60"
+],
+"input": "spawn_npc",
+"source": "PreStartMissionSetup",
+"before": [
+{
+"name": "Verlaine",
+"key": [
+"22E163D1",
+"2EE58F60"
+],
+"input": "spawn_npc"
+}
+],
+"host_only": false,
+"kind": "event_chain",
+"phase": "M01",
+"s106": true,
+"native_both": true,
+"s108_load": true
+}
+],
+"movies": [
+{
+"id": "Cutscene00",
+"key": [
+"9AA1E5D8",
+"2EE58F60"
+],
+"file": "movies\\cutscene_00.usm",
+"started": null,
+"skipped": null,
+"finished": null,
+"start_shared": false
+},
+{
+"id": "Cutscene01",
+"key": [
+"2C14EF24",
+"2EE58F60"
+],
+"file": "movies\\cutscene_01.usm",
+"started": {
+"key": [
+"9CDACE9A",
+"2EE58F60"
+],
+"input": "trigger",
+"name": "Cutscene"
+},
+"skipped": null,
+"finished": {
+"key": [
+"A69AF95E",
+"2EE58F60"
+],
+"input": "start",
+"name": "SCENE_Wake_Up"
+},
+"start_shared": false
+},
+{
+"id": "MoviePlayer_1",
+"key": [
+"D8100B34",
+"2EE58F60"
+],
+"file": "Movies/Cutscene_08_09_10.usm",
+"started": {
+"key": [
+"572DF1E2",
+"2EE58F60"
+],
+"input": "trigger",
+"name": "Play_Game_Fade_OUT_3"
+},
+"skipped": null,
+"finished": {
+"key": [
+"8CE031CA",
+"2EE58F60"
+],
+"input": "trigger",
+"name": "Default_1"
+},
+"start_shared": true
+},
+{
+"id": "MoviePlayer_2",
+"key": [
+"BE1EA611",
+"2EE58F60"
+],
+"file": "movies\\Announce_Demo_Intro.usm",
+"started": {
+"key": [
+"F518D97D",
+"2EE58F60"
+],
+"input": "trigger",
+"name": "Play_Game_Fade_OUT_1"
+},
+"skipped": null,
+"finished": null,
+"start_shared": false
+}
+],
+"player_cond": {
+"source": "section 100 tools/add_player_conditions.py (appended after the 14 existing entries)",
+"n": 0
+},
+"s106_scripts": {
+"source": "section 106 tools/add_missing_scripts.py (appended after the 14 existing entries)",
+"n": 1,
+"kinds": {
+"event_chain": 1
+},
+"movie_consume": []
+},
+"s108_merged": [
+{
+"s109_once": [
+"PTB_PauseSamuelsDialogue_3>PTB_PauseSamuelsDialogue_2.disable"
+]
+},
+{
+"s109b_enable_once": [
+"MoviePlayer_1.trigger"
+]
+}
+]
+}

@@ -1,0 +1,165 @@
+{
+ "HAB_AIRPORT": [
+  {
+   "idx": 111,
+   "id": "NPC_Highest_Awareness_Monitor_1.Aware>LogicDelay_169.trigger",
+   "host_only": true,
+   "event": "Aware",
+   "via": [
+    "apply_start",
+    "coordinator"
+   ],
+   "npcs": []
+  },
+  {
+   "idx": 113,
+   "id": "NPC_Highest_Awareness_Monitor_2.Aware>LogicDelay_20.trigger",
+   "host_only": true,
+   "event": "Aware",
+   "via": [
+    "apply_start",
+    "coordinator"
+   ],
+   "npcs": []
+  },
+  {
+   "idx": 115,
+   "id": "NPC_Highest_Awareness_Monitor_3.Aware>LogicDelay_69.trigger",
+   "host_only": true,
+   "event": "Aware",
+   "via": [
+    "apply_start",
+    "coordinator"
+   ],
+   "npcs": []
+  },
+  {
+   "idx": 118,
+   "id": "NPC_Highest_Awareness_Monitor_5.Aware>LogicDelay_72.trigger",
+   "host_only": true,
+   "event": "Aware",
+   "via": [
+    "apply_start",
+    "coordinator"
+   ],
+   "npcs": []
+  },
+  {
+   "idx": 120,
+   "id": "NPC_Highest_Awareness_Monitor_6.Aware>LogicDelay_73.trigger",
+   "host_only": true,
+   "event": "Aware",
+   "via": [
+    "apply_start",
+    "coordinator"
+   ],
+   "npcs": []
+  },
+  {
+   "idx": 122,
+   "id": "NPC_Highest_Awareness_Monitor_8.Aware>LogicDelay_23.trigger",
+   "host_only": true,
+   "event": "Aware",
+   "via": [
+    "apply_start",
+    "coordinator"
+   ],
+   "npcs": []
+  }
+ ],
+ "TECH_HUB": [
+  {
+   "idx": 17,
+   "id": "NPC_Highest_Awareness_Monitor_1.Aware>lg_HackersGoAgressive.trigger",
+   "host_only": true,
+   "event": "Aware",
+   "via": [
+    "apply_start",
+    "coordinator"
+   ],
+   "npcs": [
+    "8096F41C",
+    "EF70DCDF",
+    "9FF6D527",
+    "DBD01512"
+   ]
+  }
+ ],
+ "TECH_COMMS": [
+  {
+   "idx": 35,
+   "id": "NPC_Aggression_Monitor_1.on_aggressive>SPEECH_android_A1_M0701_AN2_0720.stop",
+   "host_only": true,
+   "event": "on_aggressive",
+   "via": [
+    "bind"
+   ],
+   "npcs": [
+    "8065D711"
+   ]
+  },
+  {
+   "idx": 36,
+   "id": "NPC_Aggression_Monitor_3.on_aggressive>DroidHappy.set_false",
+   "host_only": true,
+   "event": "on_aggressive",
+   "via": [
+    "bind"
+   ],
+   "npcs": [
+    "21052983"
+   ]
+  },
+  {
+   "idx": 37,
+   "id": "NPC_Aggression_Monitor_5.on_aggressive>A1_M0701_AN_Scare_1.stop",
+   "host_only": true,
+   "event": "on_aggressive",
+   "via": [
+    "bind"
+   ],
+   "npcs": [
+    "4727195B"
+   ]
+  },
+  {
+   "idx": 38,
+   "id": "NPC_Highest_Awareness_Monitor_1.Aware>SPEECH_android_A1_M0701_AN1_0070.stop",
+   "host_only": true,
+   "event": "Aware",
+   "via": [
+    "bind",
+    "coordinator"
+   ],
+   "npcs": [
+    "21052983"
+   ]
+  }
+ ],
+ "SCI_HUB": [
+  {
+   "idx": 10,
+   "id": "NPC_Aggression_Monitor_1.on_aggressive>h_BanditsGetsAgressive.trigger",
+   "host_only": true,
+   "event": "on_aggressive",
+   "via": [
+    "apply_start"
+   ],
+   "npcs": [
+    "99AEB841"
+   ]
+  }
+ ],
+ "SCI_ANDROIDLAB": [
+  {
+   "idx": 17,
+   "id": "NPC_Aggression_Monitor_1.on_aggressive>NPC_UNmute.trigger",
+   "host_only": true,
+   "event": "on_aggressive",
+   "via": [
+    "apply_start"
+   ],
+   "npcs": []
+  }
+ ]
+}

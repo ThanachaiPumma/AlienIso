@@ -1,0 +1,67 @@
+{
+ "level": "SCI_ANDROIDLAB",
+ "source": "section 98 tools/build_campaign_catalogue.py (generated, no hand-written mission list)",
+ "phases": {
+  "M21": {
+   "campaign_mission": null,
+   "systems": [
+    "android_ai",
+    "scripted_actors",
+    "native_cinematics",
+    "dialogues",
+    "objectives",
+    "progress_volumes",
+    "native_interactions"
+   ],
+   "humans_ai": 0,
+   "androids_ai": 32,
+   "xenomorphs_ai": 0,
+   "facehuggers": 0,
+   "actors_human": 0,
+   "actors_android": 1,
+   "helpers": 0,
+   "cinematics": 4,
+   "videos": 0,
+   "dialogues": 147,
+   "objectives": 10,
+   "keycards": 1,
+   "player_volumes": 116,
+   "ui_interactions": 14,
+   "scripted_commands": 538,
+   "actor_names": [
+    "Samuels_1"
+   ]
+  },
+  "M11": {
+   "campaign_mission": 7,
+   "systems": [
+    "human_ai",
+    "android_ai",
+    "xenomorph_ai",
+    "b_noise",
+    "scripted_actors",
+    "native_cinematics",
+    "dialogues",
+    "objectives",
+    "progress_volumes",
+    "native_interactions"
+   ],
+   "humans_ai": 6,
+   "androids_ai": 1,
+   "xenomorphs_ai": 1,
+   "facehuggers": 0,
+   "actors_human": 0,
+   "actors_android": 0,
+   "helpers": 1,
+   "cinematics": 4,
+   "videos": 0,
+   "dialogues": 112,
+   "objectives": 25,
+   "keycards": 1,
+   "player_volumes": 36,
+   "ui_interactions": 4,
+   "scripted_commands": 175,
+   "actor_names": []
+  }
+ }
+}

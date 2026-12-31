@@ -1,0 +1,89 @@
+{
+  "format": 1,
+  "made_by": "s118tools recipe (S118)",
+  "source_sha256": "DDE66521798AAE8C39ED4E7A3400F561FCECFFF83619D1426B9E0CEDF5819A90",
+  "result_sha256": "CB8A688E77B2BC9964C9BCD7BEC99ECC53BB7265A63231345EF4A09BB62F564D",
+  "steps": [
+    {
+      "id": "R1",
+      "kind": "call",
+      "sig": "e8????????83c40c884424163ac37505e8????????381d????????740ae8????",
+      "at": 0,
+      "before": "f78cf9ff",
+      "after": "67282500",
+      "old_fn": {
+        "sig": "6aff68????????64a100000000506489250000000081ec440300005355565768",
+        "at": 0
+      },
+      "new_fn": {
+        "sig": "a1????????8b00c3cccccccccccccccca1????????8b4004c3cccccccccccccc",
+        "at": 0
+      },
+      "steam_site_rva": "3dbfa4"
+    },
+    {
+      "id": "R2",
+      "kind": "call",
+      "sig": "e8????????8a45ff8be55dc20400cccccccccccccccccccccccccc558bec518b55088d45ff5068????????52c645ff01e8????????8a45ff8be55dc20400cccccccccccccccccccccccccc558bec518b55088d45ff5068????????52c645ff00e8????????8a45ff8be55dc20400cccccccccccccccccccccccccc558bec518b55088d45ff5068????????52c645ff00e8????????8a45ff8be55dc20400cccccccccccccccccccccccccc558bec518b55088d45ff5068????????52c645ff00e8????????8a45ff8be55dc20400cccccccccccccccccccccccccc568bf1e8????????c7460c00000000c706????????8bc65ec3cccccccccccccc558bec5156",
+      "at": 0,
+      "before": "b689d5ff",
+      "after": "16f55c00",
+      "old_fn": {
+        "sig": "64a1000000006aff68????????50648925000000005356578b7c241c8bf1578d4c2420e8????????8b44242050578bcec744241c00000000e8????????8bd885db75278d4c241cc7442414ffffffffe8????????32c08b4c240c64890d000000005f5e5b83c40cc20c008b73088b7c242485f6744b8b4e088d460885c974058b490ceb0233c98b11508b8218010000ffd08b0885c974228b15????????3b16745a8b490c5756508b018b506cffd28bc8e8????????84c0751b8b760c85f675b58b4b0485c90f84????????8b118b4218ffd088078d4c241cc7442414ffffffffe8????????8b4c240c5f5eb00164890d000000005b83c40cc20c000fb60f5150",
+        "at": 0
+      },
+      "new_fn": {
+        "sig": "b001c3cccccccccccccccccccccccccc558bec568bf18b0d????????8b018b56",
+        "at": 0
+      },
+      "steam_site_rva": "4d7bd5"
+    },
+    {
+      "id": "R3",
+      "kind": "call",
+      "sig": "e8????????83c40c84c07517e8????????b8020000005f5e5d5b81c404010000",
+      "at": 0,
+      "before": "f6c0d8ff",
+      "after": "665c0400",
+      "old_fn": {
+        "sig": "6aff68????????64a100000000506489250000000081ec440300005355565768",
+        "at": 0
+      },
+      "new_fn": {
+        "sig": "a1????????8b00c3cccccccccccccccca1????????8b4004c3cccccccccccccc",
+        "at": 0
+      },
+      "steam_site_rva": "5e8ba5"
+    },
+    {
+      "id": "R4",
+      "kind": "bytes",
+      "sig": "????????????????????????????????706f7075705f6d657373616765000000544558545f257300416c657274000000417564696f6c6f6700000000556e657870656374656420",
+      "at": 32,
+      "before": "544558545f2573",
+      "after": "25730000000000",
+      "steam_rva": "e035bc",
+      "section": ".rdata"
+    },
+    {
+      "id": "R5",
+      "kind": "bytes",
+      "sig": "746570006e6f7065726600007065726600000000667073006c6576656c00000050726f64756374696f6e2f546563685f526e445f487a644c61620000656e67696e655f73657474696e67730062656e63686d61726b000000464c",
+      "at": 32,
+      "before": "50726f64756374696f6e2f546563685f526e445f487a644c6162",
+      "after": "546563685f526e445f487a644c616200524e445f485a444c4142",
+      "steam_rva": "ef4d68",
+      "section": ".rdata"
+    },
+    {
+      "id": "R6",
+      "kind": "bytes",
+      "sig": "010000010000000400000000d057011000000000020000010000000500000000d037001000000000020000010000000600000000603900040000000000000000000000db0f4940acc5",
+      "at": 32,
+      "before": "d03700100000000002",
+      "after": "a06f00100000000004",
+      "steam_rva": "fe7e79",
+      "section": ".rdata"
+    }
+  ]
+}

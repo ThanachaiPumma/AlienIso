@@ -1,0 +1,206 @@
+{
+ "m07_inst": "7BA207BC",
+ "method": "cathode_inst.instance_id(M07 + [droid placement, ...]) (C2 GenerateCompositeInstanceID)",
+ "inputs": {
+  "red": "482CEE95",
+  "white": "2B60997B",
+  "idle": "35F241BD"
+ },
+ "droids": [
+  {
+   "id58": "B793D5EF",
+   "name": "NPC_Corridor_to_room_droid",
+   "placement": "1D1C6D44",
+   "droid_inst": "613F1A2D",
+   "logic_inst": "B793D5EF",
+   "eyes_shared_inst": "5107DAD4",
+   "eyes_inst": "DC479C4D",
+   "colour_key": [
+    "45A1924F",
+    "5107DAD4"
+   ],
+   "diag": [
+    {
+     "what": "on_aggressive",
+     "entity": "EE88F36C",
+     "inst": "5107DAD4",
+     "input": "D9D0CA29"
+    },
+    {
+     "what": "show",
+     "entity": "45A1924F",
+     "inst": "5107DAD4",
+     "input": "ED66A970"
+    },
+    {
+     "what": "hide",
+     "entity": "45A1924F",
+     "inst": "5107DAD4",
+     "input": "463C7758"
+    },
+    {
+     "what": "turn_eyes_angry",
+     "entity": "F83B9F33",
+     "inst": "613F1A2D",
+     "input": "68C69FE8"
+    },
+    {
+     "what": "turn_eyes_on",
+     "entity": "F83B9F33",
+     "inst": "613F1A2D",
+     "input": "B34772A7"
+    },
+    {
+     "what": "turn_eyes_off",
+     "entity": "F83B9F33",
+     "inst": "613F1A2D",
+     "input": "C91DD3F2"
+    }
+   ],
+   "inner_vars": {
+    "Col_red": [
+     "AAECA630",
+     "DC479C4D"
+    ],
+    "Col_white": [
+     "4E88A3B0",
+     "DC479C4D"
+    ],
+    "Col_idle": [
+     "16571BB7",
+     "DC479C4D"
+    ]
+   }
+  },
+  {
+   "id58": "8065D711",
+   "name": "NPC_Corridor_droid",
+   "placement": "03B98110",
+   "droid_inst": "D80D9249",
+   "logic_inst": "8065D711",
+   "eyes_shared_inst": "D006A828",
+   "eyes_inst": "9E6CF575",
+   "colour_key": [
+    "45A1924F",
+    "D006A828"
+   ],
+   "diag": [
+    {
+     "what": "on_aggressive",
+     "entity": "EE88F36C",
+     "inst": "D006A828",
+     "input": "D9D0CA29"
+    },
+    {
+     "what": "show",
+     "entity": "45A1924F",
+     "inst": "D006A828",
+     "input": "ED66A970"
+    },
+    {
+     "what": "hide",
+     "entity": "45A1924F",
+     "inst": "D006A828",
+     "input": "463C7758"
+    },
+    {
+     "what": "turn_eyes_angry",
+     "entity": "F83B9F33",
+     "inst": "D80D9249",
+     "input": "68C69FE8"
+    },
+    {
+     "what": "turn_eyes_on",
+     "entity": "F83B9F33",
+     "inst": "D80D9249",
+     "input": "B34772A7"
+    },
+    {
+     "what": "turn_eyes_off",
+     "entity": "F83B9F33",
+     "inst": "D80D9249",
+     "input": "C91DD3F2"
+    }
+   ],
+   "inner_vars": {
+    "Col_red": [
+     "AAECA630",
+     "9E6CF575"
+    ],
+    "Col_white": [
+     "4E88A3B0",
+     "9E6CF575"
+    ],
+    "Col_idle": [
+     "16571BB7",
+     "9E6CF575"
+    ]
+   }
+  },
+  {
+   "id58": "4727195B",
+   "name": "NPC_Monitoring_rm2_droid_2",
+   "placement": "A401A2F7",
+   "droid_inst": "CFB977F4",
+   "logic_inst": "4727195B",
+   "eyes_shared_inst": "8E7397FC",
+   "eyes_inst": "A201AC2C",
+   "colour_key": [
+    "45A1924F",
+    "8E7397FC"
+   ],
+   "diag": [
+    {
+     "what": "on_aggressive",
+     "entity": "EE88F36C",
+     "inst": "8E7397FC",
+     "input": "D9D0CA29"
+    },
+    {
+     "what": "show",
+     "entity": "45A1924F",
+     "inst": "8E7397FC",
+     "input": "ED66A970"
+    },
+    {
+     "what": "hide",
+     "entity": "45A1924F",
+     "inst": "8E7397FC",
+     "input": "463C7758"
+    },
+    {
+     "what": "turn_eyes_angry",
+     "entity": "F83B9F33",
+     "inst": "CFB977F4",
+     "input": "68C69FE8"
+    },
+    {
+     "what": "turn_eyes_on",
+     "entity": "F83B9F33",
+     "inst": "CFB977F4",
+     "input": "B34772A7"
+    },
+    {
+     "what": "turn_eyes_off",
+     "entity": "F83B9F33",
+     "inst": "CFB977F4",
+     "input": "C91DD3F2"
+    }
+   ],
+   "inner_vars": {
+    "Col_red": [
+     "AAECA630",
+     "A201AC2C"
+    ],
+    "Col_white": [
+     "4E88A3B0",
+     "A201AC2C"
+    ],
+    "Col_idle": [
+     "16571BB7",
+     "A201AC2C"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "level": "TECH_COMMS",
+ "source": "section 98 tools/build_campaign_catalogue.py (generated, no hand-written mission list)",
+ "phases": {
+  "M30": {
+   "campaign_mission": null,
+   "systems": [
+    "human_ai",
+    "android_ai",
+    "xenomorph_ai",
+    "b_noise",
+    "scripted_actors",
+    "native_cinematics",
+    "video_cinematics",
+    "dialogues",
+    "objectives",
+    "progress_volumes",
+    "native_interactions"
+   ],
+   "humans_ai": 9,
+   "androids_ai": 1,
+   "xenomorphs_ai": 4,
+   "facehuggers": 0,
+   "actors_human": 1,
+   "actors_android": 0,
+   "helpers": 0,
+   "cinematics": 3,
+   "videos": 1,
+   "dialogues": 97,
+   "objectives": 16,
+   "keycards": 0,
+   "player_volumes": 68,
+   "ui_interactions": 1,
+   "scripted_commands": 453,
+   "actor_names": [
+    "Ricardo_1"
+   ]
+  },
+  "M07": {
+   "campaign_mission": 4,
+   "systems": [
+    "human_ai",
+    "android_ai",
+    "xenomorph_ai",
+    "b_noise",
+    "scripted_actors",
+    "native_cinematics",
+    "video_cinematics",
+    "dialogues",
+    "objectives",
+    "progress_volumes",
+    "native_interactions"
+   ],
+   "humans_ai": 3,
+   "androids_ai": 21,
+   "xenomorphs_ai": 1,
+   "facehuggers": 0,
+   "actors_human": 0,
+   "actors_android": 0,
+   "helpers": 1,
+   "cinematics": 4,
+   "videos": 1,
+   "dialogues": 52,
+   "objectives": 14,
+   "keycards": 0,
+   "player_volumes": 84,
+   "ui_interactions": 2,
+   "scripted_commands": 594,
+   "actor_names": []
+  }
+ }
+}

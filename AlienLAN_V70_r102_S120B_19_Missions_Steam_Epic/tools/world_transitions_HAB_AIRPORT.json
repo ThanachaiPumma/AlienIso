@@ -1,0 +1,840 @@
+{
+ "level": "HAB_AIRPORT",
+ "transitions": [
+  {
+   "id": "MISSIONS_Airport_1/SwitchLevel_1",
+   "start": [
+    "4756600A",
+    "CD6FB02E"
+   ],
+   "switch": [
+    "92D9160A",
+    "F5C1B813"
+   ],
+   "dest": "Production\\HAB_ShoppingCentre",
+   "spawn": 1,
+   "save": false,
+   "movie": null,
+   "lift": null
+  },
+  {
+   "id": "ENVIRONMENT_Airport_1/Lift_logic_Large_4/SwitchLevel_2",
+   "start": [
+    "44AD3C5A",
+    "E097B509"
+   ],
+   "switch": [
+    "92D9160A",
+    "57934030"
+   ],
+   "dest": "Production\\ENG_TowPlatform",
+   "spawn": 0,
+   "save": true,
+   "movie": "TOWING_PLATFORM_AmbientLoad",
+   "lift": "ENVIRONMENT_Airport_1/Lift_logic_Large_4"
+  },
+  {
+   "id": "ENVIRONMENT_Airport_1/Lift_logic_Large_4/SwitchLevel_1",
+   "start": [
+    "ED934D2C",
+    "E097B509"
+   ],
+   "switch": [
+    "92D9160A",
+    "5236B548"
+   ],
+   "dest": null,
+   "spawn": 0,
+   "save": false,
+   "movie": null,
+   "lift": "ENVIRONMENT_Airport_1/Lift_logic_Large_4"
+  },
+  {
+   "id": "ENVIRONMENT_Airport_1/Lift_logic_Large_1/SwitchLevel_2",
+   "start": [
+    "44AD3C5A",
+    "05B63917"
+   ],
+   "switch": [
+    "92D9160A",
+    "6F6216E3"
+   ],
+   "dest": "NULL_STRING",
+   "spawn": 0,
+   "save": true,
+   "movie": "default_playlist",
+   "lift": "ENVIRONMENT_Airport_1/Lift_logic_Large_1"
+  },
+  {
+   "id": "ENVIRONMENT_Airport_1/Lift_logic_Large_1/SwitchLevel_1",
+   "start": [
+    "ED934D2C",
+    "05B63917"
+   ],
+   "switch": [
+    "92D9160A",
+    "D0679D87"
+   ],
+   "dest": null,
+   "spawn": 0,
+   "save": false,
+   "movie": null,
+   "lift": "ENVIRONMENT_Airport_1/Lift_logic_Large_1"
+  },
+  {
+   "id": "ENVIRONMENT_Airport_1/Lift_logic_Large_3/SwitchLevel_2",
+   "start": [
+    "44AD3C5A",
+    "7C2A3E5B"
+   ],
+   "switch": [
+    "92D9160A",
+    "F33D91BB"
+   ],
+   "dest": "Production\\HAB_CorporatePent",
+   "spawn": 0,
+   "save": true,
+   "movie": "CORPORATE_PENT_AmbientLoad",
+   "lift": "ENVIRONMENT_Airport_1/Lift_logic_Large_3"
+  },
+  {
+   "id": "ENVIRONMENT_Airport_1/Lift_logic_Large_3/SwitchLevel_1",
+   "start": [
+    "ED934D2C",
+    "7C2A3E5B"
+   ],
+   "switch": [
+    "92D9160A",
+    "9CEA07B7"
+   ],
+   "dest": null,
+   "spawn": 0,
+   "save": false,
+   "movie": null,
+   "lift": "ENVIRONMENT_Airport_1/Lift_logic_Large_3"
+  },
+  {
+   "id": "ENVIRONMENT_Airport_1/Lift_logic_Large_1/SwitchLevel_2",
+   "start": [
+    "44AD3C5A",
+    "552B9C3A"
+   ],
+   "switch": [
+    "92D9160A",
+    "AD6A3418"
+   ],
+   "dest": "Production\\HAB_ShoppingCentre",
+   "spawn": 1,
+   "save": true,
+   "movie": "SHOPPING_CENTRE_AmbientLoad",
+   "lift": "ENVIRONMENT_Airport_1/Lift_logic_Large_1"
+  },
+  {
+   "id": "ENVIRONMENT_Airport_1/Lift_logic_Large_1/SwitchLevel_1",
+   "start": [
+    "ED934D2C",
+    "552B9C3A"
+   ],
+   "switch": [
+    "92D9160A",
+    "F5553FB3"
+   ],
+   "dest": null,
+   "spawn": 0,
+   "save": false,
+   "movie": null,
+   "lift": "ENVIRONMENT_Airport_1/Lift_logic_Large_1"
+  },
+  {
+   "id": "ENVIRONMENT_Airport_1/Airport_Maintenance_Section_1/Suicide_Barriers_Techub/SwitchLevel_2",
+   "start": [
+    "F76EB076",
+    "58525716"
+   ],
+   "switch": [
+    "92D9160A",
+    "61142A80"
+   ],
+   "dest": "Production\\TECH_Hub",
+   "spawn": 0,
+   "save": false,
+   "movie": "TECH_HUB_AmbientLoad",
+   "lift": null
+  },
+  {
+   "id": "ENVIRONMENT_Airport_1/Airport_Maintenance_Section_1/Suicide_Barriers_Offline/SwitchLevel_2",
+   "start": [
+    "F76EB076",
+    "F68B0EE9"
+   ],
+   "switch": [
+    "92D9160A",
+    "78A0F8E4"
+   ],
+   "dest": "Production\\TECH_Hub",
+   "spawn": 0,
+   "save": false,
+   "movie": "TECH_HUB_AmbientLoad",
+   "lift": null
+  },
+  {
+   "id": "ENVIRONMENT_Airport_1/SWITCHLVL_ToShoppingCentre",
+   "start": [
+    "45D70F05",
+    "6D8D3A38"
+   ],
+   "switch": [
+    "92D9160A",
+    "BE6AE13C"
+   ],
+   "dest": "Production\\HAB_ShoppingCentre",
+   "spawn": 1,
+   "save": false,
+   "movie": null,
+   "lift": null
+  },
+  {
+   "id": "ENVIRONMENT_Airport_1/SWITCHLVL_ToDock",
+   "start": [
+    "D9B30EAC",
+    "6D8D3A38"
+   ],
+   "switch": [
+    "92D9160A",
+    "65685FA2"
+   ],
+   "dest": "Production\\ENG_DryDock",
+   "spawn": 1,
+   "save": false,
+   "movie": null,
+   "lift": null
+  },
+  {
+   "id": "ENVIRONMENT_Airport_1/SWITCHLVL_ToTechHub",
+   "start": [
+    "C113FABE",
+    "6D8D3A38"
+   ],
+   "switch": [
+    "92D9160A",
+    "11EFE8C7"
+   ],
+   "dest": "Production\\TECH_Hub",
+   "spawn": 0,
+   "save": false,
+   "movie": null,
+   "lift": null
+  }
+ ],
+ "spawns": [
+  {
+   "id": "MISSIONS_Airport_1/Spawn_FromCTowingPlatform",
+   "inst": "55349302",
+   "spawn": 3,
+   "position": "<44,5508  18,6661  40,7486>, <-6,97222E-07  -60  1,2204E-06>"
+  },
+  {
+   "id": "MISSIONS_Airport_1/Spawn_FromShoppingCentre",
+   "inst": "44A74CEF",
+   "spawn": 2,
+   "position": "<8,93129  20,25  -103,895>, <3,460181E-06  -90  -6,06739E-07>"
+  },
+  {
+   "id": "MISSIONS_Airport_1/Spawn_FromExterior",
+   "inst": "30509CF5",
+   "spawn": 0,
+   "position": "<-106,331  15,4606  -73,6988>, <8,502991E-06  -29,9996  1,05055E-06>"
+  },
+  {
+   "id": "MISSIONS_Airport_1/Spawn_FromHabCorpPent",
+   "inst": "EB8012A2",
+   "spawn": 4,
+   "position": "<9,26734  25,0609  12,2362>, <2,10325E-07  -90,0001  -2,9733E-06>"
+  },
+  {
+   "id": "MISSIONS_Airport_1/Spawn_FromTransit",
+   "inst": "7DAEE57A",
+   "spawn": 1,
+   "position": "<21,9921  3,71035  59,1366>, <2,74006E-06  -180  -8,53051E-06>"
+  },
+  {
+   "id": "MISSIONS_Airport_1/Spawn_FromSpaceEjectLab",
+   "inst": "8F4A8FEF",
+   "spawn": 5,
+   "position": "<-75,4279  21,635  -78,9957>, <2,70968E-06  89,9997  -1,09213E-06>"
+  },
+  {
+   "id": "ENVIRONMENT_Airport_1/Entrance_Area_Section_1/SuitCupboard_4/SpawnPositionSelect_1",
+   "inst": "9E631DCB",
+   "spawn": 999999,
+   "position": "<-0,048358  0,73932  -1,20306>, <0  0  0>"
+  },
+  {
+   "id": "ENVIRONMENT_Airport_1/Entrance_Area_Section_1/SuitCupboard_3/SpawnPositionSelect_1",
+   "inst": "2E4BC649",
+   "spawn": 999999,
+   "position": "<-0,048358  0,73932  -1,20306>, <0  0  0>"
+  },
+  {
+   "id": "ENVIRONMENT_Airport_1/Baggage_Collection_Section_1/SuitCupboard_3/SpawnPositionSelect_1",
+   "inst": "1987C22F",
+   "spawn": 999999,
+   "position": "<-0,048358  0,73932  -1,20306>, <0  0  0>"
+  },
+  {
+   "id": "ENVIRONMENT_Airport_1/Baggage_Collection_Section_1/SuitCupboard_4/SpawnPositionSelect_1",
+   "inst": "20880595",
+   "spawn": 999999,
+   "position": "<-0,048358  0,73932  -1,20306>, <0  0  0>"
+  }
+ ],
+ "mission_complete": [
+  {
+   "id": "MISSIONS_Airport_1/MissionComplete_M32_Pt02",
+   "next": 33.099998474121094,
+   "key": [
+    "8114EF26",
+    "CD6FB02E"
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/MissionComplete_M04_Pt01",
+   "next": 6.199999809265137,
+   "key": [
+    "618EE940",
+    "CD6FB02E"
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/MissionComplete_M16Pt01",
+   "next": 16.200000762939453,
+   "key": [
+    "AB1F28FD",
+    "CD6FB02E"
+   ]
+  }
+ ],
+ "mission_select": [
+  {
+   "id": "MISSIONS_Airport_1/M04_Pt01/Mission_04_01_ItemDistribution_1/GCIP_DifficultyLevelSetup_1",
+   "type": "GCIP_DIFFICULTYLEVELSETUP",
+   "mission": 4.099999904632568,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_Airport_1/M16_Part_01_1/Mission_16_01_ItemDistribution_1/GCIP_DifficultyLevelSetup_1",
+   "type": "GCIP_DIFFICULTYLEVELSETUP",
+   "mission": 16.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_Airport_1/Mission_27_02_ItemDistribution_1/GCIP_DifficultyLevelSetup_1",
+   "type": "GCIP_DIFFICULTYLEVELSETUP",
+   "mission": 27.200000762939453,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_Airport_1/M32_Pt02/Mission_32_02_ItemDistribution/GCIP_DifficultyLevelSetup_1",
+   "type": "GCIP_DIFFICULTYLEVELSETUP",
+   "mission": 32.20000076293945,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_Airport_1/SM_M32Pt02_FromTransitTunnels",
+   "type": "STARTMISSION",
+   "mission": 32.20000076293945,
+   "name": "M32Pt02_FromTransitTunnels",
+   "spawn": 1
+  },
+  {
+   "id": "MISSIONS_Airport_1/SM_AMB01_FromExterior",
+   "type": "STARTMISSION",
+   "mission": 0.0,
+   "name": "AMB01_FromExterior",
+   "spawn": 0
+  },
+  {
+   "id": "MISSIONS_Airport_1/SM_AMB01_FromHab",
+   "type": "STARTMISSION",
+   "mission": 0.0,
+   "name": "AMB01_FromHab",
+   "spawn": 4
+  },
+  {
+   "id": "MISSIONS_Airport_1/SM_AMB01_FromShoppingCentre",
+   "type": "STARTMISSION",
+   "mission": 0.0,
+   "name": "AMB01_FromShoppingCentre",
+   "spawn": 2
+  },
+  {
+   "id": "MISSIONS_Airport_1/SM_AMB01_FromCTowingPlatform",
+   "type": "STARTMISSION",
+   "mission": 0.0,
+   "name": "AMB01_FromCTowingPlatform",
+   "spawn": 3
+  },
+  {
+   "id": "MISSIONS_Airport_1/SM_M4Pt01_FromExterior",
+   "type": "STARTMISSION",
+   "mission": 4.099999904632568,
+   "name": "M4Pt01_FromExterior",
+   "spawn": 0
+  },
+  {
+   "id": "MISSIONS_Airport_1/SM_M32Pt02_FromHabitation",
+   "type": "STARTMISSION",
+   "mission": 32.20000076293945,
+   "name": "M32Pt02_FromHabitation",
+   "spawn": 4
+  },
+  {
+   "id": "MISSIONS_Airport_1/SM_M33Pt01_FromCTowingPlatform",
+   "type": "STARTMISSION",
+   "mission": 33.099998474121094,
+   "name": "M33Pt01_FromCTowingPlatform",
+   "spawn": 3
+  },
+  {
+   "id": "MISSIONS_Airport_1/SM_M16Pt01_FromSpaceEjectLab",
+   "type": "STARTMISSION",
+   "mission": 16.100000381469727,
+   "name": "M16Pt01_FromSpaceEjectLab",
+   "spawn": 5
+  },
+  {
+   "id": "MISSIONS_Airport_1/MissionSelect_M32_Pt02",
+   "type": "MISSIONSELECT",
+   "mission": 32.20000076293945,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_Airport_1/MissionSelect_AMB_01",
+   "type": "MISSIONSELECT",
+   "mission": 0.0,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_Airport_1/MissionSelect_M04_Pt01",
+   "type": "MISSIONSELECT",
+   "mission": 4.099999904632568,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_Airport_1/MissionSelect_M16Pt01",
+   "type": "MISSIONSELECT",
+   "mission": 16.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_Airport_1/73ff3b782780393df6f3ffb2bff3b781/GCIP_DifficultyLevelSetup_1",
+   "type": "GCIP_DIFFICULTYLEVELSETUP",
+   "mission": 27.100000381469727,
+   "name": null,
+   "spawn": null
+  }
+ ],
+ "xenomorphs": [
+  {
+   "id": "MISSIONS_Airport_1/M04_Pt01/BackstagePlayerDetection_1/BackstageAlien",
+   "key": [
+    "B360341C",
+    "A5DE5CC2"
+   ],
+   "mission": "M04_Pt01",
+   "type": "ARCHETYPES\\NPCS\\ALIEN\\XENOMORPH_NPC"
+  },
+  {
+   "id": "MISSIONS_Airport_1/AMB_01_SCRIPT_1/BackstagePlayerDetection_1/BackstageAlien",
+   "key": [
+    "B360341C",
+    "6F195CA6"
+   ],
+   "mission": null,
+   "type": "ARCHETYPES\\NPCS\\ALIEN\\XENOMORPH_NPC"
+  }
+ ],
+ "lifts": [
+  {
+   "id": "ENVIRONMENT_Airport_1/Lift_logic_Large_4",
+   "kind": "large",
+   "level_load": true,
+   "level": "Production\\ENG_TowPlatform",
+   "floors": [
+    {
+     "name": "Bottom_Floor",
+     "in_lift": [
+      44.109,
+      18.38,
+      41.033
+     ],
+     "r": 1.8,
+     "panel": [
+      "8388A937",
+      "15A8336B"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "15A8336B"
+     ],
+     "calls": [
+      [
+       "3F29EB8E",
+       "7DD7D7DE"
+      ],
+      [
+       "25E9614B",
+       "7DD7D7DE"
+      ],
+      [
+       "38E78FCC",
+       "7DD7D7DE"
+      ]
+     ]
+    },
+    {
+     "name": "Top Floor",
+     "in_lift": [
+      44.109,
+      28.38,
+      41.033
+     ],
+     "r": 1.8,
+     "panel": [
+      "8388A937",
+      "130A3D6A"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "130A3D6A"
+     ],
+     "calls": [
+      [
+       "3F29EB8E",
+       "8CE67CCD"
+      ],
+      [
+       "25E9614B",
+       "8CE67CCD"
+      ],
+      [
+       "38E78FCC",
+       "8CE67CCD"
+      ]
+     ]
+    }
+   ],
+   "commit_up": [
+    "6A4E56DE",
+    "E097B509"
+   ],
+   "commit_down": [
+    "53B5CEEC",
+    "E097B509"
+   ],
+   "at_top": [
+    "D6DA5AE6",
+    "E097B509"
+   ],
+   "finish": [
+    "F098326A",
+    "E097B509"
+   ],
+   "finish_upflag": [
+    "8C00EFC1",
+    "E097B509"
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_Airport_1/Lift_logic_Large_1",
+   "kind": "large",
+   "level_load": false,
+   "level": null,
+   "floors": [
+    {
+     "name": "Bottom_Floor",
+     "in_lift": [
+      21.567,
+      9.916,
+      -103.513
+     ],
+     "r": 1.8,
+     "panel": [
+      "8388A937",
+      "B0781264"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "B0781264"
+     ],
+     "calls": [
+      [
+       "3F29EB8E",
+       "779570F2"
+      ],
+      [
+       "25E9614B",
+       "779570F2"
+      ],
+      [
+       "38E78FCC",
+       "779570F2"
+      ]
+     ]
+    },
+    {
+     "name": "Top Floor",
+     "in_lift": [
+      21.567,
+      19.916,
+      -103.513
+     ],
+     "r": 1.8,
+     "panel": [
+      "8388A937",
+      "5F422301"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "5F422301"
+     ],
+     "calls": [
+      [
+       "3F29EB8E",
+       "0EA74B84"
+      ],
+      [
+       "25E9614B",
+       "0EA74B84"
+      ],
+      [
+       "38E78FCC",
+       "0EA74B84"
+      ]
+     ]
+    }
+   ],
+   "commit_up": [
+    "6A4E56DE",
+    "05B63917"
+   ],
+   "commit_down": [
+    "53B5CEEC",
+    "05B63917"
+   ],
+   "at_top": [
+    "D6DA5AE6",
+    "05B63917"
+   ],
+   "finish": [
+    "F098326A",
+    "05B63917"
+   ],
+   "finish_upflag": [
+    "8C00EFC1",
+    "05B63917"
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_Airport_1/Lift_logic_Large_3",
+   "kind": "large",
+   "level_load": true,
+   "level": "Production\\HAB_CorporatePent",
+   "floors": [
+    {
+     "name": "Bottom_Floor",
+     "in_lift": [
+      9.189,
+      24.679,
+      12.246
+     ],
+     "r": 1.8,
+     "panel": [
+      "8388A937",
+      "23A888F3"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "23A888F3"
+     ],
+     "calls": [
+      [
+       "3F29EB8E",
+       "B61BD48A"
+      ],
+      [
+       "25E9614B",
+       "B61BD48A"
+      ],
+      [
+       "38E78FCC",
+       "B61BD48A"
+      ]
+     ]
+    },
+    {
+     "name": "Top Floor",
+     "in_lift": [
+      9.189,
+      34.679,
+      12.246
+     ],
+     "r": 1.8,
+     "panel": [
+      "8388A937",
+      "9A271E42"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "9A271E42"
+     ],
+     "calls": [
+      [
+       "3F29EB8E",
+       "B036FB10"
+      ],
+      [
+       "25E9614B",
+       "B036FB10"
+      ],
+      [
+       "38E78FCC",
+       "B036FB10"
+      ]
+     ]
+    }
+   ],
+   "commit_up": [
+    "6A4E56DE",
+    "7C2A3E5B"
+   ],
+   "commit_down": [
+    "53B5CEEC",
+    "7C2A3E5B"
+   ],
+   "at_top": [
+    "D6DA5AE6",
+    "7C2A3E5B"
+   ],
+   "finish": [
+    "F098326A",
+    "7C2A3E5B"
+   ],
+   "finish_upflag": [
+    "8C00EFC1",
+    "7C2A3E5B"
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_Airport_1/Lift_logic_Large_1",
+   "kind": "large",
+   "level_load": true,
+   "level": "Production\\HAB_ShoppingCentre",
+   "floors": [
+    {
+     "name": "Bottom_Floor",
+     "in_lift": [
+      9.056,
+      19.931,
+      -103.753
+     ],
+     "r": 1.8,
+     "panel": [
+      "8388A937",
+      "32046D4B"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "32046D4B"
+     ],
+     "calls": [
+      [
+       "3F29EB8E",
+       "9F63DCA2"
+      ],
+      [
+       "25E9614B",
+       "9F63DCA2"
+      ],
+      [
+       "38E78FCC",
+       "9F63DCA2"
+      ]
+     ]
+    },
+    {
+     "name": "Top Floor",
+     "in_lift": [
+      9.056,
+      29.931,
+      -103.753
+     ],
+     "r": 1.8,
+     "panel": [
+      "8388A937",
+      "06F7C938"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "06F7C938"
+     ],
+     "calls": [
+      [
+       "3F29EB8E",
+       "C29D9A1D"
+      ],
+      [
+       "25E9614B",
+       "C29D9A1D"
+      ],
+      [
+       "38E78FCC",
+       "C29D9A1D"
+      ]
+     ]
+    }
+   ],
+   "commit_up": [
+    "6A4E56DE",
+    "552B9C3A"
+   ],
+   "commit_down": [
+    "53B5CEEC",
+    "552B9C3A"
+   ],
+   "at_top": [
+    "D6DA5AE6",
+    "552B9C3A"
+   ],
+   "finish": [
+    "F098326A",
+    "552B9C3A"
+   ],
+   "finish_upflag": [
+    "8C00EFC1",
+    "552B9C3A"
+   ]
+  }
+ ],
+ "secs": 103.9,
+ "transit_doors": [
+  "D11C160BD58B54969",
+  "D11C160BDC58B6763"
+ ],
+ "transit_doors_note": "section 77 tools/build_transit_doors.py: DOOR_PACKAGE doors inside the composite holding a transit SwitchLevel (no lift)",
+ "local_close_doors": [
+  "D11C160BDB37A63C5",
+  "D11C160BDA66810C8",
+  "D11C160BDF871C56B",
+  "D11C160BDB26FB8EE"
+ ],
+ "local_close_doors_note": "S114E [PHYSICAL OMEN-AORUS 22/12 r90, M2 start near the EVA suits]: Door_Package B37A63C5 (-97.6, 14.8, -57.1) and A66810C8 (-76.2, 15.5, 4.7) are locked (IsLocked.set_true) then closed by the level script behind the player who goes through; the relayed lock + close shut B out (HOST t 108 / 299 s, JOIN seq 7-10 / 65-66). Close / lock stay local to each world, the unlock stays shared (section 88 rule). S114F [graph scan of the player volumes that close or lock a door behind the player]: D11C160BDF871C56B Door_SML_4 (M2 M04_Pt01): PlayerTriggerBox_shut_door_behind_you on_entered -> force_close (+ metal bang from the other side); D11C160BDB26FB8EE Door_Shopping_Wide_4 (M2 M04_Pt01): civvies_despawn on_entered -> force_close"
+}

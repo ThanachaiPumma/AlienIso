@@ -1,0 +1,693 @@
+{
+ "level": "SCI_ANDROIDLAB",
+ "source": "section 101 tools/build_level_world.py (section 47 / 76 rule: CathodeLib walk of the level COMMANDS.PAK, TECH_COMMS templates) ; section 104: lockers marked Is_decoration by the native script left out (hiding_decoration)",
+ "commands_sha256": "76BB9E1ED5A7C9231E2998606C9F1807979CD16199C17DCEA1924D587E07767F",
+ "saves": [
+  "1F16205F",
+  "9A7FC162",
+  "ADA2A3FC",
+  "F40A78EB",
+  "54AA7495",
+  "BCCB0CD6",
+  "D1C06CEE",
+  "F97A1A6D",
+  "E1AA3E38",
+  "8576EB90",
+  "3D10A936"
+ ],
+ "saves_pos": [
+  [
+   -72.56,
+   17.24,
+   51.89
+  ],
+  [
+   -35.81,
+   18.85,
+   -8.66
+  ],
+  [
+   -23.05,
+   19.34,
+   43.72
+  ],
+  [
+   68.3,
+   6.96,
+   7.79
+  ],
+  [
+   -19.74,
+   -2.85,
+   -7.28
+  ],
+  [
+   7.65,
+   -12.04,
+   -1.18
+  ],
+  [
+   -20.62,
+   -15.06,
+   56.05
+  ],
+  [
+   -40.21,
+   -12.1,
+   20.74
+  ],
+  [
+   17.55,
+   -15.1,
+   35.61
+  ],
+  [
+   8.83,
+   1.19,
+   48.8
+  ],
+  [
+   -6.96,
+   6.88,
+   20.89
+  ]
+ ],
+ "saves_name": [
+  "ENVIRONMENT_AndroidLab_2/AndroidSecurity_Section_1/Save_Terminal_1",
+  "ENVIRONMENT_AndroidLab_2/AndroidSecurity_Section_1/Save_Terminal_2",
+  "ENVIRONMENT_AndroidLab_2/AndroidSecurity_Section_1/Save_Terminal_3",
+  "ENVIRONMENT_AndroidLab_2/AndroidLabs_Section_B_1/Save_Terminal_1",
+  "ENVIRONMENT_AndroidLab_2/Save_Terminal_5",
+  "ENVIRONMENT_AndroidLab_2/Save_Terminal_4",
+  "ENVIRONMENT_AndroidLab_2/Save_Terminal_1",
+  "ENVIRONMENT_AndroidLab_2/Save_Terminal_2",
+  "ENVIRONMENT_AndroidLab_2/Save_Terminal_3",
+  "ENVIRONMENT_AndroidLab_2/Save_Terminal_6",
+  "ENVIRONMENT_AndroidLab_2/AndroidLabs_Section_1/Save_Terminal_1"
+ ],
+ "hiding": [
+  {
+   "id": "AndroidSecurity_Section_1/LockerEng_1/Hiding_Door#C6952B16",
+   "pos": [
+    -73.62,
+    16.87,
+    23.08
+   ],
+   "gate": [
+    "2BB02854",
+    "C6952B16"
+   ],
+   "enter": [
+    "45A72956",
+    "C6952B16"
+   ],
+   "exits": [
+    [
+     "3911F0F0",
+     "C6952B16"
+    ],
+    [
+     "547ADF04",
+     "C6952B16"
+    ],
+    [
+     "A8165FE8",
+     "C6952B16"
+    ],
+    [
+     "23153066",
+     "C6952B16"
+    ],
+    [
+     "6730EDAB",
+     "C6952B16"
+    ],
+    [
+     "76DE7AF4",
+     "C6952B16"
+    ]
+   ]
+  },
+  {
+   "id": "AndroidSecurity_Section_1/LockerEng_2/Hiding_Door#F9C34A6A",
+   "pos": [
+    -74.12,
+    16.87,
+    11.43
+   ],
+   "gate": [
+    "2BB02854",
+    "F9C34A6A"
+   ],
+   "enter": [
+    "45A72956",
+    "F9C34A6A"
+   ],
+   "exits": [
+    [
+     "3911F0F0",
+     "F9C34A6A"
+    ],
+    [
+     "547ADF04",
+     "F9C34A6A"
+    ],
+    [
+     "A8165FE8",
+     "F9C34A6A"
+    ],
+    [
+     "23153066",
+     "F9C34A6A"
+    ],
+    [
+     "6730EDAB",
+     "F9C34A6A"
+    ],
+    [
+     "76DE7AF4",
+     "F9C34A6A"
+    ]
+   ]
+  },
+  {
+   "id": "AndroidSecurity_Section_1/Hiding_Cupboard_Freestanding_1/Hiding_Door#C4625155",
+   "pos": [
+    -90.87,
+    16.87,
+    32.04
+   ],
+   "gate": [
+    "2BB02854",
+    "C4625155"
+   ],
+   "enter": [
+    "45A72956",
+    "C4625155"
+   ],
+   "exits": [
+    [
+     "3911F0F0",
+     "C4625155"
+    ],
+    [
+     "547ADF04",
+     "C4625155"
+    ],
+    [
+     "A8165FE8",
+     "C4625155"
+    ],
+    [
+     "23153066",
+     "C4625155"
+    ],
+    [
+     "6730EDAB",
+     "C4625155"
+    ],
+    [
+     "76DE7AF4",
+     "C4625155"
+    ]
+   ]
+  },
+  {
+   "id": "Hiding_Cupboard_3/Hiding_Cupboard_Freestanding/Hiding_Door#B974A5DD",
+   "pos": [
+    20.03,
+    6.94,
+    30.64
+   ],
+   "gate": [
+    "2BB02854",
+    "B974A5DD"
+   ],
+   "enter": [
+    "45A72956",
+    "B974A5DD"
+   ],
+   "exits": [
+    [
+     "3911F0F0",
+     "B974A5DD"
+    ],
+    [
+     "547ADF04",
+     "B974A5DD"
+    ],
+    [
+     "A8165FE8",
+     "B974A5DD"
+    ],
+    [
+     "23153066",
+     "B974A5DD"
+    ],
+    [
+     "6730EDAB",
+     "B974A5DD"
+    ],
+    [
+     "76DE7AF4",
+     "B974A5DD"
+    ]
+   ]
+  },
+  {
+   "id": "AndroidLabs_Section_B_1/Hiding_Cupboard_1/Hiding_Door#1292978D",
+   "pos": [
+    6.36,
+    7.0,
+    29.74
+   ],
+   "gate": [
+    "2BB02854",
+    "1292978D"
+   ],
+   "enter": [
+    "45A72956",
+    "1292978D"
+   ],
+   "exits": [
+    [
+     "3911F0F0",
+     "1292978D"
+    ],
+    [
+     "547ADF04",
+     "1292978D"
+    ],
+    [
+     "A8165FE8",
+     "1292978D"
+    ],
+    [
+     "23153066",
+     "1292978D"
+    ],
+    [
+     "6730EDAB",
+     "1292978D"
+    ],
+    [
+     "76DE7AF4",
+     "1292978D"
+    ]
+   ]
+  }
+ ],
+ "alien_vents": [
+  {
+   "inst": "2CF2E78F",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -12.56,
+    23.6,
+    35.48
+   ],
+   "name": "ENVIRONMENT_AndroidLab_2/AndroidSecurity_Section_1/Vent_T_Alien_7"
+  },
+  {
+   "inst": "1B5C6E2E",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -69.31,
+    19.6,
+    32.73
+   ],
+   "name": "ENVIRONMENT_AndroidLab_2/AndroidSecurity_Section_1/Vent_T_Alien_4"
+  },
+  {
+   "inst": "1630DB77",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -31.06,
+    23.85,
+    -5.79
+   ],
+   "name": "ENVIRONMENT_AndroidLab_2/AndroidSecurity_Section_1/Vent_T_Alien_1"
+  },
+  {
+   "inst": "1863C840",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -34.56,
+    23.85,
+    21.24
+   ],
+   "name": "ENVIRONMENT_AndroidLab_2/AndroidSecurity_Section_1/Vent_T_Alien_2"
+  },
+  {
+   "inst": "1BB351D6",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -71.81,
+    19.6,
+    48.73
+   ],
+   "name": "ENVIRONMENT_AndroidLab_2/AndroidSecurity_Section_1/Vent_T_Alien_3"
+  },
+  {
+   "inst": "6471962B",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -42.31,
+    21.6,
+    41.98
+   ],
+   "name": "ENVIRONMENT_AndroidLab_2/AndroidSecurity_Section_1/Vent_T_Alien_5"
+  },
+  {
+   "inst": "DB536799",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -27.81,
+    23.6,
+    35.48
+   ],
+   "name": "ENVIRONMENT_AndroidLab_2/AndroidSecurity_Section_1/Vent_T_Alien_6"
+  },
+  {
+   "inst": "1C76A117",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN_04",
+   "pos": [
+    -83.23,
+    19.5,
+    40.76
+   ],
+   "name": "AndroidSecurity_Section_1/Ceiling_W_L_2/Vent_T_Alien_04_1"
+  },
+  {
+   "inst": "C833E7E8",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN_04",
+   "pos": [
+    -76.33,
+    19.5,
+    33.82
+   ],
+   "name": "AndroidSecurity_Section_1/Ceiling_W_L_3/Vent_T_Alien_04_1"
+  },
+  {
+   "inst": "8210E885",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN_04",
+   "pos": [
+    -76.34,
+    19.5,
+    49.82
+   ],
+   "name": "AndroidSecurity_Section_1/Ceiling_W_L_3/Vent_T_Alien_04_1"
+  },
+  {
+   "inst": "500FD8C1",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    42.57,
+    10.44,
+    28.82
+   ],
+   "name": "ENVIRONMENT_AndroidLab_2/AndroidLabs_Section_B_1/Vent_T_Alien_1"
+  },
+  {
+   "inst": "568A3AC9",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    5.07,
+    10.44,
+    28.82
+   ],
+   "name": "ENVIRONMENT_AndroidLab_2/AndroidLabs_Section_B_1/Vent_T_Alien_2"
+  },
+  {
+   "inst": "C3873506",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    71.44,
+    9.69,
+    8.3
+   ],
+   "name": "ENVIRONMENT_AndroidLab_2/AndroidLabs_Section_B_1/Vent_T_Alien01"
+  },
+  {
+   "inst": "0E5C9759",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    60.69,
+    9.69,
+    18.8
+   ],
+   "name": "ENVIRONMENT_AndroidLab_2/AndroidLabs_Section_B_1/Vent_T_Alien02"
+  },
+  {
+   "inst": "18F5DE54",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    76.94,
+    9.69,
+    29.55
+   ],
+   "name": "ENVIRONMENT_AndroidLab_2/AndroidLabs_Section_B_1/Vent_T_Alien03"
+  },
+  {
+   "inst": "D4493EF9",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    86.44,
+    9.69,
+    17.8
+   ],
+   "name": "ENVIRONMENT_AndroidLab_2/AndroidLabs_Section_B_1/Vent_T_Alien04"
+  },
+  {
+   "inst": "396C772D",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    92.21,
+    10.25,
+    38.38
+   ],
+   "name": "AndroidLabs_Section_B_1/Ceiling_Office_C_3/Vent_T_Alien_1"
+  },
+  {
+   "inst": "C421355B",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    62.76,
+    10.25,
+    3.57
+   ],
+   "name": "AndroidLabs_Section_B_1/Ceiling_Office_C_1/Vent_T_Alien_1"
+  },
+  {
+   "inst": "7FD9378D",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    34.44,
+    -13.36,
+    15.47
+   ],
+   "name": "ENVIRONMENT_AndroidLab_2/AndroidTheatre_Section_B_1/Vent_T_Alien_4"
+  },
+  {
+   "inst": "E9126B82",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -8.95,
+    -9.06,
+    0.94
+   ],
+   "name": "ENVIRONMENT_AndroidLab_2/AndroidTheatre_Section_B_1/Vent_T_Alien_1"
+  },
+  {
+   "inst": "9A3C273F",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -11.81,
+    -12.8,
+    0.97
+   ],
+   "name": "ENVIRONMENT_AndroidLab_2/AndroidTheatre_Section_B_1/Vent_T_Alien_2"
+  },
+  {
+   "inst": "A5552EB2",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -8.08,
+    -13.07,
+    43.34
+   ],
+   "name": "ENVIRONMENT_AndroidLab_2/AndroidTheatre_Section_B_1/Vent_T_Alien_3"
+  },
+  {
+   "inst": "81E6B767",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    10.44,
+    -14.84,
+    -11.55
+   ],
+   "name": "ENVIRONMENT_AndroidLab_2/AndroidTheatre_Section_B_1/Vent_T_Alien_5"
+  },
+  {
+   "inst": "633790F5",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -30.06,
+    -11.14,
+    72.47
+   ],
+   "name": "ENVIRONMENT_AndroidLab_2/AndroidTheatre_Section_1/Vent_T_Alien_10"
+  },
+  {
+   "inst": "DE8E5CE1",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -20.07,
+    -9.57,
+    14.98
+   ],
+   "name": "ENVIRONMENT_AndroidLab_2/AndroidTheatre_Section_1/Vent_T_Alien_7"
+  },
+  {
+   "inst": "321CE37E",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -31.57,
+    -9.81,
+    26.72
+   ],
+   "name": "ENVIRONMENT_AndroidLab_2/AndroidTheatre_Section_1/Vent_T_Alien_1"
+  },
+  {
+   "inst": "524E1857",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -21.43,
+    -11.59,
+    25.35
+   ],
+   "name": "ENVIRONMENT_AndroidLab_2/AndroidTheatre_Section_1/Vent_T_Alien_2"
+  },
+  {
+   "inst": "704285F0",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -20.07,
+    -9.81,
+    35.47
+   ],
+   "name": "ENVIRONMENT_AndroidLab_2/AndroidTheatre_Section_1/Vent_T_Alien_3"
+  },
+  {
+   "inst": "47E497B8",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -36.07,
+    -15.15,
+    33.22
+   ],
+   "name": "ENVIRONMENT_AndroidLab_2/AndroidTheatre_Section_1/Vent_T_Alien_4"
+  },
+  {
+   "inst": "85042C4C",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -31.32,
+    -13.4,
+    45.97
+   ],
+   "name": "ENVIRONMENT_AndroidLab_2/AndroidTheatre_Section_1/Vent_T_Alien_5"
+  },
+  {
+   "inst": "0D3015C6",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -11.32,
+    -9.59,
+    23.97
+   ],
+   "name": "ENVIRONMENT_AndroidLab_2/AndroidTheatre_Section_1/Vent_T_Alien_6"
+  },
+  {
+   "inst": "2C255C01",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -25.57,
+    -11.15,
+    64.47
+   ],
+   "name": "ENVIRONMENT_AndroidLab_2/AndroidTheatre_Section_1/Vent_T_Alien_8"
+  },
+  {
+   "inst": "04071817",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -15.82,
+    -11.15,
+    47.97
+   ],
+   "name": "ENVIRONMENT_AndroidLab_2/AndroidTheatre_Section_1/Vent_T_Alien_9"
+  },
+  {
+   "inst": "3A88251F",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN_04",
+   "pos": [
+    -22.4,
+    -12.91,
+    9.19
+   ],
+   "name": "AndroidTheatre_Section_1/Ceiling_W_L_1/Vent_T_Alien_04_1"
+  },
+  {
+   "inst": "B75648F0",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -10.06,
+    9.68,
+    6.55
+   ],
+   "name": "ENVIRONMENT_AndroidLab_2/AndroidLabs_Section_1/Vent_T_Alien_1"
+  },
+  {
+   "inst": "606BA11C",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -10.06,
+    9.68,
+    20.3
+   ],
+   "name": "ENVIRONMENT_AndroidLab_2/AndroidLabs_Section_1/Vent_T_Alien_2"
+  },
+  {
+   "inst": "88A5F114",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -10.06,
+    9.68,
+    36.8
+   ],
+   "name": "ENVIRONMENT_AndroidLab_2/AndroidLabs_Section_1/Vent_T_Alien_3"
+  },
+  {
+   "inst": "E90F26EC",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -42.56,
+    4.53,
+    44.3
+   ],
+   "name": "ENVIRONMENT_AndroidLab_2/AndroidLabs_Section_1/Vent_T_Alien_4"
+  },
+  {
+   "inst": "84340B38",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    0.94,
+    4.44,
+    48.8
+   ],
+   "name": "ENVIRONMENT_AndroidLab_2/AndroidLabs_Section_1/Vent_T_Alien_5"
+  }
+ ],
+ "hiding_decoration": []
+}

@@ -1,0 +1,937 @@
+{
+"level": "BSP_LV426_PT02",
+"source": "section 75 tools/build_level_manifest.py: RemoteBBody --world-manifest / --flag-list / --subtree-keys MISSIONS_, build_world_scripts.py (same CathodeLib rules as world_manifest_TECH_COMMS.json and section 65)",
+"commands_sha256_level": "0F965428584A3BE1D119669DE0C653CB06C857F0E6B7260C128E7FCAC02BB340",
+"doors": [],
+"hatches": [],
+"flags": [],
+"prog": [
+{
+"id": "MISSIONS_LV426_Pt2_1/M13_Pt02/PRIMOBJ_FindSourceOfSignal",
+"type": "SetPrimaryObjective",
+"key": [
+"B6D8124B",
+"8B8544DC"
+],
+"params": {
+"title": "S(A1_OBJ_M13_1803)",
+"additional_info": "S(A1_OBJ_M13_6508)"
+}
+},
+{
+"id": "MISSIONS_LV426_Pt2_1/M13_Pt02/CLRSUBOBJ_ReturnWinch",
+"type": "ClearSubObjective",
+"key": [
+"796C3EC6",
+"8B8544DC"
+],
+"params": {
+"slot_number": "I(1)"
+}
+},
+{
+"id": "MISSIONS_LV426_Pt2_1/M13_Pt02/CLRSUBOBJ_ExploreChamber",
+"type": "ClearSubObjective",
+"key": [
+"A3A592D0",
+"8B8544DC"
+],
+"params": {}
+},
+{
+"id": "MISSIONS_LV426_Pt2_1/M13_Pt02/CLRSUBOBJ_DisableBeacon",
+"type": "ClearSubObjective",
+"key": [
+"B67F3BC6",
+"8B8544DC"
+],
+"params": {
+"slot_number": "I(1)"
+}
+},
+{
+"id": "MISSIONS_LV426_Pt2_1/M13_Pt02/CLRSUBOBJ_ExploreDerelict",
+"type": "ClearSubObjective",
+"key": [
+"C921604B",
+"8B8544DC"
+],
+"params": {
+"slot_number": "I(1)"
+}
+},
+{
+"id": "MISSIONS_LV426_Pt2_1/M13_Pt02/SETSUB_FollowSignal",
+"type": "SetSubObjective",
+"key": [
+"83580D82",
+"8B8544DC"
+],
+"params": {
+"title": "S(A1_OBJ_M13_8134)",
+"show_message": "B(False)",
+"objective_type": "E(SUB_OBJECTIVE_TYPE:2)"
+}
+},
+{
+"id": "MISSIONS_LV426_Pt2_1/M13_Pt02/SETSUB_LocateBeacon",
+"type": "SetSubObjective",
+"key": [
+"331F8780",
+"8B8544DC"
+],
+"params": {
+"title": "S(A1_OBJ_M13_8229)",
+"show_message": "B(True)",
+"objective_type": "E(SUB_OBJECTIVE_TYPE:2)",
+"slot_number": "I(1)"
+}
+},
+{
+"id": "MISSIONS_LV426_Pt2_1/M13_Pt02/SETSUB_DisableBeacon",
+"type": "SetSubObjective",
+"key": [
+"A2830636",
+"8B8544DC"
+],
+"params": {
+"title": "S(A1_OBJ_M13_2604)",
+"show_message": "B(True)",
+"objective_type": "E(SUB_OBJECTIVE_TYPE:1)",
+"slot_number": "I(1)"
+}
+},
+{
+"id": "MISSIONS_LV426_Pt2_1/M13_Pt02/SETSUB_ReturnWinch",
+"type": "SetSubObjective",
+"key": [
+"77068FEB",
+"8B8544DC"
+],
+"params": {
+"title": "S(A1_OBJ_M13_5660)",
+"objective_type": "E(SUB_OBJECTIVE_TYPE:1)",
+"slot_number": "I(1)"
+}
+},
+{
+"id": "MISSIONS_LV426_Pt2_1/M13_Pt02/SETSUB_ExploreChamber",
+"type": "SetSubObjective",
+"key": [
+"79AF22AD",
+"8B8544DC"
+],
+"params": {
+"title": "S(A1_OBJ_M13_8139)",
+"show_message": "B(True)",
+"objective_type": "E(SUB_OBJECTIVE_TYPE:4)",
+"slot_number": "I(1)"
+}
+},
+{
+"id": "MISSIONS_LV426_Pt2_1/M13_Pt02/SETSUB_EnterDerelict",
+"type": "SetSubObjective",
+"key": [
+"6F2EB286",
+"8B8544DC"
+],
+"params": {
+"title": "S(A1_OBJ_M13_1381)",
+"show_message": "B(True)",
+"objective_type": "E(SUB_OBJECTIVE_TYPE:2)"
+}
+},
+{
+"id": "MISSIONS_LV426_Pt2_1/M13_Pt02/SETSUB_ExploreDerelict",
+"type": "SetSubObjective",
+"key": [
+"F7246687",
+"8B8544DC"
+],
+"params": {
+"title": "S(A1_M1302_OBJ_2456)",
+"show_message": "B(True)",
+"objective_type": "E(SUB_OBJECTIVE_TYPE:2)"
+}
+},
+{
+"id": "MISSIONS_LV426_Pt2_1/M13_Pt02/CLRPRIMOBJ_ExploreShip",
+"type": "ClearPrimaryObjective",
+"key": [
+"C1DDDA5F",
+"8B8544DC"
+],
+"params": {}
+},
+{
+"id": "MISSIONS_LV426_Pt2_1/AMB_01_MissionComplete/ClearSubObjective_1",
+"type": "ClearSubObjective",
+"key": [
+"E609F591",
+"F3F36FA7"
+],
+"params": {}
+},
+{
+"id": "MISSIONS_LV426_Pt2_1/AMB_01_MissionComplete/ClearSubObjective_2",
+"type": "ClearSubObjective",
+"key": [
+"1638DAB3",
+"F3F36FA7"
+],
+"params": {
+"slot_number": "I(1)"
+}
+},
+{
+"id": "MISSIONS_LV426_Pt2_1/AMB_01_MissionComplete/ClearSubObjective_3",
+"type": "ClearSubObjective",
+"key": [
+"1CBA8742",
+"F3F36FA7"
+],
+"params": {
+"slot_number": "I(2)"
+}
+},
+{
+"id": "MISSIONS_LV426_Pt2_1/AMB_01_MissionComplete/ClearSubObjective_4",
+"type": "ClearSubObjective",
+"key": [
+"22538FB7",
+"F3F36FA7"
+],
+"params": {
+"slot_number": "I(3)"
+}
+},
+{
+"id": "MISSIONS_LV426_Pt2_1/AMB_01_MissionComplete/ClearPrimaryObjective_1",
+"type": "ClearPrimaryObjective",
+"key": [
+"74B3F265",
+"F3F36FA7"
+],
+"params": {}
+},
+{
+"id": "MISSIONS_LV426_Pt2_1/M13Pt02_MissionComplete/ClearSubObjective_1",
+"type": "ClearSubObjective",
+"key": [
+"E609F591",
+"C93F2B6B"
+],
+"params": {}
+},
+{
+"id": "MISSIONS_LV426_Pt2_1/M13Pt02_MissionComplete/ClearSubObjective_2",
+"type": "ClearSubObjective",
+"key": [
+"1638DAB3",
+"C93F2B6B"
+],
+"params": {
+"slot_number": "I(1)"
+}
+},
+{
+"id": "MISSIONS_LV426_Pt2_1/M13Pt02_MissionComplete/ClearSubObjective_3",
+"type": "ClearSubObjective",
+"key": [
+"1CBA8742",
+"C93F2B6B"
+],
+"params": {
+"slot_number": "I(2)"
+}
+},
+{
+"id": "MISSIONS_LV426_Pt2_1/M13Pt02_MissionComplete/ClearSubObjective_4",
+"type": "ClearSubObjective",
+"key": [
+"22538FB7",
+"C93F2B6B"
+],
+"params": {
+"slot_number": "I(3)"
+}
+},
+{
+"id": "MISSIONS_LV426_Pt2_1/M13Pt02_MissionComplete/ClearPrimaryObjective_1",
+"type": "ClearPrimaryObjective",
+"key": [
+"74B3F265",
+"C93F2B6B"
+],
+"params": {}
+}
+],
+"scripts": [
+{
+"id": "PTB_InsideDerelict>What_are_we_gonna_find.start",
+"key": [
+"8B17B71B",
+"8B8544DC"
+],
+"input": "start",
+"source": "PTB_InsideDerelict",
+"before": [
+{
+"name": "CollisionBarrier_2",
+"key": [
+"A69E7DA1",
+"8B8544DC"
+],
+"input": "enable"
+},
+{
+"name": "PTB_InsideDerelict",
+"key": [
+"C51CAE9F",
+"8B8544DC"
+],
+"input": "disable"
+}
+],
+"host_only": false,
+"once": true
+},
+{
+"id": "PTB_OpeningAhead>anim_SetupWinch.start",
+"key": [
+"0E6E6600",
+"8B8544DC"
+],
+"input": "start",
+"source": "PTB_OpeningAhead",
+"before": [
+{
+"name": "A1_M1302_MEE_0080",
+"key": [
+"E54FE936",
+"8B8544DC"
+],
+"input": "start"
+},
+{
+"name": "PTB_OpeningAhead",
+"key": [
+"D79B6A2A",
+"8B8544DC"
+],
+"input": "disable"
+}
+],
+"host_only": false,
+"once": true
+},
+{
+"id": "m13_pt2_scene_1.start",
+"key": [
+"04AAF9F0",
+"8B8544DC"
+],
+"input": "start",
+"source": "native chain",
+"before": [],
+"host_only": true,
+"alien_s": 0.0
+},
+{
+"id": "DisableBeacon.start",
+"key": [
+"2A78FE1B",
+"8B8544DC"
+],
+"input": "start",
+"source": "native chain",
+"before": [],
+"host_only": true,
+"alien_s": 0.0
+},
+{
+"id": "m13_pt2_scene_1.finished>ONCE_SubObj_GetInsideShip_5.trigger",
+"key": [
+"0DBC74C4",
+"8B8544DC"
+],
+"input": "trigger",
+"source": "m13_pt2_scene_1",
+"before": [],
+"host_only": false,
+"kind": "scene_event"
+},
+{
+"id": "PlayerTriggerBox_10>BIND_Heyst_PairBoost1.trigger",
+"key": [
+"F3BDCCE9",
+"8B8544DC"
+],
+"input": "trigger",
+"source": "PlayerTriggerBox_10",
+"before": [
+{
+"name": "PlayerTriggerBox_10",
+"key": [
+"589E488F",
+"8B8544DC"
+],
+"input": "disable"
+}
+],
+"host_only": false,
+"kind": "npc_volume",
+"once": true,
+"s112_binds": "10D02134"
+},
+{
+"id": "ANIM_Heyst_PairBoost1Idle.command_started>PTB_PairBoostActivate.enable",
+"key": [
+"52DFF2AE",
+"8B8544DC"
+],
+"input": "enable",
+"source": "ANIM_Heyst_PairBoost1Idle",
+"before": [],
+"host_only": true,
+"kind": "event_chain",
+"s108_npc_host": true,
+"s112_actor": "10D02134",
+"s112_src": "cmd"
+},
+{
+"id": "ANIM_PlyrPairBoost1UpIntro.finished>PlayerTriggerBox_10.enable",
+"key": [
+"589E488F",
+"8B8544DC"
+],
+"input": "enable",
+"source": "ANIM_PlyrPairBoost1UpIntro",
+"before": [],
+"host_only": false,
+"kind": "event_chain"
+},
+{
+"id": "CMD_FollowJobsHeyst.stop_applied>PURSUIT_HeystJockey.trigger",
+"key": [
+"A9A5BD5E",
+"8B8544DC"
+],
+"input": "trigger",
+"source": "CMD_FollowJobsHeyst",
+"before": [],
+"host_only": true,
+"kind": "event_chain",
+"s108_npc_host": true,
+"s112_actor": "E1127D0F",
+"s112_src": "cmd"
+},
+{
+"id": "CMD_FollowJobsLewis.stop_applied>PURSUIT_FosterJockey.trigger",
+"key": [
+"708B3ADB",
+"8B8544DC"
+],
+"input": "trigger",
+"source": "CMD_FollowJobsLewis",
+"before": [],
+"host_only": true,
+"kind": "event_chain",
+"s108_npc_host": true,
+"s112_actor": "A8E9988C",
+"s112_src": "cmd"
+},
+{
+"id": "CMD_FollowJobsMeeks.stop_applied>NPC_SetPursuitArea_4.trigger",
+"key": [
+"1FF63A0C",
+"8B8544DC"
+],
+"input": "trigger",
+"source": "CMD_FollowJobsMeeks",
+"before": [],
+"host_only": true,
+"kind": "event_chain",
+"s108_npc_host": true,
+"s112_actor": "10D02134",
+"s112_src": "cmd"
+},
+{
+"id": "DisableBeacon.DisableBeacon>Lighting_Trigger.trigger",
+"key": [
+"B6C6DA47",
+"8B8544DC"
+],
+"input": "trigger",
+"source": "DisableBeacon",
+"before": [
+{
+"name": "PTB_LookAtBeacon",
+"key": [
+"2824987D",
+"8B8544DC"
+],
+"input": "disable"
+}
+],
+"host_only": false,
+"kind": "event_chain",
+"native_both": true,
+"s109_cage_both": true
+},
+{
+"id": "DisableBeacon.animation_finished>BIND_InteractBeacon_1.trigger",
+"key": [
+"3FC79140",
+"8B8544DC"
+],
+"input": "trigger",
+"source": "DisableBeacon",
+"before": [],
+"host_only": false,
+"kind": "event_chain",
+"native_both": true,
+"s109_cage_both": true
+},
+{
+"id": "FadeIn_2secs.on_finished>BIND_FollowHeyst.trigger",
+"key": [
+"76AAB730",
+"8B8544DC"
+],
+"input": "trigger",
+"source": "FadeIn_2secs",
+"before": [
+{
+"name": "BIND_FollowLewis",
+"key": [
+"7ACBED78",
+"8B8544DC"
+],
+"input": "trigger"
+},
+{
+"name": "BIND_FollowMeeks",
+"key": [
+"D2F108AE",
+"8B8544DC"
+],
+"input": "trigger"
+}
+],
+"host_only": false,
+"kind": "event_chain",
+"s112_binds": "E1127D0F"
+},
+{
+"id": "GOTO_HeystToNest.succeeded>NPC_SetPursuitArea_5.trigger",
+"key": [
+"7E7AD3C5",
+"8B8544DC"
+],
+"input": "trigger",
+"source": "GOTO_HeystToNest",
+"before": [],
+"host_only": true,
+"kind": "event_chain",
+"s108_npc_host": true,
+"s112_actor": "E1127D0F",
+"s112_src": "cmd"
+},
+{
+"id": "HOLSTER_InteractBeacon_1.failed>PTB_TriggerCheckpointPostBeacon.enable",
+"key": [
+"E638966F",
+"8B8544DC"
+],
+"input": "enable",
+"source": "HOLSTER_InteractBeacon_1",
+"before": [],
+"host_only": true,
+"kind": "event_chain",
+"s108_npc_host": true
+},
+{
+"id": "PreStartMissionSetup.LevelLoaded>Enter main room after beacon off.disable",
+"key": [
+"F6BDDC57",
+"8B8544DC"
+],
+"input": "disable",
+"source": "PreStartMissionSetup",
+"before": [],
+"host_only": false,
+"kind": "event_chain",
+"native_both": true,
+"s108_load": true
+},
+{
+"id": "m13_pt2_scene_1.finished>BIND_TeleportAfterWinch.trigger",
+"key": [
+"07B1B625",
+"8B8544DC"
+],
+"input": "trigger",
+"source": "m13_pt2_scene_1",
+"before": [
+{
+"name": "A1_M1302_FOS_7849",
+"key": [
+"56D3C6D7",
+"8B8544DC"
+],
+"input": "start"
+}
+],
+"host_only": false,
+"kind": "event_chain",
+"native_both": true,
+"s109_cage_both": true
+},
+{
+"id": "m13_pt2_scene_1.started>LogicDelay_1.trigger",
+"key": [
+"640C0B35",
+"8B8544DC"
+],
+"input": "trigger",
+"source": "m13_pt2_scene_1",
+"before": [],
+"host_only": false,
+"kind": "event_chain",
+"native_both": true,
+"s109_cage_both": true
+},
+{
+"id": "PTB_EnterJockeyChamber>DELAY_CP_SeenJockey.trigger",
+"key": [
+"5A45FAB5",
+"8B8544DC"
+],
+"input": "trigger",
+"source": "PTB_EnterJockeyChamber",
+"before": [
+{
+"name": "PTB_EnterJockeyChamber",
+"key": [
+"09C811A3",
+"8B8544DC"
+],
+"input": "disable"
+}
+],
+"host_only": false,
+"kind": "volume_chain",
+"once": true
+},
+{
+"id": "PTB_SigScanEnterJockeyRoom>PTB_SigScanLeaveJockeyRoom.enable",
+"key": [
+"A492B425",
+"8B8544DC"
+],
+"input": "enable",
+"source": "PTB_SigScanEnterJockeyRoom",
+"before": [
+{
+"name": "PTB_SigScanEnterJockeyRoom",
+"key": [
+"A4F98C7F",
+"8B8544DC"
+],
+"input": "disable"
+}
+],
+"host_only": false,
+"kind": "volume_chain"
+},
+{
+"id": "PTB_SigScanLeaveJockeyRoom>PTB_SigScanEnterJockeyRoom.enable",
+"key": [
+"A4F98C7F",
+"8B8544DC"
+],
+"input": "enable",
+"source": "PTB_SigScanLeaveJockeyRoom",
+"before": [
+{
+"name": "PTB_SigScanLeaveJockeyRoom",
+"key": [
+"A492B425",
+"8B8544DC"
+],
+"input": "disable"
+}
+],
+"host_only": false,
+"kind": "volume_chain"
+},
+{
+"id": "PTB_SigScanPos1ToExt>PTB_SigScanPos1ToInt.enable",
+"key": [
+"0A482DFA",
+"8B8544DC"
+],
+"input": "enable",
+"source": "PTB_SigScanPos1ToExt",
+"before": [
+{
+"name": "PTB_SigScanPos1ToExt",
+"key": [
+"2B33F517",
+"8B8544DC"
+],
+"input": "disable"
+}
+],
+"host_only": false,
+"kind": "volume_chain"
+},
+{
+"id": "PTB_SigScanPos1ToInt>PTB_SigScanPos1ToExt.enable",
+"key": [
+"2B33F517",
+"8B8544DC"
+],
+"input": "enable",
+"source": "PTB_SigScanPos1ToInt",
+"before": [
+{
+"name": "PTB_SigScanPos1ToInt",
+"key": [
+"0A482DFA",
+"8B8544DC"
+],
+"input": "disable"
+}
+],
+"host_only": false,
+"kind": "volume_chain"
+},
+{
+"id": "PTB_StrapInConvo>A1_M1302_MEE_3547.start",
+"key": [
+"306352C6",
+"8B8544DC"
+],
+"input": "start",
+"source": "PTB_StrapInConvo",
+"before": [
+{
+"name": "PTB_StrapInConvo",
+"key": [
+"90FE49A1",
+"8B8544DC"
+],
+"input": "disable"
+}
+],
+"host_only": false,
+"kind": "volume_chain",
+"once": true
+},
+{
+"id": "PTB_TriggerCheckpointPostBeacon>DELAY_CP_DisableBeacon.trigger",
+"key": [
+"33496B69",
+"8B8544DC"
+],
+"input": "trigger",
+"source": "PTB_TriggerCheckpointPostBeacon",
+"before": [
+{
+"name": "PTB_TriggerCheckpointPostBeacon",
+"key": [
+"E638966F",
+"8B8544DC"
+],
+"input": "disable"
+}
+],
+"host_only": false,
+"kind": "volume_chain",
+"once": true
+},
+{
+"id": "PlayerTriggerBox_3>A1_M1302_MAR_4580.start",
+"key": [
+"C5249538",
+"8B8544DC"
+],
+"input": "start",
+"source": "PlayerTriggerBox_3",
+"before": [
+{
+"name": "PlayerTriggerBox_3",
+"key": [
+"5124CBCA",
+"8B8544DC"
+],
+"input": "disable"
+}
+],
+"host_only": false,
+"kind": "volume_chain",
+"once": true
+},
+{
+"id": "USE_InteractBeacon>BIND_InteractBeacon.trigger",
+"key": [
+"AA631BBB",
+"8B8544DC"
+],
+"input": "trigger",
+"source": "USE_InteractBeacon",
+"before": [],
+"host_only": false,
+"kind": "use_chain"
+},
+{
+"id": "USE_UseWinch>BIND_UseWinch.trigger",
+"key": [
+"AFAB18D7",
+"8B8544DC"
+],
+"input": "trigger",
+"source": "USE_UseWinch",
+"before": [],
+"host_only": false,
+"kind": "use_chain"
+},
+{
+"id": "VIEWCONE_LookAtBeacon.enter>FoundBeacon.start",
+"key": [
+"C1FF7DA9",
+"8B8544DC"
+],
+"input": "start",
+"source": "VIEWCONE_LookAtBeacon",
+"before": [],
+"host_only": false,
+"kind": "player_cond",
+"phase": "M13"
+},
+{
+"id": "MoviePlayer_1.trigger",
+"key": [
+"B6ACD2BF",
+"8B8544DC"
+],
+"input": "trigger",
+"source": "movie",
+"before": [
+{
+"name": "PTB_TriggerCheckpointPostBeacon",
+"key": [
+"E638966F",
+"8B8544DC"
+],
+"input": "disable"
+}
+],
+"host_only": false,
+"kind": "movie_start",
+"phase": "M13",
+"consume": [
+"PTB_TriggerCheckpointPostBeacon"
+],
+"once": true,
+"s109b_enable_once": true
+},
+{
+"id": "PTB_MoveIntoDerelict>THINK_FollowExterior.stop",
+"key": [
+"99F34823",
+"8B8544DC"
+],
+"input": "stop",
+"source": "PTB_MoveIntoDerelict",
+"before": [
+{
+"name": "PTB_MoveIntoDerelict",
+"key": [
+"DB4180FC",
+"8B8544DC"
+],
+"input": "disable"
+}
+],
+"host_only": false,
+"kind": "volume_once",
+"once": true,
+"phase": "M13",
+"s106": true
+}
+],
+"player_cond": {
+"source": "section 100 tools/add_player_conditions.py (appended after the 31 existing entries)",
+"n": 0
+},
+"movies": [
+{
+"id": "FinalCutscene",
+"key": [
+"73036D5D",
+"8B8544DC"
+],
+"file": "Movies/cutscene_25.usm",
+"started": {
+"key": [
+"C921604B",
+"8B8544DC"
+],
+"input": "trigger",
+"name": "CLRSUBOBJ_ExploreDerelict"
+},
+"skipped": {
+"key": [
+"4AED7A0E",
+"8B8544DC"
+],
+"input": "trigger",
+"name": "Music_Silence_3"
+},
+"finished": {
+"key": [
+"0704DED0",
+"8B8544DC"
+],
+"input": "trigger",
+"name": "Default"
+},
+"start_shared": false
+},
+{
+"id": "MoviePlayer_1",
+"key": [
+"B6ACD2BF",
+"8B8544DC"
+],
+"file": "Movies/cutscene_25.usm",
+"started": null,
+"skipped": null,
+"finished": null,
+"start_shared": true
+}
+],
+"s106_scripts": {
+"source": "section 106 tools/add_missing_scripts.py (appended after the 31 existing entries)",
+"n": 1,
+"kinds": {
+"volume_once": 1
+},
+"movie_consume": []
+},
+"s108_merged": [
+{
+"s109_once": [
+"PlayerTriggerBox_10>BIND_Heyst_PairBoost1.trigger"
+]
+},
+{
+"s109b_enable_once": [
+"MoviePlayer_1.trigger"
+]
+}
+]
+}

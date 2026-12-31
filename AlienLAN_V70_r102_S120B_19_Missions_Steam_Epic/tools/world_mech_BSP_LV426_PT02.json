@@ -1,0 +1,14 @@
+{
+ "level": "BSP_LV426_PT02",
+ "source": "section 107 tools/build_mech_world.py",
+ "time_var": "EA109F47",
+ "main_cmd": "B6A1470C",
+ "exit_cmd": "5B291487",
+ "families": {},
+ "sites": {},
+ "pickups": {},
+ "pickup_sites": {},
+ "drivers": {},
+ "driver_parents": {},
+ "driver_families": {}
+}

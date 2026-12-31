@@ -1,0 +1,120 @@
+{
+ "level": "HAB_SHOPPINGCENTRE",
+ "source": "section 101 tools/build_level_world.py (section 47 / 76 rule: CathodeLib walk of the level COMMANDS.PAK, TECH_COMMS templates) ; section 104: lockers marked Is_decoration by the native script left out (hiding_decoration)",
+ "commands_sha256": "CBFA91B2EDDA5CDC715EE72E803F5FE22243E0F0C332DBF74C975A5515AA9093",
+ "saves": [
+  "098DAE68",
+  "ED7C197E",
+  "D29FB2A9",
+  "8E6CE56F",
+  "CD525BF7"
+ ],
+ "saves_pos": [
+  [
+   39.03,
+   14.44,
+   -19.65
+  ],
+  [
+   14.09,
+   18.22,
+   63.65
+  ],
+  [
+   -39.67,
+   20.5,
+   55.48
+  ],
+  [
+   -69.15,
+   20.5,
+   6.05
+  ],
+  [
+   -107.89,
+   21.39,
+   -37.04
+  ]
+ ],
+ "saves_name": [
+  "ENVIRONMENT_ShoppingCentre_1/Save_Terminal_1",
+  "ENVIRONMENT_ShoppingCentre_1/Save_Terminal_2",
+  "ENVIRONMENT_ShoppingCentre_1/Save_Terminal_3",
+  "ENVIRONMENT_ShoppingCentre_1/Save_Terminal_4",
+  "ENVIRONMENT_ShoppingCentre_1/Save_Terminal_5"
+ ],
+ "hiding": [],
+ "alien_vents": [
+  {
+   "inst": "9A224A80",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    25.8,
+    21.16,
+    32.76
+   ],
+   "name": "ENVIRONMENT_ShoppingCentre_1/MHQ_Upper_1/Vent_T_Alien"
+  },
+  {
+   "inst": "94B1580E",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    38.31,
+    18.18,
+    -23.88
+   ],
+   "name": "Transit_Station_1/Transit_Station_CeilingShopping01/Vent_T_Alien"
+  },
+  {
+   "inst": "539D6F9F",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    54.39,
+    18.18,
+    -39.97
+   ],
+   "name": "Transit_Station_1/Transit_Station_CeilingShopping01/Vent_T_Alien01"
+  },
+  {
+   "inst": "4BF5BE77",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    59.33,
+    18.18,
+    -35.03
+   ],
+   "name": "Transit_Station_1/Transit_Station_CeilingShopping01/Vent_T_Alien02"
+  },
+  {
+   "inst": "CC2F3C95",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    43.25,
+    18.18,
+    -18.93
+   ],
+   "name": "Transit_Station_1/Transit_Station_CeilingShopping01/Vent_T_Alien03"
+  },
+  {
+   "inst": "D2222A86",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    20.8,
+    21.35,
+    -16.25
+   ],
+   "name": "ENVIRONMENT_ShoppingCentre_1/Vent_T_Alien_1"
+  },
+  {
+   "inst": "409C7D2E",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -115.71,
+    25.46,
+    -27.49
+   ],
+   "name": "ENVIRONMENT_ShoppingCentre_1/Shopping_Center_1/Vent_T_Alien"
+  }
+ ],
+ "hiding_decoration": []
+}

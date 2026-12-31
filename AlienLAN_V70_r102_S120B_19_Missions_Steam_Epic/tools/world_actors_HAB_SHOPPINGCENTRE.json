@@ -1,0 +1,1332 @@
+{
+ "level": "HAB_SHOPPINGCENTRE",
+ "source": "section 98 tools/build_actor_catalogue.py (CathodeLib walk from the entry point, Steam original)",
+ "actors": [
+  {
+   "id": "MISSIONS_ShoppingCentre_1/M14_Pt01/Waits_1",
+   "key": [
+    "B360341C",
+    "44D9410E"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\WAITS",
+   "category": "human",
+   "control": "actor",
+   "mission": "M14_Pt01",
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "WAIT",
+     "anim_set": "WAIT",
+     "attribute_set": "CIVILIAN",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    18.533,
+    18.218,
+    72.264
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/M16_Part_02_1/Civilian_Riot_NPC_Pistol_Adam",
+   "key": [
+    "B360341C",
+    "1C807374"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\RIOT\\CIVILIAN_RIOT_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "M16_Part_02_1",
+   "characters": [],
+   "pos": [
+    -48.64,
+    20.529,
+    -8.265
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/M16_Part_02_1/Civilian_Riot_NPC_Pistol_Tyrone",
+   "key": [
+    "B360341C",
+    "4DB8A0E5"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\RIOT\\CIVILIAN_RIOT_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "M16_Part_02_1",
+   "characters": [],
+   "pos": [
+    -19.166,
+    20.529,
+    32.452
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/M16_Part_02_1/Civilian_Riot_NPC_Shotgun_MENDEZ",
+   "key": [
+    "B360341C",
+    "E7BCDB16"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\RIOT\\CIVILIAN_RIOT_NPC_SHOTGUN",
+   "category": "human",
+   "control": "ai",
+   "mission": "M16_Part_02_1",
+   "characters": [],
+   "pos": [
+    -53.667,
+    15.752,
+    -7.924
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/M16_Part_02_1/[M16]Worker_NPC_9",
+   "key": [
+    "B360341C",
+    "D4EA3C04"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC",
+   "category": "human",
+   "control": "ai",
+   "mission": "M16_Part_02_1",
+   "characters": [],
+   "pos": [
+    -54.708,
+    15.772,
+    -9.478
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/M16_Part_02_1/[M16]Worker_NPC_7",
+   "key": [
+    "B360341C",
+    "FAD201BF"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC",
+   "category": "human",
+   "control": "ai",
+   "mission": "M16_Part_02_1",
+   "characters": [],
+   "pos": [
+    -21.015,
+    20.526,
+    30.436
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/M16_Part_02_1/[M16]Worker_NPC_3",
+   "key": [
+    "B360341C",
+    "1F019D92"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC",
+   "category": "human",
+   "control": "ai",
+   "mission": "M16_Part_02_1",
+   "characters": [],
+   "pos": [
+    -50.603,
+    20.529,
+    -7.988
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/M16_Part_02_1/[M16]Worker_NPC_6",
+   "key": [
+    "B360341C",
+    "663F64A0"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC",
+   "category": "human",
+   "control": "ai",
+   "mission": "M16_Part_02_1",
+   "characters": [],
+   "pos": [
+    -22.146,
+    20.529,
+    29.271
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/M16_Part_02_1/[M16]Worker_NPC_1",
+   "key": [
+    "B360341C",
+    "66DCD2AB"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC",
+   "category": "human",
+   "control": "ai",
+   "mission": "M16_Part_02_1",
+   "characters": [],
+   "pos": [
+    -48.297,
+    20.529,
+    -13.168
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/M16_Part_02_1/[M16]Worker_NPC_2",
+   "key": [
+    "B360341C",
+    "4B73464A"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC",
+   "category": "human",
+   "control": "ai",
+   "mission": "M16_Part_02_1",
+   "characters": [],
+   "pos": [
+    -50.813,
+    20.533,
+    -13.163
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/M16_Part_02_1/Ricardo_2",
+   "key": [
+    "B360341C",
+    "CCD8EE02"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\RICARDO",
+   "category": "human",
+   "control": "actor",
+   "mission": "M16_Part_02_1",
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "RICARDO",
+     "anim_set": "RICARDO",
+     "attribute_set": "CUTSCENE",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    14.581,
+    18.256,
+    52.729
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/M16_Part_02_1/Android_NPC_2",
+   "key": [
+    "B360341C",
+    "5A156168"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "M16_Part_02_1",
+   "characters": [],
+   "pos": [
+    -3.564,
+    18.492,
+    -8.554
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/M16_Part_02_1/Android_NPC_3",
+   "key": [
+    "B360341C",
+    "46878043"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "M16_Part_02_1",
+   "characters": [],
+   "pos": [
+    43.697,
+    14.476,
+    -24.371
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/M16_Part_02_1/Android_NPC_1",
+   "key": [
+    "B360341C",
+    "53F2202F"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "M16_Part_02_1",
+   "characters": [],
+   "pos": [
+    -8.277,
+    15.764,
+    26.29
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/M16_Part_02_1/[M16]_Android_NPC_1",
+   "key": [
+    "B360341C",
+    "10BBDC48"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "M16_Part_02_1",
+   "characters": [],
+   "pos": [
+    -30.24,
+    15.245,
+    18.151
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/M16_Part_02_1/Android_NPC_SPARE",
+   "key": [
+    "B360341C",
+    "093577AE"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "M16_Part_02_1",
+   "characters": [],
+   "pos": [
+    -57.893,
+    20.503,
+    -31.464
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/M16_Part_02_1/[M16]_Android_NPC_1",
+   "key": [
+    "B360341C",
+    "EEB68055"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "M16_Part_02_1",
+   "characters": [],
+   "pos": [
+    -34.623,
+    20.002,
+    -4.992
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/M16_Part_02_1/[M16]_Android_NPC_4",
+   "key": [
+    "B360341C",
+    "5F23E8DB"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "M16_Part_02_1",
+   "characters": [],
+   "pos": [
+    -23.163,
+    20.016,
+    22.345
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/M16_Part_02_1/[M16]_Android_NPC_5",
+   "key": [
+    "B360341C",
+    "77533BD5"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "M16_Part_02_1",
+   "characters": [],
+   "pos": [
+    -50.138,
+    21.301,
+    66.89
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/M16_Part_02_1/[M16]_Android_NPC",
+   "key": [
+    "B360341C",
+    "35EFFBD3"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "M16_Part_02_1",
+   "characters": [],
+   "pos": [
+    -11.04,
+    16.502,
+    73.597
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/M12_Pt03/Waits_1",
+   "key": [
+    "B360341C",
+    "96AD1C01"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\WAITS",
+   "category": "human",
+   "control": "actor",
+   "mission": "M12_Pt03",
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "WAIT",
+     "anim_set": "WAIT",
+     "attribute_set": "CIVILIAN",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    13.966,
+    18.281,
+    71.584
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/AIRPORTLIFT_Worker_Pistol1",
+   "key": [
+    "B360341C",
+    "F48D609E"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    -109.507,
+    20.515,
+    -13.995
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/MARSHOUTER_Worker_Pistol3",
+   "key": [
+    "B360341C",
+    "F183F048"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    22.079,
+    17.027,
+    31.764
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/AIRPORTLIFT_Worker_Pistol2",
+   "key": [
+    "B360341C",
+    "FC9CE949"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    -110.507,
+    20.515,
+    -12.995
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/AIRPORTLIFT_Worker_Pistol3",
+   "key": [
+    "B360341C",
+    "7209424E"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    -108.507,
+    20.515,
+    -12.995
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/AIRPORTLIFT_Worker_Pistol4",
+   "key": [
+    "B360341C",
+    "4513BC93"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    -109.507,
+    20.515,
+    -12.995
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/TRANSIT_Worker_Pistol1",
+   "key": [
+    "B360341C",
+    "C9D81827"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    51.696,
+    14.476,
+    -26.209
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/TRANSIT_Worker_Pistol2",
+   "key": [
+    "B360341C",
+    "64244015"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    51.696,
+    14.476,
+    -24.795
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/TRANSIT_Worker_Pistol3",
+   "key": [
+    "B360341C",
+    "BFDF339F"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    53.11,
+    14.476,
+    -26.209
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/TRANSIT_Worker_Pistol4",
+   "key": [
+    "B360341C",
+    "8179CCA8"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    52.403,
+    14.476,
+    -25.502
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/MARSHOUTER_Worker_Pistol2",
+   "key": [
+    "B360341C",
+    "F7EA341D"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    22.079,
+    17.027,
+    33.764
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/MARSHOUTER_Worker_Pistol1",
+   "key": [
+    "B360341C",
+    "A0C32A33"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    21.079,
+    17.027,
+    32.764
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/MARSHOUTER_Worker_Pistol4",
+   "key": [
+    "B360341C",
+    "971FAB56"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    22.079,
+    17.027,
+    32.764
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/AIRPORTLIFT_Worker_Pistol5",
+   "key": [
+    "B360341C",
+    "5C09183C"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    -108.507,
+    20.515,
+    -13.995
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/TRANSIT_Worker_Pistol5",
+   "key": [
+    "B360341C",
+    "EA63E8AA"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    52.403,
+    14.476,
+    -26.916
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/MARSHOUTER_Worker_Pistol5",
+   "key": [
+    "B360341C",
+    "95887F63"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    21.079,
+    17.027,
+    31.764
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/BackstagePlayerDetection/BackstageAlien",
+   "key": [
+    "B360341C",
+    "EDEE9A4B"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ALIEN\\XENOMORPH_NPC",
+   "category": "xenomorph",
+   "control": "helper",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    -31.056,
+    26.009,
+    18.922
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/AIRPORTLIFT_Android2",
+   "key": [
+    "B360341C",
+    "ED2D2791"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    -110.342,
+    20.515,
+    -15.991
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/AIRPORTLIFT_Android1",
+   "key": [
+    "B360341C",
+    "99565947"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    -108.842,
+    20.515,
+    -15.991
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/TRANSIT_Android1",
+   "key": [
+    "B360341C",
+    "7F361DED"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    44.817,
+    14.476,
+    -33.913
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/TRANSIT_Android2",
+   "key": [
+    "B360341C",
+    "29932FFC"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    43.933,
+    14.476,
+    -33.029
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/DRYDOCKLIFT_Android1",
+   "key": [
+    "B360341C",
+    "C1258C1C"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    25.457,
+    18.263,
+    32.161
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/DRYDOCKLIFT_Android2",
+   "key": [
+    "B360341C",
+    "B4B14437"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    25.457,
+    18.263,
+    33.411
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/AIRPORTLIFT_Worker_Shotgun",
+   "key": [
+    "B360341C",
+    "C811035F"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_SHOTGUN",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [
+    {
+     "character_type": "CIVILIAN",
+     "display_model": "WORKER",
+     "anim_set": "MALE",
+     "attribute_set": "CIVILIAN",
+     "alliance_group": "ALLIANCE_GROUP -> 5"
+    }
+   ],
+   "pos": [
+    -110.507,
+    20.515,
+    -13.995
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/TRANSIT_Worker_Shotgun",
+   "key": [
+    "B360341C",
+    "E135AC12"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_SHOTGUN",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [
+    {
+     "character_type": "CIVILIAN",
+     "display_model": "WORKER",
+     "anim_set": "MALE",
+     "attribute_set": "CIVILIAN",
+     "alliance_group": "ALLIANCE_GROUP -> 5"
+    }
+   ],
+   "pos": [
+    50.989,
+    14.476,
+    -25.502
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/MARSHOUTER_Worker_Shotgun",
+   "key": [
+    "B360341C",
+    "9ABB95F2"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_SHOTGUN",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [
+    {
+     "character_type": "CIVILIAN",
+     "display_model": "WORKER",
+     "anim_set": "MALE",
+     "attribute_set": "CIVILIAN",
+     "alliance_group": "ALLIANCE_GROUP -> 5"
+    }
+   ],
+   "pos": [
+    21.079,
+    17.027,
+    33.764
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_ShoppingCentre_1/MHQ_Upper_1/NASSER",
+   "key": [
+    "B360341C",
+    "3DD9D27E"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC",
+   "category": "human",
+   "control": "ai",
+   "mission": null,
+   "characters": [],
+   "pos": [
+    15.871,
+    18.256,
+    52.028
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_ShoppingCentre_1/MHQ_Upper_1/BECKY_W",
+   "key": [
+    "B360341C",
+    "8C963F80"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC",
+   "category": "human",
+   "control": "ai",
+   "mission": null,
+   "characters": [],
+   "pos": [
+    14.972,
+    18.316,
+    45.12
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_ShoppingCentre_1/MHQ_Upper_1/JON_C",
+   "key": [
+    "B360341C",
+    "26911C50"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC",
+   "category": "human",
+   "control": "ai",
+   "mission": null,
+   "characters": [],
+   "pos": [
+    16.514,
+    18.256,
+    49.829
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_ShoppingCentre_1/MHQ_Upper_1/ANDY_B",
+   "key": [
+    "B360341C",
+    "B4755638"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC",
+   "category": "human",
+   "control": "ai",
+   "mission": null,
+   "characters": [],
+   "pos": [
+    16.345,
+    18.329,
+    48.135
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_ShoppingCentre_1/MHQ_Upper_1/Taylor_1",
+   "key": [
+    "B360341C",
+    "D99E2F0F"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\TAYLOR",
+   "category": "human",
+   "control": "actor",
+   "mission": null,
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "TAYLOR",
+     "anim_set": "TAYLOR",
+     "attribute_set": "CUTSCENE",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    7.35,
+    18.255,
+    71.544
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_ShoppingCentre_1/MHQ_Upper_1/Taylor",
+   "key": [
+    "B360341C",
+    "C7E640E5"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\TAYLOR",
+   "category": "human",
+   "control": "actor",
+   "mission": null,
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "TAYLOR",
+     "anim_set": "TAYLOR",
+     "attribute_set": "CUTSCENE",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    0.862,
+    18.243,
+    72.527
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_ShoppingCentre_1/MHQ_Upper_1/Marlow_1",
+   "key": [
+    "B360341C",
+    "C9664597"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\MARLOW",
+   "category": "human",
+   "control": "actor",
+   "mission": null,
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "MARLOW",
+     "anim_set": "MARLOW",
+     "attribute_set": "CUTSCENE",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    24.789,
+    18.262,
+    75.477
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_ShoppingCentre_1/MHQ_Upper_1/Ricardo_ambient",
+   "key": [
+    "B360341C",
+    "A230EF7A"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\RICARDO",
+   "category": "human",
+   "control": "actor",
+   "mission": null,
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "RICARDO",
+     "anim_set": "RICARDO",
+     "attribute_set": "CUTSCENE",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    16.036,
+    18.259,
+    87.06
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_ShoppingCentre_1/MHQ_Upper_1/Samuels_1",
+   "key": [
+    "B360341C",
+    "195428D0"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\SAMUELS",
+   "category": "android",
+   "control": "actor",
+   "mission": null,
+   "characters": [
+    {
+     "character_type": "ANDROID",
+     "display_model": "SAMUELS",
+     "anim_set": "SAMUELS",
+     "attribute_set": "CUTSCENE",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    8.99,
+    18.255,
+    69.061
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_ShoppingCentre_1/MHQ_Upper_1/Samuels",
+   "key": [
+    "B360341C",
+    "AD64CA38"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\SAMUELS",
+   "category": "android",
+   "control": "actor",
+   "mission": null,
+   "characters": [
+    {
+     "character_type": "ANDROID",
+     "display_model": "SAMUELS",
+     "anim_set": "SAMUELS",
+     "attribute_set": "CUTSCENE",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    0.804,
+    18.255,
+    70.96
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_ShoppingCentre_1/Marshal_HQ_cutscenes_1/cs22_camera_1/Marlow_1",
+   "key": [
+    "B360341C",
+    "C4A2BCB3"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\MARLOW",
+   "category": "human",
+   "control": "actor",
+   "mission": null,
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "MARLOW",
+     "anim_set": "MARLOW",
+     "attribute_set": "CUTSCENE",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    31.481,
+    18.218,
+    67.529
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_ShoppingCentre_1/Marshal_HQ_cutscenes_1/cs22_camera_1/Marlow_2",
+   "key": [
+    "B360341C",
+    "E48AF16E"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\MARLOW",
+   "category": "human",
+   "control": "actor",
+   "mission": null,
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "MARLOW",
+     "anim_set": "MARLOW",
+     "attribute_set": "CUTSCENE",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    31.481,
+    18.218,
+    68.092
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_ShoppingCentre_1/Marshal_HQ_cutscenes_1/Waits_1",
+   "key": [
+    "B360341C",
+    "E32A976B"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\WAITS",
+   "category": "human",
+   "control": "actor",
+   "mission": null,
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "WAIT",
+     "anim_set": "WAIT",
+     "attribute_set": "CIVILIAN",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    15.499,
+    18.249,
+    86.273
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_ShoppingCentre_1/Marshal_HQ_cutscenes_1/Waits_1",
+   "key": [
+    "B360341C",
+    "DEDF50B5"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\WAITS",
+   "category": "human",
+   "control": "actor",
+   "mission": null,
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "WAIT",
+     "anim_set": "WAIT",
+     "attribute_set": "CIVILIAN",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    15.499,
+    18.249,
+    85.277
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_ShoppingCentre_1/Marshal_HQ_cutscenes_1/cutscene_25_pt2_1/Waits_4",
+   "key": [
+    "B360341C",
+    "CB3A266F"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\WAITS",
+   "category": "human",
+   "control": "actor",
+   "mission": null,
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "WAIT",
+     "anim_set": "WAIT",
+     "attribute_set": "CIVILIAN",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    13.161,
+    11.138,
+    83.047
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_ShoppingCentre_1/Marshal_HQ_cutscenes_1/cutscene_25_pt2_1/Waits_3",
+   "key": [
+    "B360341C",
+    "A787228D"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\WAITS",
+   "category": "human",
+   "control": "actor",
+   "mission": null,
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "WAIT",
+     "anim_set": "WAIT",
+     "attribute_set": "CIVILIAN",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    12.165,
+    11.138,
+    83.047
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_ShoppingCentre_1/Marshal_HQ_cutscenes_1/cutscene_25_pt2_1/Marlow_5",
+   "key": [
+    "B360341C",
+    "A7D53BA1"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\MARLOW",
+   "category": "human",
+   "control": "actor",
+   "mission": null,
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "MARLOW",
+     "anim_set": "MARLOW",
+     "attribute_set": "CUTSCENE",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    13.198,
+    11.138,
+    81.223
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_ShoppingCentre_1/Marshal_HQ_cutscenes_1/cutscene_25_pt2_1/Marlow_3",
+   "key": [
+    "B360341C",
+    "4BA9792C"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\MARLOW",
+   "category": "human",
+   "control": "actor",
+   "mission": null,
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "MARLOW",
+     "anim_set": "MARLOW",
+     "attribute_set": "CUTSCENE",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    12.174,
+    11.138,
+    81.223
+   ]
+  }
+ ],
+ "summary": {
+  "AMB_01_SCRIPT|android|ai": 6,
+  "AMB_01_SCRIPT|human|ai": 18,
+  "AMB_01_SCRIPT|xenomorph|helper": 1,
+  "M12_Pt03|human|actor": 1,
+  "M14_Pt01|human|actor": 1,
+  "M16_Part_02_1|android|ai": 9,
+  "M16_Part_02_1|human|actor": 1,
+  "M16_Part_02_1|human|ai": 9,
+  "None|android|actor": 2,
+  "None|human|actor": 12,
+  "None|human|ai": 4
+ },
+ "secs": 43.3
+}

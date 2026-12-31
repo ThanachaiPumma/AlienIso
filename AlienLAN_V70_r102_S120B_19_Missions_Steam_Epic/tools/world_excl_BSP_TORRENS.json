@@ -1,0 +1,1030 @@
+{
+"level": "BSP_TORRENS",
+"source": "S108 tools/build_excl_world.py (UI_Icon prompts of the composite above each player CMD_PlayAnimation)",
+"by_inst": {
+"CE3F8A0C": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"CDD7B332"
+]
+]
+},
+"A1285AE9": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"CDD7B332"
+]
+]
+},
+"9284F0FB": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"CDD7B332"
+]
+]
+},
+"8BF6E2FC": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"CDD7B332"
+]
+]
+},
+"0A98CE1F": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"CDD7B332"
+]
+]
+},
+"40D1E3C2": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"CDD7B332"
+]
+]
+},
+"44FBF3EC": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"CDD7B332"
+]
+]
+},
+"8B191672": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"CDD7B332"
+]
+]
+},
+"1B7D47B3": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"CDD7B332"
+]
+]
+},
+"42A8FDC2": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"F6B7C2A8"
+]
+]
+},
+"73486C63": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"F6B7C2A8"
+]
+]
+},
+"7C998966": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"F6B7C2A8"
+]
+]
+},
+"1DE5B615": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"F6B7C2A8"
+]
+]
+},
+"5A995124": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"F6B7C2A8"
+]
+]
+},
+"055EC9CE": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"F6B7C2A8"
+]
+]
+},
+"FB49047A": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"F6B7C2A8"
+]
+]
+},
+"D89285E6": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"F6B7C2A8"
+]
+]
+},
+"E27C9A45": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"F6B7C2A8"
+]
+]
+},
+"13899318": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"C32F1B5C"
+]
+]
+},
+"D60914CF": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"C32F1B5C"
+]
+]
+},
+"69277CED": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"C32F1B5C"
+]
+]
+},
+"61B91A22": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"C32F1B5C"
+]
+]
+},
+"21E54168": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"C32F1B5C"
+]
+]
+},
+"37F1B5C9": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"C32F1B5C"
+]
+]
+},
+"F492EC6E": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"C32F1B5C"
+]
+]
+},
+"519861BD": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"C32F1B5C"
+]
+]
+},
+"46B7393E": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"C32F1B5C"
+]
+]
+},
+"EB83568E": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"BE6C0581"
+]
+]
+},
+"4311FAA6": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"BE6C0581"
+]
+]
+},
+"CC0FD691": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"BE6C0581"
+]
+]
+},
+"8810D29D": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"BE6C0581"
+]
+]
+},
+"0082AE4F": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"BE6C0581"
+]
+]
+},
+"1488C088": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"BE6C0581"
+]
+]
+},
+"D8108838": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"BE6C0581"
+]
+]
+},
+"6C0E279B": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"BE6C0581"
+]
+]
+},
+"45B4AD9E": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"BE6C0581"
+]
+]
+},
+"2341B45B": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"8321F4AD"
+]
+]
+},
+"1FBACF92": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"8321F4AD"
+]
+]
+},
+"CEA62AA8": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"8321F4AD"
+]
+]
+},
+"7E865205": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"8321F4AD"
+]
+]
+},
+"E966AE2F": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"8321F4AD"
+]
+]
+},
+"FCD24293": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"8321F4AD"
+]
+]
+},
+"6C2C5510": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"8321F4AD"
+]
+]
+},
+"D8C746EB": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"8321F4AD"
+]
+]
+},
+"A22BD22B": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"8321F4AD"
+]
+]
+},
+"37B62C0F": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"5DA20E85"
+]
+]
+},
+"9A38154B": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"5DA20E85"
+]
+]
+},
+"B0408DF3": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"5DA20E85"
+]
+]
+},
+"17587715": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"5DA20E85"
+]
+]
+},
+"5F955873": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"5DA20E85"
+]
+]
+},
+"E787C29D": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"5DA20E85"
+]
+]
+},
+"01B54420": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"5DA20E85"
+]
+]
+},
+"C6AEC14B": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"5DA20E85"
+]
+]
+},
+"8A85A53E": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"5DA20E85"
+]
+]
+},
+"D127549D": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"85BFD602"
+]
+]
+},
+"1A72C69C": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"85BFD602"
+]
+]
+},
+"AA7C7106": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"85BFD602"
+]
+]
+},
+"DFC6F080": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"85BFD602"
+]
+]
+},
+"08656A2F": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"85BFD602"
+]
+]
+},
+"BB99C1C9": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"85BFD602"
+]
+]
+},
+"1C7E4B38": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"85BFD602"
+]
+]
+},
+"C036D933": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"85BFD602"
+]
+]
+},
+"C524A66F": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"85BFD602"
+]
+]
+},
+"85D06C6A": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"1A044AB7"
+]
+]
+},
+"3F49EF66": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"1A044AB7"
+]
+]
+},
+"D035912C": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"1A044AB7"
+]
+]
+},
+"B2443217": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"1A044AB7"
+]
+]
+},
+"834E65DE": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"1A044AB7"
+]
+]
+},
+"81ECF79B": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"1A044AB7"
+]
+]
+},
+"823185CC": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"1A044AB7"
+]
+]
+},
+"811CA4E5": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"1A044AB7"
+]
+]
+},
+"62C99ABA": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"1A044AB7"
+]
+]
+},
+"4403E861": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"E7C6E7B7"
+]
+]
+},
+"781A7578": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"E7C6E7B7"
+]
+]
+},
+"F5FC2013": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"E7C6E7B7"
+]
+]
+},
+"DA450FF5": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"E7C6E7B7"
+]
+]
+},
+"B8C1AD4E": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"E7C6E7B7"
+]
+]
+},
+"9F1058FD": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"E7C6E7B7"
+]
+]
+},
+"8B655285": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"E7C6E7B7"
+]
+]
+},
+"6388B4C6": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"E7C6E7B7"
+]
+]
+},
+"846C768C": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"E7C6E7B7"
+]
+]
+},
+"3A23D914": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"4DF4DE61"
+]
+]
+},
+"48332622": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"4DF4DE61"
+]
+]
+},
+"B549E487": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"4DF4DE61"
+]
+]
+},
+"1C381025": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"4DF4DE61"
+]
+]
+},
+"B2FCB199": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"4DF4DE61"
+]
+]
+},
+"481DCF40": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"4DF4DE61"
+]
+]
+},
+"161CA10D": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"4DF4DE61"
+]
+]
+},
+"3FF0FAAC": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"4DF4DE61"
+]
+]
+},
+"70C7265C": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"4DF4DE61"
+]
+]
+},
+"AA0944F7": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"5A49711A"
+]
+]
+},
+"77FE2AFD": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"5A49711A"
+]
+]
+},
+"870BCFCB": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"5A49711A"
+]
+]
+},
+"B24793CF": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"5A49711A"
+]
+]
+},
+"E360D69B": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"5A49711A"
+]
+]
+},
+"F0BB0136": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"5A49711A"
+]
+]
+},
+"B54F7378": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"5A49711A"
+]
+]
+},
+"AA49CC1F": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"5A49711A"
+]
+]
+},
+"BB62E4E9": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"5A49711A"
+]
+]
+},
+"54618E71": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"C1C8BE40"
+]
+]
+},
+"A48477B2": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"C1C8BE40"
+]
+]
+},
+"974D36F2": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"C1C8BE40"
+]
+]
+},
+"B86A0C1C": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"C1C8BE40"
+]
+]
+},
+"D9C35788": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"C1C8BE40"
+]
+]
+},
+"4660AC5F": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"C1C8BE40"
+]
+]
+},
+"2FBFFBF5": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"C1C8BE40"
+]
+]
+},
+"9BB8CB2F": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"C1C8BE40"
+]
+]
+},
+"3302685C": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"C1C8BE40"
+]
+]
+},
+"31FF5926": {
+"mech": "",
+"icons": [
+[
+"023A6349",
+"31FF5926"
+],
+[
+"EB790540",
+"31FF5926"
+]
+]
+},
+"032EA525": {
+"mech": "",
+"icons": [
+[
+"023A6349",
+"31FF5926"
+],
+[
+"EB790540",
+"31FF5926"
+]
+]
+},
+"22978CEA": {
+"mech": "Terminal_Interaction_1",
+"icons": [
+[
+"023A6349",
+"22978CEA"
+],
+[
+"EB790540",
+"22978CEA"
+]
+]
+},
+"87231863": {
+"mech": "Terminal_Interaction_1",
+"icons": [
+[
+"023A6349",
+"22978CEA"
+],
+[
+"EB790540",
+"22978CEA"
+]
+]
+}
+}
+}

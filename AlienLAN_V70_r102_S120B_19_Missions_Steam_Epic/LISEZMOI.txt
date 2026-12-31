@@ -1,0 +1,69 @@
+AlienLAN V70 r102_S120B_19_Missions_Steam_Epic - the 19 main-campaign missions in co-op, Steam AND Epic Games Store editions (Rust version)
+
+NEW IN S120B: the kit contains the 19 mission starts (MSSV01.ais to MSSV19.ais) of Nexus Mods mod 139 "100 percent save file Alien
+Isolation", redistributed with its author's permission (see missions\CREDITS.txt). At installation, at each start of the launcher and
+before each HOST / JOIN, AlienLAN adds to the co-op save space of the selected store and account every mission start that is missing
+there. Existing files are never replaced, even if they differ; your solo saves, the cloud and checkpoints are never touched. So every
+player can load any of the 19 missions in co-op right after installing, on Steam and on Epic. The manual import button of S120 is gone.
+
+ONE ZIP, ONE LAUNCHER, TWO STORES, as in S119. New in S120: in a co-op session the game uses a separate AlienLAN save space, so the
+host can load any mission start that is present there, the partner can load the announced mission even if they never reached it
+solo, and the solo campaign of each player is never read for writing, changed or uploaded. Same network protocol (5) as S119:
+use the SAME ZIP on both PCs (the kit id is checked on both sides).
+
+WHAT A NEW PLAYER CAN DO RIGHT AFTER INSTALLING (no save at all)
+  - Start a new co-op game, or load any of the 19 mission starts (Play Game > Alien: Isolation > Load Game > Load Mission Save).
+  - Host or join on any of the 19 missions, Steam + Steam, Epic + Epic or Steam + Epic: both PCs have the same 19 mission starts.
+  - A checkpoint (Continue) is still sent only between two PCs of the same store.
+
+PLAYING
+  HOST: choose Host. In the game: Play Game > Alien: Isolation > Load Game > Load Mission Save > Mission N (or Start Game /
+    Continue Game). The session screen shows the missions present on this PC.
+  JOIN: enter the host address. When the host has loaded a mission, the session screen says what to load:
+    - "Load Mission N ..." when the host started Mission N from its start;
+    - "Choose Continue Game" when the host resumed a checkpoint (same store: the host's checkpoint is copied to your co-op space);
+    - between Steam and Epic, a checkpoint cannot be transferred: the host reloads the start of the mission and you load the same one.
+  Stop ends the session; then close the game. The next solo launch uses your usual saves again.
+
+HOW THE CO-OP SPACE WORKS
+  - AlienLAN installs xinput1_3.dll in the game folder (a file the game does not have; it forwards controller calls to Windows' own
+    XInput). When the game starts, this file looks for a session armed by a running AlienLAN.exe (file
+    %LOCALAPPDATA%\AlienLAN\coop_space\ARMED.txt, refreshed every 30 s, removed at the end of the session). Without a valid arming
+    (AlienLAN closed, crashed, session ended, file older than 3 minutes) nothing changes: the game reads and writes its usual saves.
+  - Steam: during an armed session, campaign files (MSSV*, CHSV*, PROGRESSION, *.ais, *.tmp) are read and written in
+    %LOCALAPPDATA%\AlienLAN\coop_space\steam_<account>. They never reach Steam Cloud. Other files (input.cfg) stay with Steam.
+  - Epic Games: during an armed session, the game's whole save folder becomes
+    %LOCALAPPDATA%\AlienLAN\coop_space\epic_<Epic account>\The Creative Assembly\Alien Isolation. The Epic launcher only synchronises
+    the usual folder. Your settings.bin is copied in at the start of each session.
+  - The decision is taken once when AI.exe starts: a game never mixes the two save locations.
+  - The co-op space keeps the co-op campaign between sessions (Continue works in co-op). A replaced file is kept in replaced_<date>.
+  - Each space has alienlan_saves.log (every campaign read and write) and alienlan_status.txt (mission start or checkpoint loaded).
+
+OPTION (remembered)
+  Settings > Game & saves > CO-OP MISSIONS:
+    All missions (AlienLAN co-op saves)  - default;
+    Your own saves (S119 behaviour)      - the session uses your usual saves exactly as in S119 (Steam + Steam: the host's checkpoint is
+                                            written to the partner's Steam Cloud with a verified restore journal, put back after the game).
+
+BEFORE EACH HOST / JOIN
+  Quick checks: store and account, game version, mod files (xinput1_3.dll is installed or updated only if it differs from the kit),
+  a pending restore of S119 saves (done first), the co-op space and its missions. Nothing is reinstalled when nothing changed.
+
+SAFETY OF YOUR SAVES
+  - AlienLAN never writes into your Steam Cloud or Epic save folder in the default mode. Before each session a copy of your saves is
+    still taken (kit_state\<PC>\saves_backup, as in S119).
+  - Files written to the co-op space are written to a temporary file, read back, then renamed: an interrupted write never leaves half
+    a file. If writing fails, the game reports a save error; your own saves are not involved.
+  - Global cloud settings are not changed and no cloud conflict is resolved by AlienLAN.
+
+REQUIREMENTS, INSTALLATION, NETWORK, FIREWALL, LOGS, GOING BACK
+  As in S119 (Windows 10/11 64-bit, WebView2, Steam build 4940658 or Epic 1.0RC5.284847.51533; UDP 27100, 27103, 27104).
+  Settings > Game & saves > Restore the original game also removes xinput1_3.dll. The co-op space stays in
+  %LOCALAPPDATA%\AlienLAN\coop_space (delete it by hand if you want; it never contains your solo campaign).
+  Another mod that also uses xinput1_3.dll in the game folder is backed up by AlienLAN and replaced while AlienLAN is installed.
+
+STATUS OF THIS KIT
+  S120B was tested once in the real game: a co-op profile holding only its own Mission 1 received the 18 missing mission starts,
+  its Mission 1 stayed identical, and Mission 3 loaded from the menu. The rest of the S120 tests (HOST / JOIN, saves untouched)
+  apply unchanged. Not tested: two real PCs. Previous kits have different kit ids: use this kit on both PCs.
+

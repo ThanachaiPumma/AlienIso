@@ -1,0 +1,1145 @@
+{
+ "level": "TECH_HUB",
+ "transitions": [
+  {
+   "id": "ENVIRONMENT_TechHub_1/LobbyHub_1/TECH_Comms/SwitchLevel_2",
+   "start": [
+    "44AD3C5A",
+    "E84FCA74"
+   ],
+   "switch": [
+    "92D9160A",
+    "F16DF1BC"
+   ],
+   "dest": "Production\\TECH_Comms",
+   "spawn": 0,
+   "save": true,
+   "movie": "TECH_COMMS_AmbientLoad",
+   "lift": "ENVIRONMENT_TechHub_1/LobbyHub_1/TECH_Comms"
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/LobbyHub_1/TECH_Comms/SwitchLevel_1",
+   "start": [
+    "ED934D2C",
+    "E84FCA74"
+   ],
+   "switch": [
+    "92D9160A",
+    "9888F94C"
+   ],
+   "dest": null,
+   "spawn": 0,
+   "save": false,
+   "movie": null,
+   "lift": "ENVIRONMENT_TechHub_1/LobbyHub_1/TECH_Comms"
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/LobbyHub_1/TECH_RnD/SwitchLevel_1",
+   "start": [
+    "7FBC870E",
+    "35B468F9"
+   ],
+   "switch": [
+    "92D9160A",
+    "75973F58"
+   ],
+   "dest": "Production\\TECH_RnD",
+   "spawn": 0,
+   "save": true,
+   "movie": "TECH_RND_M14Load",
+   "lift": "ENVIRONMENT_TechHub_1/LobbyHub_1/TECH_RnD"
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/LobbyHub_1/TECH_RnD_1/SwitchLevel_1",
+   "start": [
+    "7FBC870E",
+    "D52D0DCE"
+   ],
+   "switch": [
+    "92D9160A",
+    "DD334223"
+   ],
+   "dest": "Production\\TECH_RnD_HzdLab",
+   "spawn": 2,
+   "save": true,
+   "movie": "HAZLAB_M14Load",
+   "lift": "ENVIRONMENT_TechHub_1/LobbyHub_1/TECH_RnD_1"
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/TransitStation_Section_1/From ShoppingCentre/SwitchLevel_2",
+   "start": [
+    "F76EB076",
+    "C0C77FEB"
+   ],
+   "switch": [
+    "92D9160A",
+    "521296A5"
+   ],
+   "dest": "Production\\HAB_ShoppingCentre",
+   "spawn": 3,
+   "save": false,
+   "movie": "SHOPPING_CENTRE_AmbientLoad",
+   "lift": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/TransitStation_Section_1/Suicide_Barriers_4/SwitchLevel_2",
+   "start": [
+    "F76EB076",
+    "3AF1D393"
+   ],
+   "switch": [
+    "92D9160A",
+    "1989AD94"
+   ],
+   "dest": "Production\\HAB_AIRPORT",
+   "spawn": 99,
+   "save": false,
+   "movie": "AIRPORT_AmbientLoad",
+   "lift": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/TransitStation_Section_1/From_ReactorCore/SwitchLevel_2",
+   "start": [
+    "F76EB076",
+    "151ADEE8"
+   ],
+   "switch": [
+    "92D9160A",
+    "3FCB4F87"
+   ],
+   "dest": "Production\\ENG_ReactorCore",
+   "spawn": 1,
+   "save": false,
+   "movie": "REACTOR_CORE_AmbientLoad",
+   "lift": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/TransitStation_Section_1/From_SciHub/SwitchLevel_2",
+   "start": [
+    "F76EB076",
+    "9EBB1F07"
+   ],
+   "switch": [
+    "92D9160A",
+    "9D59AE17"
+   ],
+   "dest": "Production\\SCI_Hub",
+   "spawn": 2,
+   "save": false,
+   "movie": "SCI_HUB_AmbientLoad",
+   "lift": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/SWITCHLVL_ToTechHub",
+   "start": [
+    "4832C242",
+    "E1C06776"
+   ],
+   "switch": [
+    "92D9160A",
+    "3B48A8B6"
+   ],
+   "dest": "Production\\TECH_Hub",
+   "spawn": 3,
+   "save": false,
+   "movie": null,
+   "lift": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/SWITCHLVL_ToTechHub_1",
+   "start": [
+    "E9243214",
+    "E1C06776"
+   ],
+   "switch": [
+    "92D9160A",
+    "93937157"
+   ],
+   "dest": "Production\\TECH_Hub",
+   "spawn": 3,
+   "save": false,
+   "movie": null,
+   "lift": null
+  }
+ ],
+ "spawns": [
+  {
+   "id": "MISSIONS_TechHub_1/Spawn_FromComms",
+   "inst": "23286695",
+   "spawn": 3,
+   "position": "<50,8776  19,2249  -0,296529>, <2,13306E-07  -90  -6,73292E-07>"
+  },
+  {
+   "id": "MISSIONS_TechHub_1/Spawn_FromRnD",
+   "inst": "97B7844F",
+   "spawn": 2,
+   "position": "<10,7953  22,7472  -0,48762>, <-8,96122E-07  90  -3,1941E-06>"
+  },
+  {
+   "id": "MISSIONS_TechHub_1/Spawn_FromAirport",
+   "inst": "CF1B891A",
+   "spawn": 0,
+   "position": "<16,7512  13,3716  51,0908>, <-5,13978E-12  -90,0001  1,3012E-06>"
+  },
+  {
+   "id": "MISSIONS_TechHub_1/Spawn_FromReactorCore",
+   "inst": "0DA1E09F",
+   "spawn": 4,
+   "position": "<-7,75212  13,3559  51>, <1,00201E-06  90  2,30164E-06>"
+  },
+  {
+   "id": "MISSIONS_TechHub_1/Spawn_FromShoppingCentre",
+   "inst": "9B5B9D09",
+   "spawn": 5,
+   "position": "<-7,7222  13,3716  40,6515>, <-5,13978E-12  90  1,3012E-06>"
+  },
+  {
+   "id": "MISSIONS_TechHub_1/Spawn_FromSciHub",
+   "inst": "18515B44",
+   "spawn": 1,
+   "position": "<16,7512  13,3716  40,6515>, <-5,13978E-12  -90,0001  1,3012E-06>"
+  }
+ ],
+ "mission_complete": [
+  {
+   "id": "MISSIONS_TechHub_1/MissionComplete_M14Pt03",
+   "next": 14.300000190734863,
+   "key": [
+    "CA1AA608",
+    "31ED66BA"
+   ]
+  },
+  {
+   "id": "MISSIONS_TechHub_1/MissionComplete_M06_Pt02",
+   "next": 7.099999904632568,
+   "key": [
+    "9094A8AC",
+    "31ED66BA"
+   ]
+  },
+  {
+   "id": "MISSIONS_TechHub_1/MissionComplete_M29_Pt04",
+   "next": 30.100000381469727,
+   "key": [
+    "B5A3B87C",
+    "31ED66BA"
+   ]
+  },
+  {
+   "id": "MISSIONS_TechHub_1/MissionComplete_M07_Pt02",
+   "next": 9.100000381469727,
+   "key": [
+    "31015938",
+    "31ED66BA"
+   ]
+  },
+  {
+   "id": "MISSIONS_TechHub_1/M29_Pt_04/MissionComplete_M27",
+   "next": null,
+   "key": [
+    "3B4618BB",
+    "B16C1678"
+   ]
+  }
+ ],
+ "mission_select": [
+  {
+   "id": "MISSIONS_TechHub_1/M06_Pt02/Mission_06_02_ItemDistribution_2/GCIP_DifficultyLevelSetup_2",
+   "type": "GCIP_DIFFICULTYLEVELSETUP",
+   "mission": 6.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_TechHub_1/SM_AMB01_FromComms",
+   "type": "STARTMISSION",
+   "mission": 0.0,
+   "name": "AMB01_FromComms",
+   "spawn": 3
+  },
+  {
+   "id": "MISSIONS_TechHub_1/SM_AMB01_FromHabitation",
+   "type": "STARTMISSION",
+   "mission": 0.0,
+   "name": "AMB01_FromHabitation",
+   "spawn": 5
+  },
+  {
+   "id": "MISSIONS_TechHub_1/SM_AMB01_FromScience",
+   "type": "STARTMISSION",
+   "mission": 0.0,
+   "name": "AMB01_FromScience",
+   "spawn": 0
+  },
+  {
+   "id": "MISSIONS_TechHub_1/SM_M14Pt02_FromComms",
+   "type": "STARTMISSION",
+   "mission": 14.199999809265137,
+   "name": "M14Pt02_FromComms",
+   "spawn": 3
+  },
+  {
+   "id": "MISSIONS_TechHub_1/SM_AMB01_FromRnD",
+   "type": "STARTMISSION",
+   "mission": 0.0,
+   "name": "AMB01_FromRnD",
+   "spawn": 2
+  },
+  {
+   "id": "MISSIONS_TechHub_1/SM_M07Pt02_FromComms",
+   "type": "STARTMISSION",
+   "mission": 7.199999809265137,
+   "name": "M07Pt02_FromComms",
+   "spawn": 3
+  },
+  {
+   "id": "MISSIONS_TechHub_1/SM_M14Pt02_FromShoppingCentre",
+   "type": "STARTMISSION",
+   "mission": 14.199999809265137,
+   "name": "M14Pt02_FromShoppingCentre",
+   "spawn": 5
+  },
+  {
+   "id": "MISSIONS_TechHub_1/SM_AMB01_FromTransitTunnel",
+   "type": "STARTMISSION",
+   "mission": 0.0,
+   "name": "AMB01_FromTransitTunnel",
+   "spawn": 1
+  },
+  {
+   "id": "MISSIONS_TechHub_1/SM_M14Pt02_FromRnD_1",
+   "type": "STARTMISSION",
+   "mission": 14.199999809265137,
+   "name": "M14Pt02_FromRnD",
+   "spawn": 2
+  },
+  {
+   "id": "MISSIONS_TechHub_1/SM_M06Pt02_FromTransitTunnel",
+   "type": "STARTMISSION",
+   "mission": 6.199999809265137,
+   "name": "M06Pt02_FromTransitTunnel",
+   "spawn": 0
+  },
+  {
+   "id": "MISSIONS_TechHub_1/SM_M14Pt02_FromScience",
+   "type": "STARTMISSION",
+   "mission": 14.199999809265137,
+   "name": "M14Pt02_FromScience",
+   "spawn": 1
+  },
+  {
+   "id": "MISSIONS_TechHub_1/SM_M29Pt04_FromReactor",
+   "type": "STARTMISSION",
+   "mission": 29.399999618530273,
+   "name": "M29Pt04_FromReactor",
+   "spawn": 4
+  },
+  {
+   "id": "MISSIONS_TechHub_1/M07_Pt02_1/Mission_07_02_ItemDistribution_1/GCIP_DifficultyLevelSetup_1",
+   "type": "GCIP_DIFFICULTYLEVELSETUP",
+   "mission": 7.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_TechHub_1/MissionSelect_M07_Pt02",
+   "type": "MISSIONSELECT",
+   "mission": 7.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_TechHub_1/MissionSelect_AMB",
+   "type": "MISSIONSELECT",
+   "mission": 0.0,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_TechHub_1/MissionSelect_M14_Pt02",
+   "type": "MISSIONSELECT",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_TechHub_1/MissionSelect_M06_Pt02",
+   "type": "MISSIONSELECT",
+   "mission": 6.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_TechHub_1/MissionSelect_M29_Pt04",
+   "type": "MISSIONSELECT",
+   "mission": 29.399999618530273,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_TechHub_1/M29_Pt_04/Mission_29_04_ItemDistribution_1/GCIP_DifficultyLevelSetup_1",
+   "type": "GCIP_DIFFICULTYLEVELSETUP",
+   "mission": 29.399999618530273,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_TechHub_1/M14_Pt02/Mission_14_02_ItemDistribution_1/GCIP_DifficultyLevelSetup_1",
+   "type": "GCIP_DIFFICULTYLEVELSETUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Tech_Support_2/GCIP_WorldPickup_2",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 6.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Tech_Support_2/GCIP_WorldPickup_1",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 6.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Tech_Support_2/GCIP_WorldPickup_10",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 6.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Tech_Support_2/GCIP_WorldPickup_6",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 6.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Tech_Support_2/GCIP_WorldPickup_9",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 6.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Tech_Support_2/GCIP_WorldPickup_12",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 6.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Tech_Support_2/GCIP_WorldPickup_13",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 6.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/LobbyHub_1/GCIP_WorldPickup_2",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 6.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/LobbyHub_1/GCIP_WorldPickup_3",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 6.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/LobbyHub_1/GCIP_WorldPickup_5",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/LobbyHub_1/GCIP_WorldPickup_7",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/LobbyHub_1/GCIP_WorldPickup_8",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/LobbyHub_1/GCIP_WorldPickup_13",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 6.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/LobbyHub_1/GCIP_WorldPickup_17",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 6.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/LobbyHub_1/GCIP_WorldPickup_19",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Server_Hub_1/GCIP_WorldPickup_10",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Server_Hub_1/GCIP_WorldPickup_12",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Server_Hub_1/GCIP_WorldPickup_6",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Server_Hub_1/GCIP_WorldPickup_8",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Server_Hub_1/GCIP_WorldPickup_1",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Server_Hub_1/GCIP_WorldPickup_4",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Server_Hub_1/GCIP_WorldPickup_7",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Server_Hub_1/GCIP_WorldPickup_9",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Server_Hub_1/GCIP_WorldPickup_18",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Server_Hub_1/GCIP_WorldPickup_20",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Server_Hub_1/GCIP_WorldPickup_22",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Stairwell_Section_1/GCIP_WorldPickup_20",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Stairwell_Section_1/GCIP_WorldPickup_18",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Stairwell_Section_1/GCIP_WorldPickup_1",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Stairwell_Section_1/GCIP_WorldPickup_2",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Stairwell_Section_1/GCIP_WorldPickup_3",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Stairwell_Section_1/GCIP_WorldPickup_4",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Stairwell_Section_1/GCIP_WorldPickup_5",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Stairwell_Section_1/GCIP_WorldPickup_6",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Stairwell_Section_1/GCIP_WorldPickup_7",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Stairwell_Section_1/GCIP_WorldPickup_8",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Stairwell_Section_1/GCIP_WorldPickup_9",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Stairwell_Section_1/GCIP_WorldPickup_10",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Stairwell_Section_1/GCIP_WorldPickup_11",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Stairwell_Section_1/GCIP_WorldPickup_12",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Stairwell_Section_1/GCIP_WorldPickup_13",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Stairwell_Section_1/GCIP_WorldPickup_14",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Stairwell_Section_1/GCIP_WorldPickup_15",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Stairwell_Section_1/GCIP_WorldPickup_16",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Stairwell_Section_1/GCIP_WorldPickup_17",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Stairwell_Section_1/GCIP_WorldPickup_19",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/TransitStation_Section_1/GCIP_WorldPickup_10",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/TransitStation_Section_1/GCIP_WorldPickup_2",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 6.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/TransitStation_Section_1/GCIP_WorldPickup_3",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/TransitStation_Section_1/GCIP_WorldPickup_4",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/TransitStation_Section_1/GCIP_WorldPickup_5",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/TransitStation_Section_1/GCIP_WorldPickup_7",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/TransitStation_Section_1/GCIP_WorldPickup_6",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/TransitStation_Section_1/GCIP_WorldPickup_8",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/TransitStation_Section_1/GCIP_WorldPickup_9",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 6.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/TransitStation_Section_1/GCIP_WorldPickup_1",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 14.199999809265137,
+   "name": null,
+   "spawn": null
+  }
+ ],
+ "xenomorphs": [
+  {
+   "id": "MISSIONS_TechHub_1/M06_Pt02/Xenomorph_ReturnForPlayer",
+   "key": [
+    "B360341C",
+    "B64CF528"
+   ],
+   "mission": "M06_Pt02",
+   "type": "ARCHETYPES\\NPCS\\ALIEN\\XENOMORPH_NPC"
+  },
+  {
+   "id": "MISSIONS_TechHub_1/M06_Pt02/Alien_FirstGlimpse",
+   "key": [
+    "B360341C",
+    "7BD95BB9"
+   ],
+   "mission": "M06_Pt02",
+   "type": "ARCHETYPES\\NPCS\\ALIEN\\XENOMORPH_NPC"
+  },
+  {
+   "id": "MISSIONS_TechHub_1/M06_Pt02/Alien_SecondGlimpse",
+   "key": [
+    "B360341C",
+    "CBEE2C21"
+   ],
+   "mission": "M06_Pt02",
+   "type": "ARCHETYPES\\NPCS\\ALIEN\\XENOMORPH_NPC"
+  },
+  {
+   "id": "MISSIONS_TechHub_1/M06_Pt02/Xenomorph_NPC_1",
+   "key": [
+    "B360341C",
+    "19D0FF24"
+   ],
+   "mission": "M06_Pt02",
+   "type": "ARCHETYPES\\NPCS\\ALIEN\\XENOMORPH_NPC"
+  },
+  {
+   "id": "MISSIONS_TechHub_1/AMB_01_SCRIPT_2/BackstagePlayerDetection/BackstageAlien",
+   "key": [
+    "B360341C",
+    "C60DA509"
+   ],
+   "mission": null,
+   "type": "ARCHETYPES\\NPCS\\ALIEN\\XENOMORPH_NPC"
+  },
+  {
+   "id": "MISSIONS_TechHub_1/M07_Pt02_1/BackstagePlayerDetection_1/BackstageAlien",
+   "key": [
+    "B360341C",
+    "650D983A"
+   ],
+   "mission": "M07_Pt02_1",
+   "type": "ARCHETYPES\\NPCS\\ALIEN\\XENOMORPH_NPC"
+  },
+  {
+   "id": "MISSIONS_TechHub_1/M14_Pt02/BackstagePlayerDetection_1/BackstageAlien",
+   "key": [
+    "B360341C",
+    "3E693021"
+   ],
+   "mission": "M14_Pt02",
+   "type": "ARCHETYPES\\NPCS\\ALIEN\\XENOMORPH_NPC"
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Tech_Support_2/M06_AlienReveal_1/Alien",
+   "key": [
+    "B360341C",
+    "B1754430"
+   ],
+   "mission": "M06_AlienReveal_1",
+   "type": "ARCHETYPES\\NPCS\\ALIEN\\XENOMORPH_NPC"
+  }
+ ],
+ "lifts": [
+  {
+   "id": "ENVIRONMENT_TechHub_1/LobbyHub_1/TECH_Comms",
+   "kind": "large",
+   "level_load": false,
+   "level": null,
+   "floors": [
+    {
+     "name": "Bottom_Floor",
+     "in_lift": [
+      50.689,
+      18.939,
+      -0.5
+     ],
+     "r": 1.8,
+     "panel": [
+      "8388A937",
+      "16CCBB76"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "16CCBB76"
+     ],
+     "calls": [
+      [
+       "3F29EB8E",
+       "A94FF117"
+      ],
+      [
+       "25E9614B",
+       "A94FF117"
+      ],
+      [
+       "38E78FCC",
+       "A94FF117"
+      ]
+     ]
+    },
+    {
+     "name": "Top Floor",
+     "in_lift": [
+      50.689,
+      28.939,
+      -0.5
+     ],
+     "r": 1.8,
+     "panel": [
+      "8388A937",
+      "21293CC7"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "21293CC7"
+     ],
+     "calls": [
+      [
+       "3F29EB8E",
+       "3886FD23"
+      ],
+      [
+       "25E9614B",
+       "3886FD23"
+      ],
+      [
+       "38E78FCC",
+       "3886FD23"
+      ]
+     ]
+    }
+   ],
+   "commit_up": [
+    "6A4E56DE",
+    "E84FCA74"
+   ],
+   "commit_down": [
+    "53B5CEEC",
+    "E84FCA74"
+   ],
+   "at_top": [
+    "D6DA5AE6",
+    "E84FCA74"
+   ],
+   "finish": [
+    "F098326A",
+    "E84FCA74"
+   ],
+   "finish_upflag": [
+    "8C00EFC1",
+    "E84FCA74"
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/LobbyHub_1/TECH_RnD",
+   "kind": "small",
+   "level_load": false,
+   "level": null,
+   "floors": [
+    {
+     "name": "bottom_floor",
+     "in_lift": [
+      7.543,
+      22.553,
+      -2.75
+     ],
+     "r": 1.2,
+     "panel": [
+      "8388A937",
+      "2C217136"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "2C217136"
+     ],
+     "calls": [
+      [
+       "D826FB0B",
+       "17B2CDD0"
+      ],
+      [
+       "0E8381BF",
+       "17B2CDD0"
+      ],
+      [
+       "E3AF95C4",
+       "17B2CDD0"
+      ]
+     ]
+    },
+    {
+     "name": "top_floor",
+     "in_lift": [
+      7.543,
+      32.553,
+      -2.75
+     ],
+     "r": 1.2,
+     "panel": [
+      "8388A937",
+      "2F4D51F0"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "2F4D51F0"
+     ],
+     "calls": [
+      [
+       "D826FB0B",
+       "9922C0CF"
+      ],
+      [
+       "0E8381BF",
+       "9922C0CF"
+      ],
+      [
+       "E3AF95C4",
+       "9922C0CF"
+      ]
+     ]
+    }
+   ],
+   "commit_up": [
+    "76F19CAA",
+    "35B468F9"
+   ],
+   "commit_down": [
+    "8123BFE1",
+    "35B468F9"
+   ],
+   "at_top": [
+    "FA035713",
+    "35B468F9"
+   ],
+   "finish": [
+    "A42E9A0C",
+    "35B468F9"
+   ],
+   "finish_upflag": [
+    "AF963A1A",
+    "35B468F9"
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/LobbyHub_1/TECH_RnD_1",
+   "kind": "small",
+   "level_load": true,
+   "level": "Production\\TECH_RnD_HzdLab",
+   "floors": [
+    {
+     "name": "bottom_floor",
+     "in_lift": [
+      7.518,
+      22.495,
+      1.75
+     ],
+     "r": 1.2,
+     "panel": [
+      "8388A937",
+      "771E5A9F"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "771E5A9F"
+     ],
+     "calls": [
+      [
+       "D826FB0B",
+       "87C6EB03"
+      ],
+      [
+       "0E8381BF",
+       "87C6EB03"
+      ],
+      [
+       "E3AF95C4",
+       "87C6EB03"
+      ]
+     ]
+    },
+    {
+     "name": "top_floor",
+     "in_lift": [
+      7.518,
+      32.495,
+      1.75
+     ],
+     "r": 1.2,
+     "panel": [
+      "8388A937",
+      "62C2CDC9"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "62C2CDC9"
+     ],
+     "calls": [
+      [
+       "D826FB0B",
+       "67098F4B"
+      ],
+      [
+       "0E8381BF",
+       "67098F4B"
+      ],
+      [
+       "E3AF95C4",
+       "67098F4B"
+      ]
+     ]
+    }
+   ],
+   "commit_up": [
+    "76F19CAA",
+    "D52D0DCE"
+   ],
+   "commit_down": [
+    "8123BFE1",
+    "D52D0DCE"
+   ],
+   "at_top": [
+    "FA035713",
+    "D52D0DCE"
+   ],
+   "finish": [
+    "A42E9A0C",
+    "D52D0DCE"
+   ],
+   "finish_upflag": [
+    "AF963A1A",
+    "D52D0DCE"
+   ]
+  }
+ ],
+ "secs": 177.4,
+ "transit_doors": [
+  "D11C160BDBD2BEBFB",
+  "D11C160BDC46489B6",
+  "D11C160BDDEFAF546",
+  "D11C160BDF66F4681"
+ ],
+ "transit_doors_note": "section 77 tools/build_transit_doors.py: DOOR_PACKAGE doors inside the composite holding a transit SwitchLevel (no lift)",
+ "local_close_doors": [
+  "D11C160BD0007AE33",
+  "D11C160BD05703AFA"
+ ],
+ "local_close_doors_note": "section 88: LobbyHub_1/Door_MED_2 (pos 32, 17.76, -16.6) = proxy Door_MED_2 of M06_PT02 (RearMechanism DOOR_MECHANISM): pt_LobbyDoorEarlierClose.on_exited -> request_close, pt_AlienFirstGlimpseSpawn.on_entered -> force_close (IsLocked.set_true seen 0.1 s after this script in the JOIN lab logs of 03/12), LogicOnce_MissionStart -> lock_door, lg_HackersReturnPrespawn -> unlock_door. Close / lock local to each world, unlock shared (net_world LOCAL_CLOSE_IDS). S114E: D11C160BD05703AFA (14, 20.25, -24.3) locked then closed behind the local player in 6 archived sessions: same rule."
+}

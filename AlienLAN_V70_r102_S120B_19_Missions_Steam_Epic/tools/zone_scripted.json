@@ -1,0 +1,768 @@
+{
+ "source": "section 106 tmp70/s106/zone_scripts.py: Zone entities of the M1-M9 levels with script outputs (load_requested / load_cancelled / on_loaded / on_unloaded); never requested by the spectator zone follow",
+ "zones": {
+  "495B6166": {
+   "composite": "AYZ\\LEVELS\\TORRENS\\COMPOSITES\\BUNK_ROOM",
+   "name": "Zone_PlyrGetChanged",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "BSP_TORRENS"
+   ]
+  },
+  "C5F5F775": {
+   "composite": "SCRIPT_STORYMISSION\\M01_INTRO_TORRENS\\M01_PART_01\\M01_PT01",
+   "name": "Zone_Taylor_CanteenJobs",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "BSP_TORRENS"
+   ]
+  },
+  "7708E422": {
+   "composite": "SCRIPT_STORYMISSION\\M01_INTRO_TORRENS\\M01_PART_01\\M01_PT01",
+   "name": "Zone_Connor_BridgeJobs",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "BSP_TORRENS"
+   ]
+  },
+  "1A39373F": {
+   "composite": "SCRIPT_STORYMISSION\\M01_INTRO_TORRENS\\M01_PART_01\\M01_PT01",
+   "name": "Zone_1",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "BSP_TORRENS"
+   ]
+  },
+  "AA666D9F": {
+   "composite": "ARCHETYPES\\SCRIPT\\MISSION\\MISSIONSELECT",
+   "name": "ZONE_mission_composite",
+   "signals": [
+    "load_cancelled",
+    "load_requested"
+   ],
+   "levels": [
+    "BSP_TORRENS",
+    "HAB_AIRPORT",
+    "TECH_HUB",
+    "TECH_COMMS",
+    "SCI_HUB",
+    "SCI_HOSPITALUPPER",
+    "SCI_HOSPITALLOWER",
+    "SCI_ANDROIDLAB",
+    "HAB_SHOPPINGCENTRE",
+    "BSP_LV426_PT01",
+    "BSP_LV426_PT02"
+   ]
+  },
+  "D51C0359": {
+   "composite": "SCRIPT_STORYMISSION\\M04_WELCOME_TO_THE_SEVASTOPOL\\M04_PART_01\\M04_PT01",
+   "name": "Zone_shutters",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "HAB_AIRPORT"
+   ]
+  },
+  "23C4B6BA": {
+   "composite": "SCRIPT_STORYMISSION\\M04_WELCOME_TO_THE_SEVASTOPOL\\M04_PART_01\\M04_PT01",
+   "name": "axel_looter_scene_B",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "HAB_AIRPORT"
+   ]
+  },
+  "8218CE4A": {
+   "composite": "SCRIPT_STORYMISSION\\M04_WELCOME_TO_THE_SEVASTOPOL\\M04_PART_01\\M04_PT01",
+   "name": "Zone_2",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "HAB_AIRPORT"
+   ]
+  },
+  "9D8DE141": {
+   "composite": "SCRIPT_STORYMISSION\\M04_WELCOME_TO_THE_SEVASTOPOL\\M04_PART_01\\M04_PT01",
+   "name": "Zone_spacesuit_intro",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "HAB_AIRPORT"
+   ]
+  },
+  "9A1604EE": {
+   "composite": "SCRIPT_STORYMISSION\\M04_WELCOME_TO_THE_SEVASTOPOL\\M04_PART_01\\M04_PT01",
+   "name": "Zone_8",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "HAB_AIRPORT"
+   ]
+  },
+  "480E3719": {
+   "composite": "SCRIPT_STORYMISSION\\M04_WELCOME_TO_THE_SEVASTOPOL\\M04_PART_01\\M04_PT01",
+   "name": "axel_looter_scene_A1",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "HAB_AIRPORT"
+   ]
+  },
+  "04EC3038": {
+   "composite": "ARCHETYPES\\MISC_SUBARCHETYPES\\LIFT_LOGIC_LARGE",
+   "name": "Zone_bottomfloorlift",
+   "signals": [
+    "on_loaded",
+    "on_unloaded"
+   ],
+   "levels": [
+    "HAB_AIRPORT",
+    "TECH_HUB",
+    "TECH_COMMS",
+    "SCI_HUB",
+    "SCI_HOSPITALUPPER",
+    "SCI_HOSPITALLOWER",
+    "SCI_ANDROIDLAB",
+    "HAB_SHOPPINGCENTRE"
+   ]
+  },
+  "73DCAA48": {
+   "composite": "ARCHETYPES\\MISC_SUBARCHETYPES\\LIFT_LOGIC_LARGE",
+   "name": "Zone_topfloorlift",
+   "signals": [
+    "on_loaded",
+    "on_unloaded"
+   ],
+   "levels": [
+    "HAB_AIRPORT",
+    "TECH_HUB",
+    "TECH_COMMS",
+    "SCI_HUB",
+    "SCI_HOSPITALUPPER",
+    "SCI_HOSPITALLOWER",
+    "SCI_ANDROIDLAB",
+    "HAB_SHOPPINGCENTRE"
+   ]
+  },
+  "7985991B": {
+   "composite": "LEVEL_COMPOSITES\\HAB_AIRPORT\\ENVIRONMENT_AIRPORT",
+   "name": "zone_freight_corridor",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "HAB_AIRPORT"
+   ]
+  },
+  "7523D4F4": {
+   "composite": "LEVEL_COMPOSITES\\HAB_AIRPORT\\ENVIRONMENT_AIRPORT",
+   "name": "zone_freight_floor",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "HAB_AIRPORT"
+   ]
+  },
+  "62D5EC99": {
+   "composite": "LEVEL_COMPOSITES\\HAB_AIRPORT\\ENVIRONMENT_AIRPORT",
+   "name": "zone_off_lounge_2_drydock",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "HAB_AIRPORT"
+   ]
+  },
+  "90440B04": {
+   "composite": "LEVEL_COMPOSITES\\HAB_AIRPORT\\ENVIRONMENT_AIRPORT",
+   "name": "zone_main_entrance",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "HAB_AIRPORT"
+   ]
+  },
+  "C9646912": {
+   "composite": "LEVEL_COMPOSITES\\HAB_AIRPORT\\ENVIRONMENT_AIRPORT",
+   "name": "zone_behind_lounge_upper",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "HAB_AIRPORT"
+   ]
+  },
+  "DF5814E8": {
+   "composite": "LEVEL_COMPOSITES\\HAB_AIRPORT\\ENVIRONMENT_AIRPORT",
+   "name": "Zone_torrens",
+   "signals": [
+    "on_loaded",
+    "on_unloaded"
+   ],
+   "levels": [
+    "HAB_AIRPORT"
+   ]
+  },
+  "19434554": {
+   "composite": "AYZ\\LEVELS\\SEVESTAPOL\\TECHNICAL\\LOBBY\\TECHSUPPORT\\TECH_SUPPORT",
+   "name": "Zone_BlackboxStateAnim",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "TECH_HUB"
+   ]
+  },
+  "8EB27E9C": {
+   "composite": "SCRIPT_STORYMISSION\\M06_TRAVEL_TO_COMMS\\M06_PART_02\\M06_PT02",
+   "name": "Zone_2",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "TECH_HUB"
+   ]
+  },
+  "2B19D933": {
+   "composite": "SCRIPT_STORYMISSION\\M06_TRAVEL_TO_COMMS\\M06_PART_02\\M06_PT02",
+   "name": "Zone_1",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "TECH_HUB"
+   ]
+  },
+  "54F15958": {
+   "composite": "SCRIPT_STORYMISSION\\M06_TRAVEL_TO_COMMS\\M06_PART_02\\M06_PT02",
+   "name": "Zone_4",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "TECH_HUB"
+   ]
+  },
+  "48875964": {
+   "composite": "CUTSCENES\\M14_SC05",
+   "name": "Zone_1",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "TECH_HUB"
+   ]
+  },
+  "05B52C87": {
+   "composite": "AYZ\\LEVELS\\SEVESTAPOL\\TECHNICAL\\LOBBY\\SERVER_HUB\\SERVER_HUB",
+   "name": "Zone_trav_fp_mantle_up_2m",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "TECH_HUB"
+   ]
+  },
+  "BF28CCBA": {
+   "composite": "AYZ\\LEVELS\\SEVESTAPOL\\TECHNICAL\\LOBBY\\SERVER_HUB\\SERVER_HUB",
+   "name": "Zone_trav_fp_mantle_up_2m_1",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "TECH_HUB"
+   ]
+  },
+  "CD68A5F9": {
+   "composite": "AYZ\\LEVELS\\SEVESTAPOL\\TECHNICAL\\LOBBY\\STAIRWELL\\STAIRWELL_SECTION",
+   "name": "Zone_trav_fp_mantle_up_2m_1",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "TECH_HUB"
+   ]
+  },
+  "1EF82A08": {
+   "composite": "ARCHETYPES\\GAMEPLAY\\PICKUPS\\WEAPONS\\HACKING_TOOL",
+   "name": "Zone_AnimHackToolPickup",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "TECH_HUB"
+   ]
+  },
+  "195DF3D9": {
+   "composite": "ARCHETYPES\\MISC_SUBARCHETYPES\\LIFT_LOGIC",
+   "name": "Zone_bottomfloorlift",
+   "signals": [
+    "on_loaded",
+    "on_unloaded"
+   ],
+   "levels": [
+    "TECH_HUB",
+    "TECH_COMMS",
+    "SCI_HUB",
+    "SCI_HOSPITALUPPER",
+    "SCI_HOSPITALLOWER",
+    "SCI_ANDROIDLAB"
+   ]
+  },
+  "9CA4255D": {
+   "composite": "ARCHETYPES\\MISC_SUBARCHETYPES\\LIFT_LOGIC",
+   "name": "Zone_topfloorlift",
+   "signals": [
+    "on_loaded",
+    "on_unloaded"
+   ],
+   "levels": [
+    "TECH_HUB",
+    "TECH_COMMS",
+    "SCI_HUB",
+    "SCI_HOSPITALUPPER",
+    "SCI_HOSPITALLOWER",
+    "SCI_ANDROIDLAB"
+   ]
+  },
+  "74D35E4C": {
+   "composite": "LEVEL_COMPOSITES\\TECH_HUB\\ENVIRONMENT_TECHHUB",
+   "name": "ZNE_COMM_LIFT",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "TECH_HUB"
+   ]
+  },
+  "D780CC64": {
+   "composite": "LEVEL_COMPOSITES\\TECH_HUB\\ENVIRONMENT_TECHHUB",
+   "name": "ZNE_LobbyUpper",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "TECH_HUB"
+   ]
+  },
+  "025E30F7": {
+   "composite": "LEVEL_COMPOSITES\\TECH_COMMS\\ENVIRONMENT_COMMS",
+   "name": "Zone_Array_ControlRoom",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "TECH_COMMS"
+   ]
+  },
+  "4ABEB45B": {
+   "composite": "LEVEL_COMPOSITES\\TECH_COMMS\\ENVIRONMENT_COMMS",
+   "name": "Zone_Reception",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "TECH_COMMS"
+   ]
+  },
+  "3A8182DD": {
+   "composite": "LEVEL_COMPOSITES\\TECH_COMMS\\ENVIRONMENT_COMMS",
+   "name": "Zone_Security_Corridor_End",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "TECH_COMMS"
+   ]
+  },
+  "9466EFF6": {
+   "composite": "LEVEL_COMPOSITES\\TECH_COMMS\\ENVIRONMENT_COMMS",
+   "name": "Zone_ShuttleBay_Entrance_B",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "TECH_COMMS"
+   ]
+  },
+  "5345D470": {
+   "composite": "SCRIPT_STORYMISSION\\M12_TASK_FOR_WAIT\\M12_PART_01\\M12_PT01",
+   "name": "Zone_1",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "SCI_HUB"
+   ]
+  },
+  "5DD19C1A": {
+   "composite": "LEVEL_COMPOSITES\\SCI_HUB\\ENVIRONMENT_SCIHUB",
+   "name": "Zone_Maintenance_route",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "SCI_HUB"
+   ]
+  },
+  "847C9182": {
+   "composite": "LEVEL_COMPOSITES\\SCI_HUB\\ENVIRONMENT_SCIHUB",
+   "name": "Zone_Hospital_Lobby",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "SCI_HUB"
+   ]
+  },
+  "DF60F436": {
+   "composite": "LEVEL_COMPOSITES\\SCI_HUB\\ENVIRONMENT_SCIHUB",
+   "name": "Zone_Transit_Monitoring",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "SCI_HUB"
+   ]
+  },
+  "C068218A": {
+   "composite": "LEVEL_COMPOSITES\\SCI_HUB\\ENVIRONMENT_SCIHUB",
+   "name": "Zone_ReceptionCorridor",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "SCI_HUB"
+   ]
+  },
+  "09C0CFDC": {
+   "composite": "LEVEL_COMPOSITES\\SCI_HUB\\ENVIRONMENT_SCIHUB",
+   "name": "Zone_CorridorToHospLowerLobby",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "SCI_HUB"
+   ]
+  },
+  "7E220086": {
+   "composite": "AYZ\\FX_LIBRARY\\LOCATION_COMP\\VFX_HOSPITAL_UPPER\\VFX_HOSP_UP_STAFF",
+   "name": "Zone_1",
+   "signals": [
+    "load_requested"
+   ],
+   "levels": [
+    "SCI_HOSPITALUPPER"
+   ]
+  },
+  "F45D4EFC": {
+   "composite": "LEVEL_COMPOSITES\\SCI_HOSPITALUPPER\\ENVIRONMENT_HOSPITALUPPER",
+   "name": "Zone_Reception",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "SCI_HOSPITALUPPER"
+   ]
+  },
+  "01C2AB4E": {
+   "composite": "LEVEL_COMPOSITES\\SCI_HOSPITALUPPER\\ENVIRONMENT_HOSPITALUPPER",
+   "name": "Zone_Pre_Lobby",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "SCI_HOSPITALUPPER"
+   ]
+  },
+  "341928C9": {
+   "composite": "LEVEL_COMPOSITES\\SCI_HOSPITALLOWER\\ENVIRONMENT_HOSPITALLOWER",
+   "name": "Zone_1",
+   "signals": [
+    "on_loaded",
+    "on_unloaded"
+   ],
+   "levels": [
+    "SCI_HOSPITALLOWER"
+   ]
+  },
+  "39B46FF3": {
+   "composite": "LEVEL_COMPOSITES\\SCI_HOSPITALLOWER\\ENVIRONMENT_HOSPITALLOWER",
+   "name": "ZONE_NewExit",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "SCI_HOSPITALLOWER"
+   ]
+  },
+  "11E8E51A": {
+   "composite": "LEVEL_COMPOSITES\\SCI_HOSPITALLOWER\\ENVIRONMENT_HOSPITALLOWER",
+   "name": "ZONE_Morgue_LiftLobby",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "SCI_HOSPITALLOWER"
+   ]
+  },
+  "1D70B23E": {
+   "composite": "LEVEL_COMPOSITES\\SCI_HOSPITALLOWER\\ENVIRONMENT_HOSPITALLOWER",
+   "name": "ZONE_Main_Reception",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "SCI_HOSPITALLOWER"
+   ]
+  },
+  "C0B07079": {
+   "composite": "LEVEL_COMPOSITES\\SCI_HOSPITALLOWER\\ENVIRONMENT_HOSPITALLOWER",
+   "name": "ZONE_short_Corridor_C_Straight",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "SCI_HOSPITALLOWER"
+   ]
+  },
+  "1A8EC74C": {
+   "composite": "LEVEL_COMPOSITES\\SCI_HOSPITALLOWER\\ENVIRONMENT_HOSPITALLOWER",
+   "name": "ZONE_Outer_Lobby",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "SCI_HOSPITALLOWER"
+   ]
+  },
+  "A1EC0084": {
+   "composite": "LEVEL_COMPOSITES\\SCI_ANDROIDLAB\\ENVIRONMENT_ANDROIDLAB",
+   "name": "Zone_lobby",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "SCI_ANDROIDLAB"
+   ]
+  },
+  "875284A9": {
+   "composite": "LEVEL_COMPOSITES\\SCI_ANDROIDLAB\\ENVIRONMENT_ANDROIDLAB",
+   "name": "Zone_pipe_room_lift_lobby",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "SCI_ANDROIDLAB"
+   ]
+  },
+  "C46DB6DA": {
+   "composite": "LEVEL_COMPOSITES\\SCI_ANDROIDLAB\\ENVIRONMENT_ANDROIDLAB",
+   "name": "Zone_corridor_drop",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "SCI_ANDROIDLAB"
+   ]
+  },
+  "4C7A8016": {
+   "composite": "LEVEL_COMPOSITES\\SCI_ANDROIDLAB\\ENVIRONMENT_ANDROIDLAB",
+   "name": "Zone_transit",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "SCI_ANDROIDLAB"
+   ]
+  },
+  "C2517C3B": {
+   "composite": "LEVEL_COMPOSITES\\SCI_ANDROIDLAB\\ENVIRONMENT_ANDROIDLAB",
+   "name": "Zone_Initial_vent",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "SCI_ANDROIDLAB"
+   ]
+  },
+  "1EB23ADA": {
+   "composite": "LEVEL_COMPOSITES\\SCI_ANDROIDLAB\\ENVIRONMENT_ANDROIDLAB",
+   "name": "Zone_lift_pipe_Room_corridor",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "SCI_ANDROIDLAB"
+   ]
+  },
+  "261E6BFD": {
+   "composite": "LEVEL_COMPOSITES\\SCI_ANDROIDLAB\\ENVIRONMENT_ANDROIDLAB",
+   "name": "Zone_1",
+   "signals": [
+    "on_loaded",
+    "on_unloaded"
+   ],
+   "levels": [
+    "SCI_ANDROIDLAB"
+   ]
+  },
+  "B550BD6E": {
+   "composite": "SCRIPT_STORYMISSION\\M21_GET_ACROSS_TO_MUTHER\\M21_PART_01\\M21_PT01",
+   "name": "zone_m21_lift_shaft",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "SCI_ANDROIDLAB"
+   ]
+  },
+  "338F8889": {
+   "composite": "SCRIPT_STORYMISSION\\M21_GET_ACROSS_TO_MUTHER\\M21_PART_01\\M21_PT01",
+   "name": "Zone__pipe_room_trav_zoning_A",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "SCI_ANDROIDLAB"
+   ]
+  },
+  "0C71EB3C": {
+   "composite": "SCRIPT_STORYMISSION\\M21_GET_ACROSS_TO_MUTHER\\M21_PART_01\\M21_PT01",
+   "name": "Zone__pipe_room_trav_zoning_B",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "SCI_ANDROIDLAB"
+   ]
+  },
+  "2BC0A5B0": {
+   "composite": "SCRIPT_STORYMISSION\\M11_SAVING_KANE\\M11_PART_01\\M11_PT01",
+   "name": "Zone_4",
+   "signals": [
+    "on_loaded",
+    "on_unloaded"
+   ],
+   "levels": [
+    "SCI_ANDROIDLAB"
+   ]
+  },
+  "1D1C4FC6": {
+   "composite": "SCRIPT_STORYMISSION\\M11_SAVING_KANE\\M11_PART_01\\M11_PT01",
+   "name": "ZONE_ALIEN_SCENE",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "SCI_ANDROIDLAB"
+   ]
+  },
+  "078C1178": {
+   "composite": "AYZ\\LEVELS\\SEVESTAPOL\\HABITATION\\MARSHALHQ\\MHQ_UPPER\\MHQ_UPPER",
+   "name": "Zone_MHQ_NPCAnims",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "HAB_SHOPPINGCENTRE"
+   ]
+  },
+  "A73836A5": {
+   "composite": "SCRIPT_STORYMISSION\\M16_RETURN_TO_MHQ\\M16_PART_02",
+   "name": "M16 ANDROID JOBS 4 Zone",
+   "signals": [
+    "load_requested"
+   ],
+   "levels": [
+    "HAB_SHOPPINGCENTRE"
+   ]
+  },
+  "5BFAFA77": {
+   "composite": "AYZ\\MUNICIPAL\\FEATURE_LRG\\SHOPPING_CENTER",
+   "name": "Zone_Sweeper1",
+   "signals": [
+    "load_cancelled"
+   ],
+   "levels": [
+    "HAB_SHOPPINGCENTRE"
+   ]
+  },
+  "E8B1D015": {
+   "composite": "LEVEL_COMPOSITES\\HAB_SHOPPINGCENTRE\\ENVIRONMENT_SHOPPINGCENTRE",
+   "name": "Zone_ Lobby",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "HAB_SHOPPINGCENTRE"
+   ]
+  },
+  "3665ED75": {
+   "composite": "SCRIPT_STORYMISSION\\M13_LV426\\M13_PART_01\\M13_PT01",
+   "name": "ZONE_RockFormation2HideJobs",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "BSP_LV426_PT01"
+   ]
+  },
+  "7C7E338B": {
+   "composite": "SCRIPT_STORYMISSION\\M13_LV426\\M13_PART_01\\M13_PT01",
+   "name": "ZONE_PostTraverse3",
+   "signals": [
+    "load_requested"
+   ],
+   "levels": [
+    "BSP_LV426_PT01"
+   ]
+  },
+  "7E80A1C0": {
+   "composite": "SCRIPT_STORYMISSION\\M13_LV426\\M13_PART_01\\M13_PT01",
+   "name": "ZONE_PostTraverse1",
+   "signals": [
+    "load_requested"
+   ],
+   "levels": [
+    "BSP_LV426_PT01"
+   ]
+  },
+  "BFF1C44A": {
+   "composite": "SCRIPT_STORYMISSION\\M13_LV426\\M13_PART_01\\M13_PT01",
+   "name": "ZONE_PostTraverse2",
+   "signals": [
+    "load_requested"
+   ],
+   "levels": [
+    "BSP_LV426_PT01"
+   ]
+  },
+  "50951C4C": {
+   "composite": "SCRIPT_STORYMISSION\\M13_LV426\\M13_PART_02\\M13_PT02",
+   "name": "Zone_1",
+   "signals": [
+    "on_loaded"
+   ],
+   "levels": [
+    "BSP_LV426_PT02"
+   ]
+  }
+ }
+}

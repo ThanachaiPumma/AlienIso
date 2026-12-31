@@ -1,0 +1,120 @@
+{
+ "level": "SCI_HUB",
+ "source": "section 98 tools/build_campaign_catalogue.py (generated, no hand-written mission list)",
+ "phases": {
+  "M12": {
+   "campaign_mission": 8,
+   "systems": [
+    "human_ai",
+    "android_ai",
+    "scripted_actors",
+    "video_cinematics",
+    "dialogues",
+    "objectives",
+    "progress_volumes",
+    "native_interactions"
+   ],
+   "humans_ai": 5,
+   "androids_ai": 1,
+   "xenomorphs_ai": 0,
+   "facehuggers": 0,
+   "actors_human": 3,
+   "actors_android": 1,
+   "helpers": 0,
+   "cinematics": 0,
+   "videos": 1,
+   "dialogues": 26,
+   "objectives": 19,
+   "keycards": 0,
+   "player_volumes": 14,
+   "ui_interactions": 8,
+   "scripted_commands": 148,
+   "actor_names": [
+    "Ricardo_1",
+    "Samuels_1",
+    "Taylor_2",
+    "Waits_1"
+   ]
+  },
+  "M21": {
+   "campaign_mission": null,
+   "systems": [
+    "scripted_actors",
+    "dialogues",
+    "objectives",
+    "progress_volumes"
+   ],
+   "humans_ai": 0,
+   "androids_ai": 0,
+   "xenomorphs_ai": 0,
+   "facehuggers": 0,
+   "actors_human": 0,
+   "actors_android": 0,
+   "helpers": 0,
+   "cinematics": 0,
+   "videos": 0,
+   "dialogues": 20,
+   "objectives": 2,
+   "keycards": 0,
+   "player_volumes": 2,
+   "ui_interactions": 0,
+   "scripted_commands": 6,
+   "actor_names": []
+  },
+  "M09": {
+   "campaign_mission": 5,
+   "systems": [
+    "human_ai",
+    "scripted_actors",
+    "native_cinematics",
+    "video_cinematics",
+    "dialogues",
+    "objectives",
+    "progress_volumes"
+   ],
+   "humans_ai": 3,
+   "androids_ai": 0,
+   "xenomorphs_ai": 0,
+   "facehuggers": 0,
+   "actors_human": 1,
+   "actors_android": 1,
+   "helpers": 0,
+   "cinematics": 1,
+   "videos": 1,
+   "dialogues": 14,
+   "objectives": 4,
+   "keycards": 0,
+   "player_volumes": 9,
+   "ui_interactions": 0,
+   "scripted_commands": 135,
+   "actor_names": [
+    "SAMUELS_1",
+    "TAYLOR_1"
+   ]
+  },
+  "M27": {
+   "campaign_mission": null,
+   "systems": [
+    "scripted_actors",
+    "dialogues",
+    "objectives"
+   ],
+   "humans_ai": 0,
+   "androids_ai": 0,
+   "xenomorphs_ai": 0,
+   "facehuggers": 0,
+   "actors_human": 0,
+   "actors_android": 0,
+   "helpers": 1,
+   "cinematics": 0,
+   "videos": 0,
+   "dialogues": 1,
+   "objectives": 2,
+   "keycards": 0,
+   "player_volumes": 0,
+   "ui_interactions": 0,
+   "scripted_commands": 20,
+   "actor_names": []
+  }
+ }
+}

@@ -1,0 +1,1090 @@
+{
+ "level": "TECH_COMMS",
+ "source": "section 98 tools/build_actor_catalogue.py (CathodeLib walk from the entry point, Steam original)",
+ "actors": [
+  {
+   "id": "MISSIONS_Comms_2/AMB01_SCRIPT/STAFFLIFT_Worker_Pistol1",
+   "key": [
+    "B360341C",
+    "6E24B2B0"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB01_SCRIPT",
+   "characters": [],
+   "pos": [
+    9.118,
+    8.75,
+    -36.71
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/AMB01_SCRIPT/STAFFLIFT_Worker_Pistol2",
+   "key": [
+    "B360341C",
+    "FCB0834B"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB01_SCRIPT",
+   "characters": [],
+   "pos": [
+    8.118,
+    8.75,
+    -35.71
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/AMB01_SCRIPT/STAFFLIFT_Worker_Pistol3",
+   "key": [
+    "B360341C",
+    "F0EFF38B"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB01_SCRIPT",
+   "characters": [],
+   "pos": [
+    10.118,
+    8.75,
+    -35.71
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/AMB01_SCRIPT/STAFFLIFT_Worker_Pistol4",
+   "key": [
+    "B360341C",
+    "94BDFDB1"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB01_SCRIPT",
+   "characters": [],
+   "pos": [
+    9.118,
+    8.75,
+    -35.71
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/AMB01_SCRIPT/SECCHECK_Worker_Pistol3",
+   "key": [
+    "B360341C",
+    "FE543AAF"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB01_SCRIPT",
+   "characters": [],
+   "pos": [
+    4.873,
+    12.753,
+    -29.691
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/AMB01_SCRIPT/SECCHECK_Worker_Pistol2",
+   "key": [
+    "B360341C",
+    "B3B9F392"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB01_SCRIPT",
+   "characters": [],
+   "pos": [
+    4.873,
+    12.753,
+    -27.691
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/AMB01_SCRIPT/SECCHECK_Worker_Pistol1",
+   "key": [
+    "B360341C",
+    "AF5FB9C7"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB01_SCRIPT",
+   "characters": [],
+   "pos": [
+    3.873,
+    12.753,
+    -28.691
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/AMB01_SCRIPT/SECCHECK_Worker_Pistol4",
+   "key": [
+    "B360341C",
+    "773E5CEA"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB01_SCRIPT",
+   "characters": [],
+   "pos": [
+    4.873,
+    12.753,
+    -28.691
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/AMB01_SCRIPT/STAFFLIFT_Worker_Pistol5",
+   "key": [
+    "B360341C",
+    "148CF097"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB01_SCRIPT",
+   "characters": [],
+   "pos": [
+    10.118,
+    8.75,
+    -36.71
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/AMB01_SCRIPT/SECCHECK_Worker_Pistol5",
+   "key": [
+    "B360341C",
+    "470525DF"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB01_SCRIPT",
+   "characters": [],
+   "pos": [
+    3.873,
+    12.753,
+    -29.691
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/AMB01_SCRIPT/BackstagePlayerDetection_1/BackstageAlien",
+   "key": [
+    "B360341C",
+    "93563791"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ALIEN\\XENOMORPH_NPC",
+   "category": "xenomorph",
+   "control": "helper",
+   "mission": "AMB01_SCRIPT",
+   "characters": [],
+   "pos": [
+    -12.608,
+    14.234,
+    -49.205
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/AMB01_SCRIPT/STAFFLIFT_Android1",
+   "key": [
+    "B360341C",
+    "3B408D77"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "AMB01_SCRIPT",
+   "characters": [],
+   "pos": [
+    9.826,
+    8.75,
+    -38.076
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/AMB01_SCRIPT/STAFFLIFT_Android2",
+   "key": [
+    "B360341C",
+    "8F10B66B"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "AMB01_SCRIPT",
+   "characters": [],
+   "pos": [
+    8.326,
+    8.75,
+    -38.076
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/AMB01_SCRIPT/TRANSIT_Android2",
+   "key": [
+    "B360341C",
+    "7BBF3683"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "AMB01_SCRIPT",
+   "characters": [],
+   "pos": [
+    1.695,
+    12.753,
+    -27.965
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/AMB01_SCRIPT/TRANSIT_Android1",
+   "key": [
+    "B360341C",
+    "887C4B88"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "AMB01_SCRIPT",
+   "characters": [],
+   "pos": [
+    1.695,
+    12.753,
+    -29.465
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/AMB01_SCRIPT/SECCHECK_Worker_Shotgun",
+   "key": [
+    "B360341C",
+    "5CB8A6FC"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_SHOTGUN",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB01_SCRIPT",
+   "characters": [
+    {
+     "character_type": "CIVILIAN",
+     "display_model": "WORKER",
+     "anim_set": "MALE",
+     "attribute_set": "CIVILIAN",
+     "alliance_group": "ALLIANCE_GROUP -> 5"
+    }
+   ],
+   "pos": [
+    3.873,
+    12.753,
+    -27.691
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/AMB01_SCRIPT/STAFFLIFT_Worker_Shotgun",
+   "key": [
+    "B360341C",
+    "8F0F9D8E"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_SHOTGUN",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB01_SCRIPT",
+   "characters": [
+    {
+     "character_type": "CIVILIAN",
+     "display_model": "WORKER",
+     "anim_set": "MALE",
+     "attribute_set": "CIVILIAN",
+     "alliance_group": "ALLIANCE_GROUP -> 5"
+    }
+   ],
+   "pos": [
+    8.118,
+    8.75,
+    -36.71
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M30_Pt01/Grunt_NPC_Pistol_5",
+   "key": [
+    "B360341C",
+    "C3059FB6"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\SECURITY\\GRUNT_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "M30_Pt01",
+   "characters": [],
+   "pos": [
+    -10.73,
+    25.752,
+    45.117
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M30_Pt01/Grunt_NPC_Pistol_6",
+   "key": [
+    "B360341C",
+    "293200BA"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\SECURITY\\GRUNT_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "M30_Pt01",
+   "characters": [],
+   "pos": [
+    0.082,
+    25.752,
+    45.021
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M30_Pt01/Android_Heavy_NPC_1",
+   "key": [
+    "B360341C",
+    "5BEBD8B0"
+   ],
+   "alt_keys": [
+    "E365EEBE"
+   ],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_HEAVY_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "M30_Pt01",
+   "characters": [],
+   "pos": [
+    -22.649,
+    6.733,
+    -85.227
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M30_Pt01/Riot_NPC_Pistol_1",
+   "key": [
+    "B360341C",
+    "4B6175B0"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\RIOT\\RIOT_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "M30_Pt01",
+   "characters": [],
+   "pos": [
+    -4.614,
+    7.014,
+    -65.874
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M30_Pt01/Riot_NPC_Pistol_2",
+   "key": [
+    "B360341C",
+    "0EBFDBD6"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\RIOT\\RIOT_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "M30_Pt01",
+   "characters": [],
+   "pos": [
+    -32.893,
+    7.746,
+    -53.97
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M30_Pt01/Grunt_NPC_Shotgun_7",
+   "key": [
+    "B360341C",
+    "45FA2669"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\SECURITY\\GRUNT_NPC_SHOTGUN",
+   "category": "human",
+   "control": "ai",
+   "mission": "M30_Pt01",
+   "characters": [],
+   "pos": [
+    -0.903,
+    25.752,
+    56.182
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M30_Pt01/Ricardo_1",
+   "key": [
+    "B360341C",
+    "DB85C685"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\RICARDO",
+   "category": "human",
+   "control": "actor",
+   "mission": "M30_Pt01",
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "RICARDO",
+     "anim_set": "RICARDO",
+     "attribute_set": "CUTSCENE",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    -11.841,
+    13.756,
+    -21.215
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M30_Pt01/Xenomorph_NPC_2",
+   "key": [
+    "B360341C",
+    "1429DC7D"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ALIEN\\XENOMORPH_NPC",
+   "category": "xenomorph",
+   "control": "ai",
+   "mission": "M30_Pt01",
+   "characters": [],
+   "pos": [
+    -5.74,
+    35.479,
+    53.122
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M30_Pt01/Xenomorph_NPC_3",
+   "key": [
+    "B360341C",
+    "77703299"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ALIEN\\XENOMORPH_NPC",
+   "category": "xenomorph",
+   "control": "ai",
+   "mission": "M30_Pt01",
+   "characters": [],
+   "pos": [
+    4.502,
+    13.752,
+    -21.094
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M30_Pt01/Xenomorph_NPC_4",
+   "key": [
+    "B360341C",
+    "3E249422"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ALIEN\\XENOMORPH_NPC",
+   "category": "xenomorph",
+   "control": "ai",
+   "mission": "M30_Pt01",
+   "characters": [],
+   "pos": [
+    4.525,
+    13.734,
+    -19.462
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M30_Pt01/Xenomorph_NPC_5",
+   "key": [
+    "B360341C",
+    "17118CAC"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ALIEN\\XENOMORPH_NPC",
+   "category": "xenomorph",
+   "control": "ai",
+   "mission": "M30_Pt01",
+   "characters": [],
+   "pos": [
+    -33.23,
+    16.507,
+    49.923
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M30_Pt01/Riot_NPC_Shotgun_1",
+   "key": [
+    "B360341C",
+    "D7EE5090"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\RIOT\\RIOT_NPC_SHOTGUN",
+   "category": "human",
+   "control": "ai",
+   "mission": "M30_Pt01",
+   "characters": [],
+   "pos": [
+    -13.809,
+    7.25,
+    -65.886
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M30_Pt01/Riot_NPC_Shotgun_2",
+   "key": [
+    "B360341C",
+    "E15DCAB3"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\RIOT\\RIOT_NPC_SHOTGUN",
+   "category": "human",
+   "control": "ai",
+   "mission": "M30_Pt01",
+   "characters": [],
+   "pos": [
+    -15.408,
+    7.748,
+    -76.588
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M30_Pt01/Riot_NPC_Shotgun_3",
+   "key": [
+    "B360341C",
+    "1C3879E7"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\RIOT\\RIOT_NPC_SHOTGUN",
+   "category": "human",
+   "control": "ai",
+   "mission": "M30_Pt01",
+   "characters": [],
+   "pos": [
+    -38.811,
+    7.247,
+    -61.03
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M30_Pt01/Riot_NPC_Shotgun_4",
+   "key": [
+    "B360341C",
+    "68DEA484"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\RIOT\\RIOT_NPC_SHOTGUN",
+   "category": "human",
+   "control": "ai",
+   "mission": "M30_Pt01",
+   "characters": [],
+   "pos": [
+    -26.47,
+    8.752,
+    -30.945
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M07_Pt1/Worker_NPC_David",
+   "key": [
+    "B360341C",
+    "87640475"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC",
+   "category": "human",
+   "control": "ai",
+   "mission": "M07_Pt1",
+   "characters": [],
+   "pos": [
+    5.236,
+    8.814,
+    -47.595
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M07_Pt1/Worker_NPC_Davey",
+   "key": [
+    "B360341C",
+    "05D870DC"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC",
+   "category": "human",
+   "control": "ai",
+   "mission": "M07_Pt1",
+   "characters": [],
+   "pos": [
+    5.104,
+    8.749,
+    -48.524
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M07_Pt1/Hughes_Comms_Officer",
+   "key": [
+    "B360341C",
+    "F9E9A9FB"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "M07_Pt1",
+   "characters": [],
+   "pos": [
+    -7.237,
+    12.754,
+    0.357
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M07_Pt1/BackstagePlayerDetection_1/BackstageAlien",
+   "key": [
+    "B360341C",
+    "137AE874"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ALIEN\\XENOMORPH_NPC",
+   "category": "xenomorph",
+   "control": "helper",
+   "mission": "M07_Pt1",
+   "characters": [],
+   "pos": [
+    66.0,
+    33.25,
+    29.75
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M07_Pt1/NPC_Monitoring_rm2_droid_2",
+   "key": [
+    "B360341C",
+    "4727195B"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "M07_Pt1",
+   "characters": [],
+   "pos": [
+    -33.007,
+    7.249,
+    -59.218
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M07_Pt1/NPC_Droid_corpse_trap",
+   "key": [
+    "B360341C",
+    "4B199578"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "M07_Pt1",
+   "characters": [],
+   "pos": [
+    47.135,
+    23.25,
+    24.706
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M07_Pt1/NPC_Monitoring_rm1_droid_2",
+   "key": [
+    "B360341C",
+    "315B6826"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "M07_Pt1",
+   "characters": [],
+   "pos": [
+    -21.135,
+    6.75,
+    -67.045
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M07_Pt1/NPC_Human_killer_droid",
+   "key": [
+    "B360341C",
+    "D626D13D"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "M07_Pt1",
+   "characters": [],
+   "pos": [
+    -6.398,
+    13.767,
+    -16.382
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M07_Pt1/NPC_Monitoring_rm1_droid_1",
+   "key": [
+    "B360341C",
+    "5665D18F"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "M07_Pt1",
+   "characters": [],
+   "pos": [
+    -13.253,
+    7.248,
+    -66.255
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M07_Pt1/NPC_Monitoring_rm2_droid_1",
+   "key": [
+    "B360341C",
+    "3FB677DF"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "M07_Pt1",
+   "characters": [],
+   "pos": [
+    -42.192,
+    6.75,
+    -53.683
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M07_Pt1/NPC_Android_Array_2",
+   "key": [
+    "B360341C",
+    "2C0CE658"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "M07_Pt1",
+   "characters": [],
+   "pos": [
+    -0.299,
+    25.753,
+    49.057
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M07_Pt1/NPC_Android_Array_1",
+   "key": [
+    "B360341C",
+    "DE5526BB"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "M07_Pt1",
+   "characters": [],
+   "pos": [
+    -0.56,
+    26.752,
+    36.027
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M07_Pt1/NPC_Android_Monitoring_room",
+   "key": [
+    "B360341C",
+    "8C32ECA4"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "M07_Pt1",
+   "characters": [],
+   "pos": [
+    24.992,
+    24.747,
+    29.378
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M07_Pt1/NPC_Static_Corr_downstairs_droid",
+   "key": [
+    "B360341C",
+    "85A95F62"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "M07_Pt1",
+   "characters": [],
+   "pos": [
+    2.56,
+    7.754,
+    -68.779
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M07_Pt1/NPC_Droid_Manny",
+   "key": [
+    "B360341C",
+    "CA8A8E88"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "M07_Pt1",
+   "characters": [],
+   "pos": [
+    46.674,
+    22.235,
+    48.16
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M07_Pt1/NPC_Corridor_droid",
+   "key": [
+    "B360341C",
+    "8065D711"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "M07_Pt1",
+   "characters": [],
+   "pos": [
+    -26.306,
+    7.752,
+    -76.362
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M07_Pt1/NPC_Security_checkpoint_droid",
+   "key": [
+    "B360341C",
+    "4E04F71A"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "M07_Pt1",
+   "characters": [],
+   "pos": [
+    -11.623,
+    13.756,
+    -21.286
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M07_Pt1/NPC_Front_desk_Droid",
+   "key": [
+    "B360341C",
+    "21052983"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "M07_Pt1",
+   "characters": [],
+   "pos": [
+    10.754,
+    8.758,
+    -61.313
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M07_Pt1/NPC_Corridor_to_room_droid",
+   "key": [
+    "B360341C",
+    "B793D5EF"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "M07_Pt1",
+   "characters": [],
+   "pos": [
+    -27.146,
+    7.749,
+    -75.561
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M07_Pt1/NPC_Monitoring_rm2_droid_3",
+   "key": [
+    "B360341C",
+    "6D6709B0"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "M07_Pt1",
+   "characters": [],
+   "pos": [
+    -38.885,
+    5.751,
+    -77.086
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M07_Pt1/NPC_Corridor_2_droid",
+   "key": [
+    "B360341C",
+    "D29F3F43"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "M07_Pt1",
+   "characters": [],
+   "pos": [
+    -12.141,
+    7.752,
+    -75.303
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M07_Pt1/NPC_Corridor_1_droid",
+   "key": [
+    "B360341C",
+    "286BECEB"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "M07_Pt1",
+   "characters": [],
+   "pos": [
+    -28.358,
+    7.753,
+    -53.984
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M07_Pt1/NPC_Internal_Corridor_Droid",
+   "key": [
+    "B360341C",
+    "D36924E9"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "M07_Pt1",
+   "characters": [],
+   "pos": [
+    37.358,
+    25.751,
+    49.561
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M07_Pt1/NPC_Droid_Manny_2",
+   "key": [
+    "B360341C",
+    "93A99084"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "M07_Pt1",
+   "characters": [],
+   "pos": [
+    46.673,
+    22.235,
+    43.924
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M07_Pt1/Android_NPC_Lift_Killer",
+   "key": [
+    "B360341C",
+    "DFACACDA"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "M07_Pt1",
+   "characters": [],
+   "pos": [
+    -6.199,
+    12.721,
+    13.891
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/M07_Pt1/Xenomorph_NPC_1",
+   "key": [
+    "B360341C",
+    "183B2F86"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ALIEN\\XENOMORPH_NPC",
+   "category": "xenomorph",
+   "control": "ai",
+   "mission": "M07_Pt1",
+   "characters": [],
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "summary": {
+  "AMB01_SCRIPT|android|ai": 4,
+  "AMB01_SCRIPT|human|ai": 12,
+  "AMB01_SCRIPT|xenomorph|helper": 1,
+  "M07_Pt1|android|ai": 21,
+  "M07_Pt1|human|ai": 3,
+  "M07_Pt1|xenomorph|ai": 1,
+  "M07_Pt1|xenomorph|helper": 1,
+  "M30_Pt01|android|ai": 1,
+  "M30_Pt01|human|actor": 1,
+  "M30_Pt01|human|ai": 9,
+  "M30_Pt01|xenomorph|ai": 4
+ },
+ "secs": 58.6
+}

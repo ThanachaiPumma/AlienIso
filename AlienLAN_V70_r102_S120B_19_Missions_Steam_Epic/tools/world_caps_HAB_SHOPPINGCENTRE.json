@@ -1,0 +1,90 @@
+{
+ "level": "HAB_SHOPPINGCENTRE",
+ "source": "section 98 tools/build_campaign_catalogue.py (generated, no hand-written mission list)",
+ "phases": {
+  "M14": {
+   "campaign_mission": 10,
+   "systems": [
+    "scripted_actors",
+    "dialogues",
+    "objectives",
+    "progress_volumes"
+   ],
+   "humans_ai": 0,
+   "androids_ai": 0,
+   "xenomorphs_ai": 0,
+   "facehuggers": 0,
+   "actors_human": 1,
+   "actors_android": 0,
+   "helpers": 0,
+   "cinematics": 0,
+   "videos": 0,
+   "dialogues": 16,
+   "objectives": 3,
+   "keycards": 0,
+   "player_volumes": 2,
+   "ui_interactions": 0,
+   "scripted_commands": 35,
+   "actor_names": [
+    "Waits_1"
+   ]
+  },
+  "M16": {
+   "campaign_mission": null,
+   "systems": [
+    "human_ai",
+    "android_ai",
+    "scripted_actors",
+    "dialogues",
+    "objectives",
+    "progress_volumes"
+   ],
+   "humans_ai": 9,
+   "androids_ai": 9,
+   "xenomorphs_ai": 0,
+   "facehuggers": 0,
+   "actors_human": 1,
+   "actors_android": 0,
+   "helpers": 0,
+   "cinematics": 0,
+   "videos": 0,
+   "dialogues": 23,
+   "objectives": 9,
+   "keycards": 0,
+   "player_volumes": 58,
+   "ui_interactions": 0,
+   "scripted_commands": 531,
+   "actor_names": [
+    "Ricardo_2"
+   ]
+  },
+  "M12": {
+   "campaign_mission": 8,
+   "systems": [
+    "scripted_actors",
+    "dialogues",
+    "objectives",
+    "progress_volumes",
+    "native_interactions"
+   ],
+   "humans_ai": 0,
+   "androids_ai": 0,
+   "xenomorphs_ai": 0,
+   "facehuggers": 0,
+   "actors_human": 1,
+   "actors_android": 0,
+   "helpers": 0,
+   "cinematics": 0,
+   "videos": 0,
+   "dialogues": 19,
+   "objectives": 5,
+   "keycards": 0,
+   "player_volumes": 6,
+   "ui_interactions": 1,
+   "scripted_commands": 39,
+   "actor_names": [
+    "Waits_1"
+   ]
+  }
+ }
+}

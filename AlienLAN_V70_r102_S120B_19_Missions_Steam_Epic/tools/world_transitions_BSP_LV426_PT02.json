@@ -1,0 +1,89 @@
+{
+ "level": "BSP_LV426_PT02",
+ "transitions": [
+  {
+   "id": "MISSIONS_LV426_Pt2_1/SwitchLevel_1",
+   "start": [
+    "6C7DAA15",
+    "E3B3203A"
+   ],
+   "switch": [
+    "92D9160A",
+    "99FE33D2"
+   ],
+   "dest": "Production\\HAB_ShoppingCentre",
+   "spawn": 8,
+   "save": false,
+   "movie": "SHOPPING_CENTRE_M14Load",
+   "lift": null
+  }
+ ],
+ "spawns": [],
+ "mission_complete": [
+  {
+   "id": "MISSIONS_LV426_Pt2_1/AMB_01_MissionComplete",
+   "next": 0.0,
+   "key": [
+    "921848F4",
+    "E3B3203A"
+   ]
+  },
+  {
+   "id": "MISSIONS_LV426_Pt2_1/M13Pt02_MissionComplete",
+   "next": 14.100000381469727,
+   "key": [
+    "374976A4",
+    "E3B3203A"
+   ]
+  }
+ ],
+ "mission_select": [
+  {
+   "id": "MISSIONS_LV426_Pt2_1/SM_AMB01_FromEngineering",
+   "type": "STARTMISSION",
+   "mission": 0.0,
+   "name": "AMB01_FromEngineering",
+   "spawn": 0
+  },
+  {
+   "id": "MISSIONS_LV426_Pt2_1/SM_M13Pt02_FromEngineering",
+   "type": "STARTMISSION",
+   "mission": 13.199999809265137,
+   "name": "M13Pt02_FromEngineering",
+   "spawn": 0
+  },
+  {
+   "id": "MISSIONS_LV426_Pt2_1/MissionSelect_3",
+   "type": "MISSIONSELECT",
+   "mission": null,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_LV426_Pt2_1/MissionSelect_AMB_01",
+   "type": "MISSIONSELECT",
+   "mission": null,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_LV426_Pt2_1/MissionSelect_M13Pt02",
+   "type": "MISSIONSELECT",
+   "mission": 13.199999809265137,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_LV426_Pt2_1/MissionSelect_AMB_1",
+   "type": "MISSIONSELECT",
+   "mission": null,
+   "name": null,
+   "spawn": null
+  }
+ ],
+ "xenomorphs": [],
+ "lifts": [],
+ "secs": 1.9,
+ "transit_doors": [],
+ "transit_doors_note": "section 77 tools/build_transit_doors.py: DOOR_PACKAGE doors inside the composite holding a transit SwitchLevel (no lift)"
+}

@@ -1,0 +1,747 @@
+{
+ "level": "HAB_AIRPORT",
+ "source": "section 98 tools/build_actor_catalogue.py (CathodeLib walk from the entry point, Steam original)",
+ "actors": [
+  {
+   "id": "MISSIONS_Airport_1/M04_Pt01/HUNTER_LEADER_civ4",
+   "key": [
+    "B360341C",
+    "C2BBE4F6"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC",
+   "category": "human",
+   "control": "ai",
+   "mission": "M04_Pt01",
+   "characters": [],
+   "pos": [
+    40.255,
+    3.724,
+    7.508
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/M04_Pt01/friendly_civ_01_torch",
+   "key": [
+    "B360341C",
+    "92C2AFC1"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC",
+   "category": "human",
+   "control": "ai",
+   "mission": "M04_Pt01",
+   "characters": [],
+   "pos": [
+    -8.714,
+    20.289,
+    -103.067
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/M04_Pt01/friendly_civ_02",
+   "key": [
+    "B360341C",
+    "7D668E15"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC",
+   "category": "human",
+   "control": "ai",
+   "mission": "M04_Pt01",
+   "characters": [],
+   "pos": [
+    -9.256,
+    20.289,
+    -104.422
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/M04_Pt01/scared_civvie_01",
+   "key": [
+    "B360341C",
+    "0365ABCD"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC",
+   "category": "human",
+   "control": "ai",
+   "mission": "M04_Pt01",
+   "characters": [],
+   "pos": [
+    -91.035,
+    15.914,
+    29.177
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/M04_Pt01/crowbar_corpse",
+   "key": [
+    "B360341C",
+    "18AEB241"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC",
+   "category": "human",
+   "control": "ai",
+   "mission": "M04_Pt01",
+   "characters": [],
+   "pos": [
+    31.667,
+    23.835,
+    -73.939
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/M04_Pt01/scared_civvie_03",
+   "key": [
+    "B360341C",
+    "B3D54A1F"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC",
+   "category": "human",
+   "control": "ai",
+   "mission": "M04_Pt01",
+   "characters": [],
+   "pos": [
+    -89.751,
+    15.89,
+    25.406
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/M04_Pt01/scared_civvie_02",
+   "key": [
+    "B360341C",
+    "D5D432F9"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC",
+   "category": "human",
+   "control": "ai",
+   "mission": "M04_Pt01",
+   "characters": [],
+   "pos": [
+    -89.193,
+    15.89,
+    27.86
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/M04_Pt01/HUNTER_cargo_room_guy_1",
+   "key": [
+    "B360341C",
+    "7A9D74DE"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "M04_Pt01",
+   "characters": [],
+   "pos": [
+    30.245,
+    3.676,
+    -37.836
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/M04_Pt01/HUNTER_cargo_room_guy_2",
+   "key": [
+    "B360341C",
+    "341B5524"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "M04_Pt01",
+   "characters": [],
+   "pos": [
+    33.83,
+    3.584,
+    -37.446
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/M04_Pt01/BackstagePlayerDetection_1/BackstageAlien",
+   "key": [
+    "B360341C",
+    "A5DE5CC2"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ALIEN\\XENOMORPH_NPC",
+   "category": "xenomorph",
+   "control": "helper",
+   "mission": "M04_Pt01",
+   "characters": [],
+   "pos": [
+    22.592,
+    9.858,
+    49.038
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/M04_Pt01/HUNTER_initial_guy_1_(looter)",
+   "key": [
+    "B360341C",
+    "349D2320"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_SHOTGUN",
+   "category": "human",
+   "control": "ai",
+   "mission": "M04_Pt01",
+   "characters": [
+    {
+     "character_type": "CIVILIAN",
+     "display_model": "WORKER",
+     "anim_set": "MALE",
+     "attribute_set": "CIVILIAN",
+     "alliance_group": "ALLIANCE_GROUP -> 5"
+    }
+   ],
+   "pos": [
+    9.534,
+    4.561,
+    -69.039
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/M04_Pt01/HUNTER_initial_guy_2_(guard)",
+   "key": [
+    "B360341C",
+    "36D7C417"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_SHOTGUN",
+   "category": "human",
+   "control": "ai",
+   "mission": "M04_Pt01",
+   "characters": [
+    {
+     "character_type": "CIVILIAN",
+     "display_model": "WORKER",
+     "anim_set": "MALE",
+     "attribute_set": "CIVILIAN",
+     "alliance_group": "ALLIANCE_GROUP -> 5"
+    }
+   ],
+   "pos": [
+    11.739,
+    4.561,
+    -70.019
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/M04_Pt01/AXEL",
+   "key": [
+    "B360341C",
+    "F876964D"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\AXEL",
+   "category": "human",
+   "control": "actor",
+   "mission": "M04_Pt01",
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "AXEL",
+     "anim_set": "AXEL",
+     "attribute_set": "CUTSCENE",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    27.049,
+    22.055,
+    18.572
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/AMB_01_SCRIPT_1/TOWPLAT_Worker_Unarmed",
+   "key": [
+    "B360341C",
+    "AD709FAD"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT_1",
+   "characters": [],
+   "pos": [
+    25.696,
+    18.813,
+    50.377
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/AMB_01_SCRIPT_1/SHOPLIFT_Worker_Unarmed",
+   "key": [
+    "B360341C",
+    "01C603C7"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT_1",
+   "characters": [],
+   "pos": [
+    -4.053,
+    20.249,
+    -102.769
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/AMB_01_SCRIPT_1/AIRLOCK_Worker_Unarmed",
+   "key": [
+    "B360341C",
+    "23F91CB8"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT_1",
+   "characters": [],
+   "pos": [
+    -38.26,
+    21.499,
+    -56.103
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/AMB_01_SCRIPT_1/TOWPLAT_Worker_Pistol1",
+   "key": [
+    "B360341C",
+    "9A1D2B44"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT_1",
+   "characters": [],
+   "pos": [
+    26.196,
+    18.813,
+    51.243
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/AMB_01_SCRIPT_1/TOWPLAT_Worker_Pistol3",
+   "key": [
+    "B360341C",
+    "058B5281"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT_1",
+   "characters": [],
+   "pos": [
+    26.562,
+    18.813,
+    49.877
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/AMB_01_SCRIPT_1/TOWPLAT_Worker_Pistol2",
+   "key": [
+    "B360341C",
+    "D5D3DE70"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT_1",
+   "characters": [],
+   "pos": [
+    27.562,
+    18.813,
+    51.609
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/AMB_01_SCRIPT_1/TOWPLAT_Worker_Pistol4",
+   "key": [
+    "B360341C",
+    "688B3701"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT_1",
+   "characters": [],
+   "pos": [
+    27.062,
+    18.813,
+    50.743
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/AMB_01_SCRIPT_1/AIRLOCK_Worker_Pistol3",
+   "key": [
+    "B360341C",
+    "0E420022"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT_1",
+   "characters": [],
+   "pos": [
+    -38.26,
+    21.499,
+    -55.103
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/AMB_01_SCRIPT_1/SHOPLIFT_Worker_Pistol2",
+   "key": [
+    "B360341C",
+    "198F0222"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT_1",
+   "characters": [],
+   "pos": [
+    -5.053,
+    20.249,
+    -104.769
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/AMB_01_SCRIPT_1/SHOPLIFT_Worker_Pistol1",
+   "key": [
+    "B360341C",
+    "D15DEE90"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT_1",
+   "characters": [],
+   "pos": [
+    -4.053,
+    20.249,
+    -103.769
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/AMB_01_SCRIPT_1/SHOPLIFT_Worker_Pistol3",
+   "key": [
+    "B360341C",
+    "549639D4"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT_1",
+   "characters": [],
+   "pos": [
+    -5.053,
+    20.249,
+    -102.769
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/AMB_01_SCRIPT_1/SHOPLIFT_Worker_Pistol4",
+   "key": [
+    "B360341C",
+    "00F1FC7D"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT_1",
+   "characters": [],
+   "pos": [
+    -5.053,
+    20.249,
+    -103.769
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/AMB_01_SCRIPT_1/AIRLOCK_Worker_Pistol2",
+   "key": [
+    "B360341C",
+    "E031669F"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT_1",
+   "characters": [],
+   "pos": [
+    -40.26,
+    21.499,
+    -55.103
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/AMB_01_SCRIPT_1/AIRLOCK_Worker_Pistol1",
+   "key": [
+    "B360341C",
+    "DE6C1D6B"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT_1",
+   "characters": [],
+   "pos": [
+    -39.26,
+    21.499,
+    -56.103
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/AMB_01_SCRIPT_1/AIRLOCK_Worker_Pistol4",
+   "key": [
+    "B360341C",
+    "BC0BDA0F"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT_1",
+   "characters": [],
+   "pos": [
+    -39.26,
+    21.499,
+    -55.103
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/AMB_01_SCRIPT_1/BackstagePlayerDetection_1/BackstageAlien",
+   "key": [
+    "B360341C",
+    "6F195CA6"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ALIEN\\XENOMORPH_NPC",
+   "category": "xenomorph",
+   "control": "helper",
+   "mission": "AMB_01_SCRIPT_1",
+   "characters": [],
+   "pos": [
+    -0.589,
+    28.247,
+    -62.136
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/AMB_01_SCRIPT_1/TOWPLAT_Android1",
+   "key": [
+    "B360341C",
+    "8CAD3016"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT_1",
+   "characters": [],
+   "pos": [
+    27.973,
+    18.945,
+    49.101
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/AMB_01_SCRIPT_1/TOWPLAT_Android2",
+   "key": [
+    "B360341C",
+    "8714E7A4"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT_1",
+   "characters": [],
+   "pos": [
+    28.723,
+    18.945,
+    50.4
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/AMB_01_SCRIPT_1/SHOPLIFT_Android1",
+   "key": [
+    "B360341C",
+    "CCD9FED4"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT_1",
+   "characters": [],
+   "pos": [
+    5.114,
+    20.249,
+    -103.142
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/AMB_01_SCRIPT_1/SHOPLIFT_Android2",
+   "key": [
+    "B360341C",
+    "EE77A9DC"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT_1",
+   "characters": [],
+   "pos": [
+    5.114,
+    20.249,
+    -104.392
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/AMB_01_SCRIPT_1/AIRLOCK_Android1",
+   "key": [
+    "B360341C",
+    "AD0D779E"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT_1",
+   "characters": [],
+   "pos": [
+    -39.18,
+    21.499,
+    -60.557
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/AMB_01_SCRIPT_1/AIRLOCK_Android2",
+   "key": [
+    "B360341C",
+    "A69A652C"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT_1",
+   "characters": [],
+   "pos": [
+    -40.43,
+    21.499,
+    -60.557
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/AMB_01_SCRIPT_1/TOWPLAT_Worker_Shotgun",
+   "key": [
+    "B360341C",
+    "674656BD"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_SHOTGUN",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT_1",
+   "characters": [
+    {
+     "character_type": "CIVILIAN",
+     "display_model": "WORKER",
+     "anim_set": "MALE",
+     "attribute_set": "CIVILIAN",
+     "alliance_group": "ALLIANCE_GROUP -> 5"
+    }
+   ],
+   "pos": [
+    26.696,
+    18.813,
+    52.109
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/AMB_01_SCRIPT_1/SHOPLIFT_Worker_Shotgun",
+   "key": [
+    "B360341C",
+    "E784E65D"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_SHOTGUN",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT_1",
+   "characters": [
+    {
+     "character_type": "CIVILIAN",
+     "display_model": "WORKER",
+     "anim_set": "MALE",
+     "attribute_set": "CIVILIAN",
+     "alliance_group": "ALLIANCE_GROUP -> 5"
+    }
+   ],
+   "pos": [
+    -4.053,
+    20.249,
+    -104.769
+   ]
+  },
+  {
+   "id": "MISSIONS_Airport_1/AMB_01_SCRIPT_1/AIRLOCK_Worker_Shotgun",
+   "key": [
+    "B360341C",
+    "1F9E82A8"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_SHOTGUN",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT_1",
+   "characters": [
+    {
+     "character_type": "CIVILIAN",
+     "display_model": "WORKER",
+     "anim_set": "MALE",
+     "attribute_set": "CIVILIAN",
+     "alliance_group": "ALLIANCE_GROUP -> 5"
+    }
+   ],
+   "pos": [
+    -40.26,
+    21.499,
+    -56.103
+   ]
+  }
+ ],
+ "summary": {
+  "AMB_01_SCRIPT_1|android|ai": 6,
+  "AMB_01_SCRIPT_1|human|ai": 18,
+  "AMB_01_SCRIPT_1|xenomorph|helper": 1,
+  "M04_Pt01|human|actor": 1,
+  "M04_Pt01|human|ai": 11,
+  "M04_Pt01|xenomorph|helper": 1
+ },
+ "secs": 52.7
+}

@@ -1,0 +1,901 @@
+{
+"level": "BSP_LV426_PT01",
+"source": "section 75 tools/build_level_manifest.py: RemoteBBody --world-manifest / --flag-list / --subtree-keys MISSIONS_, build_world_scripts.py (same CathodeLib rules as world_manifest_TECH_COMMS.json and section 65)",
+"commands_sha256_level": "EB9FDBF197308941F6E43CDE7BD1712024011A16967A4819C71F2FB49076ED77",
+"doors": [],
+"hatches": [],
+"flags": [],
+"prog": [
+{
+"id": "MISSIONS_LV426_Pt1/MissionComplete_AMB_01/ClearSubObjective_1",
+"type": "ClearSubObjective",
+"key": [
+"E609F591",
+"F30E0CFA"
+],
+"params": {}
+},
+{
+"id": "MISSIONS_LV426_Pt1/MissionComplete_AMB_01/ClearSubObjective_2",
+"type": "ClearSubObjective",
+"key": [
+"1638DAB3",
+"F30E0CFA"
+],
+"params": {
+"slot_number": "I(1)"
+}
+},
+{
+"id": "MISSIONS_LV426_Pt1/MissionComplete_AMB_01/ClearSubObjective_3",
+"type": "ClearSubObjective",
+"key": [
+"1CBA8742",
+"F30E0CFA"
+],
+"params": {
+"slot_number": "I(2)"
+}
+},
+{
+"id": "MISSIONS_LV426_Pt1/MissionComplete_AMB_01/ClearSubObjective_4",
+"type": "ClearSubObjective",
+"key": [
+"22538FB7",
+"F30E0CFA"
+],
+"params": {
+"slot_number": "I(3)"
+}
+},
+{
+"id": "MISSIONS_LV426_Pt1/MissionComplete_AMB_01/ClearPrimaryObjective_1",
+"type": "ClearPrimaryObjective",
+"key": [
+"74B3F265",
+"F30E0CFA"
+],
+"params": {}
+},
+{
+"id": "MISSIONS_LV426_Pt1/MissionComplete_M14Pt01/ClearSubObjective_1",
+"type": "ClearSubObjective",
+"key": [
+"E609F591",
+"3F4EE84D"
+],
+"params": {}
+},
+{
+"id": "MISSIONS_LV426_Pt1/MissionComplete_M14Pt01/ClearSubObjective_2",
+"type": "ClearSubObjective",
+"key": [
+"1638DAB3",
+"3F4EE84D"
+],
+"params": {
+"slot_number": "I(1)"
+}
+},
+{
+"id": "MISSIONS_LV426_Pt1/MissionComplete_M14Pt01/ClearSubObjective_3",
+"type": "ClearSubObjective",
+"key": [
+"1CBA8742",
+"3F4EE84D"
+],
+"params": {
+"slot_number": "I(2)"
+}
+},
+{
+"id": "MISSIONS_LV426_Pt1/MissionComplete_M14Pt01/ClearSubObjective_4",
+"type": "ClearSubObjective",
+"key": [
+"22538FB7",
+"3F4EE84D"
+],
+"params": {
+"slot_number": "I(3)"
+}
+},
+{
+"id": "MISSIONS_LV426_Pt1/MissionComplete_M14Pt01/ClearPrimaryObjective_1",
+"type": "ClearPrimaryObjective",
+"key": [
+"74B3F265",
+"3F4EE84D"
+],
+"params": {}
+},
+{
+"id": "MISSIONS_LV426_Pt1/M13_Pt01/PRIMOBJ_FindTheSource",
+"type": "SetPrimaryObjective",
+"key": [
+"6765E0C6",
+"FA9A35CF"
+],
+"params": {
+"title": "S(A1_OBJ_M13_1855)",
+"show_message": "B(False)",
+"additional_info": "S(A1_OBJ_M13_7553)"
+}
+},
+{
+"id": "MISSIONS_LV426_Pt1/M13_Pt01/CLRSUB_SignalDownValley",
+"type": "ClearSubObjective",
+"key": [
+"FC0E374A",
+"FA9A35CF"
+],
+"params": {}
+},
+{
+"id": "MISSIONS_LV426_Pt1/M13_Pt01/CLRSUBOBJ_FindAWayRound",
+"type": "ClearSubObjective",
+"key": [
+"B4492520",
+"FA9A35CF"
+],
+"params": {
+"slot_number": "I(1)"
+}
+},
+{
+"id": "MISSIONS_LV426_Pt1/M13_Pt01/SUBOBJ_ScanforSignal",
+"type": "SetSubObjective",
+"key": [
+"95B8D9FA",
+"FA9A35CF"
+],
+"params": {
+"title": "S(A1_OBJ_M13_3566)",
+"objective_type": "E(SUB_OBJECTIVE_TYPE:3)"
+}
+},
+{
+"id": "MISSIONS_LV426_Pt1/M13_Pt01/SUBOBJ_FindAnotherWayRound",
+"type": "SetSubObjective",
+"key": [
+"031681C8",
+"FA9A35CF"
+],
+"params": {
+"title": "S(A1_OBJ_M13_1735)",
+"objective_type": "E(SUB_OBJECTIVE_TYPE:0)",
+"slot_number": "I(1)"
+}
+},
+{
+"id": "MISSIONS_LV426_Pt1/M13_Pt01/SUBOBJ_FollowSignal",
+"type": "SetSubObjective",
+"key": [
+"D248701D",
+"FA9A35CF"
+],
+"params": {
+"title": "S(A1_OBJ_M13_1006)",
+"objective_type": "E(SUB_OBJECTIVE_TYPE:3)"
+}
+},
+{
+"id": "MISSIONS_LV426_Pt1/M13_Pt01/CLRPRIM_FindTheSource",
+"type": "ClearPrimaryObjective",
+"key": [
+"3D5CEEC8",
+"FA9A35CF"
+],
+"params": {}
+}
+],
+"scripts": [
+{
+"id": "PTB_FoundRockFormation2>Convo_Blockage.start",
+"key": [
+"A55F889A",
+"FA9A35CF"
+],
+"input": "start",
+"source": "PTB_FoundRockFormation2",
+"before": [
+{
+"name": "PTB_FoundRockFormation2",
+"key": [
+"2DFF506C",
+"FA9A35CF"
+],
+"input": "disable"
+},
+{
+"name": "THINK_FollowExterior",
+"key": [
+"499E02CB",
+"FA9A35CF"
+],
+"input": "stop"
+},
+{
+"name": "CollisionBarrier_2",
+"key": [
+"AEF4C436",
+"FA9A35CF"
+],
+"input": "enable"
+}
+],
+"host_only": false,
+"once": true
+},
+{
+"id": "PlayerTriggerBox_1>FoundSomething.start",
+"key": [
+"48BDD1F2",
+"FA9A35CF"
+],
+"input": "start",
+"source": "PlayerTriggerBox_1",
+"before": [
+{
+"name": "PlayerTriggerBox_1",
+"key": [
+"F6830814",
+"FA9A35CF"
+],
+"input": "disable"
+},
+{
+"name": "FlushZoneCache_1",
+"key": [
+"65835CFA",
+"FA9A35CF"
+],
+"input": "trigger"
+},
+{
+"name": "ZONE_RockFormation2HideJobs_1",
+"key": [
+"50416665",
+"FA9A35CF"
+],
+"input": "request_load"
+}
+],
+"host_only": false,
+"once": true
+},
+{
+"id": "PTB_NeedABoostDialogue>LegUp.start",
+"key": [
+"A26A3E4A",
+"FA9A35CF"
+],
+"input": "start",
+"source": "PTB_NeedABoostDialogue",
+"before": [
+{
+"name": "PTB_NeedABoostDialogue",
+"key": [
+"5B43CD08",
+"FA9A35CF"
+],
+"input": "disable"
+},
+{
+"name": "LogicGate_8",
+"key": [
+"C3467A0F",
+"FA9A35CF"
+],
+"input": "trigger"
+}
+],
+"host_only": false,
+"once": true
+},
+{
+"id": "CAGEAnimation_3.start",
+"key": [
+"801FE981",
+"FA9A35CF"
+],
+"input": "start",
+"source": "native chain",
+"before": [],
+"host_only": true,
+"alien_s": 0.0
+},
+{
+"id": "ANIM_Heyst_BoostFosterIntro.command_started>BIND_Foster_BoostedUp.trigger",
+"key": [
+"77EF3F14",
+"FA9A35CF"
+],
+"input": "trigger",
+"source": "ANIM_Heyst_BoostFosterIntro",
+"before": [],
+"host_only": true,
+"kind": "event_chain",
+"s108_npc_host": true,
+"s112_binds": "866F5E8C"
+},
+{
+"id": "ANIM_Heyst_BoostMeeksIntro.command_started>BIND_Meeks_BoostedUp.trigger",
+"key": [
+"B7F70919",
+"FA9A35CF"
+],
+"input": "trigger",
+"source": "ANIM_Heyst_BoostMeeksIntro",
+"before": [],
+"host_only": true,
+"kind": "event_chain",
+"s108_npc_host": true,
+"s112_binds": "81B0186C"
+},
+{
+"id": "ANIM_Heyst_BoostPlayerIdle.command_started>PTB_PairBoostActivate_1.enable",
+"key": [
+"5835571D",
+"FA9A35CF"
+],
+"input": "enable",
+"source": "ANIM_Heyst_BoostPlayerIdle",
+"before": [],
+"host_only": true,
+"kind": "event_chain",
+"s108_npc_host": true,
+"s112_actor": "8183CB77",
+"s112_src": "cmd"
+},
+{
+"id": "ANIM_Heyst_PairBoost1Idle.command_started>PTB_PairBoostActivate.enable",
+"key": [
+"34F0C5BD",
+"FA9A35CF"
+],
+"input": "enable",
+"source": "ANIM_Heyst_PairBoost1Idle",
+"before": [],
+"host_only": true,
+"kind": "event_chain",
+"s108_npc_host": true,
+"s112_actor": "8183CB77",
+"s112_src": "cmd"
+},
+{
+"id": "ANIM_PlyrPairBoost1UpIntro.finished>LogicOnce_3.trigger",
+"key": [
+"6E4648DA",
+"FA9A35CF"
+],
+"input": "trigger",
+"source": "ANIM_PlyrPairBoost1UpIntro",
+"before": [
+{
+"name": "PlayerTriggerBox_10",
+"key": [
+"E3330AC8",
+"FA9A35CF"
+],
+"input": "enable"
+}
+],
+"host_only": false,
+"kind": "event_chain"
+},
+{
+"id": "ANIM_Plyr_BoostedUp.finished>PTB_PlayerLeaveVicinityOfBoost.enable",
+"key": [
+"BECB0F55",
+"FA9A35CF"
+],
+"input": "enable",
+"source": "ANIM_Plyr_BoostedUp",
+"before": [],
+"host_only": false,
+"kind": "event_chain"
+},
+{
+"id": "Fallover.command_started>DELAY_LookForward_1.trigger",
+"key": [
+"51A9C7D7",
+"FA9A35CF"
+],
+"input": "trigger",
+"source": "Fallover",
+"before": [
+{
+"name": "A1_M1301_MAR_0930",
+"key": [
+"4767F3D3",
+"FA9A35CF"
+],
+"input": "start"
+}
+],
+"host_only": true,
+"kind": "event_chain",
+"s108_npc_host": true
+},
+{
+"id": "Fallover.finished>AnotherWay.start",
+"key": [
+"72172F25",
+"FA9A35CF"
+],
+"input": "start",
+"source": "Fallover",
+"before": [],
+"host_only": true,
+"kind": "event_chain",
+"s108_npc_host": true
+},
+{
+"id": "GOTO_Foster7.start_applied>PURSUIT_Foster7.trigger",
+"key": [
+"AB8D2CDE",
+"FA9A35CF"
+],
+"input": "trigger",
+"source": "GOTO_Foster7",
+"before": [],
+"host_only": true,
+"kind": "event_chain",
+"s108_npc_host": true,
+"s112_actor": "866F5E8C",
+"s112_src": "cmd"
+},
+{
+"id": "GOTO_Heyst7.start_applied>PURSUIT_Heyst7.trigger",
+"key": [
+"2A7C9D33",
+"FA9A35CF"
+],
+"input": "trigger",
+"source": "GOTO_Heyst7",
+"before": [],
+"host_only": true,
+"kind": "event_chain",
+"s108_npc_host": true,
+"s112_actor": "8183CB77",
+"s112_src": "cmd"
+},
+{
+"id": "GOTO_Meek7.start_applied>PURSUIT_Meeks7.trigger",
+"key": [
+"F736B6AF",
+"FA9A35CF"
+],
+"input": "trigger",
+"source": "GOTO_Meek7",
+"before": [],
+"host_only": true,
+"kind": "event_chain",
+"s108_npc_host": true,
+"s112_actor": "81B0186C",
+"s112_src": "cmd"
+},
+{
+"id": "GOTO_PostTraverse1.start_applied>PURSUIT_PostTraverse1.trigger",
+"key": [
+"AB466E1F",
+"FA9A35CF"
+],
+"input": "trigger",
+"source": "GOTO_PostTraverse1",
+"before": [],
+"host_only": true,
+"kind": "event_chain",
+"s108_npc_host": true
+},
+{
+"id": "GOTO_PostTraverse2.start_applied>PURSUIT_PostTraverse2.trigger",
+"key": [
+"E42D8953",
+"FA9A35CF"
+],
+"input": "trigger",
+"source": "GOTO_PostTraverse2",
+"before": [],
+"host_only": true,
+"kind": "event_chain",
+"s108_npc_host": true
+},
+{
+"id": "GOTO_PostTraverse3.start_applied>PURSUIT_PostTraverse3.trigger",
+"key": [
+"7708C516",
+"FA9A35CF"
+],
+"input": "trigger",
+"source": "GOTO_PostTraverse3",
+"before": [],
+"host_only": true,
+"kind": "event_chain",
+"s108_npc_host": true
+},
+{
+"id": "LV426_Anesidora_1.finished_opening>DELAY_Prompt_WhereIsSignal.trigger",
+"key": [
+"C95ADB15",
+"FA9A35CF"
+],
+"input": "trigger",
+"source": "LV426_Anesidora_1",
+"before": [
+{
+"name": "SWITCH_AllowScanFoundSpeech_1",
+"key": [
+"FD0FB657",
+"FA9A35CF"
+],
+"input": "set_true"
+},
+{
+"name": "BIND_FollowMeeks",
+"key": [
+"7DFA4EF1",
+"FA9A35CF"
+],
+"input": "trigger"
+},
+{
+"name": "BIND_FollowFoster",
+"key": [
+"E939DAD7",
+"FA9A35CF"
+],
+"input": "trigger"
+},
+{
+"name": "BIND_FollowHeyst",
+"key": [
+"471E3BEC",
+"FA9A35CF"
+],
+"input": "trigger"
+}
+],
+"host_only": false,
+"kind": "event_chain",
+"s112_binds": "81B0186C"
+},
+{
+"id": "LV426_Explosive_RockFormation2.explosion_triggered>DELAY_Meeks7.trigger",
+"key": [
+"F4D531CF",
+"FA9A35CF"
+],
+"input": "trigger",
+"source": "LV426_Explosive_RockFormation2",
+"before": [
+{
+"name": "LogicDelay_1",
+"key": [
+"80FF8CC2",
+"FA9A35CF"
+],
+"input": "trigger"
+},
+{
+"name": "LogicGate_1",
+"key": [
+"11552439",
+"FA9A35CF"
+],
+"input": "trigger"
+},
+{
+"name": "LogicDelay_4",
+"key": [
+"250893D1",
+"FA9A35CF"
+],
+"input": "trigger"
+}
+],
+"host_only": false,
+"kind": "event_chain"
+},
+{
+"id": "PreStartMissionSetup.LevelLoaded>Trigger player in hanger.enable",
+"key": [
+"4F6E5548",
+"FA9A35CF"
+],
+"input": "enable",
+"source": "PreStartMissionSetup",
+"before": [],
+"host_only": false,
+"kind": "event_chain",
+"native_both": true,
+"s108_load": true
+},
+{
+"id": "Radio_Scanner.reading_changed>SWITCH_AllowScanFoundSpeech_1.trigger",
+"key": [
+"FD0FB657",
+"FA9A35CF"
+],
+"input": "trigger",
+"source": "Radio_Scanner",
+"before": [],
+"host_only": false,
+"kind": "event_chain"
+},
+{
+"id": "ScreenFadeInTimed_1.started>OpeningBanter.start",
+"key": [
+"A15C1AD7",
+"FA9A35CF"
+],
+"input": "start",
+"source": "ScreenFadeInTimed_1",
+"before": [],
+"host_only": false,
+"kind": "event_chain"
+},
+{
+"id": "TASK_CoverLowIdle_3.task_set_as_next>ForceHideJobs_1.apply_start",
+"key": [
+"FEC13F6E",
+"FA9A35CF"
+],
+"input": "apply_start",
+"source": "TASK_CoverLowIdle_3",
+"before": [],
+"host_only": true,
+"kind": "event_chain",
+"s108_npc_host": true,
+"s112_actor": "8183CB77",
+"s112_src": "cmd"
+},
+{
+"id": "PTB_CPRockFormation1>ONCE_CP_RockFormation1.trigger",
+"key": [
+"3F6A6CC0",
+"FA9A35CF"
+],
+"input": "trigger",
+"source": "PTB_CPRockFormation1",
+"before": [
+{
+"name": "PTB_CPRockFormation1",
+"key": [
+"13F92B14",
+"FA9A35CF"
+],
+"input": "disable"
+}
+],
+"host_only": false,
+"kind": "volume_chain",
+"once": true
+},
+{
+"id": "PTB_FinalVista>DELAY_VistaSeen.trigger",
+"key": [
+"DC782FD9",
+"FA9A35CF"
+],
+"input": "trigger",
+"source": "PTB_FinalVista",
+"before": [],
+"host_only": false,
+"kind": "volume_chain"
+},
+{
+"id": "PTB_StartRockfall>TriggerBindCharacter_2.trigger",
+"key": [
+"4B650077",
+"FA9A35CF"
+],
+"input": "trigger",
+"source": "PTB_StartRockfall",
+"before": [
+{
+"name": "PlayerTriggerBox_10",
+"key": [
+"E3330AC8",
+"FA9A35CF"
+],
+"input": "disable"
+},
+{
+"name": "PTB_StartRockfall",
+"key": [
+"01811B71",
+"FA9A35CF"
+],
+"input": "disable"
+}
+],
+"host_only": false,
+"kind": "volume_chain",
+"once": true
+},
+{
+"id": "PlayerTriggerBox_4>A1_M1301_MAR_0955.start",
+"key": [
+"53D77D3E",
+"FA9A35CF"
+],
+"input": "start",
+"source": "PlayerTriggerBox_4",
+"before": [
+{
+"name": "PlayerTriggerBox_4",
+"key": [
+"C986C8ED",
+"FA9A35CF"
+],
+"input": "disable"
+}
+],
+"host_only": false,
+"kind": "volume_chain",
+"once": true
+},
+{
+"id": "trigger debris>debris.start",
+"key": [
+"70741D20",
+"FA9A35CF"
+],
+"input": "start",
+"source": "trigger debris",
+"before": [
+{
+"name": "trigger debris",
+"key": [
+"3803842C",
+"FA9A35CF"
+],
+"input": "disable"
+}
+],
+"host_only": false,
+"kind": "volume_chain",
+"once": true
+},
+{
+"id": "ACTIONMAP_Plyr_BoostedUp.on_pressed_select_motion_tracker>SWITCH_Boost2Use.set_false",
+"key": [
+"B1D339C2",
+"FA9A35CF"
+],
+"input": "set_false",
+"source": "ACTIONMAP_Plyr_BoostedUp",
+"before": [],
+"host_only": false,
+"kind": "player_cond",
+"phase": "M13"
+},
+{
+"id": "MonitorActionMap_3.on_pressed_select_motion_tracker>SWITCH_Boost1Use.set_false",
+"key": [
+"572BB803",
+"FA9A35CF"
+],
+"input": "set_false",
+"source": "MonitorActionMap_3",
+"before": [],
+"host_only": false,
+"kind": "player_cond",
+"phase": "M13"
+},
+{
+"id": "TriggerVolumeFilter_1.on_event_entered>LogicCounter_1.Up",
+"key": [
+"E95DE022",
+"FA9A35CF"
+],
+"input": "Up",
+"source": "TriggerVolumeFilter_1",
+"before": [],
+"host_only": false,
+"kind": "player_cond",
+"phase": "M13"
+},
+{
+"id": "PTB_FinalVista_1>LogicOnce_5.trigger",
+"key": [
+"86407B78",
+"FA9A35CF"
+],
+"input": "trigger",
+"source": "PTB_FinalVista_1",
+"before": [
+{
+"name": "PTB_FinalVista_1",
+"key": [
+"3889CED1",
+"FA9A35CF"
+],
+"input": "disable"
+}
+],
+"host_only": false,
+"kind": "volume_once",
+"once": true,
+"phase": "M13",
+"s106": true
+},
+{
+"id": "PlayerTriggerBox_10>LogicOnce_6.trigger",
+"key": [
+"3B15B8DD",
+"FA9A35CF"
+],
+"input": "trigger",
+"source": "PlayerTriggerBox_10",
+"before": [
+{
+"name": "PlayerTriggerBox_10",
+"key": [
+"E3330AC8",
+"FA9A35CF"
+],
+"input": "disable"
+}
+],
+"host_only": false,
+"kind": "volume_once",
+"phase": "M13",
+"s106": true,
+"once": true
+},
+{
+"id": "PlayerTriggerBox_13>DELAY_RandomConvoStartAgain.abort",
+"key": [
+"D33F64D9",
+"FA9A35CF"
+],
+"input": "abort",
+"source": "PlayerTriggerBox_13",
+"before": [
+{
+"name": "AllowDynamicDialogue",
+"key": [
+"219D77E3",
+"FA9A35CF"
+],
+"input": "set_false"
+},
+{
+"name": "PlayerTriggerBox_13",
+"key": [
+"158D4201",
+"FA9A35CF"
+],
+"input": "disable"
+}
+],
+"host_only": false,
+"kind": "volume_once",
+"once": true,
+"phase": "M13",
+"s106": true
+}
+],
+"player_cond": {
+"source": "section 100 tools/add_player_conditions.py (appended after the 29 existing entries)",
+"n": 3
+},
+"s106_scripts": {
+"source": "section 106 tools/add_missing_scripts.py (appended after the 32 existing entries)",
+"n": 3,
+"kinds": {
+"volume_once": 3
+},
+"movie_consume": []
+},
+"s108_merged": [
+{
+"s109_once": [
+"PTB_NeedABoostDialogue>LegUp.start",
+"PlayerTriggerBox_10>LogicOnce_6.trigger"
+]
+}
+]
+}

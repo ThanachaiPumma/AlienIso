@@ -1,0 +1,3253 @@
+{
+ "level": "HAB_AIRPORT",
+ "source": "section 107 tools/build_mech_world.py",
+ "time_var": "EA109F47",
+ "main_cmd": "B6A1470C",
+ "exit_cmd": "5B291487",
+ "families": {
+  "AYZ\\CONTROLS\\LEVER_2": [
+   {
+    "hand": null,
+    "grab": "11C0943F",
+    "name": "Grab_and_pull_1",
+    "final_time": 2.99,
+    "start_time": 0.0,
+    "timed": {
+     "7B244326": {
+      "name": "lever_pull_1",
+      "type": "PlayEnvironmentAnimation",
+      "start": [
+       "apply_start"
+      ],
+      "stop": [
+       "apply_stop"
+      ]
+     }
+    },
+    "on_cmd": {},
+    "star": [
+     [
+      "7B244326",
+      "apply_start",
+      "lever_pull_1"
+     ]
+    ],
+    "quit": [
+     [
+      "7B244326",
+      "apply_stop",
+      "lever_pull_1"
+     ]
+    ],
+    "done": []
+   }
+  ],
+  "ARCHETYPES\\GAMEPLAY\\DOOR_BRACE": [
+   {
+    "hand": "jack",
+    "grab": "659B0FDF",
+    "name": "Grab_and_pull_1",
+    "final_time": 15.0,
+    "start_time": 3.0,
+    "timed": {
+     "B7D877F1": {
+      "name": "Door_Brace_1",
+      "type": "AYZ\\CONTROLS\\DOOR_BRACE",
+      "start": [
+       "start_mid"
+      ],
+      "stop": [
+       "stop_mid"
+      ]
+     }
+    },
+    "on_cmd": {
+     "C1480202": [
+      [
+       "B7D877F1",
+       "Play_intro",
+       "Door_Brace_1"
+      ]
+     ]
+    },
+    "star": [],
+    "quit": [],
+    "done": [
+     [
+      "F4AAEC62",
+      "show",
+      "Door_Brace_2"
+     ],
+     [
+      "B7D877F1",
+      "hide",
+      "Door_Brace_1"
+     ],
+     [
+      "B7D877F1",
+      "disable",
+      "Door_Brace_1"
+     ],
+     [
+      "F4AAEC62",
+      "enable",
+      "Door_Brace_2"
+     ],
+     [
+      "122A69DC",
+      "disable",
+      "UiSelectionBox_1"
+     ],
+     [
+      "B9CBB922",
+      "disable",
+      "UiSelectionBox_2"
+     ]
+    ]
+   }
+  ],
+  "AYZ\\CONTROLS\\LEVER": [
+   {
+    "hand": null,
+    "grab": "E8E0C3A7",
+    "name": "Grab_and_pull_1",
+    "final_time": 2.99,
+    "start_time": 0.0,
+    "timed": {
+     "EE011526": {
+      "name": "lever_pull",
+      "type": "PlayEnvironmentAnimation",
+      "start": [
+       "apply_start"
+      ],
+      "stop": [
+       "apply_stop"
+      ]
+     }
+    },
+    "on_cmd": {},
+    "star": [
+     [
+      "EE011526",
+      "apply_start",
+      "lever_pull"
+     ]
+    ],
+    "quit": [
+     [
+      "EE011526",
+      "apply_stop",
+      "lever_pull"
+     ]
+    ],
+    "done": []
+   }
+  ]
+ },
+ "sites": {
+  "39139C78": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "523109A1",
+   [
+    0.01,
+    19.96,
+    -81.13
+   ]
+  ],
+  "95498EF3": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "0067DB8F",
+   [
+    0.01,
+    19.95,
+    -81.11
+   ]
+  ],
+  "E5FA603F": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "29B21820",
+   [
+    -0.04,
+    19.96,
+    -81.12
+   ]
+  ],
+  "6C612590": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "1F23EFAA",
+   [
+    -0.04,
+    19.95,
+    -81.14
+   ]
+  ],
+  "DA920744": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "DEBE566B",
+   [
+    29.79,
+    18.49,
+    49.29
+   ]
+  ],
+  "4F9A2A89": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "CFEB663B",
+   [
+    29.78,
+    18.48,
+    49.3
+   ]
+  ],
+  "346DD434": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "D11C38F5",
+   [
+    29.76,
+    18.49,
+    49.25
+   ]
+  ],
+  "86E9A14B": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "A9195071",
+   [
+    29.78,
+    18.48,
+    49.25
+   ]
+  ],
+  "153B55C1": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "AC39C20B",
+   [
+    0.01,
+    19.94,
+    -119.37
+   ]
+  ],
+  "61531E1F": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "96CC2918",
+   [
+    0.01,
+    19.94,
+    -119.35
+   ]
+  ],
+  "6F1C3D2B": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "6C187C09",
+   [
+    -0.04,
+    19.94,
+    -119.37
+   ]
+  ],
+  "CF4CA0CC": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "B3FFB8FF",
+   [
+    -0.04,
+    19.94,
+    -119.38
+   ]
+  ],
+  "FB7E506B": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "099F8D9F",
+   [
+    -20.49,
+    18.24,
+    33.32
+   ]
+  ],
+  "85BC38D5": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "1059F2E0",
+   [
+    -20.5,
+    18.24,
+    33.31
+   ]
+  ],
+  "30930D0D": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "CB0AC200",
+   [
+    -20.47,
+    18.24,
+    33.28
+   ]
+  ],
+  "DF485A54": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "CF39E4F1",
+   [
+    -20.46,
+    18.24,
+    33.29
+   ]
+  ],
+  "03695BD8": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "50B77963",
+   [
+    -57.22,
+    18.47,
+    33.44
+   ]
+  ],
+  "833975AE": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "CBB02505",
+   [
+    -57.21,
+    18.47,
+    33.45
+   ]
+  ],
+  "585C7D76": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "AE012DAE",
+   [
+    -57.25,
+    18.47,
+    33.49
+   ]
+  ],
+  "B691C6E9": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "DDFD1B5C",
+   [
+    -57.26,
+    18.47,
+    33.48
+   ]
+  ],
+  "62E29C64": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "5590310B",
+   [
+    -91.61,
+    15.48,
+    31.36
+   ]
+  ],
+  "D10EE868": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "5D8C935D",
+   [
+    -91.62,
+    15.48,
+    31.37
+   ]
+  ],
+  "919C5FFC": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "8F9EF11D",
+   [
+    -91.65,
+    15.48,
+    31.33
+   ]
+  ],
+  "68440886": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "EEC6EC13",
+   [
+    -91.64,
+    15.48,
+    31.33
+   ]
+  ],
+  "ABD830AC": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "35B82E84",
+   [
+    -76.2,
+    15.48,
+    4.68
+   ]
+  ],
+  "B09C321D": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "8D5A265A",
+   [
+    -76.21,
+    15.48,
+    4.69
+   ]
+  ],
+  "8396BC03": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "CCD82CD6",
+   [
+    -76.25,
+    15.48,
+    4.65
+   ]
+  ],
+  "E6B7338B": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "DD41AD60",
+   [
+    -76.24,
+    15.48,
+    4.64
+   ]
+  ],
+  "403B03CF": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "9A97C89C",
+   [
+    -88.23,
+    15.48,
+    25.51
+   ]
+  ],
+  "5666FC19": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "F7B49466",
+   [
+    -88.24,
+    15.48,
+    25.52
+   ]
+  ],
+  "E2147125": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "C963A72A",
+   [
+    -88.28,
+    15.48,
+    25.49
+   ]
+  ],
+  "A95D8B96": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "90518191",
+   [
+    -88.27,
+    15.48,
+    25.48
+   ]
+  ],
+  "B3BFD3C1": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "7E97D4D7",
+   [
+    -79.61,
+    15.48,
+    10.58
+   ]
+  ],
+  "91CC3D36": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "0BA90236",
+   [
+    -79.62,
+    15.48,
+    10.58
+   ]
+  ],
+  "DE5F8940": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "66FF62BB",
+   [
+    -79.65,
+    15.48,
+    10.55
+   ]
+  ],
+  "B5825A14": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "37FA9A5F",
+   [
+    -79.64,
+    15.48,
+    10.54
+   ]
+  ],
+  "D9A49121": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "661758F5",
+   [
+    -71.27,
+    15.48,
+    -3.86
+   ]
+  ],
+  "5FB61E51": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "BCDF6533",
+   [
+    -71.28,
+    15.48,
+    -3.85
+   ]
+  ],
+  "46F9910C": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "784D4093",
+   [
+    -71.32,
+    15.48,
+    -3.89
+   ]
+  ],
+  "6A4671F5": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "72E4C6BB",
+   [
+    -71.31,
+    15.48,
+    -3.9
+   ]
+  ],
+  "17E8A224": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "4BD4417B",
+   [
+    -88.71,
+    8.43,
+    1.12
+   ]
+  ],
+  "D652DA0C": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "1EE5ED7E",
+   [
+    -88.72,
+    8.42,
+    1.13
+   ]
+  ],
+  "F4C7350B": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "BA970F00",
+   [
+    -104.13,
+    14.79,
+    -60.89
+   ]
+  ],
+  "9753C028": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "23D2B156",
+   [
+    -104.14,
+    14.79,
+    -60.89
+   ]
+  ],
+  "2A37F72D": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "9295C2D6",
+   [
+    -104.1,
+    14.79,
+    -60.93
+   ]
+  ],
+  "DAAA40C9": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "ADA8B031",
+   [
+    -104.1,
+    14.79,
+    -60.92
+   ]
+  ],
+  "02D716A8": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "E89525CC",
+   [
+    -97.61,
+    14.79,
+    -57.12
+   ]
+  ],
+  "2529237F": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "1C7AEA15",
+   [
+    -97.62,
+    14.79,
+    -57.13
+   ]
+  ],
+  "F7B90FEB": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "B7CCF276",
+   [
+    -97.59,
+    14.79,
+    -57.17
+   ]
+  ],
+  "5603938D": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "AA0238BD",
+   [
+    -97.58,
+    14.79,
+    -57.16
+   ]
+  ],
+  "75DECBF7": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "879B8720",
+   [
+    -105.62,
+    14.79,
+    -74.83
+   ]
+  ],
+  "4D773C89": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "6D3DF2A0",
+   [
+    -105.63,
+    14.79,
+    -74.82
+   ]
+  ],
+  "9A013A26": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "7FD83C86",
+   [
+    -105.67,
+    14.79,
+    -74.86
+   ]
+  ],
+  "BA2CCBDB": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "9C26695B",
+   [
+    -105.66,
+    14.79,
+    -74.86
+   ]
+  ],
+  "9351C2F5": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "856AB98F",
+   [
+    -65.51,
+    18.3,
+    27.01
+   ]
+  ],
+  "2796F154": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "F91E6422",
+   [
+    -93.33,
+    14.98,
+    -57.3
+   ]
+  ],
+  "6C10F315": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "4AD728BC",
+   [
+    -125.13,
+    14.79,
+    -28.57
+   ]
+  ],
+  "1CE7A992": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "B2F7D0E7",
+   [
+    -125.14,
+    14.79,
+    -28.56
+   ]
+  ],
+  "5E086367": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "FCCC7CD4",
+   [
+    -125.18,
+    14.79,
+    -28.59
+   ]
+  ],
+  "DDD9B608": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "F0EB1612",
+   [
+    -125.17,
+    14.79,
+    -28.6
+   ]
+  ],
+  "0EA74475": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "B10EA68D",
+   [
+    -94.82,
+    14.79,
+    -55.53
+   ]
+  ],
+  "A11E66ED": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "D4D7C2ED",
+   [
+    -94.81,
+    14.79,
+    -55.52
+   ]
+  ],
+  "E118DA42": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "E4271ED2",
+   [
+    -94.84,
+    14.79,
+    -55.49
+   ]
+  ],
+  "318CB208": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "A125B0E1",
+   [
+    -94.85,
+    14.79,
+    -55.49
+   ]
+  ],
+  "D305DACA": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "96CFD197",
+   [
+    -116.65,
+    14.79,
+    -43.3
+   ]
+  ],
+  "6FA9183E": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "8177E74D",
+   [
+    -116.64,
+    14.79,
+    -43.31
+   ]
+  ],
+  "B1B8F9FC": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "877F6920",
+   [
+    -116.61,
+    14.79,
+    -43.28
+   ]
+  ],
+  "6CC57304": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "554842EB",
+   [
+    -116.62,
+    14.79,
+    -43.27
+   ]
+  ],
+  "12F61DC1": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "D19E352F",
+   [
+    -117.66,
+    14.8,
+    -78.54
+   ]
+  ],
+  "EBF666BC": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "6155DF3E",
+   [
+    -117.67,
+    14.79,
+    -78.53
+   ]
+  ],
+  "0C1D3772": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "D523A1FF",
+   [
+    -117.71,
+    14.8,
+    -78.57
+   ]
+  ],
+  "F68479BE": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "899F0B05",
+   [
+    -117.7,
+    14.79,
+    -78.57
+   ]
+  ],
+  "417ED3C4": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "83F8DC16",
+   [
+    -137.65,
+    14.79,
+    -62.05
+   ]
+  ],
+  "8B3E8991": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "AC130AA9",
+   [
+    -137.65,
+    14.79,
+    -62.04
+   ]
+  ],
+  "EA848445": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "BA377453",
+   [
+    -137.68,
+    14.79,
+    -62.0
+   ]
+  ],
+  "AE4EAD02": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "EFC01FF3",
+   [
+    -137.69,
+    14.79,
+    -62.01
+   ]
+  ],
+  "CEC05509": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "D8E82DD3",
+   [
+    -123.58,
+    14.79,
+    -41.24
+   ]
+  ],
+  "FAA97E90": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "7D7813BF",
+   [
+    -123.59,
+    14.79,
+    -41.25
+   ]
+  ],
+  "18C73679": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "6FD0B8E2",
+   [
+    -123.56,
+    14.79,
+    -41.28
+   ]
+  ],
+  "EE15CEFE": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "C3AFC8F3",
+   [
+    -123.55,
+    14.79,
+    -41.28
+   ]
+  ],
+  "532197D7": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "53A9C13C",
+   [
+    -19.18,
+    18.21,
+    33.0
+   ]
+  ],
+  "9C28078D": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "71F8C8CE",
+   [
+    -19.19,
+    18.21,
+    32.99
+   ]
+  ],
+  "F7C72DB0": [
+   "ARCHETYPES\\GAMEPLAY\\DOOR_BRACE",
+   0,
+   "6B596B6A",
+   [
+    -0.02,
+    19.71,
+    -81.11
+   ]
+  ],
+  "285248F2": [
+   "ARCHETYPES\\GAMEPLAY\\DOOR_BRACE",
+   0,
+   "4F015010",
+   [
+    -42.24,
+    20.95,
+    -63.75
+   ]
+  ],
+  "8F630B30": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "EC79E0EA",
+   [
+    -32.37,
+    21.3,
+    -88.34
+   ]
+  ],
+  "FA093042": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "D3FC64D9",
+   [
+    -32.37,
+    21.3,
+    -88.35
+   ]
+  ],
+  "5B03D876": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "25A4E81C",
+   [
+    -55.98,
+    21.0,
+    -79.0
+   ]
+  ],
+  "395C04CE": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "1F11CCEC",
+   [
+    -55.97,
+    21.0,
+    -79.0
+   ]
+  ],
+  "38BB4AF0": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "C17188DD",
+   [
+    -55.98,
+    21.0,
+    -78.95
+   ]
+  ],
+  "9296D63F": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "CD99128A",
+   [
+    -56.0,
+    21.0,
+    -78.95
+   ]
+  ],
+  "840E2FD7": [
+   "ARCHETYPES\\GAMEPLAY\\DOOR_BRACE",
+   0,
+   "6224CAEC",
+   [
+    29.79,
+    23.17,
+    -75.98
+   ]
+  ],
+  "867BA75A": [
+   "ARCHETYPES\\GAMEPLAY\\DOOR_BRACE",
+   0,
+   "23B9ABC4",
+   [
+    25.7,
+    23.25,
+    -63.5
+   ]
+  ],
+  "7203529B": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "29378BEB",
+   [
+    -15.24,
+    19.99,
+    -62.27
+   ]
+  ],
+  "FC18F074": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "91AD0EB3",
+   [
+    -15.23,
+    19.99,
+    -62.27
+   ]
+  ],
+  "4DBB0014": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "0CB03B3D",
+   [
+    -15.24,
+    19.99,
+    -62.22
+   ]
+  ],
+  "DD1FF0B5": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "12DAF3D8",
+   [
+    -15.25,
+    19.99,
+    -62.22
+   ]
+  ],
+  "64E671C5": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "B4BF8D47",
+   [
+    -57.73,
+    21.0,
+    -81.99
+   ]
+  ],
+  "11E96BEE": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "2B5DA6CB",
+   [
+    -57.73,
+    21.0,
+    -81.98
+   ]
+  ],
+  "E33BEF86": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "890056A8",
+   [
+    -57.78,
+    21.0,
+    -81.99
+   ]
+  ],
+  "0E32FB31": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "FCAF6AE3",
+   [
+    -57.78,
+    21.0,
+    -82.01
+   ]
+  ],
+  "5C00386C": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "22B165BB",
+   [
+    -65.51,
+    21.0,
+    -79.02
+   ]
+  ],
+  "A0B4F10B": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "2FB902E7",
+   [
+    -65.5,
+    21.0,
+    -79.02
+   ]
+  ],
+  "9F097686": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "DDE5B79F",
+   [
+    -65.51,
+    21.0,
+    -78.97
+   ]
+  ],
+  "9C856EC5": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "023D64AB",
+   [
+    -65.52,
+    21.0,
+    -78.97
+   ]
+  ],
+  "3776A58C": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "22CBE5E3",
+   [
+    -73.0,
+    21.0,
+    -79.02
+   ]
+  ],
+  "115DB43D": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "0FA660AF",
+   [
+    -72.99,
+    21.0,
+    -79.02
+   ]
+  ],
+  "CCDA383B": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "C60C1BBB",
+   [
+    -73.0,
+    21.0,
+    -78.97
+   ]
+  ],
+  "8DB2B96F": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "9822DE43",
+   [
+    -73.01,
+    21.0,
+    -78.97
+   ]
+  ],
+  "81C87ADE": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "06DC917C",
+   [
+    -31.98,
+    21.0,
+    -81.99
+   ]
+  ],
+  "3F1400D5": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "A1766B53",
+   [
+    -31.98,
+    21.0,
+    -81.98
+   ]
+  ],
+  "2DE02D4E": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "4D2CF8F3",
+   [
+    -32.03,
+    21.0,
+    -81.99
+   ]
+  ],
+  "54CA7149": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "D6F13897",
+   [
+    -32.03,
+    21.0,
+    -82.01
+   ]
+  ],
+  "8FDB5A9E": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "4270DB35",
+   [
+    29.87,
+    23.25,
+    -75.99
+   ]
+  ],
+  "FEB6D019": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "DC5C134F",
+   [
+    29.86,
+    23.25,
+    -75.99
+   ]
+  ],
+  "4B934D5B": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "094BB229",
+   [
+    29.87,
+    23.25,
+    -76.04
+   ]
+  ],
+  "9CD9CE95": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "1F4C0485",
+   [
+    29.88,
+    23.25,
+    -76.04
+   ]
+  ],
+  "FED02D79": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "DBB82F04",
+   [
+    -29.9,
+    20.0,
+    -53.81
+   ]
+  ],
+  "B90A354F": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "BAF9C814",
+   [
+    -76.68,
+    21.2,
+    -76.72
+   ]
+  ],
+  "503E595E": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "8563093F",
+   [
+    25.75,
+    23.25,
+    -56.01
+   ]
+  ],
+  "5223802E": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "98295077",
+   [
+    25.77,
+    23.25,
+    -56.01
+   ]
+  ],
+  "B2227F7D": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "283F26B4",
+   [
+    25.76,
+    23.25,
+    -55.96
+   ]
+  ],
+  "24B2C2A0": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "F1CB970C",
+   [
+    25.74,
+    23.25,
+    -55.96
+   ]
+  ],
+  "332D5442": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "0C12C37D",
+   [
+    25.75,
+    23.25,
+    -63.53
+   ]
+  ],
+  "61FA03F4": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "9C81E768",
+   [
+    25.77,
+    23.25,
+    -63.53
+   ]
+  ],
+  "DA254DE1": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "1EA331C3",
+   [
+    25.76,
+    23.25,
+    -63.48
+   ]
+  ],
+  "04F5864C": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "56BE987E",
+   [
+    25.74,
+    23.25,
+    -63.48
+   ]
+  ],
+  "F7179A0F": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "3770294C",
+   [
+    -39.26,
+    21.0,
+    -75.01
+   ]
+  ],
+  "EC6DE587": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "353534E3",
+   [
+    -39.26,
+    21.0,
+    -74.99
+   ]
+  ],
+  "FD4B7603": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "3370F465",
+   [
+    -39.31,
+    21.0,
+    -75.01
+   ]
+  ],
+  "23C3602C": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "448F3D34",
+   [
+    -39.31,
+    21.0,
+    -75.02
+   ]
+  ],
+  "FBD41701": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "AFEF01E1",
+   [
+    -39.26,
+    21.0,
+    -53.26
+   ]
+  ],
+  "75D55986": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "4E4980A6",
+   [
+    -39.27,
+    21.0,
+    -53.24
+   ]
+  ],
+  "336AF3D5": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "DCC69C2E",
+   [
+    -39.31,
+    21.0,
+    -53.26
+   ]
+  ],
+  "F46FBE47": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "FB0176E5",
+   [
+    -39.31,
+    21.0,
+    -53.27
+   ]
+  ],
+  "E17ADE00": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "F8415913",
+   [
+    -30.26,
+    21.0,
+    -78.99
+   ]
+  ],
+  "3FF93419": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "90521A57",
+   [
+    -30.24,
+    21.0,
+    -78.99
+   ]
+  ],
+  "D6D356BC": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "31963C0F",
+   [
+    -30.25,
+    21.0,
+    -78.94
+   ]
+  ],
+  "B86D685A": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "028A5AD1",
+   [
+    -30.27,
+    21.0,
+    -78.94
+   ]
+  ],
+  "CD9189A9": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "46148258",
+   [
+    -76.25,
+    21.0,
+    -79.0
+   ]
+  ],
+  "5F351B91": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "E020DD88",
+   [
+    -76.24,
+    21.0,
+    -79.0
+   ]
+  ],
+  "9A61DBAD": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "462B0038",
+   [
+    -76.25,
+    21.0,
+    -78.95
+   ]
+  ],
+  "B4F2AF37": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "241455CC",
+   [
+    -76.26,
+    21.0,
+    -78.95
+   ]
+  ],
+  "1BAB50C8": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "90337944",
+   [
+    5.75,
+    19.74,
+    -114.5
+   ]
+  ],
+  "6A3D0152": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "687E6D29",
+   [
+    5.76,
+    19.73,
+    -114.5
+   ]
+  ],
+  "3397C08D": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "4ABB9DE8",
+   [
+    5.75,
+    19.74,
+    -114.45
+   ]
+  ],
+  "FF40DA11": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "9D2C1957",
+   [
+    5.74,
+    19.73,
+    -114.46
+   ]
+  ],
+  "B0779DDE": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "20DF4680",
+   [
+    40.02,
+    3.0,
+    -8.01
+   ]
+  ],
+  "290782AF": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "D1D6B8AF",
+   [
+    40.01,
+    2.99,
+    -8.0
+   ]
+  ],
+  "FD05D64D": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "2261DB02",
+   [
+    39.97,
+    3.0,
+    -8.01
+   ]
+  ],
+  "0D21FB03": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "34CF710D",
+   [
+    39.97,
+    2.99,
+    -8.02
+   ]
+  ],
+  "012C8EBA": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "84874F76",
+   [
+    22.77,
+    23.24,
+    -70.01
+   ]
+  ],
+  "B0345BF1": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "DB454C72",
+   [
+    22.77,
+    23.24,
+    -69.99
+   ]
+  ],
+  "DEDE7262": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "27BB3576",
+   [
+    22.72,
+    23.24,
+    -70.01
+   ]
+  ],
+  "69B660E0": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "698E3346",
+   [
+    22.72,
+    23.24,
+    -70.02
+   ]
+  ],
+  "11F9E00A": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "62B9D8BE",
+   [
+    14.03,
+    23.25,
+    -69.25
+   ]
+  ],
+  "CDD4DC01": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "45DF95A7",
+   [
+    14.03,
+    23.25,
+    -69.24
+   ]
+  ],
+  "DA32B280": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "A1038E4C",
+   [
+    13.98,
+    23.25,
+    -69.25
+   ]
+  ],
+  "B28F5B16": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "8E091174",
+   [
+    13.98,
+    23.25,
+    -69.26
+   ]
+  ],
+  "D09EACF9": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "D3FEEEF5",
+   [
+    40.22,
+    2.99,
+    6.49
+   ]
+  ],
+  "FC95BAEF": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "24435CEB",
+   [
+    40.22,
+    2.99,
+    6.48
+   ]
+  ],
+  "26B57573": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "90F7297B",
+   [
+    40.27,
+    2.99,
+    6.49
+   ]
+  ],
+  "E80A8F4A": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "BD75D992",
+   [
+    40.26,
+    2.99,
+    6.5
+   ]
+  ],
+  "DFAF1735": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "D3A9DDF0",
+   [
+    15.25,
+    20.01,
+    -62.19
+   ]
+  ],
+  "2D5EC93F": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "F239091B",
+   [
+    15.24,
+    20.01,
+    -62.2
+   ]
+  ],
+  "03942C82": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "E9360FEF",
+   [
+    15.25,
+    20.01,
+    -62.24
+   ]
+  ],
+  "76F4F428": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "93CC4270",
+   [
+    15.26,
+    20.01,
+    -62.24
+   ]
+  ],
+  "20615D63": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "FFDD19E0",
+   [
+    19.76,
+    23.25,
+    -58.53
+   ]
+  ],
+  "03C5F16A": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "BD68EB97",
+   [
+    19.78,
+    23.24,
+    -58.52
+   ]
+  ],
+  "65B81C74": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "43D1C3EC",
+   [
+    19.77,
+    23.25,
+    -58.47
+   ]
+  ],
+  "1C2E6167": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "EA7294A3",
+   [
+    19.75,
+    23.24,
+    -58.48
+   ]
+  ],
+  "4DE2CE0C": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "5AD3DF91",
+   [
+    25.75,
+    3.01,
+    47.76
+   ]
+  ],
+  "EBED21B8": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "C2CFA542",
+   [
+    25.76,
+    3.01,
+    47.77
+   ]
+  ],
+  "0955D15A": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "9F9CCA89",
+   [
+    25.75,
+    3.01,
+    47.81
+   ]
+  ],
+  "F047B973": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "604D10A1",
+   [
+    25.74,
+    3.01,
+    47.81
+   ]
+  ],
+  "7CD83935": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "BFA90B6D",
+   [
+    -87.74,
+    15.29,
+    11.17
+   ]
+  ],
+  "2D9F407F": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "0AB6EC99",
+   [
+    -87.73,
+    15.29,
+    11.18
+   ]
+  ],
+  "AF9729F1": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "3D246025",
+   [
+    -87.76,
+    15.29,
+    11.22
+   ]
+  ],
+  "FB6AB698": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "6F84F692",
+   [
+    -87.77,
+    15.29,
+    11.21
+   ]
+  ],
+  "163B3D10": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "6C4887A7",
+   [
+    -42.24,
+    21.0,
+    -63.72
+   ]
+  ],
+  "AA89E1E4": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "D9FF78FA",
+   [
+    -42.26,
+    21.0,
+    -63.73
+   ]
+  ],
+  "8F20AFAD": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "F48D6C75",
+   [
+    -42.24,
+    21.0,
+    -63.78
+   ]
+  ],
+  "A935C2E7": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "84D07D0D",
+   [
+    -42.23,
+    21.0,
+    -63.77
+   ]
+  ],
+  "5EF72966": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "AFC5C522",
+   [
+    -91.76,
+    15.28,
+    18.16
+   ]
+  ],
+  "1BD31DF3": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "613B2892",
+   [
+    -91.77,
+    15.28,
+    18.15
+   ]
+  ],
+  "8884B4FA": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "3EECFC2F",
+   [
+    -91.74,
+    15.28,
+    18.11
+   ]
+  ],
+  "88D7F7A8": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "B5006924",
+   [
+    -91.73,
+    15.28,
+    18.12
+   ]
+  ],
+  "E770833C": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "4C4249C4",
+   [
+    6.64,
+    18.46,
+    36.45
+   ]
+  ],
+  "7AC45859": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "558ABBFF",
+   [
+    6.62,
+    18.46,
+    36.45
+   ]
+  ],
+  "02917C3B": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "4D3A513A",
+   [
+    6.64,
+    18.46,
+    36.4
+   ]
+  ],
+  "BB7AF50F": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "7E9692B5",
+   [
+    6.65,
+    18.46,
+    36.4
+   ]
+  ],
+  "FCD037FA": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "5635A05C",
+   [
+    -6.61,
+    18.46,
+    36.48
+   ]
+  ],
+  "3089E53A": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "3E89C476",
+   [
+    -6.62,
+    18.46,
+    36.48
+   ]
+  ],
+  "309C11AA": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "23DCCC7E",
+   [
+    -6.61,
+    18.46,
+    36.43
+   ]
+  ],
+  "434F902C": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "34251EB7",
+   [
+    -6.6,
+    18.46,
+    36.43
+   ]
+  ],
+  "D25654E8": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "BC9604F3",
+   [
+    -29.77,
+    18.47,
+    49.29
+   ]
+  ],
+  "31AF5740": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "C3E29D57",
+   [
+    -29.77,
+    18.47,
+    49.3
+   ]
+  ],
+  "99991B35": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "DAED2875",
+   [
+    -29.8,
+    18.47,
+    49.34
+   ]
+  ],
+  "C16F6D99": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "E636F87C",
+   [
+    -29.81,
+    18.47,
+    49.33
+   ]
+  ],
+  "C1DD0C30": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "F90817B5",
+   [
+    -0.01,
+    24.7,
+    6.39
+   ]
+  ],
+  "EA1547D0": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "E748316E",
+   [
+    -0.01,
+    24.7,
+    6.37
+   ]
+  ],
+  "596B1B8F": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "C6E99C06",
+   [
+    0.04,
+    24.7,
+    6.39
+   ]
+  ],
+  "A776F2D7": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "5DB6F8DA",
+   [
+    0.04,
+    24.7,
+    6.4
+   ]
+  ],
+  "A98223DA": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "678C4B21",
+   [
+    -0.01,
+    24.7,
+    18.1
+   ]
+  ],
+  "D22112D3": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "0941165B",
+   [
+    -0.01,
+    24.7,
+    18.09
+   ]
+  ],
+  "2E95FE2E": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "DA577B52",
+   [
+    0.04,
+    24.7,
+    18.1
+   ]
+  ],
+  "6970380C": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "AE8C21B0",
+   [
+    0.04,
+    24.7,
+    18.11
+   ]
+  ],
+  "92CF3D45": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "91598DA6",
+   [
+    -12.57,
+    24.48,
+    30.27
+   ]
+  ],
+  "D2B9371D": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "778258C9",
+   [
+    -12.56,
+    24.48,
+    30.26
+   ]
+  ],
+  "B7E16251": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "B2B58069",
+   [
+    -12.52,
+    24.48,
+    30.29
+   ]
+  ],
+  "A74F02AD": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "8F3B5CC0",
+   [
+    -12.53,
+    24.48,
+    30.3
+   ]
+  ],
+  "01C057E8": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "60F3707D",
+   [
+    12.52,
+    24.48,
+    30.29
+   ]
+  ],
+  "6B302475": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "23F83DE9",
+   [
+    12.51,
+    24.48,
+    30.27
+   ]
+  ],
+  "7CC7FF60": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "28855594",
+   [
+    12.56,
+    24.48,
+    30.26
+   ]
+  ],
+  "344EB0B8": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "BFC613D8",
+   [
+    12.56,
+    24.48,
+    30.28
+   ]
+  ],
+  "1FEB5C03": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "72C46950",
+   [
+    12.82,
+    19.95,
+    31.0
+   ]
+  ],
+  "4CA4C21B": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "74A234B6",
+   [
+    12.82,
+    19.95,
+    30.99
+   ]
+  ],
+  "5161C703": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "722DCD7C",
+   [
+    12.87,
+    19.95,
+    30.98
+   ]
+  ],
+  "67663425": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "E119D92C",
+   [
+    12.87,
+    19.95,
+    31.0
+   ]
+  ],
+  "474DCAFD": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "E9284371",
+   [
+    -12.88,
+    18.22,
+    31.02
+   ]
+  ],
+  "766C78AA": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "F2C19ABB",
+   [
+    -12.87,
+    18.22,
+    31.01
+   ]
+  ],
+  "677C0008": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "7F779B58",
+   [
+    -12.83,
+    18.22,
+    31.04
+   ]
+  ],
+  "9B21F1B9": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "F5FB189C",
+   [
+    -12.84,
+    18.22,
+    31.05
+   ]
+  ],
+  "1869C3DF": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "1BE5110C",
+   [
+    17.04,
+    18.25,
+    27.15
+   ]
+  ],
+  "5DD3A2D0": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "9B39C41A",
+   [
+    35.51,
+    18.2,
+    46.01
+   ]
+  ],
+  "6452F363": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "EBC677FF",
+   [
+    35.5,
+    18.2,
+    46.01
+   ]
+  ],
+  "223EAB24": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "8E7BF173",
+   [
+    35.48,
+    18.2,
+    45.96
+   ]
+  ],
+  "E802B421": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "F4FF0D97",
+   [
+    35.5,
+    18.2,
+    45.96
+   ]
+  ],
+  "2B803709": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "7D1328DD",
+   [
+    42.48,
+    4.02,
+    -88.19
+   ]
+  ],
+  "7FF0E897": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "750806AE",
+   [
+    42.48,
+    4.01,
+    -88.2
+   ]
+  ],
+  "31C069E6": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "622C8776",
+   [
+    42.53,
+    4.02,
+    -88.19
+   ]
+  ],
+  "BC0D6C31": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "1517E73D",
+   [
+    42.53,
+    4.01,
+    -88.18
+   ]
+  ],
+  "CE855604": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "8EAC26AF",
+   [
+    51.77,
+    4.02,
+    -88.2
+   ]
+  ],
+  "7370F685": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "CB0D6C68",
+   [
+    51.77,
+    4.01,
+    -88.19
+   ]
+  ],
+  "30AF2D51": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "29624D50",
+   [
+    51.72,
+    4.02,
+    -88.2
+   ]
+  ],
+  "B3122326": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "6124F005",
+   [
+    51.73,
+    4.01,
+    -88.21
+   ]
+  ],
+  "4E7CDD50": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "CF6FFE99",
+   [
+    41.99,
+    3.0,
+    19.03
+   ]
+  ],
+  "DFC94F16": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "F0C18F51",
+   [
+    41.98,
+    3.0,
+    19.02
+   ]
+  ],
+  "A8BD961E": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "3972C4A3",
+   [
+    41.99,
+    3.0,
+    18.98
+   ]
+  ],
+  "D42A216D": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "8E74BD24",
+   [
+    42.0,
+    3.0,
+    18.98
+   ]
+  ],
+  "40E8A3A7": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "AC6FA186",
+   [
+    60.98,
+    3.99,
+    -68.53
+   ]
+  ],
+  "A0113574": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "C0F46E65",
+   [
+    60.99,
+    3.99,
+    -68.52
+   ]
+  ],
+  "DA5F55B8": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "0FF0DAF5",
+   [
+    60.98,
+    3.99,
+    -68.47
+   ]
+  ],
+  "5C2AD5D4": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "46222F16",
+   [
+    60.97,
+    3.99,
+    -68.48
+   ]
+  ],
+  "4FFCEB61": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "CCD7FD5D",
+   [
+    30.01,
+    3.99,
+    -68.53
+   ]
+  ],
+  "CF615C04": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "70830623",
+   [
+    30.02,
+    3.99,
+    -68.52
+   ]
+  ],
+  "EC4E811C": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "DB71F580",
+   [
+    30.01,
+    3.99,
+    -68.47
+   ]
+  ],
+  "87892352": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "81C8655D",
+   [
+    30.0,
+    3.99,
+    -68.48
+   ]
+  ],
+  "A1BA4870": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "6545071B",
+   [
+    23.83,
+    3.47,
+    53.13
+   ]
+  ],
+  "D246520C": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "525E338B",
+   [
+    23.83,
+    3.47,
+    53.15
+   ]
+  ],
+  "E5D6D93B": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "30E45F57",
+   [
+    23.78,
+    3.47,
+    53.13
+   ]
+  ],
+  "03410495": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "E5F99745",
+   [
+    23.78,
+    3.47,
+    53.12
+   ]
+  ],
+  "7C2EF8E9": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "07E5D976",
+   [
+    17.07,
+    3.47,
+    53.13
+   ]
+  ],
+  "45A7D8AB": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "352A560B",
+   [
+    17.07,
+    3.47,
+    53.15
+   ]
+  ],
+  "0FDDFD9B": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "A31DEFD4",
+   [
+    17.02,
+    3.47,
+    53.13
+   ]
+  ],
+  "EC3A1178": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "A856F490",
+   [
+    17.02,
+    3.47,
+    53.12
+   ]
+  ],
+  "B3AB27D1": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "CAA6CB0F",
+   [
+    56.48,
+    3.0,
+    -37.01
+   ]
+  ],
+  "FB009179": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "4E3E98AF",
+   [
+    56.49,
+    3.0,
+    -37.0
+   ]
+  ],
+  "28AE1123": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "5A63FBE8",
+   [
+    56.48,
+    3.0,
+    -36.95
+   ]
+  ],
+  "50D9BDE7": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "5DE43FE7",
+   [
+    56.47,
+    3.0,
+    -36.96
+   ]
+  ],
+  "F33132D2": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "8701A465",
+   [
+    47.75,
+    3.0,
+    -11.0
+   ]
+  ],
+  "FBF3638C": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "BF95E869",
+   [
+    47.76,
+    3.0,
+    -11.0
+   ]
+  ],
+  "EAC91859": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "CF0FB5D1",
+   [
+    47.75,
+    3.0,
+    -10.95
+   ]
+  ],
+  "01790BF7": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "3EA15A83",
+   [
+    47.74,
+    3.0,
+    -10.95
+   ]
+  ],
+  "415707A6": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "6C2FEEB1",
+   [
+    30.75,
+    2.99,
+    -53.69
+   ]
+  ],
+  "89D5D8F0": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "B0C1D371",
+   [
+    30.74,
+    2.99,
+    -53.68
+   ]
+  ],
+  "9EA0626D": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "4E1A425C",
+   [
+    30.7,
+    2.99,
+    -53.69
+   ]
+  ],
+  "E2F42218": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "7B0EE441",
+   [
+    30.7,
+    2.99,
+    -53.7
+   ]
+  ],
+  "900C180C": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "0635F022",
+   [
+    22.4,
+    4.0,
+    -52.6
+   ]
+  ],
+  "187A74B8": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "D293033B",
+   [
+    22.4,
+    4.0,
+    -52.59
+   ]
+  ],
+  "5A6395BB": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "F2640838",
+   [
+    22.36,
+    4.0,
+    -52.56
+   ]
+  ],
+  "5BE3DD99": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "FC5C183A",
+   [
+    22.36,
+    4.0,
+    -52.57
+   ]
+  ],
+  "4D6B4C57": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "72B97681",
+   [
+    25.68,
+    3.01,
+    39.04
+   ]
+  ],
+  "A9946A0F": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "3B1C4F4C",
+   [
+    25.69,
+    3.01,
+    39.04
+   ]
+  ],
+  "7ADCD9F0": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "EAE1B351",
+   [
+    25.68,
+    3.01,
+    39.09
+   ]
+  ],
+  "008CBC44": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "7001FBFA",
+   [
+    25.67,
+    3.01,
+    39.09
+   ]
+  ],
+  "57647DFC": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "E542F1E4",
+   [
+    49.23,
+    3.0,
+    -42.75
+   ]
+  ],
+  "9A19C630": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "67643F28",
+   [
+    49.22,
+    3.0,
+    -42.74
+   ]
+  ],
+  "6D4ED829": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "F49EADCB",
+   [
+    49.17,
+    3.0,
+    -42.75
+   ]
+  ],
+  "F7DDECCF": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "28CAD915",
+   [
+    49.18,
+    3.0,
+    -42.76
+   ]
+  ],
+  "08F48CD8": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "D3F1FB91",
+   [
+    6.83,
+    18.26,
+    47.78
+   ]
+  ],
+  "1B0CDA9E": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "20DC357C",
+   [
+    6.84,
+    18.26,
+    47.78
+   ]
+  ],
+  "F2EEF13B": [
+   "AYZ\\CONTROLS\\LEVER_2",
+   0,
+   "134D84C8",
+   [
+    6.83,
+    18.26,
+    47.83
+   ]
+  ],
+  "3F539FB9": [
+   "AYZ\\CONTROLS\\LEVER",
+   0,
+   "7FE2F9BE",
+   [
+    6.82,
+    18.26,
+    47.83
+   ]
+  ]
+ },
+ "pickups": {
+  "SCRIPT_STORYMISSION\\M04_WELCOME_TO_THE_SEVASTOPOL\\M04_PART_01\\M04_PT01": [
+   {
+    "cmd": "E958AE83",
+    "name": "crowbar_pickup_player",
+    "prop": "E2AA392E",
+    "prop_name": "Base_2",
+    "prop_type": "REQUIRED_ASSETS\\WEAPONS\\MELEE\\BASE",
+    "visual": "jack",
+    "how": "cage",
+    "hide_at_end": false
+   },
+   {
+    "cmd": "56989358",
+    "name": "headset_pickup",
+    "prop": "C0E8BD43",
+    "prop_name": "Headset_Pickup_1",
+    "prop_type": "AYZ\\_PROPS_\\INVENTORY\\HEADSET_PICKUP",
+    "visual": null,
+    "how": "cage",
+    "hide_at_end": true
+   }
+  ],
+  "ARCHETYPES\\GAMEPLAY\\PICKUPS\\WEAPONS\\SHOTGUN_CORPSE_PICKUP": [
+   {
+    "cmd": "3CA297CB",
+    "name": "m16_shotgun_corpse_pickup",
+    "prop": "F42127FC",
+    "prop_name": "Shotgun_Pickup_1",
+    "prop_type": "AYZ\\_PROPS_\\INVENTORY\\SHOTGUN_PICKUP",
+    "visual": "shotgun",
+    "how": "cage",
+    "hide_at_end": true
+   }
+  ]
+ },
+ "pickup_sites": {
+  "5F472BEB": "SCRIPT_STORYMISSION\\M04_WELCOME_TO_THE_SEVASTOPOL\\M04_PART_01\\M04_PT01",
+  "198CE962": "ARCHETYPES\\GAMEPLAY\\PICKUPS\\WEAPONS\\SHOTGUN_CORPSE_PICKUP"
+ },
+ "drivers": {
+  "856AB98F": {
+   "parent": "4CE26F63",
+   "tvar": "8C20BD95",
+   "child": "Lever_Pull",
+   "site_family": "AYZ\\CONTROLS\\LEVER_2"
+  },
+  "DBB82F04": {
+   "parent": "2F883E69",
+   "tvar": "8C20BD95",
+   "child": "Lever_Pull",
+   "site_family": "AYZ\\CONTROLS\\LEVER_2"
+  },
+  "1BE5110C": {
+   "parent": "130EBF07",
+   "tvar": "8C20BD95",
+   "child": "Lever_Pull",
+   "site_family": "AYZ\\CONTROLS\\LEVER_2"
+  }
+ },
+ "driver_parents": {
+  "4CE26F63": {
+   "family": "AYZ\\CONTROLS\\WALL_GENERATOR",
+   "cage": "3CE2272D",
+   "done": [
+    [
+     "6CBC209E",
+     "hide_ui",
+     "MapItem_1"
+    ],
+    [
+     "68DD0133",
+     "complete",
+     "complete",
+     "out"
+    ],
+    [
+     "A283DBE3",
+     "set_true",
+     "IsComplete"
+    ],
+    [
+     "339DB392",
+     "light_switch_off",
+     "LIGHT_INTERACTIVE01"
+    ],
+    [
+     "658B4187",
+     "trigger",
+     "LogicDelay_1"
+    ],
+    [
+     "29F70733",
+     "light_switch_on",
+     "LIGHT_POWER_05"
+    ],
+    [
+     "92BB023D",
+     "light_switch_on",
+     "LIGHT_POWER_04"
+    ],
+    [
+     "E20E8FF6",
+     "light_switch_on",
+     "LIGHT_POWER_06"
+    ]
+   ],
+   "path": "ENVIRONMENT_Airport_1/Entrance_Area_Section_1/Wall_Generator01",
+   "self": [
+    "A6641F42",
+    "77723C5F"
+   ]
+  },
+  "2F883E69": {
+   "family": "AYZ\\CONTROLS\\WALL_GENERATOR",
+   "cage": "3CE2272D",
+   "done": [
+    [
+     "6CBC209E",
+     "hide_ui",
+     "MapItem_1"
+    ],
+    [
+     "68DD0133",
+     "complete",
+     "complete",
+     "out"
+    ],
+    [
+     "A283DBE3",
+     "set_true",
+     "IsComplete"
+    ],
+    [
+     "339DB392",
+     "light_switch_off",
+     "LIGHT_INTERACTIVE01"
+    ],
+    [
+     "658B4187",
+     "trigger",
+     "LogicDelay_1"
+    ],
+    [
+     "29F70733",
+     "light_switch_on",
+     "LIGHT_POWER_05"
+    ],
+    [
+     "92BB023D",
+     "light_switch_on",
+     "LIGHT_POWER_04"
+    ],
+    [
+     "E20E8FF6",
+     "light_switch_on",
+     "LIGHT_POWER_06"
+    ]
+   ],
+   "path": "ENVIRONMENT_Airport_1/Baggage_Collection_Section_1/Wall_Generator01",
+   "self": [
+    "3B78F386",
+    "F7A97074"
+   ]
+  },
+  "130EBF07": {
+   "family": "AYZ\\CONTROLS\\WALL_GENERATOR",
+   "cage": "3CE2272D",
+   "done": [
+    [
+     "6CBC209E",
+     "hide_ui",
+     "MapItem_1"
+    ],
+    [
+     "68DD0133",
+     "complete",
+     "complete",
+     "out"
+    ],
+    [
+     "A283DBE3",
+     "set_true",
+     "IsComplete"
+    ],
+    [
+     "339DB392",
+     "light_switch_off",
+     "LIGHT_INTERACTIVE01"
+    ],
+    [
+     "658B4187",
+     "trigger",
+     "LogicDelay_1"
+    ],
+    [
+     "29F70733",
+     "light_switch_on",
+     "LIGHT_POWER_05"
+    ],
+    [
+     "92BB023D",
+     "light_switch_on",
+     "LIGHT_POWER_04"
+    ],
+    [
+     "E20E8FF6",
+     "light_switch_on",
+     "LIGHT_POWER_06"
+    ]
+   ],
+   "path": "ENVIRONMENT_Airport_1/Terminal_Section_1/Wall_Generator01",
+   "self": [
+    "9AA0707B",
+    "F113E696"
+   ]
+  }
+ },
+ "driver_families": {
+  "AYZ\\CONTROLS\\WALL_GENERATOR": {
+   "links": [
+    [
+     "E0DE15EB",
+     "8C20BD95",
+     "Lever_Pull",
+     "AYZ\\CONTROLS\\LEVER_2"
+    ]
+   ],
+   "cage": "3CE2272D",
+   "done": [
+    [
+     "6CBC209E",
+     "hide_ui",
+     "MapItem_1"
+    ],
+    [
+     "68DD0133",
+     "complete",
+     "complete",
+     "out"
+    ],
+    [
+     "A283DBE3",
+     "set_true",
+     "IsComplete"
+    ],
+    [
+     "339DB392",
+     "light_switch_off",
+     "LIGHT_INTERACTIVE01"
+    ],
+    [
+     "658B4187",
+     "trigger",
+     "LogicDelay_1"
+    ],
+    [
+     "29F70733",
+     "light_switch_on",
+     "LIGHT_POWER_05"
+    ],
+    [
+     "92BB023D",
+     "light_switch_on",
+     "LIGHT_POWER_04"
+    ],
+    [
+     "E20E8FF6",
+     "light_switch_on",
+     "LIGHT_POWER_06"
+    ]
+   ]
+  }
+ }
+}

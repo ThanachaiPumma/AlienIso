@@ -1,0 +1,69 @@
+{
+ "level": "SCI_HOSPITALLOWER",
+ "blueprints": [
+  {
+   "id": "ENVIRONMENT_HospitalLower_1/Blueprint_Molotov_Tier1_1",
+   "archetype": "BLUEPRINT_MOLOTOV_TIER1",
+   "recipe": "incendiary_IED_recipe",
+   "tier": 1,
+   "inst": [
+    "4D54603B",
+    "71E277F1"
+   ],
+   "sbi": [
+    "669B702C",
+    "BB121DE0"
+   ],
+   "pos": [
+    0.389,
+    1.225,
+    -25.22
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_HospitalLower_1/Blueprint_Flashbang_Tier3_1",
+   "archetype": "BLUEPRINT_FLASHBANG_TIER3",
+   "recipe": "flashbang_device_recipe",
+   "tier": 3,
+   "inst": [
+    "273BD696",
+    "71E277F1"
+   ],
+   "sbi": [
+    "B6F426C9",
+    "717F2E88"
+   ],
+   "pos": [
+    45.694,
+    1.399,
+    28.73
+   ]
+  }
+ ],
+ "tools": [
+  {
+   "id": "MISSIONS_HospitalLower_1/M10_E3/Cattleprod_Door_Pickup_1/WEAPON_GiveToPlayer_3",
+   "archetype": "WEAPON_GiveToPlayer",
+   "type": "Weapon",
+   "observe": [
+    "E0D0469C",
+    "D2A69F40"
+   ],
+   "starting_ammo": null,
+   "apply": [
+    {
+     "key": [
+      "E0D0469C",
+      "D2A69F40"
+     ],
+     "input": "trigger"
+    }
+   ],
+   "pos": [
+    -21.115,
+    -11.391,
+    -10.741
+   ]
+  }
+ ]
+}

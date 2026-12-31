@@ -1,0 +1,770 @@
+{
+  "families": {
+    "shotgun": {
+      "context": "WEAPON_SHOTGUN",
+      "hash": "0x744f6a70",
+      "select": {
+        "steps": 4,
+        "ok": true,
+        "weapon": {
+          "W": "0x2970bd38",
+          "vt": "0x1236e0c",
+          "ctx": "0x744f6a70",
+          "w50": 1,
+          "node9C": "0x88a5b40",
+          "holster_name": "SHOTGUN",
+          "scale4C": 1.0,
+          "hand58": 0,
+          "ammo_E0": 2
+        }
+      },
+      "held": {
+        "layers": {
+          "0": [
+            [
+              "0x38756818",
+              "ACT_SHOOTER_IDLE_FP"
+            ]
+          ],
+          "2": [
+            [
+              "0x387eda18",
+              "PERSISTENT_ACT_BREATHE"
+            ]
+          ],
+          "3": [
+            [
+              "0x388366b8",
+              "PERSISTENT_ACT_LOOK_AT_FP"
+            ]
+          ],
+          "5": [
+            [
+              "0x387ee438",
+              "SECONDARY_ACTION_HAND_POSING"
+            ]
+          ]
+        },
+        "ctx": [
+          "0xd8e62d41",
+          "0x0",
+          "0xada7afdb"
+        ],
+        "src": []
+      },
+      "capture": {
+        "L": [
+          0.041376,
+          0.021891,
+          -0.99888,
+          0.0,
+          -0.999119,
+          -0.00511,
+          -0.041494,
+          0.0,
+          -0.006027,
+          0.999727,
+          0.021661,
+          0.0,
+          34.366921,
+          11.292219,
+          -23.004306,
+          1.0
+        ],
+        "R": [
+          0.041376,
+          0.021891,
+          -0.99888,
+          0.0,
+          -0.99912,
+          -0.00511,
+          -0.041494,
+          0.0,
+          -0.006027,
+          0.999727,
+          0.021661,
+          0.0,
+          34.356985,
+          11.253864,
+          -22.760297,
+          1.0
+        ],
+        "AC_p": [
+          34.4478,
+          9.84634,
+          -22.6574,
+          1.0
+        ],
+        "AC_q": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "noise": 0.00954,
+        "tree": "PERSISTENT_ACT_AIM_STANDARD_FP",
+        "layer": 4
+      },
+      "fire_t": 7.3964,
+      "fire_end_t": 10.7844,
+      "weapon_after": {
+        "W": "0x2970bd38",
+        "vt": "0x1236e0c",
+        "ctx": "0x744f6a70",
+        "w50": 0,
+        "node9C": "0x88a5b40",
+        "holster_name": "SHOTGUN",
+        "scale4C": 1.0,
+        "hand58": 0,
+        "ammo_E0": 1
+      },
+      "released": {
+        "layers": {
+          "0": [
+            [
+              "0x38756818",
+              "ACT_SHOOTER_IDLE_FP"
+            ]
+          ],
+          "2": [
+            [
+              "0x387eda18",
+              "PERSISTENT_ACT_BREATHE"
+            ]
+          ],
+          "3": [
+            [
+              "0x388366b8",
+              "PERSISTENT_ACT_LOOK_AT_FP"
+            ]
+          ],
+          "5": [
+            [
+              "0x387ee438",
+              "SECONDARY_ACTION_HAND_POSING"
+            ]
+          ]
+        },
+        "ctx": [
+          "0xd8e62d41",
+          "0x0",
+          "0xada7afdb"
+        ]
+      }
+    },
+    "boltgun": {
+      "context": "WEAPON_BOLTGUN",
+      "hash": "0xb552f6d",
+      "select": {
+        "steps": 3,
+        "ok": true,
+        "weapon": {
+          "W": "0x29efe678",
+          "vt": "0x1236e0c",
+          "ctx": "0xb552f6d",
+          "w50": 1,
+          "node9C": "0x88a5b40",
+          "holster_name": "SHOTGUN",
+          "scale4C": 1.0,
+          "hand58": 0,
+          "ammo_E0": 0
+        }
+      },
+      "held": {
+        "layers": {
+          "0": [
+            [
+              "0x38756818",
+              "ACT_SHOOTER_IDLE_FP"
+            ]
+          ],
+          "2": [
+            [
+              "0x387eda18",
+              "PERSISTENT_ACT_BREATHE"
+            ]
+          ],
+          "3": [
+            [
+              "0x388366b8",
+              "PERSISTENT_ACT_LOOK_AT_FP"
+            ]
+          ],
+          "5": [
+            [
+              "0x387ee438",
+              "SECONDARY_ACTION_HAND_POSING"
+            ]
+          ]
+        },
+        "ctx": [
+          "0xd8e62d41",
+          "0x0",
+          "0xada7afdb"
+        ],
+        "src": []
+      },
+      "capture": {
+        "L": [
+          0.062709,
+          0.021499,
+          -0.997778,
+          0.0,
+          -0.998011,
+          -0.004003,
+          -0.062808,
+          0.0,
+          -0.005361,
+          0.999743,
+          0.021206,
+          0.0,
+          34.461067,
+          11.302472,
+          -23.207929,
+          1.0
+        ],
+        "R": [
+          0.062709,
+          0.021499,
+          -0.997778,
+          0.0,
+          -0.998011,
+          -0.004003,
+          -0.062808,
+          0.0,
+          -0.005361,
+          0.999743,
+          0.021206,
+          0.0,
+          34.329823,
+          11.214208,
+          -22.852281,
+          1.0
+        ],
+        "AC_p": [
+          34.4478,
+          9.84634,
+          -22.6574,
+          1.0
+        ],
+        "AC_q": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "noise": 0.008028,
+        "tree": "PERSISTENT_ACT_AIM_STANDARD_FP",
+        "layer": 4
+      },
+      "fire_t": 19.1871,
+      "fire_end_t": 25.6736,
+      "weapon_after": {
+        "W": "0x29efe678",
+        "vt": "0x1236e0c",
+        "ctx": "0xb552f6d",
+        "w50": 0,
+        "node9C": "0x88a5b40",
+        "holster_name": "SHOTGUN",
+        "scale4C": 1.0,
+        "hand58": 0,
+        "ammo_E0": 0
+      },
+      "released": {
+        "layers": {
+          "0": [
+            [
+              "0x38756818",
+              "ACT_SHOOTER_IDLE_FP"
+            ]
+          ],
+          "2": [
+            [
+              "0x387eda18",
+              "PERSISTENT_ACT_BREATHE"
+            ]
+          ],
+          "3": [
+            [
+              "0x388366b8",
+              "PERSISTENT_ACT_LOOK_AT_FP"
+            ]
+          ],
+          "5": [
+            [
+              "0x387ee438",
+              "SECONDARY_ACTION_HAND_POSING"
+            ]
+          ]
+        },
+        "ctx": [
+          "0xd8e62d41",
+          "0x0",
+          "0xada7afdb"
+        ]
+      }
+    },
+    "flamethrower": {
+      "context": "WEAPON_HEAVY",
+      "hash": "0xe391a169",
+      "select": {
+        "steps": 1,
+        "ok": true,
+        "weapon": {
+          "W": "0x29efb3c8",
+          "vt": "0x1236e0c",
+          "ctx": "0xe391a169",
+          "w50": 1,
+          "node9C": "0x0",
+          "holster_name": "",
+          "scale4C": 1.0,
+          "hand58": 0,
+          "ammo_E0": 393
+        }
+      },
+      "held": {
+        "layers": {
+          "0": [
+            [
+              "0x38756818",
+              "ACT_SHOOTER_IDLE_FP"
+            ]
+          ],
+          "2": [
+            [
+              "0x387eda18",
+              "PERSISTENT_ACT_BREATHE"
+            ]
+          ],
+          "3": [
+            [
+              "0x388366b8",
+              "PERSISTENT_ACT_LOOK_AT_FP"
+            ]
+          ],
+          "5": [
+            [
+              "0x387ee438",
+              "SECONDARY_ACTION_HAND_POSING"
+            ]
+          ]
+        },
+        "ctx": [
+          "0xd8e62d41",
+          "0x0",
+          "0xada7afdb"
+        ],
+        "src": []
+      },
+      "capture": {
+        "L": [
+          -0.00632,
+          -0.024647,
+          -0.999616,
+          0.0,
+          -0.992959,
+          0.118327,
+          0.003363,
+          0.0,
+          0.118165,
+          0.992621,
+          -0.025222,
+          0.0,
+          34.293759,
+          11.169182,
+          -23.037038,
+          1.0
+        ],
+        "R": [
+          -0.00632,
+          -0.024647,
+          -0.999616,
+          0.0,
+          -0.992959,
+          0.118326,
+          0.003363,
+          0.0,
+          0.118165,
+          0.992621,
+          -0.025222,
+          0.0,
+          34.297679,
+          11.195099,
+          -22.791638,
+          1.0
+        ],
+        "AC_p": [
+          34.4478,
+          9.84634,
+          -22.6574,
+          1.0
+        ],
+        "AC_q": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "noise": 0.014288,
+        "tree": "PERSISTENT_ACT_AIM_STANDARD_FP",
+        "layer": 4
+      },
+      "fire_t": 32.8119,
+      "fire_end_t": 37.9285,
+      "weapon_after": {
+        "W": "0x29efb3c8",
+        "vt": "0x1236e0c",
+        "ctx": "0xe391a169",
+        "w50": 0,
+        "node9C": "0x0",
+        "holster_name": "",
+        "scale4C": 1.0,
+        "hand58": 0,
+        "ammo_E0": 227
+      },
+      "released": {
+        "layers": {
+          "0": [
+            [
+              "0x38756818",
+              "ACT_SHOOTER_IDLE_FP"
+            ]
+          ],
+          "2": [
+            [
+              "0x387eda18",
+              "PERSISTENT_ACT_BREATHE"
+            ]
+          ],
+          "3": [
+            [
+              "0x388366b8",
+              "PERSISTENT_ACT_LOOK_AT_FP"
+            ]
+          ],
+          "5": [
+            [
+              "0x387ee438",
+              "SECONDARY_ACTION_HAND_POSING"
+            ]
+          ]
+        },
+        "ctx": [
+          "0xd8e62d41",
+          "0x0",
+          "0xada7afdb"
+        ]
+      }
+    },
+    "cattle_prod": {
+      "context": "WEAPON_CATTLE_PROD",
+      "hash": "0x4dc4a437",
+      "select": {
+        "steps": 3,
+        "ok": true,
+        "weapon": {
+          "W": "0x29ef5e68",
+          "vt": "0x1236e0c",
+          "ctx": "0x4dc4a437",
+          "w50": 1,
+          "node9C": "0x88a5b40",
+          "holster_name": "SHOTGUN",
+          "scale4C": 1.0,
+          "hand58": 0,
+          "ammo_E0": 0
+        }
+      },
+      "held": {
+        "layers": {
+          "0": [
+            [
+              "0x38756818",
+              "ACT_SHOOTER_IDLE_FP"
+            ]
+          ],
+          "2": [
+            [
+              "0x387eda18",
+              "PERSISTENT_ACT_BREATHE"
+            ]
+          ],
+          "3": [
+            [
+              "0x388366b8",
+              "PERSISTENT_ACT_LOOK_AT_FP"
+            ]
+          ],
+          "5": [
+            [
+              "0x387ee438",
+              "SECONDARY_ACTION_HAND_POSING"
+            ]
+          ]
+        },
+        "ctx": [
+          "0xd8e62d41",
+          "0x0",
+          "0xada7afdb"
+        ],
+        "src": []
+      },
+      "capture": {
+        "L": [
+          -0.490408,
+          0.839434,
+          0.232683,
+          0.0,
+          0.76809,
+          0.289896,
+          0.570118,
+          0.0,
+          0.411469,
+          0.458238,
+          -0.786947,
+          0.0,
+          34.219435,
+          11.25467,
+          -22.915961,
+          1.0
+        ],
+        "R": [
+          -0.490408,
+          0.839434,
+          0.232684,
+          0.0,
+          0.76809,
+          0.289896,
+          0.570118,
+          0.0,
+          0.411469,
+          0.458238,
+          -0.786947,
+          0.0,
+          34.219438,
+          11.254671,
+          -22.915962,
+          1.0
+        ],
+        "AC_p": [
+          34.4478,
+          9.84634,
+          -22.6574,
+          1.0
+        ],
+        "AC_q": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "noise": 0.046378,
+        "tree": "PERSISTENT_ACT_AIM_STANDARD_FP",
+        "layer": 4
+      },
+      "fire_t": 46.3674,
+      "fire_end_t": 49.8373,
+      "weapon_after": {
+        "W": "0x29ef5e68",
+        "vt": "0x1236e0c",
+        "ctx": "0x4dc4a437",
+        "w50": 0,
+        "node9C": "0x88a5b40",
+        "holster_name": "SHOTGUN",
+        "scale4C": 1.0,
+        "hand58": 0,
+        "ammo_E0": 0
+      },
+      "released": {
+        "layers": {
+          "0": [
+            [
+              "0x38756818",
+              "ACT_SHOOTER_IDLE_FP"
+            ]
+          ],
+          "2": [
+            [
+              "0x387eda18",
+              "PERSISTENT_ACT_BREATHE"
+            ]
+          ],
+          "3": [
+            [
+              "0x388366b8",
+              "PERSISTENT_ACT_LOOK_AT_FP"
+            ]
+          ],
+          "5": [
+            [
+              "0x387ee438",
+              "SECONDARY_ACTION_HAND_POSING"
+            ]
+          ]
+        },
+        "ctx": [
+          "0xd8e62d41",
+          "0x0",
+          "0xada7afdb"
+        ]
+      }
+    },
+    "tracker": {
+      "context": "WEAPON_TRACKER",
+      "hash": "0xc32445a2",
+      "select": {
+        "steps": 14,
+        "ok": false,
+        "weapon": {
+          "W": "0x2970bd38",
+          "vt": "0x1236e0c",
+          "ctx": "0x744f6a70",
+          "w50": 1,
+          "node9C": "0x88a5b40",
+          "holster_name": "SHOTGUN",
+          "scale4C": 1.0,
+          "hand58": 0,
+          "ammo_E0": 1
+        }
+      }
+    },
+    "revolver": {
+      "context": "WEAPON_HANDGUN",
+      "hash": "0x77e83cb",
+      "select": {
+        "steps": 1,
+        "ok": true,
+        "weapon": {
+          "W": "0x29ef4878",
+          "vt": "0x1236e0c",
+          "ctx": "0x77e83cb",
+          "w50": 1,
+          "node9C": "0x88a5a10",
+          "holster_name": "PISTOL",
+          "scale4C": 1.0,
+          "hand58": 0,
+          "ammo_E0": 6
+        }
+      },
+      "held": {
+        "layers": {
+          "0": [
+            [
+              "0x38756818",
+              "ACT_SHOOTER_IDLE_FP"
+            ]
+          ],
+          "2": [
+            [
+              "0x387eda18",
+              "PERSISTENT_ACT_BREATHE"
+            ]
+          ],
+          "3": [
+            [
+              "0x388366b8",
+              "PERSISTENT_ACT_LOOK_AT_FP"
+            ]
+          ],
+          "5": [
+            [
+              "0x387ee438",
+              "SECONDARY_ACTION_HAND_POSING"
+            ]
+          ]
+        },
+        "ctx": [
+          "0xd8e62d41",
+          "0x0",
+          "0xada7afdb"
+        ],
+        "src": []
+      },
+      "capture": {
+        "L": [
+          0.059453,
+          0.026702,
+          -0.997816,
+          0.0,
+          -0.998211,
+          0.004521,
+          -0.059352,
+          0.0,
+          0.002881,
+          0.999589,
+          0.026922,
+          0.0,
+          34.370741,
+          11.22133,
+          -22.861467,
+          1.0
+        ],
+        "R": [
+          0.059453,
+          0.026702,
+          -0.997816,
+          0.0,
+          -0.998211,
+          0.004521,
+          -0.059352,
+          0.0,
+          0.002882,
+          0.999589,
+          0.026923,
+          0.0,
+          34.369395,
+          11.285096,
+          -22.881227,
+          1.0
+        ],
+        "AC_p": [
+          34.4478,
+          9.84634,
+          -22.6574,
+          1.0
+        ],
+        "AC_q": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "noise": 0.014853,
+        "tree": "PERSISTENT_ACT_AIM_STANDARD_FP",
+        "layer": 4
+      },
+      "released": {
+        "layers": {
+          "0": [
+            [
+              "0x38756818",
+              "ACT_SHOOTER_IDLE_FP"
+            ]
+          ],
+          "2": [
+            [
+              "0x387eda18",
+              "PERSISTENT_ACT_BREATHE"
+            ]
+          ],
+          "3": [
+            [
+              "0x388366b8",
+              "PERSISTENT_ACT_LOOK_AT_FP"
+            ]
+          ],
+          "5": [
+            [
+              "0x387ee438",
+              "SECONDARY_ACTION_HAND_POSING"
+            ]
+          ]
+        },
+        "ctx": [
+          "0xd8e62d41",
+          "0x0",
+          "0xada7afdb"
+        ]
+      }
+    }
+  }
+}

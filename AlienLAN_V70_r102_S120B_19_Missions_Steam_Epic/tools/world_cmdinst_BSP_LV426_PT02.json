@@ -1,0 +1,25 @@
+{
+"level": "BSP_LV426_PT02",
+"source": "tmp70/s105/anim_audit/BSP_LV426_PT02/anim_instances_all.json (section 105 audit)",
+"insts": {
+"3ED9D190": [
+"4B140314",
+"63C31255",
+"99446DBB"
+],
+"5610289F": [
+"0F4ACC56"
+],
+"688B363F": [
+"4B140314",
+"63C31255",
+"99446DBB"
+],
+"8B8544DC": [
+"D812B6C2"
+],
+"C8C04B7D": [
+"0F4ACC56"
+]
+}
+}

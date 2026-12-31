@@ -1,0 +1,68 @@
+{
+ "level": "BSP_TORRENS",
+ "source": "section 98 tools/build_campaign_catalogue.py (generated, no hand-written mission list)",
+ "phases": {
+  "M01": {
+   "campaign_mission": 1,
+   "systems": [
+    "scripted_actors",
+    "native_cinematics",
+    "video_cinematics",
+    "dialogues",
+    "objectives",
+    "progress_volumes",
+    "native_interactions"
+   ],
+   "humans_ai": 0,
+   "androids_ai": 0,
+   "xenomorphs_ai": 0,
+   "facehuggers": 0,
+   "actors_human": 3,
+   "actors_android": 1,
+   "helpers": 0,
+   "cinematics": 1,
+   "videos": 4,
+   "dialogues": 18,
+   "objectives": 9,
+   "keycards": 1,
+   "player_volumes": 12,
+   "ui_interactions": 6,
+   "scripted_commands": 115,
+   "actor_names": [
+    "Connor",
+    "Samuels",
+    "Taylor",
+    "Verlaine"
+   ]
+  },
+  "M34": {
+   "campaign_mission": null,
+   "systems": [
+    "xenomorph_ai",
+    "b_noise",
+    "scripted_actors",
+    "native_cinematics",
+    "video_cinematics",
+    "dialogues",
+    "objectives",
+    "progress_volumes"
+   ],
+   "humans_ai": 0,
+   "androids_ai": 0,
+   "xenomorphs_ai": 1,
+   "facehuggers": 0,
+   "actors_human": 0,
+   "actors_android": 0,
+   "helpers": 0,
+   "cinematics": 2,
+   "videos": 1,
+   "dialogues": 7,
+   "objectives": 2,
+   "keycards": 0,
+   "player_volumes": 1,
+   "ui_interactions": 0,
+   "scripted_commands": 28,
+   "actor_names": []
+  }
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "level": "HAB_SHOPPINGCENTRE",
+ "blueprints": [
+  {
+   "id": "ENVIRONMENT_ShoppingCentre_1/Blueprint_Noisemaker_Tier3_1",
+   "archetype": "BLUEPRINT_NOISEMAKER_TIER3",
+   "recipe": "noisemaker_device_recipe",
+   "tier": 3,
+   "inst": [
+    "38503B65",
+    "DED22E11"
+   ],
+   "sbi": [
+    "3B9EB84A",
+    "9F027A57"
+   ],
+   "pos": [
+    23.67,
+    19.13,
+    -15.801
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_ShoppingCentre_1/Blueprint_EMP_Tier2_1",
+   "archetype": "BLUEPRINT_EMP_TIER2",
+   "recipe": "EMP_IED_recipe",
+   "tier": 2,
+   "inst": [
+    "68854E18",
+    "DED22E11"
+   ],
+   "sbi": [
+    "AFA4AD94",
+    "40486FA0"
+   ],
+   "pos": [
+    -94.781,
+    21.453,
+    -2.354
+   ]
+  }
+ ],
+ "tools": []
+}

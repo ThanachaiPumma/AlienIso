@@ -1,0 +1,38 @@
+{
+ "level": "BSP_LV426_PT02",
+ "source": "section 98 tools/build_campaign_catalogue.py (generated, no hand-written mission list)",
+ "phases": {
+  "M13": {
+   "campaign_mission": 9,
+   "systems": [
+    "scripted_actors",
+    "native_cinematics",
+    "video_cinematics",
+    "dialogues",
+    "objectives",
+    "progress_volumes",
+    "native_interactions"
+   ],
+   "humans_ai": 0,
+   "androids_ai": 0,
+   "xenomorphs_ai": 0,
+   "facehuggers": 0,
+   "actors_human": 3,
+   "actors_android": 0,
+   "helpers": 0,
+   "cinematics": 5,
+   "videos": 2,
+   "dialogues": 21,
+   "objectives": 8,
+   "keycards": 0,
+   "player_volumes": 31,
+   "ui_interactions": 5,
+   "scripted_commands": 325,
+   "actor_names": [
+    "SPACESUIT_FOSTER",
+    "SPACESUIT_HEYST",
+    "SPACESUIT_MEEKS"
+   ]
+  }
+ }
+}

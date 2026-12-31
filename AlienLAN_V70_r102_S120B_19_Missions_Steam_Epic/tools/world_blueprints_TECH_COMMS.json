@@ -1,0 +1,101 @@
+{
+ "level": "TECH_COMMS",
+ "blueprints": [
+  {
+   "id": "ENVIRONMENT_Comms_1/Blueprint_SmokeBomb_Tier1_2",
+   "archetype": "BLUEPRINT_SMOKEBOMB_TIER1",
+   "recipe": "smoke_device_recipe",
+   "tier": 1,
+   "inst": [
+    "7173F2BC",
+    "508606BF"
+   ],
+   "sbi": [
+    "4B99D1EA",
+    "40CC07DB"
+   ],
+   "pos": [
+    -37.462,
+    7.984,
+    -61.017
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Blueprint_Flashbang_Tier1_2",
+   "archetype": "BLUEPRINT_FLASHBANG_TIER1",
+   "recipe": "flashbang_device_recipe",
+   "tier": 1,
+   "inst": [
+    "395B6F0D",
+    "508606BF"
+   ],
+   "sbi": [
+    "BDF7BCE8",
+    "91F84F37"
+   ],
+   "pos": [
+    47.321,
+    24.144,
+    25.815
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Blueprint_SmokeBomb_Tier3_1",
+   "archetype": "BLUEPRINT_SMOKEBOMB_TIER3",
+   "recipe": "smoke_device_recipe",
+   "tier": 3,
+   "inst": [
+    "30F2E97E",
+    "508606BF"
+   ],
+   "sbi": [
+    "B7D1D9FA",
+    "D03574B5"
+   ],
+   "pos": [
+    16.997,
+    10.068,
+    -64.292
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Blueprint_EMP_Tier1_1",
+   "archetype": "BLUEPRINT_EMP_TIER1",
+   "recipe": "EMP_IED_recipe",
+   "tier": 1,
+   "inst": [
+    "5F10554B",
+    "508606BF"
+   ],
+   "sbi": [
+    "B59DD3A7",
+    "1A8C3D69"
+   ],
+   "pos": [
+    78.225,
+    24.625,
+    28.725
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Blueprint_Noisemaker_Tier1_1",
+   "archetype": "BLUEPRINT_NOISEMAKER_TIER1",
+   "recipe": "noisemaker_device_recipe",
+   "tier": 1,
+   "inst": [
+    "31CA7544",
+    "508606BF"
+   ],
+   "sbi": [
+    "CD31600E",
+    "E9BD14A3"
+   ],
+   "pos": [
+    -34.689,
+    13.455,
+    -31.698
+   ]
+  }
+ ],
+ "tools": []
+}

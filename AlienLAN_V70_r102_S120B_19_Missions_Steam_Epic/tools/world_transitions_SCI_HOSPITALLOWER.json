@@ -1,0 +1,763 @@
+{
+ "level": "SCI_HOSPITALLOWER",
+ "transitions": [
+  {
+   "id": "ENVIRONMENT_HospitalLower_1/Emergency_Section_1/Lift_logic_1/SwitchLevel_1",
+   "start": [
+    "7FBC870E",
+    "D6321E78"
+   ],
+   "switch": [
+    "92D9160A",
+    "85FC411F"
+   ],
+   "dest": "Production/SCI_HospitalUpper",
+   "spawn": 2,
+   "save": true,
+   "movie": "HOSPITAL_UPPER_AmbientLoad",
+   "lift": "ENVIRONMENT_HospitalLower_1/Emergency_Section_1/Lift_logic_1"
+  },
+  {
+   "id": "ENVIRONMENT_HospitalLower_1/MainReception_Section_1/Lift_logic_Large_1/SwitchLevel_2",
+   "start": [
+    "44AD3C5A",
+    "0926AFEC"
+   ],
+   "switch": [
+    "92D9160A",
+    "CD5D59C1"
+   ],
+   "dest": "Production\\SCI_AndroidLab",
+   "spawn": 1,
+   "save": true,
+   "movie": "ANDROID_LABS_AmbientLoad",
+   "lift": "ENVIRONMENT_HospitalLower_1/MainReception_Section_1/Lift_logic_Large_1"
+  },
+  {
+   "id": "ENVIRONMENT_HospitalLower_1/MainReception_Section_1/Lift_logic_Large_1/SwitchLevel_1",
+   "start": [
+    "ED934D2C",
+    "0926AFEC"
+   ],
+   "switch": [
+    "92D9160A",
+    "E2CB119F"
+   ],
+   "dest": null,
+   "spawn": 0,
+   "save": false,
+   "movie": null,
+   "lift": "ENVIRONMENT_HospitalLower_1/MainReception_Section_1/Lift_logic_Large_1"
+  },
+  {
+   "id": "ENVIRONMENT_HospitalLower_1/MainReception_Section_1/Lift_logic_Large_2/SwitchLevel_2",
+   "start": [
+    "44AD3C5A",
+    "84986D57"
+   ],
+   "switch": [
+    "92D9160A",
+    "86B4642E"
+   ],
+   "dest": "Production\\SCI_Hub",
+   "spawn": 7,
+   "save": true,
+   "movie": "SCI_HUB_AmbientLoad",
+   "lift": "ENVIRONMENT_HospitalLower_1/MainReception_Section_1/Lift_logic_Large_2"
+  },
+  {
+   "id": "ENVIRONMENT_HospitalLower_1/MainReception_Section_1/Lift_logic_Large_2/SwitchLevel_1",
+   "start": [
+    "ED934D2C",
+    "84986D57"
+   ],
+   "switch": [
+    "92D9160A",
+    "DC2294D7"
+   ],
+   "dest": null,
+   "spawn": 0,
+   "save": false,
+   "movie": null,
+   "lift": "ENVIRONMENT_HospitalLower_1/MainReception_Section_1/Lift_logic_Large_2"
+  },
+  {
+   "id": "ENVIRONMENT_HospitalLower_1/MainReception_Section_1/Lift_logic_1/SwitchLevel_1",
+   "start": [
+    "7FBC870E",
+    "94388509"
+   ],
+   "switch": [
+    "92D9160A",
+    "38140502"
+   ],
+   "dest": "Production\\SCI_Hub",
+   "spawn": 0,
+   "save": true,
+   "movie": "SCI_HUB_AmbientLoad",
+   "lift": "ENVIRONMENT_HospitalLower_1/MainReception_Section_1/Lift_logic_1"
+  },
+  {
+   "id": "ENVIRONMENT_HospitalLower_1/Staff_Section_1/Lift_logic_1/SwitchLevel_1",
+   "start": [
+    "7FBC870E",
+    "6DA61FF9"
+   ],
+   "switch": [
+    "92D9160A",
+    "F3AB6364"
+   ],
+   "dest": "Production/SCI_HospitalUpper",
+   "spawn": 0,
+   "save": true,
+   "movie": "HOSPITAL_UPPER_AmbientLoad",
+   "lift": "ENVIRONMENT_HospitalLower_1/Staff_Section_1/Lift_logic_1"
+  },
+  {
+   "id": "ENVIRONMENT_HospitalLower_1/SWITCHLEVEL_ToCorpPent",
+   "start": [
+    "84F3C8F0",
+    "71E277F1"
+   ],
+   "switch": [
+    "92D9160A",
+    "3D9212C9"
+   ],
+   "dest": "Production\\Hab_CorporatePent",
+   "spawn": 0,
+   "save": false,
+   "movie": null,
+   "lift": null
+  },
+  {
+   "id": "MISSIONS_HospitalLower_1/SwitchLevel_To_Solace",
+   "start": [
+    "FEF16B98",
+    "07BC0301"
+   ],
+   "switch": [
+    "92D9160A",
+    "D4A3F090"
+   ],
+   "dest": "Production\\Solace",
+   "spawn": 0,
+   "save": false,
+   "movie": "ANESIDORA_AmbientLoad",
+   "lift": null
+  }
+ ],
+ "spawns": [
+  {
+   "id": "MISSIONS_HospitalLower_1/Spawn_FromHabitation",
+   "inst": "2CA74605",
+   "spawn": 2,
+   "position": "<42,0669  0,549521  29,2459>, <1,68057E-08  90  -1,28126E-06>"
+  },
+  {
+   "id": "MISSIONS_HospitalLower_1/Spawn_FromSciHub",
+   "inst": "9D100FC3",
+   "spawn": 0,
+   "position": "<63,9561  -0,477717  -8,16837>, <-2,77764E-06  -180  -8,648262E-07>"
+  },
+  {
+   "id": "MISSIONS_HospitalLower_1/Spawn_FromHospitalUpper_1",
+   "inst": "6FCB8F6F",
+   "spawn": 1,
+   "position": "<-3,42465  -12,284  -3,14539>, <1,6964E-06  -90,0001  9,54385E-07>"
+  },
+  {
+   "id": "MISSIONS_HospitalLower_1/Spawn_FromSciHubMainReception",
+   "inst": "81E58471",
+   "spawn": 3,
+   "position": "<61,5962  0,499012  -57,2941>, <0  0  0>"
+  },
+  {
+   "id": "MISSIONS_HospitalLower_1/Spawn_FromHospitalUpper_2",
+   "inst": "51626BCB",
+   "spawn": 4,
+   "position": "<16,9012  0,475148  11,3315>, <1,06728E-07  -180  -2,13458E-07>"
+  }
+ ],
+ "mission_complete": [
+  {
+   "id": "MISSIONS_HospitalLower_1/MissionComplete_M10_Pt_01",
+   "next": 11.100000381469727,
+   "key": [
+    "98A49CBC",
+    "07BC0301"
+   ]
+  },
+  {
+   "id": "MISSIONS_HospitalLower_1/MissionComplete_M27Pt02",
+   "next": 27.299999237060547,
+   "key": [
+    "B6C33915",
+    "07BC0301"
+   ]
+  },
+  {
+   "id": "MISSIONS_HospitalLower_1/M10_E3/MissionComplete_1",
+   "next": null,
+   "key": [
+    "E932B5A3",
+    "6D42B763"
+   ]
+  }
+ ],
+ "lifts": [
+  {
+   "id": "ENVIRONMENT_HospitalLower_1/Emergency_Section_1/Lift_logic_1",
+   "kind": "small",
+   "level_load": true,
+   "level": "Production/SCI_HospitalUpper",
+   "floors": [
+    {
+     "name": "bottom_floor",
+     "in_lift": [
+      16.751,
+      0.253,
+      11.463
+     ],
+     "r": 1.2,
+     "panel": [
+      "8388A937",
+      "8B188F0D"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "8B188F0D"
+     ],
+     "calls": [
+      [
+       "D826FB0B",
+       "86750E3F"
+      ],
+      [
+       "0E8381BF",
+       "86750E3F"
+      ],
+      [
+       "E3AF95C4",
+       "86750E3F"
+      ]
+     ]
+    },
+    {
+     "name": "top_floor",
+     "in_lift": [
+      16.751,
+      10.253,
+      11.463
+     ],
+     "r": 1.2,
+     "panel": [
+      "8388A937",
+      "213DD094"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "213DD094"
+     ],
+     "calls": [
+      [
+       "D826FB0B",
+       "80DE5957"
+      ],
+      [
+       "0E8381BF",
+       "80DE5957"
+      ],
+      [
+       "E3AF95C4",
+       "80DE5957"
+      ]
+     ]
+    }
+   ],
+   "commit_up": [
+    "76F19CAA",
+    "D6321E78"
+   ],
+   "commit_down": [
+    "8123BFE1",
+    "D6321E78"
+   ],
+   "at_top": [
+    "FA035713",
+    "D6321E78"
+   ],
+   "finish": [
+    "A42E9A0C",
+    "D6321E78"
+   ],
+   "finish_upflag": [
+    "AF963A1A",
+    "D6321E78"
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_HospitalLower_1/MainReception_Section_1/Lift_logic_Large_1",
+   "kind": "large",
+   "level_load": true,
+   "level": "Production\\SCI_AndroidLab",
+   "floors": [
+    {
+     "name": "Bottom_Floor",
+     "in_lift": [
+      97.592,
+      0.179,
+      -49.742
+     ],
+     "r": 1.8,
+     "panel": [
+      "8388A937",
+      "9C990A41"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "9C990A41"
+     ],
+     "calls": [
+      [
+       "3F29EB8E",
+       "D73FD093"
+      ],
+      [
+       "25E9614B",
+       "D73FD093"
+      ],
+      [
+       "38E78FCC",
+       "D73FD093"
+      ]
+     ]
+    },
+    {
+     "name": "Top Floor",
+     "in_lift": [
+      97.592,
+      10.179,
+      -49.742
+     ],
+     "r": 1.8,
+     "panel": [
+      "8388A937",
+      "982646D9"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "982646D9"
+     ],
+     "calls": [
+      [
+       "3F29EB8E",
+       "71ECD9A5"
+      ],
+      [
+       "25E9614B",
+       "71ECD9A5"
+      ],
+      [
+       "38E78FCC",
+       "71ECD9A5"
+      ]
+     ]
+    }
+   ],
+   "commit_up": [
+    "6A4E56DE",
+    "0926AFEC"
+   ],
+   "commit_down": [
+    "53B5CEEC",
+    "0926AFEC"
+   ],
+   "at_top": [
+    "D6DA5AE6",
+    "0926AFEC"
+   ],
+   "finish": [
+    "F098326A",
+    "0926AFEC"
+   ],
+   "finish_upflag": [
+    "8C00EFC1",
+    "0926AFEC"
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_HospitalLower_1/MainReception_Section_1/Lift_logic_Large_2",
+   "kind": "large",
+   "level_load": true,
+   "level": "Production\\SCI_Hub",
+   "floors": [
+    {
+     "name": "Bottom_Floor",
+     "in_lift": [
+      61.505,
+      -9.82,
+      -57.193
+     ],
+     "r": 1.8,
+     "panel": [
+      "8388A937",
+      "24620319"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "24620319"
+     ],
+     "calls": [
+      [
+       "3F29EB8E",
+       "1AF3F663"
+      ],
+      [
+       "25E9614B",
+       "1AF3F663"
+      ],
+      [
+       "38E78FCC",
+       "1AF3F663"
+      ]
+     ]
+    },
+    {
+     "name": "Top Floor",
+     "in_lift": [
+      61.505,
+      0.18,
+      -57.193
+     ],
+     "r": 1.8,
+     "panel": [
+      "8388A937",
+      "924D4AC2"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "924D4AC2"
+     ],
+     "calls": [
+      [
+       "3F29EB8E",
+       "79F6EB58"
+      ],
+      [
+       "25E9614B",
+       "79F6EB58"
+      ],
+      [
+       "38E78FCC",
+       "79F6EB58"
+      ]
+     ]
+    }
+   ],
+   "commit_up": [
+    "6A4E56DE",
+    "84986D57"
+   ],
+   "commit_down": [
+    "53B5CEEC",
+    "84986D57"
+   ],
+   "at_top": [
+    "D6DA5AE6",
+    "84986D57"
+   ],
+   "finish": [
+    "F098326A",
+    "84986D57"
+   ],
+   "finish_upflag": [
+    "8C00EFC1",
+    "84986D57"
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_HospitalLower_1/MainReception_Section_1/Lift_logic_1",
+   "kind": "small",
+   "level_load": true,
+   "level": "Production\\SCI_Hub",
+   "floors": [
+    {
+     "name": "bottom_floor",
+     "in_lift": [
+      63.954,
+      -10.758,
+      -8.036
+     ],
+     "r": 1.2,
+     "panel": [
+      "8388A937",
+      "0EFC38E0"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "0EFC38E0"
+     ],
+     "calls": [
+      [
+       "D826FB0B",
+       "B8C4D799"
+      ],
+      [
+       "0E8381BF",
+       "B8C4D799"
+      ],
+      [
+       "E3AF95C4",
+       "B8C4D799"
+      ]
+     ]
+    },
+    {
+     "name": "top_floor",
+     "in_lift": [
+      63.954,
+      -0.758,
+      -8.036
+     ],
+     "r": 1.2,
+     "panel": [
+      "8388A937",
+      "EBE7292C"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "EBE7292C"
+     ],
+     "calls": [
+      [
+       "D826FB0B",
+       "A743565D"
+      ],
+      [
+       "0E8381BF",
+       "A743565D"
+      ],
+      [
+       "E3AF95C4",
+       "A743565D"
+      ]
+     ]
+    }
+   ],
+   "commit_up": [
+    "76F19CAA",
+    "94388509"
+   ],
+   "commit_down": [
+    "8123BFE1",
+    "94388509"
+   ],
+   "at_top": [
+    "FA035713",
+    "94388509"
+   ],
+   "finish": [
+    "A42E9A0C",
+    "94388509"
+   ],
+   "finish_upflag": [
+    "AF963A1A",
+    "94388509"
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_HospitalLower_1/Staff_Section_1/Lift_logic_1",
+   "kind": "small",
+   "level_load": true,
+   "level": "Production/SCI_HospitalUpper",
+   "floors": [
+    {
+     "name": "bottom_floor",
+     "in_lift": [
+      -3.289,
+      -12.506,
+      -3.062
+     ],
+     "r": 1.2,
+     "panel": [
+      "8388A937",
+      "B0111A0D"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "B0111A0D"
+     ],
+     "calls": [
+      [
+       "D826FB0B",
+       "01533222"
+      ],
+      [
+       "0E8381BF",
+       "01533222"
+      ],
+      [
+       "E3AF95C4",
+       "01533222"
+      ]
+     ]
+    },
+    {
+     "name": "top_floor",
+     "in_lift": [
+      -3.289,
+      -2.506,
+      -3.062
+     ],
+     "r": 1.2,
+     "panel": [
+      "8388A937",
+      "BDF65D2F"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "BDF65D2F"
+     ],
+     "calls": [
+      [
+       "D826FB0B",
+       "573E4F1F"
+      ],
+      [
+       "0E8381BF",
+       "573E4F1F"
+      ],
+      [
+       "E3AF95C4",
+       "573E4F1F"
+      ]
+     ]
+    }
+   ],
+   "commit_up": [
+    "76F19CAA",
+    "6DA61FF9"
+   ],
+   "commit_down": [
+    "8123BFE1",
+    "6DA61FF9"
+   ],
+   "at_top": [
+    "FA035713",
+    "6DA61FF9"
+   ],
+   "finish": [
+    "A42E9A0C",
+    "6DA61FF9"
+   ],
+   "finish_upflag": [
+    "AF963A1A",
+    "6DA61FF9"
+   ]
+  }
+ ],
+ "xenomorphs": [
+  {
+   "id": "MISSIONS_HospitalLower_1/M10_E3/BackstagePlayerDetection_2/BackstageAlien",
+   "key": [
+    "B360341C",
+    "53F20C5E"
+   ],
+   "mission": "M10_E3",
+   "type": "ARCHETYPES\\NPCS\\ALIEN\\XENOMORPH_NPC"
+  },
+  {
+   "id": "MISSIONS_HospitalLower_1/M10_E3/SCENE_ALIEN",
+   "key": [
+    "B360341C",
+    "E7820DF3"
+   ],
+   "mission": "M10_E3",
+   "type": "ARCHETYPES\\NPCS\\ALIEN\\XENOMORPH_NPC"
+  },
+  {
+   "id": "MISSIONS_HospitalLower_1/M10_E3/Xenomorph_[M10]_1",
+   "key": [
+    "B360341C",
+    "49E62EFE"
+   ],
+   "mission": "M10_E3",
+   "type": "ARCHETYPES\\NPCS\\ALIEN\\XENOMORPH_NPC"
+  },
+  {
+   "id": "MISSIONS_HospitalLower_1/M10_E3/Xenomorph_[M10]",
+   "key": [
+    "B360341C",
+    "E117F9A8"
+   ],
+   "mission": "M10_E3",
+   "type": "ARCHETYPES\\NPCS\\ALIEN\\XENOMORPH_NPC"
+  },
+  {
+   "id": "MISSIONS_HospitalLower_1/M10_E3/Xenomorph_NPC_M_1",
+   "key": [
+    "B360341C",
+    "F314C745"
+   ],
+   "mission": "M10_E3",
+   "type": "ARCHETYPES\\NPCS\\ALIEN\\XENOMORPH_NPC"
+  },
+  {
+   "id": "MISSIONS_HospitalLower_1/M27_Pt02/BackstagePlayerDetection_1/BackstageAlien",
+   "key": [
+    "B360341C",
+    "ACEA679C"
+   ],
+   "mission": "M27_Pt02",
+   "type": "ARCHETYPES\\NPCS\\ALIEN\\XENOMORPH_NPC"
+  },
+  {
+   "id": "MISSIONS_HospitalLower_1/AMB_01_SCRIPT_1/BackstagePlayerDetection/BackstageAlien",
+   "key": [
+    "B360341C",
+    "C712B92C"
+   ],
+   "mission": null,
+   "type": "ARCHETYPES\\NPCS\\ALIEN\\XENOMORPH_NPC"
+  }
+ ],
+ "missions": [
+  {
+   "id": "MISSIONS_HospitalLower_1/SM_M10Pt01_FromHospitalUpper",
+   "mission": 10.100000381469727,
+   "name": "M10Pt01_FromHospitalUpper",
+   "spawn": 1
+  },
+  {
+   "id": "MISSIONS_HospitalLower_1/SM_M27Pt02_FromSCI_Hub",
+   "mission": 27.200000762939453,
+   "name": "M27Pt02_FromSCI_Hub",
+   "spawn": 0
+  },
+  {
+   "id": "MISSIONS_HospitalLower_1/SM_M10_E3_FromStaffSection",
+   "mission": 10.5,
+   "name": "M10_E3_FromStaffSection",
+   "spawn": 10
+  },
+  {
+   "id": "MISSIONS_HospitalLower_1/MissionSelect_M10Pt_01",
+   "mission": 10.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_HospitalLower_1/MissionSelect_M27Pt02",
+   "mission": 27.200000762939453,
+   "name": null,
+   "spawn": null
+  }
+ ],
+ "transit_doors": [],
+ "transit_doors_note": "section 77 tools/build_transit_doors.py: DOOR_PACKAGE doors inside the composite holding a transit SwitchLevel (no lift)",
+ "local_close_doors": [
+  "D11C160BD56A2ABD8",
+  "D11C160BD5BF78530"
+ ],
+ "local_close_doors_note": "S114E: doors locked then closed by the level script behind the local player in archived sessions (lock + close in the same world); 56A2ABD8 was replayed locked to AORUS when it came back after its crash (22/12 01:41). Close / lock local, unlock shared."
+}

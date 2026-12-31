@@ -1,0 +1,658 @@
+{
+ "level": "SCI_ANDROIDLAB",
+ "transitions": [
+  {
+   "id": "ENVIRONMENT_AndroidLab_2/AndroidSecurity_Section_1/Suicide_Barriers_1/SwitchLevel_2",
+   "start": [
+    "F76EB076",
+    "2FAB74DE"
+   ],
+   "switch": [
+    "92D9160A",
+    "2680DC1C"
+   ],
+   "dest": "Production\\TECH_MuthrCore",
+   "spawn": 0,
+   "save": false,
+   "movie": "APOLLO_CORE_AmbientLoad",
+   "lift": null
+  },
+  {
+   "id": "ENVIRONMENT_AndroidLab_2/AndroidSecurity_Section_1/Suicide_Barriers_2/SwitchLevel_2",
+   "start": [
+    "F76EB076",
+    "8086D846"
+   ],
+   "switch": [
+    "92D9160A",
+    "4FDB9CF6"
+   ],
+   "dest": "Production\\TECH_MuthrCore",
+   "spawn": 0,
+   "save": false,
+   "movie": "APOLLO_CORE_AmbientLoad",
+   "lift": null
+  },
+  {
+   "id": "ENVIRONMENT_AndroidLab_2/AndroidTheatre_Section_1/Lift_logic_Large_1/SwitchLevel_2",
+   "start": [
+    "44AD3C5A",
+    "2B994A0A"
+   ],
+   "switch": [
+    "92D9160A",
+    "FD2C7EBA"
+   ],
+   "dest": "NULL_STRING",
+   "spawn": 1,
+   "save": true,
+   "movie": "default_playlist",
+   "lift": "ENVIRONMENT_AndroidLab_2/AndroidTheatre_Section_1/Lift_logic_Large_1"
+  },
+  {
+   "id": "ENVIRONMENT_AndroidLab_2/AndroidTheatre_Section_1/Lift_logic_Large_1/SwitchLevel_1",
+   "start": [
+    "ED934D2C",
+    "2B994A0A"
+   ],
+   "switch": [
+    "92D9160A",
+    "AAA179E9"
+   ],
+   "dest": null,
+   "spawn": 0,
+   "save": false,
+   "movie": null,
+   "lift": "ENVIRONMENT_AndroidLab_2/AndroidTheatre_Section_1/Lift_logic_Large_1"
+  },
+  {
+   "id": "ENVIRONMENT_AndroidLab_2/Lift_logic_Large_1/SwitchLevel_2",
+   "start": [
+    "44AD3C5A",
+    "E367576D"
+   ],
+   "switch": [
+    "92D9160A",
+    "23A83425"
+   ],
+   "dest": "NULL_STRING",
+   "spawn": 0,
+   "save": true,
+   "movie": "default_playlist",
+   "lift": "ENVIRONMENT_AndroidLab_2/Lift_logic_Large_1"
+  },
+  {
+   "id": "ENVIRONMENT_AndroidLab_2/Lift_logic_Large_1/SwitchLevel_1",
+   "start": [
+    "ED934D2C",
+    "E367576D"
+   ],
+   "switch": [
+    "92D9160A",
+    "B1E2A2E9"
+   ],
+   "dest": null,
+   "spawn": 0,
+   "save": false,
+   "movie": null,
+   "lift": "ENVIRONMENT_AndroidLab_2/Lift_logic_Large_1"
+  },
+  {
+   "id": "ENVIRONMENT_AndroidLab_2/Lift_logic_1/SwitchLevel_1",
+   "start": [
+    "7FBC870E",
+    "E9E248DB"
+   ],
+   "switch": [
+    "92D9160A",
+    "70C4A0D8"
+   ],
+   "dest": "NULL_STRING",
+   "spawn": 0,
+   "save": true,
+   "movie": "default_playlist",
+   "lift": "ENVIRONMENT_AndroidLab_2/Lift_logic_1"
+  },
+  {
+   "id": "ENVIRONMENT_AndroidLab_2/AndroidLabs_Section_1/Lift_logic_1/SwitchLevel_1",
+   "start": [
+    "7FBC870E",
+    "90612C43"
+   ],
+   "switch": [
+    "92D9160A",
+    "58F46900"
+   ],
+   "dest": "Production\\SCI_Hub",
+   "spawn": 5,
+   "save": true,
+   "movie": "SCI_HUB_AmbientLoad",
+   "lift": "ENVIRONMENT_AndroidLab_2/AndroidLabs_Section_1/Lift_logic_1"
+  },
+  {
+   "id": "ENVIRONMENT_AndroidLab_2/SwitchLevel_1",
+   "start": [
+    "6CF0F353",
+    "BF691DEE"
+   ],
+   "switch": [
+    "92D9160A",
+    "53AF3583"
+   ],
+   "dest": "Production\\SCI_Hub",
+   "spawn": 5,
+   "save": false,
+   "movie": null,
+   "lift": null
+  },
+  {
+   "id": "ENVIRONMENT_AndroidLab_2/SwitchLevel_ApolloCore",
+   "start": [
+    "BFCEA262",
+    "BF691DEE"
+   ],
+   "switch": [
+    "92D9160A",
+    "75EB65B8"
+   ],
+   "dest": "Production\\TECH_MuthrCore",
+   "spawn": 0,
+   "save": false,
+   "movie": null,
+   "lift": null
+  }
+ ],
+ "spawns": [
+  {
+   "id": "MISSIONS_AndroidLab_1/Spawn_FromHospitalLower",
+   "inst": "2CF3790D",
+   "spawn": 1,
+   "position": "<-20,2477\u202f -12,8075\u202f 77,3736>, <5,63867E-07\u202f -90,00019\u202f 2,18853E-06>"
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/Spawn_FromSciHub",
+   "inst": "F430DF1D",
+   "spawn": 2,
+   "position": "<-48,4798\u202f 1,31768\u202f 47,1323>, <5,54112E-07\u202f 90\u202f 5,54112E-07>"
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/Spawn_FromApolloCore",
+   "inst": "611391A3",
+   "spawn": 0,
+   "position": "<-3,29369\u202f 19,5776\u202f 40,8536>, <5,63867E-07\u202f -90,00019\u202f 2,18853E-06>"
+  }
+ ],
+ "mission_complete": [
+  {
+   "id": "MISSIONS_AndroidLab_1/MissionComplete_M11_Pt_01",
+   "next": 12.100000381469727,
+   "key": [
+    "455C3F8B",
+    "F56C2B3E"
+   ]
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/MissionComplete_M21_Pt_02",
+   "next": 22.100000381469727,
+   "key": [
+    "41BEA3FE",
+    "F56C2B3E"
+   ]
+  }
+ ],
+ "mission_select": [
+  {
+   "id": "MISSIONS_AndroidLab_1/SM_AMB01_AndroidLab",
+   "type": "STARTMISSION",
+   "mission": 0.0,
+   "name": "AMB01_AndroidLab",
+   "spawn": 0
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/SM_M21_Pt02_FromSciHub",
+   "type": "STARTMISSION",
+   "mission": 21.200000762939453,
+   "name": "M21_Pt02_FromSciHub",
+   "spawn": 2
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/SM_M11_Pt01_FromHospitalLower",
+   "type": "STARTMISSION",
+   "mission": 11.100000381469727,
+   "name": "M11_Pt01_FromHospitalLower",
+   "spawn": 1
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/M21_Pt01/Mission_21_02_ItemDistribution_1/GCIP_DifficultyLevelSetup_1",
+   "type": "GCIP_DIFFICULTYLEVELSETUP",
+   "mission": 21.200000762939453,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/MissionSelect_AMB01",
+   "type": "MISSIONSELECT",
+   "mission": null,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/MissionSelect_M21Pt_02",
+   "type": "MISSIONSELECT",
+   "mission": 21.200000762939453,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/MissionSelect_M11_Pt01",
+   "type": "MISSIONSELECT",
+   "mission": 11.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/M11_Pt01/Mission_11_01_ItemDistribution_1/GCIP_DifficultyLevelSetup_1",
+   "type": "GCIP_DIFFICULTYLEVELSETUP",
+   "mission": 11.100000381469727,
+   "name": null,
+   "spawn": null
+  }
+ ],
+ "xenomorphs": [
+  {
+   "id": "MISSIONS_AndroidLab_1/AMB_01_SCRIPT_1/BackstagePlayerDetection_1/BackstageAlien",
+   "key": [
+    "B360341C",
+    "5B848A6B"
+   ],
+   "mission": null,
+   "type": "ARCHETYPES\\NPCS\\ALIEN\\XENOMORPH_NPC"
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/M11_Pt01/BackstagePlayerDetection_1/BackstageAlien",
+   "key": [
+    "B360341C",
+    "920FA383"
+   ],
+   "mission": "M11_Pt01",
+   "type": "ARCHETYPES\\NPCS\\ALIEN\\XENOMORPH_NPC"
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/M11_Pt01/Xenomorph_NPC_1",
+   "key": [
+    "B360341C",
+    "FE12EBF8"
+   ],
+   "mission": "M11_Pt01",
+   "type": "ARCHETYPES\\NPCS\\ALIEN\\XENOMORPH_NPC"
+  }
+ ],
+ "lifts": [
+  {
+   "id": "ENVIRONMENT_AndroidLab_2/AndroidTheatre_Section_1/Lift_logic_Large_1",
+   "kind": "large",
+   "level_load": true,
+   "level": null,
+   "floors": [
+    {
+     "name": "Bottom_Floor",
+     "in_lift": [
+      -19.528,
+      -23.116,
+      77.465
+     ],
+     "r": 1.8,
+     "panel": [
+      "8388A937",
+      "288672FD"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "288672FD"
+     ],
+     "calls": [
+      [
+       "3F29EB8E",
+       "214CC861"
+      ],
+      [
+       "25E9614B",
+       "214CC861"
+      ],
+      [
+       "38E78FCC",
+       "214CC861"
+      ]
+     ]
+    },
+    {
+     "name": "Top Floor",
+     "in_lift": [
+      -19.528,
+      -13.116,
+      77.465
+     ],
+     "r": 1.8,
+     "panel": [
+      "8388A937",
+      "B93A955B"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "B93A955B"
+     ],
+     "calls": [
+      [
+       "3F29EB8E",
+       "8ECB9852"
+      ],
+      [
+       "25E9614B",
+       "8ECB9852"
+      ],
+      [
+       "38E78FCC",
+       "8ECB9852"
+      ]
+     ]
+    }
+   ],
+   "commit_up": [
+    "6A4E56DE",
+    "2B994A0A"
+   ],
+   "commit_down": [
+    "53B5CEEC",
+    "2B994A0A"
+   ],
+   "at_top": [
+    "D6DA5AE6",
+    "2B994A0A"
+   ],
+   "finish": [
+    "F098326A",
+    "2B994A0A"
+   ],
+   "finish_upflag": [
+    "8C00EFC1",
+    "2B994A0A"
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_AndroidLab_2/Lift_logic_Large_1",
+   "kind": "large",
+   "level_load": false,
+   "level": null,
+   "floors": [
+    {
+     "name": "Bottom_Floor",
+     "in_lift": [
+      -27.819,
+      8.968,
+      49.541
+     ],
+     "r": 1.8,
+     "panel": [
+      "8388A937",
+      "6A72E254"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "6A72E254"
+     ],
+     "calls": [
+      [
+       "3F29EB8E",
+       "30D00E91"
+      ],
+      [
+       "25E9614B",
+       "30D00E91"
+      ],
+      [
+       "38E78FCC",
+       "30D00E91"
+      ]
+     ]
+    },
+    {
+     "name": "Top Floor",
+     "in_lift": [
+      -27.819,
+      18.968,
+      49.541
+     ],
+     "r": 1.8,
+     "panel": [
+      "8388A937",
+      "56F72AC5"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "56F72AC5"
+     ],
+     "calls": [
+      [
+       "3F29EB8E",
+       "9D7F27BB"
+      ],
+      [
+       "25E9614B",
+       "9D7F27BB"
+      ],
+      [
+       "38E78FCC",
+       "9D7F27BB"
+      ]
+     ]
+    }
+   ],
+   "commit_up": [
+    "6A4E56DE",
+    "E367576D"
+   ],
+   "commit_down": [
+    "53B5CEEC",
+    "E367576D"
+   ],
+   "at_top": [
+    "D6DA5AE6",
+    "E367576D"
+   ],
+   "finish": [
+    "F098326A",
+    "E367576D"
+   ],
+   "finish_upflag": [
+    "8C00EFC1",
+    "E367576D"
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_AndroidLab_2/Lift_logic_1",
+   "kind": "small",
+   "level_load": false,
+   "level": null,
+   "floors": [
+    {
+     "name": "bottom_floor",
+     "in_lift": [
+      -19.838,
+      -15.273,
+      -6.714
+     ],
+     "r": 1.2,
+     "panel": [
+      "8388A937",
+      "6398B071"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "6398B071"
+     ],
+     "calls": [
+      [
+       "D826FB0B",
+       "91D4C652"
+      ],
+      [
+       "0E8381BF",
+       "91D4C652"
+      ],
+      [
+       "E3AF95C4",
+       "91D4C652"
+      ]
+     ]
+    },
+    {
+     "name": "top_floor",
+     "in_lift": [
+      -19.838,
+      -5.273,
+      -6.714
+     ],
+     "r": 1.2,
+     "panel": [
+      "8388A937",
+      "186A271F"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "186A271F"
+     ],
+     "calls": [
+      [
+       "D826FB0B",
+       "766AE5F7"
+      ],
+      [
+       "0E8381BF",
+       "766AE5F7"
+      ],
+      [
+       "E3AF95C4",
+       "766AE5F7"
+      ]
+     ]
+    }
+   ],
+   "commit_up": [
+    "76F19CAA",
+    "E9E248DB"
+   ],
+   "commit_down": [
+    "8123BFE1",
+    "E9E248DB"
+   ],
+   "at_top": [
+    "FA035713",
+    "E9E248DB"
+   ],
+   "finish": [
+    "A42E9A0C",
+    "E9E248DB"
+   ],
+   "finish_upflag": [
+    "AF963A1A",
+    "E9E248DB"
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_AndroidLab_2/AndroidLabs_Section_1/Lift_logic_1",
+   "kind": "small",
+   "level_load": true,
+   "level": "Production\\SCI_Hub",
+   "floors": [
+    {
+     "name": "bottom_floor",
+     "in_lift": [
+      -47.721,
+      -9.014,
+      47.048
+     ],
+     "r": 1.2,
+     "panel": [
+      "8388A937",
+      "C8AF3E1E"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "C8AF3E1E"
+     ],
+     "calls": [
+      [
+       "D826FB0B",
+       "95204436"
+      ],
+      [
+       "0E8381BF",
+       "95204436"
+      ],
+      [
+       "E3AF95C4",
+       "95204436"
+      ]
+     ]
+    },
+    {
+     "name": "top_floor",
+     "in_lift": [
+      -47.721,
+      0.986,
+      47.048
+     ],
+     "r": 1.2,
+     "panel": [
+      "8388A937",
+      "17C9DB2B"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "17C9DB2B"
+     ],
+     "calls": [
+      [
+       "D826FB0B",
+       "C782EB68"
+      ],
+      [
+       "0E8381BF",
+       "C782EB68"
+      ],
+      [
+       "E3AF95C4",
+       "C782EB68"
+      ]
+     ]
+    }
+   ],
+   "commit_up": [
+    "76F19CAA",
+    "90612C43"
+   ],
+   "commit_down": [
+    "8123BFE1",
+    "90612C43"
+   ],
+   "at_top": [
+    "FA035713",
+    "90612C43"
+   ],
+   "finish": [
+    "A42E9A0C",
+    "90612C43"
+   ],
+   "finish_upflag": [
+    "AF963A1A",
+    "90612C43"
+   ]
+  }
+ ],
+ "secs": 104.8,
+ "transit_doors": [
+  "D11C160BD737A4CF8",
+  "D11C160BDF3F3A86D"
+ ],
+ "transit_doors_note": "section 77 tools/build_transit_doors.py: DOOR_PACKAGE doors inside the composite holding a transit SwitchLevel (no lift)"
+}

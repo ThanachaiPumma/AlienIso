@@ -1,0 +1,313 @@
+{
+ "level": "HAB_AIRPORT",
+ "source": "section 101 tools/build_level_world.py (section 47 / 76 rule: CathodeLib walk of the level COMMANDS.PAK, TECH_COMMS templates) ; section 104: lockers marked Is_decoration by the native script left out (hiding_decoration)",
+ "commands_sha256": "B200208B35CB3ADB4A94EED22A4990E70AE750975ECBE56B8606FCC93582F162",
+ "saves": [
+  "D5614947",
+  "7300E1C0",
+  "5C0988B1",
+  "C98FE9E3",
+  "BA34180C",
+  "9C7B140A",
+  "9DF5D088",
+  "630DD2F1",
+  "AB8CE32C"
+ ],
+ "saves_pos": [
+  [
+   -116.15,
+   15.27,
+   -63.55
+  ],
+  [
+   -67.06,
+   18.77,
+   29.41
+  ],
+  [
+   19.73,
+   20.12,
+   -115.54
+  ],
+  [
+   19.39,
+   23.75,
+   -61.0
+  ],
+  [
+   -3.02,
+   18.73,
+   40.64
+  ],
+  [
+   3.56,
+   24.97,
+   17.79
+  ],
+  [
+   18.41,
+   4.27,
+   -64.23
+  ],
+  [
+   54.69,
+   4.44,
+   -85.02
+  ],
+  [
+   37.28,
+   3.38,
+   -8.69
+  ]
+ ],
+ "saves_name": [
+  "ENVIRONMENT_Airport_1/Entrance_Area_Section_1/Save_Terminal_1",
+  "ENVIRONMENT_Airport_1/Entrance_Area_Section_1/Save_Terminal_2",
+  "ENVIRONMENT_Airport_1/Baggage_Collection_Section_1/Save_Terminal_1",
+  "Baggage_Collection_Section_1/Baggage_Collection_Section_Dressing_1/Save_Terminal_1",
+  "ENVIRONMENT_Airport_1/Terminal_Section_1/Save_Terminal_1",
+  "ENVIRONMENT_Airport_1/Terminal_Section_1/Save_Terminal_2",
+  "ENVIRONMENT_Airport_1/Airport_Maintenance_Section_1/Save_Terminal_1",
+  "ENVIRONMENT_Airport_1/Airport_Maintenance_Section_1/Save_Terminal_2",
+  "ENVIRONMENT_Airport_1/Airport_Maintenance_Section_1/Save_Terminal_3"
+ ],
+ "hiding": [
+  {
+   "id": "Hiding_Cupboard01/Hiding_Cupboard_Freestanding/Hiding_Door#0AD22D42",
+   "pos": [
+    19.45,
+    23.25,
+    -64.33
+   ],
+   "gate": [
+    "2BB02854",
+    "0AD22D42"
+   ],
+   "enter": [
+    "45A72956",
+    "0AD22D42"
+   ],
+   "exits": [
+    [
+     "3911F0F0",
+     "0AD22D42"
+    ],
+    [
+     "547ADF04",
+     "0AD22D42"
+    ],
+    [
+     "A8165FE8",
+     "0AD22D42"
+    ],
+    [
+     "23153066",
+     "0AD22D42"
+    ],
+    [
+     "6730EDAB",
+     "0AD22D42"
+    ],
+    [
+     "76DE7AF4",
+     "0AD22D42"
+    ]
+   ]
+  }
+ ],
+ "alien_vents": [
+  {
+   "inst": "95AE0FED",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -127.66,
+    17.79,
+    -61.2
+   ],
+   "name": "ENVIRONMENT_Airport_1/Entrance_Area_Section_1/Vent_T_Alien_2"
+  },
+  {
+   "inst": "79835B07",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -141.09,
+    17.18,
+    -46.44
+   ],
+   "name": "ENVIRONMENT_Airport_1/Entrance_Area_Section_1/Vent_T_Alien_4"
+  },
+  {
+   "inst": "7AC12D69",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -132.16,
+    17.79,
+    -53.41
+   ],
+   "name": "ENVIRONMENT_Airport_1/Entrance_Area_Section_1/Vent_T_Alien_1"
+  },
+  {
+   "inst": "F157F30E",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -118.53,
+    17.79,
+    -77.01
+   ],
+   "name": "ENVIRONMENT_Airport_1/Entrance_Area_Section_1/Vent_T_Alien_3"
+  },
+  {
+   "inst": "177D56B3",
+   "composite": "AYZ\\FX_LIBRARY\\DUST\\FX_DUST_VENT_ALIENMOVEMENT",
+   "pos": [
+    13.98,
+    28.13,
+    -65.86
+   ],
+   "name": "ENVIRONMENT_Airport_1/FX_Dust_Vent_AlienMovement_1"
+  },
+  {
+   "inst": "AE9556AA",
+   "composite": "AYZ\\FX_LIBRARY\\DUST\\FX_DUST_VENT_ALIENMOVEMENT",
+   "pos": [
+    -0.22,
+    23.22,
+    7.19
+   ],
+   "name": "ENVIRONMENT_Airport_1/FX_Dust_Vent_AlienMovement_2"
+  },
+  {
+   "inst": "4B7F7DCD",
+   "composite": "AYZ\\MUNICIPAL\\INTERIOR_ELEMENTS\\AIRPORT\\CEILING_COLLECTION_AREA_ALIEN_VENT",
+   "pos": [
+    -15.0,
+    23.0,
+    -62.25
+   ],
+   "name": "ENVIRONMENT_Airport_1/Baggage_Collection_Section_1/Ceiling_Collection_Area_Alien_Vent"
+  },
+  {
+   "inst": "24FBD606",
+   "composite": "AYZ\\MUNICIPAL\\INTERIOR_ELEMENTS\\AIRPORT\\AIRPORT_CEILINGS_FLOORS\\MARSHAL_CEIL_LRG_ALIEN_VENT",
+   "pos": [
+    17.0,
+    26.25,
+    -65.75
+   ],
+   "name": "ENVIRONMENT_Airport_1/Baggage_Collection_Section_1/Marshal_Ceil_Lrg_Alien_Vent"
+  },
+  {
+   "inst": "73C90689",
+   "composite": "AYZ\\MUNICIPAL\\INTERIOR_ELEMENTS\\AIRPORT\\AIRPORT_CEILINGS_FLOORS\\MARSHAL_CEIL_LRG_ALIEN_VENT",
+   "pos": [
+    11.0,
+    26.25,
+    -65.75
+   ],
+   "name": "ENVIRONMENT_Airport_1/Baggage_Collection_Section_1/Marshal_Ceil_Lrg_Alien_Vent01"
+  },
+  {
+   "inst": "DD4AEC23",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    22.75,
+    26.25,
+    -61.0
+   ],
+   "name": "ENVIRONMENT_Airport_1/Baggage_Collection_Section_1/Vent_T_Alien"
+  },
+  {
+   "inst": "BDB3FC35",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -34.75,
+    24.0,
+    -79.0
+   ],
+   "name": "ENVIRONMENT_Airport_1/Baggage_Collection_Section_1/Vent_T_Alien01"
+  },
+  {
+   "inst": "FE1B3BC1",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -39.25,
+    24.0,
+    -72.5
+   ],
+   "name": "ENVIRONMENT_Airport_1/Baggage_Collection_Section_1/Vent_T_Alien02"
+  },
+  {
+   "inst": "60934F8B",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -13.5,
+    23.25,
+    -62.25
+   ],
+   "name": "ENVIRONMENT_Airport_1/Baggage_Collection_Section_1/Vent_T_Alien03"
+  },
+  {
+   "inst": "F8921425",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    14.0,
+    27.25,
+    -65.75
+   ],
+   "name": "ENVIRONMENT_Airport_1/Baggage_Collection_Section_1/Vent_T_Alien04"
+  },
+  {
+   "inst": "FD18AEA8",
+   "composite": "AYZ\\MUNICIPAL\\CEILING_FLOORS\\TRANSIT_STATION_CEILINGC_ALIEN_VENTS",
+   "pos": [
+    18.51,
+    5.99,
+    44.73
+   ],
+   "name": "ENVIRONMENT_Airport_1/Airport_Maintenance_Section_1/Transit_Station_CeilingC_Alien_Vents"
+  },
+  {
+   "inst": "37629921",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    15.51,
+    7.51,
+    38.98
+   ],
+   "name": "ENVIRONMENT_Airport_1/Airport_Maintenance_Section_1/Vent_T_Alien"
+  },
+  {
+   "inst": "381DAD5C",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    14.86,
+    8.09,
+    47.73
+   ],
+   "name": "ENVIRONMENT_Airport_1/Airport_Maintenance_Section_1/Vent_T_Alien01"
+  },
+  {
+   "inst": "611EA9B1",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    22.16,
+    8.09,
+    47.73
+   ],
+   "name": "ENVIRONMENT_Airport_1/Airport_Maintenance_Section_1/Vent_T_Alien02"
+  },
+  {
+   "inst": "58F1CA34",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    21.51,
+    7.5,
+    38.98
+   ],
+   "name": "ENVIRONMENT_Airport_1/Airport_Maintenance_Section_1/Vent_T_Alien03"
+  }
+ ],
+ "hiding_decoration": [
+  "Hiding_Cupboard_1/Hiding_Cupboard_Freestanding/Hiding_Door#28C532AC"
+ ]
+}

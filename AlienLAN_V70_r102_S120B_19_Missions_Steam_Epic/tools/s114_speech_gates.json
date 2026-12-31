@@ -1,0 +1,112 @@
+{
+ "source": "S114B tmp70/s114/lang2b.py (CathodeLib): a shared chain whose source X is enabled by the end of a local line; gate = the native input of that line end on X",
+ "levels": {
+  "BSP_LV426_PT01": [
+   {
+    "chain": "PlayerTriggerBox_10>LogicOnce_6.trigger",
+    "gate": [
+     "E3330AC8",
+     "FA9A35CF"
+    ],
+    "input": "enable",
+    "gate_name": "PlayerTriggerBox_10",
+    "speech": "Blockage",
+    "signal": "on_script_ended"
+   }
+  ],
+  "HAB_AIRPORT": [
+   {
+    "chain": "PlayerTriggerBox_turn_off_torch>TriggerBindCharacter_75.trigger",
+    "gate": [
+     "39417DE3",
+     "5F472BEB"
+    ],
+    "input": "enable",
+    "gate_name": "PlayerTriggerBox_turn_off_torch",
+    "speech": "SPEECH_axel_A1_M0401_AXE_0570",
+    "signal": "on_finished"
+   },
+   {
+    "chain": "talking>A1_M0401_AXE_6252.start",
+    "gate": [
+     "1B3FD885",
+     "5F472BEB"
+    ],
+    "input": "enable",
+    "gate_name": "talking",
+    "speech": "A1_M0401_AXE_8675",
+    "signal": "on_finished"
+   },
+   {
+    "chain": "continue_good_survivors_a>A1_M0401_RIP_5419.start",
+    "gate": [
+     "CF9E023A",
+     "5F472BEB"
+    ],
+    "input": "enable",
+    "gate_name": "continue_good_survivors_a",
+    "speech": "CONV_Good_Survivors",
+    "signal": "on_script_ended"
+   }
+  ],
+  "SCI_HOSPITALUPPER": [
+   {
+    "chain": "Trigger_Kuhl_death_scene>VariableBool_3.set_true",
+    "gate": [
+     "59D87F5D",
+     "9D0BF494"
+    ],
+    "input": "enable",
+    "gate_name": "Trigger_Kuhl_death_scene",
+    "speech": "Conv_Return_Kuhl",
+    "signal": "on_script_ended"
+   },
+   {
+    "chain": "Trigger_KUH_0160>A1_M0902_KUH_0160.start",
+    "gate": [
+     "6B415E90",
+     "9D0BF494"
+    ],
+    "input": "enable",
+    "gate_name": "Trigger_KUH_0160",
+    "speech": "Conv_Meet_Kuhl_02",
+    "signal": "on_script_ended"
+   },
+   {
+    "chain": "Use_1>TriggerBindCharacter_31.trigger",
+    "gate": [
+     "5F7813EB",
+     "9D0BF494"
+    ],
+    "input": "enable_use",
+    "gate_name": "Use_1",
+    "speech": "Conv_Meet_Kuhl_02",
+    "signal": "on_script_ended"
+   }
+  ],
+  "SCI_HUB": [
+   {
+    "chain": "Trigger_SamuelsChat>Speech_Sam_A1_M1201_SAM_0110.start",
+    "gate": [
+     "A6A4D4F0",
+     "2FB7CD5F"
+    ],
+    "input": "enable",
+    "gate_name": "Trigger_SamuelsChat",
+    "speech": "A1_M1201_WAI_0031",
+    "signal": "on_finished"
+   },
+   {
+    "chain": "Trigger_RicardoChat>Speech_Ric_A1_M1201_RIC_0040.start",
+    "gate": [
+     "8B416DDB",
+     "2FB7CD5F"
+    ],
+    "input": "enable",
+    "gate_name": "Trigger_RicardoChat",
+    "speech": "Speech_Ric_A1_M1201_RIC_3",
+    "signal": "on_finished"
+   }
+  ]
+ }
+}

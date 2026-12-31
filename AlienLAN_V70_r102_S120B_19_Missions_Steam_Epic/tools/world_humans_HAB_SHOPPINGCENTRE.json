@@ -1,0 +1,383 @@
+{
+ "level": "HAB_SHOPPINGCENTRE",
+ "source": "section 98 tools/build_actor_catalogue.py (CathodeLib walk from the entry point, Steam original)",
+ "humans": [
+  {
+   "id": "MISSIONS_ShoppingCentre_1/M16_Part_02_1/Civilian_Riot_NPC_Pistol_Adam",
+   "key": [
+    "B360341C",
+    "1C807374"
+   ],
+   "mission": "M16_Part_02_1",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\RIOT\\CIVILIAN_RIOT_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/M16_Part_02_1/Civilian_Riot_NPC_Pistol_Tyrone",
+   "key": [
+    "B360341C",
+    "4DB8A0E5"
+   ],
+   "mission": "M16_Part_02_1",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\RIOT\\CIVILIAN_RIOT_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/M16_Part_02_1/Civilian_Riot_NPC_Shotgun_MENDEZ",
+   "key": [
+    "B360341C",
+    "E7BCDB16"
+   ],
+   "mission": "M16_Part_02_1",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\RIOT\\CIVILIAN_RIOT_NPC_SHOTGUN",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/M16_Part_02_1/[M16]Worker_NPC_9",
+   "key": [
+    "B360341C",
+    "D4EA3C04"
+   ],
+   "mission": "M16_Part_02_1",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/M16_Part_02_1/[M16]Worker_NPC_7",
+   "key": [
+    "B360341C",
+    "FAD201BF"
+   ],
+   "mission": "M16_Part_02_1",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/M16_Part_02_1/[M16]Worker_NPC_3",
+   "key": [
+    "B360341C",
+    "1F019D92"
+   ],
+   "mission": "M16_Part_02_1",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/M16_Part_02_1/[M16]Worker_NPC_6",
+   "key": [
+    "B360341C",
+    "663F64A0"
+   ],
+   "mission": "M16_Part_02_1",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/M16_Part_02_1/[M16]Worker_NPC_1",
+   "key": [
+    "B360341C",
+    "66DCD2AB"
+   ],
+   "mission": "M16_Part_02_1",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/M16_Part_02_1/[M16]Worker_NPC_2",
+   "key": [
+    "B360341C",
+    "4B73464A"
+   ],
+   "mission": "M16_Part_02_1",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/AIRPORTLIFT_Worker_Pistol1",
+   "key": [
+    "B360341C",
+    "F48D609E"
+   ],
+   "mission": "AMB_01_SCRIPT",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/MARSHOUTER_Worker_Pistol3",
+   "key": [
+    "B360341C",
+    "F183F048"
+   ],
+   "mission": "AMB_01_SCRIPT",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/AIRPORTLIFT_Worker_Pistol2",
+   "key": [
+    "B360341C",
+    "FC9CE949"
+   ],
+   "mission": "AMB_01_SCRIPT",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/AIRPORTLIFT_Worker_Pistol3",
+   "key": [
+    "B360341C",
+    "7209424E"
+   ],
+   "mission": "AMB_01_SCRIPT",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/AIRPORTLIFT_Worker_Pistol4",
+   "key": [
+    "B360341C",
+    "4513BC93"
+   ],
+   "mission": "AMB_01_SCRIPT",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/TRANSIT_Worker_Pistol1",
+   "key": [
+    "B360341C",
+    "C9D81827"
+   ],
+   "mission": "AMB_01_SCRIPT",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/TRANSIT_Worker_Pistol2",
+   "key": [
+    "B360341C",
+    "64244015"
+   ],
+   "mission": "AMB_01_SCRIPT",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/TRANSIT_Worker_Pistol3",
+   "key": [
+    "B360341C",
+    "BFDF339F"
+   ],
+   "mission": "AMB_01_SCRIPT",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/TRANSIT_Worker_Pistol4",
+   "key": [
+    "B360341C",
+    "8179CCA8"
+   ],
+   "mission": "AMB_01_SCRIPT",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/MARSHOUTER_Worker_Pistol2",
+   "key": [
+    "B360341C",
+    "F7EA341D"
+   ],
+   "mission": "AMB_01_SCRIPT",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/MARSHOUTER_Worker_Pistol1",
+   "key": [
+    "B360341C",
+    "A0C32A33"
+   ],
+   "mission": "AMB_01_SCRIPT",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/MARSHOUTER_Worker_Pistol4",
+   "key": [
+    "B360341C",
+    "971FAB56"
+   ],
+   "mission": "AMB_01_SCRIPT",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/AIRPORTLIFT_Worker_Pistol5",
+   "key": [
+    "B360341C",
+    "5C09183C"
+   ],
+   "mission": "AMB_01_SCRIPT",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/TRANSIT_Worker_Pistol5",
+   "key": [
+    "B360341C",
+    "EA63E8AA"
+   ],
+   "mission": "AMB_01_SCRIPT",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/MARSHOUTER_Worker_Pistol5",
+   "key": [
+    "B360341C",
+    "95887F63"
+   ],
+   "mission": "AMB_01_SCRIPT",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/AIRPORTLIFT_Worker_Shotgun",
+   "key": [
+    "B360341C",
+    "C811035F"
+   ],
+   "mission": "AMB_01_SCRIPT",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_SHOTGUN",
+   "category": "human",
+   "control": "ai",
+   "character_type": "CIVILIAN"
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/TRANSIT_Worker_Shotgun",
+   "key": [
+    "B360341C",
+    "E135AC12"
+   ],
+   "mission": "AMB_01_SCRIPT",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_SHOTGUN",
+   "category": "human",
+   "control": "ai",
+   "character_type": "CIVILIAN"
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/MARSHOUTER_Worker_Shotgun",
+   "key": [
+    "B360341C",
+    "9ABB95F2"
+   ],
+   "mission": "AMB_01_SCRIPT",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_SHOTGUN",
+   "category": "human",
+   "control": "ai",
+   "character_type": "CIVILIAN"
+  },
+  {
+   "id": "ENVIRONMENT_ShoppingCentre_1/MHQ_Upper_1/NASSER",
+   "key": [
+    "B360341C",
+    "3DD9D27E"
+   ],
+   "mission": null,
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "ENVIRONMENT_ShoppingCentre_1/MHQ_Upper_1/BECKY_W",
+   "key": [
+    "B360341C",
+    "8C963F80"
+   ],
+   "mission": null,
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "ENVIRONMENT_ShoppingCentre_1/MHQ_Upper_1/JON_C",
+   "key": [
+    "B360341C",
+    "26911C50"
+   ],
+   "mission": null,
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "ENVIRONMENT_ShoppingCentre_1/MHQ_Upper_1/ANDY_B",
+   "key": [
+    "B360341C",
+    "B4755638"
+   ],
+   "mission": null,
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  }
+ ],
+ "by_mission": {
+  "M16_Part_02_1": 9,
+  "AMB_01_SCRIPT": 18,
+  "null": 4
+ }
+}

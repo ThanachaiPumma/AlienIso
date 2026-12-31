@@ -1,0 +1,810 @@
+{
+ "level": "SCI_HUB",
+ "transitions": [
+  {
+   "id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Lift_logic_Large_2/SwitchLevel_2",
+   "start": [
+    "44AD3C5A",
+    "E8B0E33A"
+   ],
+   "switch": [
+    "92D9160A",
+    "4CB496A6"
+   ],
+   "dest": "Production\\SCI_HospitalLower",
+   "spawn": 3,
+   "save": true,
+   "movie": "HOSPITAL_LOWER_AmbientLoad",
+   "lift": "ENVIRONMENT_SciHub_1/Hub_Section_1/Lift_logic_Large_2"
+  },
+  {
+   "id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Lift_logic_Large_2/SwitchLevel_1",
+   "start": [
+    "ED934D2C",
+    "E8B0E33A"
+   ],
+   "switch": [
+    "92D9160A",
+    "CFF0B4CE"
+   ],
+   "dest": null,
+   "spawn": 0,
+   "save": false,
+   "movie": null,
+   "lift": "ENVIRONMENT_SciHub_1/Hub_Section_1/Lift_logic_Large_2"
+  },
+  {
+   "id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers/SwitchLevel_2",
+   "start": [
+    "F76EB076",
+    "570C8833"
+   ],
+   "switch": [
+    "92D9160A",
+    "570DB68F"
+   ],
+   "dest": "Production\\ENG_ReactorCore",
+   "spawn": 5,
+   "save": false,
+   "movie": "REACTOR_CORE_AmbientLoad",
+   "lift": null
+  },
+  {
+   "id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers01/SwitchLevel_2",
+   "start": [
+    "F76EB076",
+    "128123F7"
+   ],
+   "switch": [
+    "92D9160A",
+    "99582098"
+   ],
+   "dest": "Production\\HAB_ShoppingCentre",
+   "spawn": 4,
+   "save": false,
+   "movie": "SHOPPING_CENTRE_AmbientLoad",
+   "lift": null
+  },
+  {
+   "id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers03/SwitchLevel_2",
+   "start": [
+    "F76EB076",
+    "575ADA46"
+   ],
+   "switch": [
+    "92D9160A",
+    "95109BB3"
+   ],
+   "dest": "Production\\Tech_Hub",
+   "spawn": 1,
+   "save": false,
+   "movie": "TECH_HUB_AmbientLoad",
+   "lift": null
+  },
+  {
+   "id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers03/SwitchLevel_2",
+   "start": [
+    "F76EB076",
+    "1ECCBB7F"
+   ],
+   "switch": [
+    "92D9160A",
+    "BED957E2"
+   ],
+   "dest": "NULL_STRING",
+   "spawn": 0,
+   "save": false,
+   "movie": "default_playlist",
+   "lift": null
+  },
+  {
+   "id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Lift_logic_2/SwitchLevel_1",
+   "start": [
+    "7FBC870E",
+    "AA7DAB9D"
+   ],
+   "switch": [
+    "92D9160A",
+    "4456D7A2"
+   ],
+   "dest": "Production\\SCI_HospitalUpper",
+   "spawn": 0,
+   "save": true,
+   "movie": "HOSPITAL_LOWER_AmbientLoad",
+   "lift": "ENVIRONMENT_SciHub_1/Hub_Section_1/Lift_logic_2"
+  },
+  {
+   "id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Lift_logic_1/SwitchLevel_1",
+   "start": [
+    "7FBC870E",
+    "70333B8D"
+   ],
+   "switch": [
+    "92D9160A",
+    "D70F72C7"
+   ],
+   "dest": "NULL_STRING",
+   "spawn": 0,
+   "save": true,
+   "movie": "default_playlist",
+   "lift": "ENVIRONMENT_SciHub_1/Hub_Section_1/Lift_logic_1"
+  },
+  {
+   "id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Lift_logic_3/SwitchLevel_1",
+   "start": [
+    "7FBC870E",
+    "5B5FE7B0"
+   ],
+   "switch": [
+    "92D9160A",
+    "EF4D1D06"
+   ],
+   "dest": "Production\\SCI_AndroidLab",
+   "spawn": 2,
+   "save": true,
+   "movie": "ANDROID_LABS_AmbientLoad",
+   "lift": "ENVIRONMENT_SciHub_1/Hub_Section_1/Lift_logic_3"
+  },
+  {
+   "id": "ENVIRONMENT_SciHub_1/San Cristobal Med Facility",
+   "start": [
+    "538DBF13",
+    "8ED95DE1"
+   ],
+   "switch": [
+    "92D9160A",
+    "8C77A2A3"
+   ],
+   "dest": "Production\\SCI_HospitalUpper",
+   "spawn": 1,
+   "save": false,
+   "movie": null,
+   "lift": null
+  },
+  {
+   "id": "ENVIRONMENT_SciHub_1/Synthetic Orientation",
+   "start": [
+    "E5DFB508",
+    "8ED95DE1"
+   ],
+   "switch": [
+    "92D9160A",
+    "30675BF1"
+   ],
+   "dest": "Production\\SCI_AndroidLab",
+   "spawn": 2,
+   "save": false,
+   "movie": null,
+   "lift": null
+  },
+  {
+   "id": "ENVIRONMENT_SciHub_1/San Cristobal Med Facility",
+   "start": [
+    "5837C89C",
+    "8ED95DE1"
+   ],
+   "switch": [
+    "92D9160A",
+    "CF5DB11E"
+   ],
+   "dest": "Production\\SCI_HospitalLower",
+   "spawn": 0,
+   "save": false,
+   "movie": null,
+   "lift": null
+  },
+  {
+   "id": "ENVIRONMENT_SciHub_1/To_Reactor_Core",
+   "start": [
+    "BDD93D76",
+    "8ED95DE1"
+   ],
+   "switch": [
+    "92D9160A",
+    "2D3C2505"
+   ],
+   "dest": "Production\\ENG_ReactorCore",
+   "spawn": 5,
+   "save": false,
+   "movie": null,
+   "lift": null
+  },
+  {
+   "id": "ENVIRONMENT_SciHub_1/To_Shopping_Centre",
+   "start": [
+    "84C27525",
+    "8ED95DE1"
+   ],
+   "switch": [
+    "92D9160A",
+    "06983D9A"
+   ],
+   "dest": "Production\\HAB_ShoppingCentre",
+   "spawn": 4,
+   "save": false,
+   "movie": null,
+   "lift": null
+  },
+  {
+   "id": "ENVIRONMENT_SciHub_1/To_Tech_Hub",
+   "start": [
+    "6D872842",
+    "8ED95DE1"
+   ],
+   "switch": [
+    "92D9160A",
+    "3945A237"
+   ],
+   "dest": "Production\\Tech_Hub",
+   "spawn": 0,
+   "save": false,
+   "movie": null,
+   "lift": null
+  },
+  {
+   "id": "MISSIONS_SciHub_1/M12_Pt01/SwitchLevel_ToShoppingCentreMarshalsHQ",
+   "start": [
+    "97AC97BD",
+    "2FB7CD5F"
+   ],
+   "switch": [
+    "92D9160A",
+    "7896DDAC"
+   ],
+   "dest": "Production\\Hab_ShoppingCentre",
+   "spawn": 4,
+   "save": false,
+   "movie": null,
+   "lift": null
+  },
+  {
+   "id": "MISSIONS_SciHub_1/SwitchLevel_1",
+   "start": [
+    "718FF593",
+    "48935C34"
+   ],
+   "switch": [
+    "92D9160A",
+    "17D4BA14"
+   ],
+   "dest": "Production\\HAB_ShoppingCentre",
+   "spawn": 4,
+   "save": false,
+   "movie": null,
+   "lift": null
+  }
+ ],
+ "spawns": [
+  {
+   "id": "MISSIONS_SciHub_1/Spawn_FromHospital",
+   "inst": "82F5B35C",
+   "spawn": 0,
+   "position": "<-35,7179  1,00768  70,9405>, <-2,52109E-06  180  -1,23413E-06>"
+  },
+  {
+   "id": "MISSIONS_SciHub_1/Spawn_FromAndroidLab",
+   "inst": "F7523918",
+   "spawn": 5,
+   "position": "<-25,7581  0,965702  68,5856>, <-2,52109E-06  -180  -1,23413E-06>"
+  },
+  {
+   "id": "MISSIONS_SciHub_1/Spawn_FromM11Cutscene",
+   "inst": "F470F44A",
+   "spawn": 4,
+   "position": "<-25,6128  0,965702  68,4975>, <8,198452E-07  178,191  -4,451031E-07>"
+  },
+  {
+   "id": "MISSIONS_SciHub_1/Spawn_FromShoppingCentre",
+   "inst": "17A47502",
+   "spawn": 3,
+   "position": "<-5,5325  -4,01092  39,708>, <1,72677E-06  -1,14664  1,9039E-06>"
+  },
+  {
+   "id": "MISSIONS_SciHub_1/Spawn_FromReactor",
+   "inst": "E6538E22",
+   "spawn": 1,
+   "position": "<4,07439  -4,01077  39,7537>, <5,3612E-06  -1,68554  1,62905E-06>"
+  },
+  {
+   "id": "MISSIONS_SciHub_1/Spawn_FromTechHub",
+   "inst": "1BF81C06",
+   "spawn": 2,
+   "position": "<-5,4965  -3,8786  57,6546>, <6,40325E-07  -180  1,35456E-06>"
+  },
+  {
+   "id": "MISSIONS_SciHub_1/Spawn_FromHospitalLobby",
+   "inst": "32094FB0",
+   "spawn": 7,
+   "position": "<-75,3631  -0,0333805  45,5912>, <9,65535E-07  88,191  1,06233E-06>"
+  },
+  {
+   "id": "MISSIONS_SciHub_1/Spawn_FromReactorCore",
+   "inst": "A23E8CD1",
+   "spawn": 1,
+   "position": "<4,74653  -3,8786  33,1582>, <-6,40335E-07  -9,59102E-06  1,24784E-06>"
+  },
+  {
+   "id": "MISSIONS_SciHub_1/Spawn_FromShoppingCentre",
+   "inst": "AB268C0C",
+   "spawn": 6,
+   "position": "<-5,50061  -3,8786  33,1584>, <-6,40335E-07  9,969201E-05  1,24784E-06>"
+  }
+ ],
+ "mission_complete": [
+  {
+   "id": "MISSIONS_SciHub_1/MissionComplete_M09_Pt01",
+   "next": 9.199999809265137,
+   "key": [
+    "52D973EF",
+    "48935C34"
+   ]
+  },
+  {
+   "id": "MISSIONS_SciHub_1/MissionComplete_M27Pt_1",
+   "next": 27.200000762939453,
+   "key": [
+    "F7AB8C7D",
+    "48935C34"
+   ]
+  },
+  {
+   "id": "MISSIONS_SciHub_1/MissionComplete_M12_Pt01",
+   "next": 12.300000190734863,
+   "key": [
+    "DC1A558B",
+    "48935C34"
+   ]
+  },
+  {
+   "id": "MISSIONS_SciHub_1/MissionComplete_M21Pt_1",
+   "next": 21.200000762939453,
+   "key": [
+    "15AA0CD5",
+    "48935C34"
+   ]
+  }
+ ],
+ "lifts": [
+  {
+   "id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Lift_logic_Large_2",
+   "kind": "large",
+   "level_load": true,
+   "level": "Production\\SCI_HospitalLower",
+   "floors": [
+    {
+     "name": "Bottom_Floor",
+     "in_lift": [
+      -75.441,
+      -0.319,
+      45.411
+     ],
+     "r": 1.8,
+     "panel": [
+      "8388A937",
+      "218985FA"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "218985FA"
+     ],
+     "calls": [
+      [
+       "3F29EB8E",
+       "425B9DDA"
+      ],
+      [
+       "25E9614B",
+       "425B9DDA"
+      ],
+      [
+       "38E78FCC",
+       "425B9DDA"
+      ]
+     ]
+    },
+    {
+     "name": "Top Floor",
+     "in_lift": [
+      -75.441,
+      9.681,
+      45.411
+     ],
+     "r": 1.8,
+     "panel": [
+      "8388A937",
+      "AD1388AA"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "AD1388AA"
+     ],
+     "calls": [
+      [
+       "3F29EB8E",
+       "869C27D4"
+      ],
+      [
+       "25E9614B",
+       "869C27D4"
+      ],
+      [
+       "38E78FCC",
+       "869C27D4"
+      ]
+     ]
+    }
+   ],
+   "commit_up": [
+    "6A4E56DE",
+    "E8B0E33A"
+   ],
+   "commit_down": [
+    "53B5CEEC",
+    "E8B0E33A"
+   ],
+   "at_top": [
+    "D6DA5AE6",
+    "E8B0E33A"
+   ],
+   "finish": [
+    "F098326A",
+    "E8B0E33A"
+   ],
+   "finish_upflag": [
+    "8C00EFC1",
+    "E8B0E33A"
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Lift_logic_2",
+   "kind": "small",
+   "level_load": true,
+   "level": "Production\\SCI_HospitalUpper",
+   "floors": [
+    {
+     "name": "bottom_floor",
+     "in_lift": [
+      -35.729,
+      0.736,
+      71.126
+     ],
+     "r": 1.2,
+     "panel": [
+      "8388A937",
+      "2B0D8D13"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "2B0D8D13"
+     ],
+     "calls": [
+      [
+       "D826FB0B",
+       "0CA25D28"
+      ],
+      [
+       "0E8381BF",
+       "0CA25D28"
+      ],
+      [
+       "E3AF95C4",
+       "0CA25D28"
+      ]
+     ]
+    },
+    {
+     "name": "top_floor",
+     "in_lift": [
+      -35.729,
+      10.736,
+      71.126
+     ],
+     "r": 1.2,
+     "panel": [
+      "8388A937",
+      "BB533252"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "BB533252"
+     ],
+     "calls": [
+      [
+       "D826FB0B",
+       "D65112B9"
+      ],
+      [
+       "0E8381BF",
+       "D65112B9"
+      ],
+      [
+       "E3AF95C4",
+       "D65112B9"
+      ]
+     ]
+    }
+   ],
+   "commit_up": [
+    "76F19CAA",
+    "AA7DAB9D"
+   ],
+   "commit_down": [
+    "8123BFE1",
+    "AA7DAB9D"
+   ],
+   "at_top": [
+    "FA035713",
+    "AA7DAB9D"
+   ],
+   "finish": [
+    "A42E9A0C",
+    "AA7DAB9D"
+   ],
+   "finish_upflag": [
+    "AF963A1A",
+    "AA7DAB9D"
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Lift_logic_1",
+   "kind": "small",
+   "level_load": false,
+   "level": null,
+   "floors": [
+    {
+     "name": "bottom_floor",
+     "in_lift": [
+      32.246,
+      -0.245,
+      70.14
+     ],
+     "r": 1.2,
+     "panel": [
+      "8388A937",
+      "C5461E3A"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "C5461E3A"
+     ],
+     "calls": [
+      [
+       "D826FB0B",
+       "EF007354"
+      ],
+      [
+       "0E8381BF",
+       "EF007354"
+      ],
+      [
+       "E3AF95C4",
+       "EF007354"
+      ]
+     ]
+    },
+    {
+     "name": "top_floor",
+     "in_lift": [
+      32.246,
+      9.755,
+      70.14
+     ],
+     "r": 1.2,
+     "panel": [
+      "8388A937",
+      "7EFEEA28"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "7EFEEA28"
+     ],
+     "calls": [
+      [
+       "D826FB0B",
+       "275D3A03"
+      ],
+      [
+       "0E8381BF",
+       "275D3A03"
+      ],
+      [
+       "E3AF95C4",
+       "275D3A03"
+      ]
+     ]
+    }
+   ],
+   "commit_up": [
+    "76F19CAA",
+    "70333B8D"
+   ],
+   "commit_down": [
+    "8123BFE1",
+    "70333B8D"
+   ],
+   "at_top": [
+    "FA035713",
+    "70333B8D"
+   ],
+   "finish": [
+    "A42E9A0C",
+    "70333B8D"
+   ],
+   "finish_upflag": [
+    "AF963A1A",
+    "70333B8D"
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Lift_logic_3",
+   "kind": "small",
+   "level_load": true,
+   "level": "Production\\SCI_AndroidLab",
+   "floors": [
+    {
+     "name": "bottom_floor",
+     "in_lift": [
+      -25.473,
+      0.743,
+      68.624
+     ],
+     "r": 1.2,
+     "panel": [
+      "8388A937",
+      "BCA6ABD7"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "BCA6ABD7"
+     ],
+     "calls": [
+      [
+       "D826FB0B",
+       "051F06E2"
+      ],
+      [
+       "0E8381BF",
+       "051F06E2"
+      ],
+      [
+       "E3AF95C4",
+       "051F06E2"
+      ]
+     ]
+    },
+    {
+     "name": "top_floor",
+     "in_lift": [
+      -25.473,
+      10.743,
+      68.624
+     ],
+     "r": 1.2,
+     "panel": [
+      "8388A937",
+      "9A0D1B61"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "9A0D1B61"
+     ],
+     "calls": [
+      [
+       "D826FB0B",
+       "31F29787"
+      ],
+      [
+       "0E8381BF",
+       "31F29787"
+      ],
+      [
+       "E3AF95C4",
+       "31F29787"
+      ]
+     ]
+    }
+   ],
+   "commit_up": [
+    "76F19CAA",
+    "5B5FE7B0"
+   ],
+   "commit_down": [
+    "8123BFE1",
+    "5B5FE7B0"
+   ],
+   "at_top": [
+    "FA035713",
+    "5B5FE7B0"
+   ],
+   "finish": [
+    "A42E9A0C",
+    "5B5FE7B0"
+   ],
+   "finish_upflag": [
+    "AF963A1A",
+    "5B5FE7B0"
+   ]
+  }
+ ],
+ "xenomorphs": [
+  {
+   "id": "MISSIONS_SciHub_1/AMB_01_SCRIPT/BackstagePlayerDetection_1/BackstageAlien",
+   "key": [
+    "B360341C",
+    "E8084DF4"
+   ],
+   "mission": null,
+   "type": "ARCHETYPES\\NPCS\\ALIEN\\XENOMORPH_NPC"
+  },
+  {
+   "id": "MISSIONS_SciHub_1/M27_Pt01_1/BackstagePlayerDetection_1/BackstageAlien",
+   "key": [
+    "B360341C",
+    "26F3E34A"
+   ],
+   "mission": "M27_Pt01_1",
+   "type": "ARCHETYPES\\NPCS\\ALIEN\\XENOMORPH_NPC"
+  }
+ ],
+ "missions": [
+  {
+   "id": "MISSIONS_SciHub_1/SM_M09Pt01_FromTechHub",
+   "mission": 9.100000381469727,
+   "name": "M09Pt01_FromTechHub",
+   "spawn": 2
+  },
+  {
+   "id": "MISSIONS_SciHub_1/SM_M21Pt01_FromShoppingCentre",
+   "mission": 21.100000381469727,
+   "name": "M21Pt01_FromShoppingCentre",
+   "spawn": 6
+  },
+  {
+   "id": "MISSIONS_SciHub_1/SM_M12Pt01_From_M11",
+   "mission": 12.100000381469727,
+   "name": "M12Pt01_From_M11",
+   "spawn": 4
+  },
+  {
+   "id": "MISSIONS_SciHub_1/SM_M27Pt01_FromReactor",
+   "mission": 27.100000381469727,
+   "name": "M27Pt01_FromReactor",
+   "spawn": 1
+  },
+  {
+   "id": "MISSIONS_SciHub_1/MissionSelect_M27Pt_1",
+   "mission": 27.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_SciHub_1/MissionSelect_M09Pt_01",
+   "mission": 9.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_SciHub_1/MissionSelect_M12Pt_01",
+   "mission": 12.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_SciHub_1/MissionSelect_M21Pt_1",
+   "mission": 21.100000381469727,
+   "name": null,
+   "spawn": null
+  }
+ ],
+ "transit_doors": [
+  "D11C160BD59D24C6E",
+  "D11C160BD8E4A3CC5",
+  "D11C160BDB987EF95",
+  "D11C160BDF7F6C57F"
+ ],
+ "transit_doors_note": "section 77 tools/build_transit_doors.py: DOOR_PACKAGE doors inside the composite holding a transit SwitchLevel (no lift)",
+ "local_close_doors": [
+  "D11C160BDFB04F53F"
+ ],
+ "local_close_doors_note": "S114F [graph scan of the player volumes that close or lock a door behind the player]: D11C160BDFB04F53F Door_SML_SCI_2 (M5 M09_Pt01): PlayerTriggerBox_5 on_entered -> lock_door"
+}

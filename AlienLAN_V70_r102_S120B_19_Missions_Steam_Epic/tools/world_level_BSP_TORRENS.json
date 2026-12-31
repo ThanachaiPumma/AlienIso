@@ -1,0 +1,76 @@
+{
+ "level": "BSP_TORRENS",
+ "source": "section 101 tools/build_level_world.py (section 47 / 76 rule: CathodeLib walk of the level COMMANDS.PAK, TECH_COMMS templates) ; section 104: lockers marked Is_decoration by the native script left out (hiding_decoration)",
+ "commands_sha256": "71451758042AE61E0F7F2F6A7C1565992A6B2BBF510C068E15AA43C4FDB933E5",
+ "saves": [
+  "8BCC8A78"
+ ],
+ "saves_pos": [
+  [
+   23.88,
+   7.6,
+   8.06
+  ]
+ ],
+ "saves_name": [
+  "Torrens_1/Bunk_Room_1/Save_Terminal_1"
+ ],
+ "hiding": [
+  {
+   "id": "Hiding_Cupboard_2/Hiding_Cupboard_Freestanding/Hiding_Door#CDD7B332",
+   "pos": [
+    31.75,
+    7.1,
+    9.44
+   ],
+   "gate": [
+    "2BB02854",
+    "CDD7B332"
+   ],
+   "enter": [
+    "45A72956",
+    "CDD7B332"
+   ],
+   "exits": [
+    [
+     "3911F0F0",
+     "CDD7B332"
+    ],
+    [
+     "547ADF04",
+     "CDD7B332"
+    ],
+    [
+     "A8165FE8",
+     "CDD7B332"
+    ],
+    [
+     "23153066",
+     "CDD7B332"
+    ],
+    [
+     "6730EDAB",
+     "CDD7B332"
+    ],
+    [
+     "76DE7AF4",
+     "CDD7B332"
+    ]
+   ]
+  }
+ ],
+ "alien_vents": [],
+ "hiding_decoration": [
+  "Hiding_Cupboard_1/Hiding_Cupboard_Freestanding/Hiding_Door#F6B7C2A8",
+  "Bunk_Room_1/XREF_Hiding_Cupboard_Freestanding_3/Hiding_Door#C32F1B5C",
+  "Bunk_Room_1/XREF_Hiding_Cupboard_Freestanding_4/Hiding_Door#BE6C0581",
+  "Bunk_Room_1/XREF_Hiding_Cupboard_Freestanding_8/Hiding_Door#8321F4AD",
+  "Bunk_Room_1/XREF_Hiding_Cupboard_Freestanding_2/Hiding_Door#5DA20E85",
+  "Bunk_Room_1/XREF_Hiding_Cupboard_Freestanding_1/Hiding_Door#85BFD602",
+  "Bunk_Room_1/XREF_Hiding_Cupboard_Freestanding_5/Hiding_Door#1A044AB7",
+  "Bunk_Room_1/XREF_Hiding_Cupboard_Freestanding_6/Hiding_Door#E7C6E7B7",
+  "Bunk_Room_1/XREF_Hiding_Cupboard_Freestanding_7/Hiding_Door#4DF4DE61",
+  "Filler_M/Hiding_Cupboard_Freestanding/Hiding_Door#5A49711A",
+  "Filler_M01/Hiding_Cupboard_Freestanding/Hiding_Door#C1C8BE40"
+ ]
+}

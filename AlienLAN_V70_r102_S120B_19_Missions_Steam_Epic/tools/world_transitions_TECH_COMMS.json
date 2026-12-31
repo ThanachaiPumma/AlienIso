@@ -1,0 +1,523 @@
+{
+ "level": "TECH_COMMS",
+ "transitions": [
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/Lift_logic_Large_1/SwitchLevel_2",
+   "start": [
+    "44AD3C5A",
+    "9378FEEB"
+   ],
+   "switch": [
+    "92D9160A",
+    "951BA464"
+   ],
+   "dest": "Production\\TECH_Hub",
+   "spawn": 3,
+   "save": true,
+   "movie": "TECH_HUB_AmbientLoad",
+   "lift": "Reception_Section_1/Lift_logic_Large_1"
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/Lift_logic_Large_1/SwitchLevel_1",
+   "start": [
+    "ED934D2C",
+    "9378FEEB"
+   ],
+   "switch": [
+    "92D9160A",
+    "0AB739A5"
+   ],
+   "dest": null,
+   "spawn": 0,
+   "save": false,
+   "movie": null,
+   "lift": "Reception_Section_1/Lift_logic_Large_1"
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/Lift_logic_1/SwitchLevel_1",
+   "start": [
+    "7FBC870E",
+    "C7846665"
+   ],
+   "switch": [
+    "92D9160A",
+    "33C42B52"
+   ],
+   "dest": "Production\\HAB_CorporatePent",
+   "spawn": 0,
+   "save": true,
+   "movie": "CORPORATE_PENT_AmbientLoad",
+   "lift": "Reception_Section_1/Lift_logic_1"
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Security_Checkpoint_Section_1/Lift_logic_Large_1/SwitchLevel_2",
+   "start": [
+    "44AD3C5A",
+    "36B2CDBE"
+   ],
+   "switch": [
+    "92D9160A",
+    "F14AA54B"
+   ],
+   "dest": "NULL_STRING",
+   "spawn": 0,
+   "save": true,
+   "movie": "default_playlist",
+   "lift": "Security_Checkpoint_Section_1/Lift_logic_Large_1"
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Security_Checkpoint_Section_1/Lift_logic_Large_1/SwitchLevel_1",
+   "start": [
+    "ED934D2C",
+    "36B2CDBE"
+   ],
+   "switch": [
+    "92D9160A",
+    "3E3DCC85"
+   ],
+   "dest": null,
+   "spawn": 0,
+   "save": false,
+   "movie": null,
+   "lift": "Security_Checkpoint_Section_1/Lift_logic_Large_1"
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/SWITCHLVL_ToTechHub",
+   "start": [
+    "806F00AE",
+    "508606BF"
+   ],
+   "switch": [
+    "92D9160A",
+    "EEEC08BC"
+   ],
+   "dest": "Production\\TECH_Hub",
+   "spawn": 3,
+   "save": false,
+   "movie": null,
+   "lift": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/SWITCHLVL_ToHabitation",
+   "start": [
+    "C274E952",
+    "508606BF"
+   ],
+   "switch": [
+    "92D9160A",
+    "5BC38589"
+   ],
+   "dest": "Production/HAB_CorporatePent",
+   "spawn": 5,
+   "save": false,
+   "movie": null,
+   "lift": null
+  }
+ ],
+ "spawns": [
+  {
+   "id": "MISSIONS_Comms_2/Spawn_FromTechHub",
+   "inst": "84F4DFF8",
+   "spawn": 0,
+   "position": "<9,05975\u202f 8,75413\u202f -32,3867>, <-9,397751E-06\u202f -179,975\u202f -1,82269E-06>"
+  },
+  {
+   "id": "MISSIONS_Comms_2/Spawn_FromAnesidora",
+   "inst": "A4D0AB19",
+   "spawn": 1,
+   "position": "<41,6465\u202f 9,6701\u202f -22,4598>, <-6,94951E-06\u202f -89,9996\u202f -1,20011E-06>"
+  },
+  {
+   "id": "MISSIONS_Comms_2/Spawn_FromHabitation",
+   "inst": "ECC0F908",
+   "spawn": 2,
+   "position": "<22,9855\u202f 9,719\u202f -54,9274>, <-6,25509E-06\u202f 0,141107\u202f -3,69237E-06>"
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Array_ControlRoom_Section_1/SuitCupboard_3/SpawnPositionSelect_1",
+   "inst": "B48C1A00",
+   "spawn": 999999,
+   "position": "<-0,048358\u202f 0,73932\u202f -1,20306>, <0\u202f 0\u202f 0>"
+  }
+ ],
+ "mission_complete": [
+  {
+   "id": "MISSIONS_Comms_2/MissionComplete_M07Pt01",
+   "next": 7.199999809265137,
+   "key": [
+    "C7B006E8",
+    "F022AA0C"
+   ]
+  },
+  {
+   "id": "MISSIONS_Comms_2/MissionComplete_M30_Pt01",
+   "next": 32.099998474121094,
+   "key": [
+    "AB2CB777",
+    "F022AA0C"
+   ]
+  }
+ ],
+ "mission_select": [
+  {
+   "id": "MISSIONS_Comms_2/StartMission_AMB01_FromTechHub",
+   "type": "STARTMISSION",
+   "mission": 0.0,
+   "name": "AMB01_FromTechHub",
+   "spawn": 0
+  },
+  {
+   "id": "MISSIONS_Comms_2/StartMission_M07Pt01_FromTechHub",
+   "type": "STARTMISSION",
+   "mission": 7.099999904632568,
+   "name": "M07Pt01_FromTechHub",
+   "spawn": 0
+  },
+  {
+   "id": "MISSIONS_Comms_2/StartMission_AMB01_FromExterior",
+   "type": "STARTMISSION",
+   "mission": 0.0,
+   "name": "AMB01_FromExterior",
+   "spawn": 2
+  },
+  {
+   "id": "MISSIONS_Comms_2/StartMission_AMB01_FromHabitation",
+   "type": "STARTMISSION",
+   "mission": 0.0,
+   "name": "AMB01_FromHabitation",
+   "spawn": 2
+  },
+  {
+   "id": "MISSIONS_Comms_2/SM_M30_Pt01_FromAnesidora",
+   "type": "STARTMISSION",
+   "mission": 30.100000381469727,
+   "name": "M30_Pt01_FromAnesidora",
+   "spawn": 1
+  },
+  {
+   "id": "MISSIONS_Comms_2/SM_M30_Pt01_FromScience",
+   "type": "STARTMISSION",
+   "mission": 30.100000381469727,
+   "name": "M30_Pt01_FromScience",
+   "spawn": 2
+  },
+  {
+   "id": "MISSIONS_Comms_2/MissionSelect_AMB01",
+   "type": "MISSIONSELECT",
+   "mission": null,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_Comms_2/MissionSelect_M07Pt01",
+   "type": "MISSIONSELECT",
+   "mission": 7.099999904632568,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_Comms_2/MissionSelect_M30_Pt01",
+   "type": "MISSIONSELECT",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_Comms_2/M30_Pt01/Mission_30_01_ItemDistribution_1/GCIP_DifficultyLevelSetup_1",
+   "type": "GCIP_DIFFICULTYLEVELSETUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_Comms_2/M07_Pt1/Mission_07_01_ItemDistribution_1/GCIP_DifficultyLevelSetup_1",
+   "type": "GCIP_DIFFICULTYLEVELSETUP",
+   "mission": 7.099999904632568,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_36",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_31",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_12",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_29",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_28",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_22",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_25",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_7",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_9",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_37",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_14",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_8",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_40",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_17",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_24",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_35",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_23",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_19",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_34",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_30",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_38",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_39",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_10",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_43",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_2",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_4",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_5",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_6",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_11",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_13",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_18",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_20",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_21",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_26",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_27",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_32",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_33",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_41",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_42",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "ENVIRONMENT_Comms_1/Reception_Section_1/GCIP_WorldPickup_44",
+   "type": "GCIP_WORLDPICKUP",
+   "mission": 30.100000381469727,
+   "name": null,
+   "spawn": null
+  }
+ ],
+ "secs": 153.4,
+ "transit_doors": [],
+ "transit_doors_note": "S112B: TECH_COMMS (Mission 4) catalogue added for the co-op end of Mission 4 (reception car -> TECH_Hub M07_Pt02). Lift ids aligned on the Mission 4 manifest lifts (Reception_Section_1/Lift_logic_Large_1) so that the HOST-committed car trip covers the level switch. Mission 4 keeps its own lifts (net_world: lifts of this file unused for TECH_COMMS). No transit station in this level. Xenomorph / NPC lists left out: Mission 4 keeps its validated Alien chain (level_ctx npc_alternates / backstage unchanged); lifts left out (M4 manifest lifts)."
+}

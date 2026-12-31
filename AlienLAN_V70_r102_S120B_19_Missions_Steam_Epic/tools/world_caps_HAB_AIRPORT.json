@@ -1,0 +1,89 @@
+{
+ "level": "HAB_AIRPORT",
+ "source": "section 98 tools/build_campaign_catalogue.py (generated, no hand-written mission list)",
+ "phases": {
+  "M04": {
+   "campaign_mission": 2,
+   "systems": [
+    "human_ai",
+    "scripted_actors",
+    "native_cinematics",
+    "video_cinematics",
+    "dialogues",
+    "objectives",
+    "progress_volumes",
+    "native_interactions"
+   ],
+   "humans_ai": 11,
+   "androids_ai": 0,
+   "xenomorphs_ai": 0,
+   "facehuggers": 0,
+   "actors_human": 1,
+   "actors_android": 0,
+   "helpers": 1,
+   "cinematics": 11,
+   "videos": 2,
+   "dialogues": 356,
+   "objectives": 16,
+   "keycards": 0,
+   "player_volumes": 242,
+   "ui_interactions": 20,
+   "scripted_commands": 612,
+   "actor_names": [
+    "AXEL"
+   ]
+  },
+  "M16": {
+   "campaign_mission": null,
+   "systems": [
+    "scripted_actors",
+    "dialogues",
+    "objectives",
+    "progress_volumes",
+    "native_interactions"
+   ],
+   "humans_ai": 0,
+   "androids_ai": 0,
+   "xenomorphs_ai": 0,
+   "facehuggers": 0,
+   "actors_human": 0,
+   "actors_android": 0,
+   "helpers": 0,
+   "cinematics": 0,
+   "videos": 0,
+   "dialogues": 3,
+   "objectives": 2,
+   "keycards": 2,
+   "player_volumes": 4,
+   "ui_interactions": 1,
+   "scripted_commands": 10,
+   "actor_names": []
+  },
+  "M32": {
+   "campaign_mission": null,
+   "systems": [
+    "scripted_actors",
+    "dialogues",
+    "objectives",
+    "progress_volumes",
+    "native_interactions"
+   ],
+   "humans_ai": 0,
+   "androids_ai": 0,
+   "xenomorphs_ai": 0,
+   "facehuggers": 0,
+   "actors_human": 0,
+   "actors_android": 0,
+   "helpers": 0,
+   "cinematics": 0,
+   "videos": 0,
+   "dialogues": 4,
+   "objectives": 2,
+   "keycards": 0,
+   "player_volumes": 11,
+   "ui_interactions": 56,
+   "scripted_commands": 233,
+   "actor_names": []
+  }
+ }
+}

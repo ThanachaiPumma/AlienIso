@@ -1,0 +1,134 @@
+{
+ "level": "BSP_TORRENS",
+ "source": "section 98 tools/build_actor_catalogue.py (CathodeLib walk from the entry point, Steam original)",
+ "actors": [
+  {
+   "id": "MISSIONS_Torrens_1/M01_Pt01/Taylor",
+   "key": [
+    "B360341C",
+    "D7CF5F59"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\TAYLOR",
+   "category": "human",
+   "control": "actor",
+   "mission": "M01_Pt01",
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "TAYLOR",
+     "anim_set": "TAYLOR",
+     "attribute_set": "CUTSCENE",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    -14.067,
+    7.617,
+    -3.54
+   ]
+  },
+  {
+   "id": "MISSIONS_Torrens_1/M01_Pt01/Samuels",
+   "key": [
+    "B360341C",
+    "01B3A566"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\SAMUELS",
+   "category": "android",
+   "control": "actor",
+   "mission": "M01_Pt01",
+   "characters": [
+    {
+     "character_type": "ANDROID",
+     "display_model": "SAMUELS",
+     "anim_set": "SAMUELS",
+     "attribute_set": "CUTSCENE",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    12.06,
+    7.602,
+    -12.622
+   ]
+  },
+  {
+   "id": "MISSIONS_Torrens_1/M01_Pt01/Connor",
+   "key": [
+    "B360341C",
+    "AE5CF4A9"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\CONNOR",
+   "category": "human",
+   "control": "actor",
+   "mission": "M01_Pt01",
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "CONNOR",
+     "anim_set": "CONNOR",
+     "attribute_set": "CUTSCENE",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    -36.578,
+    7.881,
+    1.587
+   ]
+  },
+  {
+   "id": "MISSIONS_Torrens_1/M01_Pt01/Verlaine",
+   "key": [
+    "B360341C",
+    "0C1361D1"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\VERLAINE",
+   "category": "human",
+   "control": "actor",
+   "mission": "M01_Pt01",
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "VERLAINE",
+     "anim_set": "VERLAINE",
+     "attribute_set": "CUTSCENE",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    -29.819,
+    7.926,
+    -0.727
+   ]
+  },
+  {
+   "id": "MISSIONS_Torrens_1/M34_Pt01_1/Alien",
+   "key": [
+    "B360341C",
+    "DDBB3096"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ALIEN\\XENOMORPH_NPC",
+   "category": "xenomorph",
+   "control": "ai",
+   "mission": "M34_Pt01_1",
+   "characters": [],
+   "pos": [
+    11.129,
+    7.607,
+    -0.742
+   ]
+  }
+ ],
+ "summary": {
+  "M01_Pt01|android|actor": 1,
+  "M01_Pt01|human|actor": 3,
+  "M34_Pt01_1|xenomorph|ai": 1
+ },
+ "secs": 11.3
+}

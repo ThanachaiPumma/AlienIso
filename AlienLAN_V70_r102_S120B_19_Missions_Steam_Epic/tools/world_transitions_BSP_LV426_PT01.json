@@ -1,0 +1,98 @@
+{
+ "level": "BSP_LV426_PT01",
+ "transitions": [
+  {
+   "id": "MISSIONS_LV426_Pt1/SwitchLevel_1",
+   "start": [
+    "65F1EE3B",
+    "BDA015D7"
+   ],
+   "switch": [
+    "92D9160A",
+    "6C246A8B"
+   ],
+   "dest": "Production\\BSP_LV426_Pt02",
+   "spawn": 0,
+   "save": false,
+   "movie": "LV426_PT2_M13Load",
+   "lift": null
+  },
+  {
+   "id": "ENVIRONMENT_LV426_Pt_1/SwitchLevel_2",
+   "start": [
+    "4B5833F7",
+    "1576A41F"
+   ],
+   "switch": [
+    "92D9160A",
+    "DEA62924"
+   ],
+   "dest": "Production\\HAB_ShoppingCentre",
+   "spawn": 8,
+   "save": false,
+   "movie": null,
+   "lift": null
+  }
+ ],
+ "spawns": [],
+ "mission_complete": [
+  {
+   "id": "MISSIONS_LV426_Pt1/MissionComplete_AMB_01",
+   "next": 0.0,
+   "key": [
+    "71608D35",
+    "BDA015D7"
+   ]
+  },
+  {
+   "id": "MISSIONS_LV426_Pt1/MissionComplete_M14Pt01",
+   "next": 13.199999809265137,
+   "key": [
+    "1C71BFD3",
+    "BDA015D7"
+   ]
+  }
+ ],
+ "mission_select": [
+  {
+   "id": "MISSIONS_LV426_Pt1/SM_AMB01_FromHabitation",
+   "type": "STARTMISSION",
+   "mission": 0.0,
+   "name": "AMB01_FromHabitation",
+   "spawn": 0
+  },
+  {
+   "id": "MISSIONS_LV426_Pt1/SM_M13Pt01_FromHabitation",
+   "type": "STARTMISSION",
+   "mission": 13.100000381469727,
+   "name": "M13Pt01_FromHabitation",
+   "spawn": 0
+  },
+  {
+   "id": "MISSIONS_LV426_Pt1/MissionSelect_M13Pt01",
+   "type": "MISSIONSELECT",
+   "mission": 13.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_LV426_Pt1/MissionSelect_AMB_01",
+   "type": "MISSIONSELECT",
+   "mission": null,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_LV426_Pt1/MissionSelect_AMB01",
+   "type": "MISSIONSELECT",
+   "mission": 13.100000381469727,
+   "name": null,
+   "spawn": null
+  }
+ ],
+ "xenomorphs": [],
+ "lifts": [],
+ "secs": 3.2,
+ "transit_doors": [],
+ "transit_doors_note": "section 77 tools/build_transit_doors.py: DOOR_PACKAGE doors inside the composite holding a transit SwitchLevel (no lift)"
+}

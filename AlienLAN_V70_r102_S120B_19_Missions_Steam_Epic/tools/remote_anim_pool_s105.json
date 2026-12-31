@@ -1,0 +1,396 @@
+{
+ "instance": "84F4DFF8",
+ "time_var": "654461E3",
+ "first_index": 56,
+ "pairs": [
+  [
+   "1ST_PERSON",
+   "burn_loop"
+  ],
+  [
+   "1ST_PERSON",
+   "gas_mask_equip"
+  ],
+  [
+   "1ST_PERSON",
+   "gas_mask_unequip"
+  ],
+  [
+   "1ST_PERSON",
+   "gas_reaction"
+  ],
+  [
+   "1ST_PERSON",
+   "m22_weapons_disgard"
+  ],
+  [
+   "1ST_PERSON",
+   "player_hiding_high_torrens"
+  ],
+  [
+   "1ST_PERSON",
+   "trav_fp_mantle_up_2m"
+  ],
+  [
+   "1ST_PERSON",
+   "hackingupgradecap"
+  ],
+  [
+   "1ST_PERSON",
+   "m06_scene02"
+  ],
+  [
+   "1ST_PERSON",
+   "crowbar_pickup_player"
+  ],
+  [
+   "1ST_PERSON",
+   "cutting_tool_pickup"
+  ],
+  [
+   "1ST_PERSON",
+   "fp_flame_pickup"
+  ],
+  [
+   "1ST_PERSON",
+   "fp_flame_pickup_lower"
+  ],
+  [
+   "1ST_PERSON",
+   "headset_pickup"
+  ],
+  [
+   "1ST_PERSON",
+   "m10_cattleprod_pickup"
+  ],
+  [
+   "1ST_PERSON",
+   "m16_shotgun_corpse_pickup"
+  ],
+  [
+   "1ST_PERSON",
+   "portable_computer_use_01"
+  ],
+  [
+   "1ST_PERSON_SPACESUIT",
+   "dish_powerup"
+  ],
+  [
+   "1ST_PERSON_SPACESUIT",
+   "place_bomb"
+  ],
+  [
+   "1ST_PERSON_SPACESUIT",
+   "equip_spacesuit_part2"
+  ],
+  [
+   "1ST_PERSON_SPACESUIT",
+   "spacesuitfp_boost_up_traversal"
+  ],
+  [
+   "1ST_PERSON_RIPLEY",
+   "replace_lift_component"
+  ],
+  [
+   "1ST_PERSON_RIPLEY",
+   "fp_ladder_off_top_left_lhand"
+  ],
+  [
+   "1ST_PERSON_RIPLEY",
+   "fp_ladder_off_top_left_rhand"
+  ],
+  [
+   "1ST_PERSON_RIPLEY",
+   "fp_ladder_onto_top_right"
+  ],
+  [
+   "1ST_PERSON_RIPLEY",
+   "m21_internal_lift_hatch_climb"
+  ],
+  [
+   "1ST_PERSON_RIPLEY",
+   "m21_piperoom_end_mantle"
+  ],
+  [
+   "1ST_PERSON",
+   "trunction_activate"
+  ],
+  [
+   "1ST_PERSON_RIPLEY",
+   "trav_sidle_move_l"
+  ],
+  [
+   "1ST_PERSON_RIPLEY",
+   "trav_sidle_move_r"
+  ],
+  [
+   "1ST_PERSON_RIPLEY",
+   "trav_sidle_idle"
+  ],
+  [
+   "1ST_PERSON_RIPLEY",
+   "m21_piperoom_start"
+  ],
+  [
+   "1ST_PERSON_SPACESUIT",
+   "so_1st_coord_use"
+  ],
+  [
+   "1ST_PERSON_SPACESUIT",
+   "so_2nd_coord_use"
+  ],
+  [
+   "1ST_PERSON",
+   "MEDSTICK_HEAL_PARTIAL"
+  ],
+  [
+   "1ST_PERSON_WEAPON_MEDKIT",
+   "ACTIVATE"
+  ],
+  [
+   "1ST_PERSON_WEAPON_FLARE",
+   "ACTIVATE_FLARE"
+  ],
+  [
+   "1ST_PERSON",
+   "POSE_COVER_STAND_LEFT"
+  ],
+  [
+   "1ST_PERSON",
+   "POSE_COVER_STAND_RIGHT"
+  ],
+  [
+   "1ST_PERSON",
+   "POSE_COVER_CROUCH_LEFT"
+  ],
+  [
+   "1ST_PERSON",
+   "POSE_COVER_CROUCH_RIGHT"
+  ],
+  [
+   "1ST_PERSON",
+   "m06_scene05"
+  ],
+  [
+   "1ST_PERSON",
+   "m15_scene04_into_seat"
+  ],
+  [
+   "1ST_PERSON",
+   "m15_scene04_seat_loop"
+  ],
+  [
+   "1ST_PERSON",
+   "m15_scene04_exit_seat"
+  ],
+  [
+   "1ST_PERSON",
+   "idle_aimed"
+  ]
+ ],
+ "entities": [
+  "02416933",
+  "A3AA21C8",
+  "0741DF64",
+  "EE6E7BF7",
+  "4478C7E6",
+  "813DA493",
+  "DC519DFE",
+  "2CEE5FA6",
+  "45E52636",
+  "829715E3",
+  "CFB8E8C2",
+  "F4B78813",
+  "3240993A",
+  "2E6E7C9F",
+  "5A04039B",
+  "26F753A1",
+  "55CAF8F3",
+  "D2599B8E",
+  "6A23AE17",
+  "C9DA4079",
+  "51656E41",
+  "62870E42",
+  "768BEDBA",
+  "4775D603",
+  "9D11E910",
+  "2D1AE5F0",
+  "91A59A20",
+  "30E41624",
+  "5773EFE9",
+  "819B5548",
+  "63F3EDB7",
+  "1C432CE6",
+  "B9738B2E",
+  "9DBFE25A",
+  "9C7562CF",
+  "9C7B4473",
+  "114D753F",
+  "67D43CD9",
+  "624993EE",
+  "90A312C5",
+  "535D3419",
+  "41A470D0",
+  "368BCB9F",
+  "452770BD",
+  "CF9B6ED5",
+  "E3C8D9AA"
+ ],
+ "param": [
+  {
+   "set": "1ST_PERSON",
+   "anim": "cut_panel_fp_cut",
+   "src": "ARCHETYPES\\GAMEPLAY\\CUTTING",
+   "src_cmd": "B0C7D177",
+   "entity": "8AB7DE89"
+  },
+  {
+   "set": "1ST_PERSON",
+   "anim": "cut_vent_panel",
+   "src": "ARCHETYPES\\GAMEPLAY\\CUTTING",
+   "src_cmd": "B0C7D177",
+   "entity": "3221C46D"
+  },
+  {
+   "set": "1ST_PERSON",
+   "anim": "lever_2_use",
+   "src": "ARCHETYPES\\MISC_SUBARCHETYPES\\GRAB_AND_PULL",
+   "src_cmd": "B6A1470C",
+   "entity": "C64441CC"
+  },
+  {
+   "set": "1ST_PERSON",
+   "anim": "cut_panel_fp_pull_lever",
+   "src": "ARCHETYPES\\MISC_SUBARCHETYPES\\GRAB_AND_PULL",
+   "src_cmd": "B6A1470C",
+   "entity": "3F6C0EA0"
+  },
+  {
+   "set": "1ST_PERSON",
+   "anim": "trunction_activate",
+   "src": "ARCHETYPES\\MISC_SUBARCHETYPES\\GRAB_AND_PULL",
+   "src_cmd": "B6A1470C",
+   "entity": "30E41624"
+  },
+  {
+   "set": "1ST_PERSON",
+   "anim": "door_brace_full",
+   "src": "ARCHETYPES\\MISC_SUBARCHETYPES\\GRAB_AND_PULL",
+   "src_cmd": "B6A1470C",
+   "entity": "47FD296D"
+  },
+  {
+   "set": "1ST_PERSON_RIPLEY",
+   "anim": "trav_sidle_move_l",
+   "src": "ARCHETYPES\\PLAYERCONTROLEDANIM\\PCA_SYSTEM",
+   "src_cmd": "50E7A695",
+   "entity": "5773EFE9"
+  },
+  {
+   "set": "1ST_PERSON_RIPLEY",
+   "anim": "trav_sidle_move_r",
+   "src": "ARCHETYPES\\PLAYERCONTROLEDANIM\\PCA_SYSTEM",
+   "src_cmd": "50E7A695",
+   "entity": "819B5548"
+  },
+  {
+   "set": "1ST_PERSON_RIPLEY",
+   "anim": "trav_sidle_idle",
+   "src": "ARCHETYPES\\PLAYERCONTROLEDANIM\\PCA_SYSTEM",
+   "src_cmd": "50E7A695",
+   "entity": "63F3EDB7"
+  },
+  {
+   "set": "1ST_PERSON_RIPLEY",
+   "anim": "m21_piperoom_start",
+   "src": "ARCHETYPES\\PLAYERCONTROLEDANIM\\PCA_SYSTEM",
+   "src_cmd": "50E7A695",
+   "entity": "1C432CE6"
+  },
+  {
+   "set": "1ST_PERSON_SPACESUIT",
+   "anim": "so_1st_coord_use",
+   "src": "ARCHETYPES\\GAMEPLAY\\DIAL_SYSTEM",
+   "src_cmd": "2067C648",
+   "entity": "B9738B2E"
+  },
+  {
+   "set": "1ST_PERSON_SPACESUIT",
+   "anim": "so_2nd_coord_use",
+   "src": "ARCHETYPES\\GAMEPLAY\\DIAL_SYSTEM",
+   "src_cmd": "408F2DFF",
+   "entity": "9DBFE25A"
+  },
+  {
+   "set": "1ST_PERSON",
+   "anim": "POSE_COVER_STAND_LEFT",
+   "entity": "E2C29A6E"
+  },
+  {
+   "set": "1ST_PERSON",
+   "anim": "POSE_COVER_STAND_RIGHT",
+   "entity": "31392D98"
+  },
+  {
+   "set": "1ST_PERSON",
+   "anim": "POSE_COVER_CROUCH_LEFT",
+   "entity": "BF0D4343"
+  },
+  {
+   "set": "1ST_PERSON",
+   "anim": "POSE_COVER_CROUCH_RIGHT",
+   "entity": "C188C809"
+  }
+ ],
+ "note": "section 105 pool v2: index 56 + n = pairs[n] played by entities[n] (REMOTE_B_ANIM_056.. or, for parametric-only pairs, REMOTE_B_ANIMP_..); param = the ExternalTime-driven variant of a parametric pair",
+ "s108_v3": {
+  "first_index": 90,
+  "n": 12,
+  "flare_fx": "A1D1DE60",
+  "flare_fx_attach": "9109B816",
+  "source": "tmp70/s108/build_pool108.py"
+ },
+ "s108_sec": {
+  "mask": "21FAA8FB",
+  "pairs": {
+   "1ST_PERSON|burn_loop": "8564BA20",
+   "1ST_PERSON|gas_reaction": "4E7ED379",
+   "1ST_PERSON|gas_mask_equip": "72A385C8",
+   "1ST_PERSON|gas_mask_unequip": "73712A2D",
+   "1ST_PERSON|MEDSTICK_HEAL_PARTIAL": "C308F185",
+   "1ST_PERSON_WEAPON_MEDKIT|ACTIVATE": "E74C1499",
+   "1ST_PERSON_WEAPON_FLARE|ACTIVATE_FLARE": "9A7D966A"
+  },
+  "binds": {
+   "1ST_PERSON|burn_loop": [
+    "5A30C047",
+    "449849FE"
+   ],
+   "1ST_PERSON|gas_reaction": [
+    "422997DA",
+    "DE044565"
+   ],
+   "1ST_PERSON|gas_mask_equip": [
+    "88262AC6",
+    "BF9D3DD4"
+   ],
+   "1ST_PERSON|gas_mask_unequip": [
+    "82CC8ABE",
+    "3DB24055"
+   ],
+   "1ST_PERSON|MEDSTICK_HEAL_PARTIAL": [
+    "814159CC",
+    "70D93D8B"
+   ],
+   "1ST_PERSON_WEAPON_MEDKIT|ACTIVATE": [
+    "A79FB4A0",
+    "80BF7F33"
+   ],
+   "1ST_PERSON_WEAPON_FLARE|ACTIVATE_FLARE": [
+    "7545BD48",
+    "49116E27"
+   ]
+  },
+  "source": "tmp70/s108/build_sec108.py"
+ }
+}

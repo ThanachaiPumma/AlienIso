@@ -1,0 +1,370 @@
+{
+ "level": "SCI_ANDROIDLAB",
+ "source": "section 98 tools/build_actor_catalogue.py (CathodeLib walk from the entry point, Steam original)",
+ "humans": [
+  {
+   "id": "MISSIONS_AndroidLab_1/AMB_01_SCRIPT_1/HOSPLIFT_Worker_Pistol2",
+   "key": [
+    "B360341C",
+    "AE626314"
+   ],
+   "mission": "AMB_01_SCRIPT_1",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/AMB_01_SCRIPT_1/HOSPLIFT_Worker_Pistol1",
+   "key": [
+    "B360341C",
+    "E226BA28"
+   ],
+   "mission": "AMB_01_SCRIPT_1",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/AMB_01_SCRIPT_1/HOSPLIFT_Worker_Pistol3",
+   "key": [
+    "B360341C",
+    "7D7CE05D"
+   ],
+   "mission": "AMB_01_SCRIPT_1",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/AMB_01_SCRIPT_1/HOSPLIFT_Worker_Pistol4",
+   "key": [
+    "B360341C",
+    "DE895BEB"
+   ],
+   "mission": "AMB_01_SCRIPT_1",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/AMB_01_SCRIPT_1/HOSPLIFT_Worker_Pistol5",
+   "key": [
+    "B360341C",
+    "63BD0FBD"
+   ],
+   "mission": "AMB_01_SCRIPT_1",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/AMB_01_SCRIPT_1/Transit_Worker_Pistol2",
+   "key": [
+    "B360341C",
+    "7ACE34E2"
+   ],
+   "mission": "AMB_01_SCRIPT_1",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/AMB_01_SCRIPT_1/HUBLIFT_Worker_Pistol3",
+   "key": [
+    "B360341C",
+    "795EC4E0"
+   ],
+   "mission": "AMB_01_SCRIPT_1",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/AMB_01_SCRIPT_1/HUBLIFT_Worker_Pistol2",
+   "key": [
+    "B360341C",
+    "C5F3083C"
+   ],
+   "mission": "AMB_01_SCRIPT_1",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/AMB_01_SCRIPT_1/HUBLIFT_Worker_Pistol4",
+   "key": [
+    "B360341C",
+    "6B20F67E"
+   ],
+   "mission": "AMB_01_SCRIPT_1",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/AMB_01_SCRIPT_1/HUBLIFT_Worker_Pistol1",
+   "key": [
+    "B360341C",
+    "06176B42"
+   ],
+   "mission": "AMB_01_SCRIPT_1",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/AMB_01_SCRIPT_1/Transit_Worker_Pistol1",
+   "key": [
+    "B360341C",
+    "04CB5E9B"
+   ],
+   "mission": "AMB_01_SCRIPT_1",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/AMB_01_SCRIPT_1/Transit_Worker_Pistol3",
+   "key": [
+    "B360341C",
+    "1EE0D27E"
+   ],
+   "mission": "AMB_01_SCRIPT_1",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/AMB_01_SCRIPT_1/Transit_Worker_Pistol4",
+   "key": [
+    "B360341C",
+    "0AE619EF"
+   ],
+   "mission": "AMB_01_SCRIPT_1",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/AMB_01_SCRIPT_1/Labs_Worker_Pistol5",
+   "key": [
+    "B360341C",
+    "404D72D5"
+   ],
+   "mission": "AMB_01_SCRIPT_1",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/AMB_01_SCRIPT_1/Labs_Worker_Pistol1",
+   "key": [
+    "B360341C",
+    "50B461BE"
+   ],
+   "mission": "AMB_01_SCRIPT_1",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/AMB_01_SCRIPT_1/Labs_Worker_Pistol3",
+   "key": [
+    "B360341C",
+    "ECA8ADE9"
+   ],
+   "mission": "AMB_01_SCRIPT_1",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/AMB_01_SCRIPT_1/Labs_Worker_Pistol2",
+   "key": [
+    "B360341C",
+    "8A3BD78A"
+   ],
+   "mission": "AMB_01_SCRIPT_1",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/AMB_01_SCRIPT_1/Labs_Worker_Pistol4",
+   "key": [
+    "B360341C",
+    "B5E01790"
+   ],
+   "mission": "AMB_01_SCRIPT_1",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/AMB_01_SCRIPT_1/HUBLIFT_Worker_Pistol5",
+   "key": [
+    "B360341C",
+    "14D6D027"
+   ],
+   "mission": "AMB_01_SCRIPT_1",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/AMB_01_SCRIPT_1/Transit_Worker_Pistol_1",
+   "key": [
+    "B360341C",
+    "28DF1F5D"
+   ],
+   "mission": "AMB_01_SCRIPT_1",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/AMB_01_SCRIPT_1/HOSPLIFT_Worker_Shotgun",
+   "key": [
+    "B360341C",
+    "98B5A455"
+   ],
+   "mission": "AMB_01_SCRIPT_1",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_SHOTGUN",
+   "category": "human",
+   "control": "ai",
+   "character_type": "CIVILIAN"
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/AMB_01_SCRIPT_1/HUBLIFT_Worker_Shotgun",
+   "key": [
+    "B360341C",
+    "8CD35ED9"
+   ],
+   "mission": "AMB_01_SCRIPT_1",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_SHOTGUN",
+   "category": "human",
+   "control": "ai",
+   "character_type": "CIVILIAN"
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/AMB_01_SCRIPT_1/Transit_Worker_Shotgun",
+   "key": [
+    "B360341C",
+    "8BC9E9B8"
+   ],
+   "mission": "AMB_01_SCRIPT_1",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_SHOTGUN",
+   "category": "human",
+   "control": "ai",
+   "character_type": "CIVILIAN"
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/AMB_01_SCRIPT_1/Labs_Worker_Shotgun",
+   "key": [
+    "B360341C",
+    "DE085AAA"
+   ],
+   "mission": "AMB_01_SCRIPT_1",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_SHOTGUN",
+   "category": "human",
+   "control": "ai",
+   "character_type": "CIVILIAN"
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/M11_Pt01/Grunt_NPC_Pistol_2",
+   "key": [
+    "B360341C",
+    "75E153C2"
+   ],
+   "mission": "M11_Pt01",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\SECURITY\\GRUNT_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/M11_Pt01/Grunt_NPC_Pistol_4",
+   "key": [
+    "B360341C",
+    "3754B8A3"
+   ],
+   "mission": "M11_Pt01",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\SECURITY\\GRUNT_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/M11_Pt01/Grunt_NPC_Pistol_3",
+   "key": [
+    "B360341C",
+    "7B898E24"
+   ],
+   "mission": "M11_Pt01",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\SECURITY\\GRUNT_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/M11_Pt01/cv4",
+   "key": [
+    "B360341C",
+    "F0F390E1"
+   ],
+   "mission": "M11_Pt01",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\SECURITY\\GRUNT_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/M11_Pt01/Grunt_NPC_Pistol_civ1",
+   "key": [
+    "B360341C",
+    "A5273CF5"
+   ],
+   "mission": "M11_Pt01",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\SECURITY\\GRUNT_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/M11_Pt01/cv5",
+   "key": [
+    "B360341C",
+    "FCF272B3"
+   ],
+   "mission": "M11_Pt01",
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\SECURITY\\GRUNT_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "character_type": null
+  }
+ ],
+ "by_mission": {
+  "AMB_01_SCRIPT_1": 24,
+  "M11_Pt01": 6
+ }
+}

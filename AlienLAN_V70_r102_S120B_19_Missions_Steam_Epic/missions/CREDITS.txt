@@ -1,0 +1,9 @@
+AlienLAN - mission start files (missions\MSSV01.ais to MSSV19.ais)
+
+These 19 mission start saves come from "100 percent save file Alien Isolation" (version V1.1.0), Nexus Mods,
+Alien: Isolation mod 139: https://www.nexusmods.com/alienisolation/mods/139
+They are redistributed with AlienLAN with the permission of the mod's author. All credit for these saves goes to the author.
+Only the 19 mission starts are included (no checkpoint, no global progression, no settings).
+AlienLAN copies a file into a player's co-op save space only when that mission start is missing there; it never replaces an
+existing file and never writes into the player's own (solo) saves.
+

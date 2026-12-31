@@ -1,0 +1,9977 @@
+{
+"level": "SCI_HUB",
+"source": "section 75 tools/build_level_manifest.py: RemoteBBody --world-manifest / --flag-list / --subtree-keys MISSIONS_, build_world_scripts.py (same CathodeLib rules as world_manifest_TECH_COMMS.json and section 65)",
+"commands_sha256_level": "D0B1F30C4F52895DBA924E4250217C876D1D7266D6E2601E1C4CB963829BF983",
+"doors": [
+{
+"id": "D11C160BD0989FE2E",
+"kind": "ARCHETYPES\\MISC_SUBARCHETYPES\\DOOR_PACKAGE",
+"door": [
+"11C160BD",
+"0989FE2E"
+],
+"lock": [
+"2DFF01B2",
+"0989FE2E"
+],
+"is_auto": true,
+"pos": [
+-48.751,
+-0.5,
+45.436
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"32C8B78C",
+"0989FE2E",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"0989FE2E",
+"5EB0E648",
+"IsOpen:set_true"
+],
+[
+"A1F4BEAE",
+"0989FE2E",
+"1BF58EB1",
+"LockStatus_Lights_Front:finished_waiting"
+],
+[
+"4C9DC3E0",
+"0989FE2E",
+"1BF58EB1",
+"LockStatus_Lights_Rear:finished_waiting"
+],
+[
+"105CE735",
+"0989FE2E",
+"300D495E",
+"ClosingBarrier:disable"
+]
+],
+"finished_opening": [
+[
+"4C9DC3E0",
+"0989FE2E",
+"914BC214",
+"LockStatus_Lights_Rear:finished_opening"
+],
+[
+"2F0ACC6B",
+"0989FE2E",
+"5EB0E648",
+"IsFullyOpen:set_true"
+],
+[
+"A1F4BEAE",
+"0989FE2E",
+"914BC214",
+"LockStatus_Lights_Front:finished_opening"
+],
+[
+"FC88C96B",
+"0989FE2E",
+"300D495E",
+"Door_Mechanism_Front:disable"
+],
+[
+"22032089",
+"0989FE2E",
+"300D495E",
+"Door_Mechanism_Back:disable"
+]
+],
+"started_closing": [
+[
+"4C9DC3E0",
+"0989FE2E",
+"934CE6E9",
+"LockStatus_Lights_Rear:started_closing"
+],
+[
+"A1F4BEAE",
+"0989FE2E",
+"934CE6E9",
+"LockStatus_Lights_Front:started_closing"
+],
+[
+"FC88C96B",
+"0989FE2E",
+"2B1E8456",
+"Door_Mechanism_Front:enable"
+],
+[
+"22032089",
+"0989FE2E",
+"2B1E8456",
+"Door_Mechanism_Back:enable"
+],
+[
+"2F0ACC6B",
+"0989FE2E",
+"D2B3CC2B",
+"IsFullyOpen:set_false"
+],
+[
+"105CE735",
+"0989FE2E",
+"2B1E8456",
+"ClosingBarrier:enable"
+]
+],
+"finished_closing": [
+[
+"32C8B78C",
+"0989FE2E",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"0989FE2E",
+"D2B3CC2B",
+"IsOpen:set_false"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"auto_close_delay": "F(5)",
+"request_close": "F(0.3)",
+"request_open": "F(0.3)",
+"is_auto": "B(True)"
+},
+"placement": {},
+"parent_kind": "AYZ\\DOORS\\DOOR_MED_SCI_WINDOW",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Door_MED_SCI_Window_1 / Door_Package_1"
+},
+{
+"id": "DA048A12642B8867A",
+"kind": "ARCHETYPES\\TRAVERSAL\\VENT_Y075",
+"door": [
+"A048A126",
+"42B8867A"
+],
+"lock": [
+"A9253A83",
+"42B8867A"
+],
+"is_auto": true,
+"pos": [
+31.758,
+-0.511,
+54.474
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"2AFF1B6A",
+"42B8867A",
+"D2B3CC2B",
+"IsFullyClosed:set_false"
+],
+[
+"BD191A61",
+"42B8867A",
+"300D495E",
+"CollisionBarrier:disable"
+],
+[
+"35896AB9",
+"42B8867A",
+"5EB0E648",
+"IsOpen:set_true"
+],
+[
+"DB98BF6F",
+"42B8867A",
+"D2B3CC2B",
+"IsClosed:set_false"
+],
+[
+"06E35BFE",
+"42B8867A",
+"5EB0E648",
+"IsFullyOpen:set_true"
+]
+],
+"finished_opening": [],
+"started_closing": [
+[
+"BD191A61",
+"42B8867A",
+"2B1E8456",
+"CollisionBarrier:enable"
+],
+[
+"06E35BFE",
+"42B8867A",
+"D2B3CC2B",
+"IsFullyOpen:set_false"
+],
+[
+"DB98BF6F",
+"42B8867A",
+"5EB0E648",
+"IsClosed:set_true"
+],
+[
+"35896AB9",
+"42B8867A",
+"D2B3CC2B",
+"IsOpen:set_false"
+]
+],
+"finished_closing": [
+[
+"2AFF1B6A",
+"42B8867A",
+"5EB0E648",
+"IsFullyClosed:set_true"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"auto_close_delay": "F(0)",
+"action_text": "S(Door)",
+"nav_mesh": "S()",
+"locked_text": "S(Locked)",
+"unlocked_text": "S(Door)",
+"is_auto": "B(True)"
+},
+"placement": {
+"audio_pack_1": "I(1)",
+"enable": "F(2)"
+},
+"parent_kind": "AYZ\\DOORS\\IRIS",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Iris_2 / vent_y_2"
+},
+{
+"id": "DA048A126D222DA8B",
+"kind": "ARCHETYPES\\TRAVERSAL\\VENT_Y075",
+"door": [
+"A048A126",
+"D222DA8B"
+],
+"lock": [
+"A9253A83",
+"D222DA8B"
+],
+"is_auto": true,
+"pos": [
+38.998,
+8.997,
+58.002
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"2AFF1B6A",
+"D222DA8B",
+"D2B3CC2B",
+"IsFullyClosed:set_false"
+],
+[
+"BD191A61",
+"D222DA8B",
+"300D495E",
+"CollisionBarrier:disable"
+],
+[
+"35896AB9",
+"D222DA8B",
+"5EB0E648",
+"IsOpen:set_true"
+],
+[
+"DB98BF6F",
+"D222DA8B",
+"D2B3CC2B",
+"IsClosed:set_false"
+],
+[
+"06E35BFE",
+"D222DA8B",
+"5EB0E648",
+"IsFullyOpen:set_true"
+]
+],
+"finished_opening": [],
+"started_closing": [
+[
+"BD191A61",
+"D222DA8B",
+"2B1E8456",
+"CollisionBarrier:enable"
+],
+[
+"06E35BFE",
+"D222DA8B",
+"D2B3CC2B",
+"IsFullyOpen:set_false"
+],
+[
+"DB98BF6F",
+"D222DA8B",
+"5EB0E648",
+"IsClosed:set_true"
+],
+[
+"35896AB9",
+"D222DA8B",
+"D2B3CC2B",
+"IsOpen:set_false"
+]
+],
+"finished_closing": [
+[
+"2AFF1B6A",
+"D222DA8B",
+"5EB0E648",
+"IsFullyClosed:set_true"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"auto_close_delay": "F(0)",
+"action_text": "S(Door)",
+"nav_mesh": "S()",
+"locked_text": "S(Locked)",
+"unlocked_text": "S(Door)",
+"is_auto": "B(True)"
+},
+"placement": {
+"audio_pack_1": "I(1)",
+"enable": "F(2)"
+},
+"parent_kind": "AYZ\\DOORS\\IRIS",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Iris_1 / vent_y_2"
+},
+{
+"id": "D5890C2363C438392",
+"kind": "AYZ\\DOORS\\DOOR_LIFT_MEDIUM",
+"door": [
+"5890C236",
+"3C438392"
+],
+"lock": null,
+"is_auto": true,
+"pos": [
+-77.629,
+-0.5,
+45.411
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"0F0E26FC",
+"3C438392",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"finished_opening": [
+[
+"1C01975B",
+"3C438392",
+"300D495E",
+"Door_R:disable"
+],
+[
+"30CD1F3B",
+"3C438392",
+"300D495E",
+"Door_L:disable"
+]
+],
+"started_closing": [
+[
+"1C01975B",
+"3C438392",
+"2B1E8456",
+"Door_R:enable"
+],
+[
+"0F0E26FC",
+"3C438392",
+"2B1E8456",
+"CollisionBarrier_1:enable"
+],
+[
+"30CD1F3B",
+"3C438392",
+"2B1E8456",
+"Door_L:enable"
+]
+],
+"finished_closing": [
+[
+"0F0E26FC",
+"3C438392",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"is_auto": "B(True)"
+},
+"placement": {},
+"parent_kind": "ARCHETYPES\\ANIMATED_GEO\\LIFTS\\LARGE_LIFT",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Lift_logic_Large_2 / Bottom_Floor / Door_Lift_Medium_1"
+},
+{
+"id": "D5890C236E9CD29D5",
+"kind": "AYZ\\DOORS\\DOOR_LIFT_MEDIUM",
+"door": [
+"5890C236",
+"E9CD29D5"
+],
+"lock": null,
+"is_auto": true,
+"pos": [
+-77.261,
+-0.5,
+45.411
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"0F0E26FC",
+"E9CD29D5",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"finished_opening": [
+[
+"1C01975B",
+"E9CD29D5",
+"300D495E",
+"Door_R:disable"
+],
+[
+"30CD1F3B",
+"E9CD29D5",
+"300D495E",
+"Door_L:disable"
+]
+],
+"started_closing": [
+[
+"1C01975B",
+"E9CD29D5",
+"2B1E8456",
+"Door_R:enable"
+],
+[
+"0F0E26FC",
+"E9CD29D5",
+"2B1E8456",
+"CollisionBarrier_1:enable"
+],
+[
+"30CD1F3B",
+"E9CD29D5",
+"2B1E8456",
+"Door_L:enable"
+]
+],
+"finished_closing": [
+[
+"0F0E26FC",
+"E9CD29D5",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"is_auto": "B(True)"
+},
+"placement": {},
+"parent_kind": "ARCHETYPES\\ANIMATED_GEO\\LIFTS\\LARGE_LIFT",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Lift_logic_Large_2 / Bottom_Floor / Door_Lift_Medium_2"
+},
+{
+"id": "D5890C236700F4FA4",
+"kind": "AYZ\\DOORS\\DOOR_LIFT_MEDIUM",
+"door": [
+"5890C236",
+"700F4FA4"
+],
+"lock": null,
+"is_auto": true,
+"pos": [
+-73.372,
+-0.505,
+45.412
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"0F0E26FC",
+"700F4FA4",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"finished_opening": [
+[
+"1C01975B",
+"700F4FA4",
+"300D495E",
+"Door_R:disable"
+],
+[
+"30CD1F3B",
+"700F4FA4",
+"300D495E",
+"Door_L:disable"
+]
+],
+"started_closing": [
+[
+"1C01975B",
+"700F4FA4",
+"2B1E8456",
+"Door_R:enable"
+],
+[
+"0F0E26FC",
+"700F4FA4",
+"2B1E8456",
+"CollisionBarrier_1:enable"
+],
+[
+"30CD1F3B",
+"700F4FA4",
+"2B1E8456",
+"Door_L:enable"
+]
+],
+"finished_closing": [
+[
+"0F0E26FC",
+"700F4FA4",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"is_auto": "B(True)"
+},
+"placement": {},
+"parent_kind": "ARCHETYPES\\ANIMATED_GEO\\LIFTS\\LARGE_LIFT",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Lift_logic_Large_2 / Bottom_Floor / Door_Lift_Medium_3"
+},
+{
+"id": "D5890C2368F5A4118",
+"kind": "AYZ\\DOORS\\DOOR_LIFT_MEDIUM",
+"door": [
+"5890C236",
+"8F5A4118"
+],
+"lock": null,
+"is_auto": true,
+"pos": [
+-73.744,
+-0.505,
+45.412
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"0F0E26FC",
+"8F5A4118",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"finished_opening": [
+[
+"1C01975B",
+"8F5A4118",
+"300D495E",
+"Door_R:disable"
+],
+[
+"30CD1F3B",
+"8F5A4118",
+"300D495E",
+"Door_L:disable"
+]
+],
+"started_closing": [
+[
+"1C01975B",
+"8F5A4118",
+"2B1E8456",
+"Door_R:enable"
+],
+[
+"0F0E26FC",
+"8F5A4118",
+"2B1E8456",
+"CollisionBarrier_1:enable"
+],
+[
+"30CD1F3B",
+"8F5A4118",
+"2B1E8456",
+"Door_L:enable"
+]
+],
+"finished_closing": [
+[
+"0F0E26FC",
+"8F5A4118",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"is_auto": "B(True)"
+},
+"placement": {},
+"parent_kind": "ARCHETYPES\\ANIMATED_GEO\\LIFTS\\LARGE_LIFT",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Lift_logic_Large_2 / Bottom_Floor / Door_Lift_Medium_4"
+},
+{
+"id": "D5890C236E9CCEC61",
+"kind": "AYZ\\DOORS\\DOOR_LIFT_MEDIUM",
+"door": [
+"5890C236",
+"E9CCEC61"
+],
+"lock": null,
+"is_auto": true,
+"pos": [
+-77.629,
+9.5,
+45.411
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"0F0E26FC",
+"E9CCEC61",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"finished_opening": [
+[
+"1C01975B",
+"E9CCEC61",
+"300D495E",
+"Door_R:disable"
+],
+[
+"30CD1F3B",
+"E9CCEC61",
+"300D495E",
+"Door_L:disable"
+]
+],
+"started_closing": [
+[
+"1C01975B",
+"E9CCEC61",
+"2B1E8456",
+"Door_R:enable"
+],
+[
+"0F0E26FC",
+"E9CCEC61",
+"2B1E8456",
+"CollisionBarrier_1:enable"
+],
+[
+"30CD1F3B",
+"E9CCEC61",
+"2B1E8456",
+"Door_L:enable"
+]
+],
+"finished_closing": [
+[
+"0F0E26FC",
+"E9CCEC61",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"is_auto": "B(True)"
+},
+"placement": {},
+"parent_kind": "ARCHETYPES\\ANIMATED_GEO\\LIFTS\\LARGE_LIFT",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Lift_logic_Large_2 / Top Floor / Door_Lift_Medium_1"
+},
+{
+"id": "D5890C236BDD22991",
+"kind": "AYZ\\DOORS\\DOOR_LIFT_MEDIUM",
+"door": [
+"5890C236",
+"BDD22991"
+],
+"lock": null,
+"is_auto": true,
+"pos": [
+-77.261,
+9.5,
+45.411
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"0F0E26FC",
+"BDD22991",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"finished_opening": [
+[
+"1C01975B",
+"BDD22991",
+"300D495E",
+"Door_R:disable"
+],
+[
+"30CD1F3B",
+"BDD22991",
+"300D495E",
+"Door_L:disable"
+]
+],
+"started_closing": [
+[
+"1C01975B",
+"BDD22991",
+"2B1E8456",
+"Door_R:enable"
+],
+[
+"0F0E26FC",
+"BDD22991",
+"2B1E8456",
+"CollisionBarrier_1:enable"
+],
+[
+"30CD1F3B",
+"BDD22991",
+"2B1E8456",
+"Door_L:enable"
+]
+],
+"finished_closing": [
+[
+"0F0E26FC",
+"BDD22991",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"is_auto": "B(True)"
+},
+"placement": {},
+"parent_kind": "ARCHETYPES\\ANIMATED_GEO\\LIFTS\\LARGE_LIFT",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Lift_logic_Large_2 / Top Floor / Door_Lift_Medium_2"
+},
+{
+"id": "D5890C23656230D88",
+"kind": "AYZ\\DOORS\\DOOR_LIFT_MEDIUM",
+"door": [
+"5890C236",
+"56230D88"
+],
+"lock": null,
+"is_auto": true,
+"pos": [
+-73.372,
+9.495,
+45.412
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"0F0E26FC",
+"56230D88",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"finished_opening": [
+[
+"1C01975B",
+"56230D88",
+"300D495E",
+"Door_R:disable"
+],
+[
+"30CD1F3B",
+"56230D88",
+"300D495E",
+"Door_L:disable"
+]
+],
+"started_closing": [
+[
+"1C01975B",
+"56230D88",
+"2B1E8456",
+"Door_R:enable"
+],
+[
+"0F0E26FC",
+"56230D88",
+"2B1E8456",
+"CollisionBarrier_1:enable"
+],
+[
+"30CD1F3B",
+"56230D88",
+"2B1E8456",
+"Door_L:enable"
+]
+],
+"finished_closing": [
+[
+"0F0E26FC",
+"56230D88",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"is_auto": "B(True)"
+},
+"placement": {},
+"parent_kind": "ARCHETYPES\\ANIMATED_GEO\\LIFTS\\LARGE_LIFT",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Lift_logic_Large_2 / Top Floor / Door_Lift_Medium_3"
+},
+{
+"id": "D5890C236DF84838E",
+"kind": "AYZ\\DOORS\\DOOR_LIFT_MEDIUM",
+"door": [
+"5890C236",
+"DF84838E"
+],
+"lock": null,
+"is_auto": true,
+"pos": [
+-73.744,
+9.495,
+45.412
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"0F0E26FC",
+"DF84838E",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"finished_opening": [
+[
+"1C01975B",
+"DF84838E",
+"300D495E",
+"Door_R:disable"
+],
+[
+"30CD1F3B",
+"DF84838E",
+"300D495E",
+"Door_L:disable"
+]
+],
+"started_closing": [
+[
+"1C01975B",
+"DF84838E",
+"2B1E8456",
+"Door_R:enable"
+],
+[
+"0F0E26FC",
+"DF84838E",
+"2B1E8456",
+"CollisionBarrier_1:enable"
+],
+[
+"30CD1F3B",
+"DF84838E",
+"2B1E8456",
+"Door_L:enable"
+]
+],
+"finished_closing": [
+[
+"0F0E26FC",
+"DF84838E",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"is_auto": "B(True)"
+},
+"placement": {},
+"parent_kind": "ARCHETYPES\\ANIMATED_GEO\\LIFTS\\LARGE_LIFT",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Lift_logic_Large_2 / Top Floor / Door_Lift_Medium_4"
+},
+{
+"id": "D11C160BDD10A2E21",
+"kind": "ARCHETYPES\\MISC_SUBARCHETYPES\\DOOR_PACKAGE",
+"door": [
+"11C160BD",
+"D10A2E21"
+],
+"lock": [
+"2DFF01B2",
+"D10A2E21"
+],
+"is_auto": true,
+"pos": [
+-30.006,
+0.499,
+56.144
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"32C8B78C",
+"D10A2E21",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"D10A2E21",
+"5EB0E648",
+"IsOpen:set_true"
+],
+[
+"A1F4BEAE",
+"D10A2E21",
+"1BF58EB1",
+"LockStatus_Lights_Front:finished_waiting"
+],
+[
+"4C9DC3E0",
+"D10A2E21",
+"1BF58EB1",
+"LockStatus_Lights_Rear:finished_waiting"
+],
+[
+"105CE735",
+"D10A2E21",
+"300D495E",
+"ClosingBarrier:disable"
+]
+],
+"finished_opening": [
+[
+"4C9DC3E0",
+"D10A2E21",
+"914BC214",
+"LockStatus_Lights_Rear:finished_opening"
+],
+[
+"2F0ACC6B",
+"D10A2E21",
+"5EB0E648",
+"IsFullyOpen:set_true"
+],
+[
+"A1F4BEAE",
+"D10A2E21",
+"914BC214",
+"LockStatus_Lights_Front:finished_opening"
+],
+[
+"FC88C96B",
+"D10A2E21",
+"300D495E",
+"Door_Mechanism_Front:disable"
+],
+[
+"22032089",
+"D10A2E21",
+"300D495E",
+"Door_Mechanism_Back:disable"
+]
+],
+"started_closing": [
+[
+"4C9DC3E0",
+"D10A2E21",
+"934CE6E9",
+"LockStatus_Lights_Rear:started_closing"
+],
+[
+"A1F4BEAE",
+"D10A2E21",
+"934CE6E9",
+"LockStatus_Lights_Front:started_closing"
+],
+[
+"FC88C96B",
+"D10A2E21",
+"2B1E8456",
+"Door_Mechanism_Front:enable"
+],
+[
+"22032089",
+"D10A2E21",
+"2B1E8456",
+"Door_Mechanism_Back:enable"
+],
+[
+"2F0ACC6B",
+"D10A2E21",
+"D2B3CC2B",
+"IsFullyOpen:set_false"
+],
+[
+"105CE735",
+"D10A2E21",
+"2B1E8456",
+"ClosingBarrier:enable"
+]
+],
+"finished_closing": [
+[
+"32C8B78C",
+"D10A2E21",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"D10A2E21",
+"D2B3CC2B",
+"IsOpen:set_false"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"auto_close_delay": "F(5)",
+"request_close": "F(0.3)",
+"request_open": "F(0.3)",
+"is_auto": "B(True)"
+},
+"placement": {
+"Lock": "F(0.1)",
+"Unlock": "F(0.1)"
+},
+"parent_kind": "AYZ\\DOORS\\DOOR_SML_SCI",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Door_SML_SCI_1 / Door_Package_1"
+},
+{
+"id": "D11C160BDFB04F53F",
+"kind": "ARCHETYPES\\MISC_SUBARCHETYPES\\DOOR_PACKAGE",
+"door": [
+"11C160BD",
+"FB04F53F"
+],
+"lock": [
+"2DFF01B2",
+"FB04F53F"
+],
+"is_auto": true,
+"pos": [
+-30.007,
+0.498,
+61.894
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"32C8B78C",
+"FB04F53F",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"FB04F53F",
+"5EB0E648",
+"IsOpen:set_true"
+],
+[
+"A1F4BEAE",
+"FB04F53F",
+"1BF58EB1",
+"LockStatus_Lights_Front:finished_waiting"
+],
+[
+"4C9DC3E0",
+"FB04F53F",
+"1BF58EB1",
+"LockStatus_Lights_Rear:finished_waiting"
+],
+[
+"105CE735",
+"FB04F53F",
+"300D495E",
+"ClosingBarrier:disable"
+]
+],
+"finished_opening": [
+[
+"4C9DC3E0",
+"FB04F53F",
+"914BC214",
+"LockStatus_Lights_Rear:finished_opening"
+],
+[
+"2F0ACC6B",
+"FB04F53F",
+"5EB0E648",
+"IsFullyOpen:set_true"
+],
+[
+"A1F4BEAE",
+"FB04F53F",
+"914BC214",
+"LockStatus_Lights_Front:finished_opening"
+],
+[
+"FC88C96B",
+"FB04F53F",
+"300D495E",
+"Door_Mechanism_Front:disable"
+],
+[
+"22032089",
+"FB04F53F",
+"300D495E",
+"Door_Mechanism_Back:disable"
+]
+],
+"started_closing": [
+[
+"4C9DC3E0",
+"FB04F53F",
+"934CE6E9",
+"LockStatus_Lights_Rear:started_closing"
+],
+[
+"A1F4BEAE",
+"FB04F53F",
+"934CE6E9",
+"LockStatus_Lights_Front:started_closing"
+],
+[
+"FC88C96B",
+"FB04F53F",
+"2B1E8456",
+"Door_Mechanism_Front:enable"
+],
+[
+"22032089",
+"FB04F53F",
+"2B1E8456",
+"Door_Mechanism_Back:enable"
+],
+[
+"2F0ACC6B",
+"FB04F53F",
+"D2B3CC2B",
+"IsFullyOpen:set_false"
+],
+[
+"105CE735",
+"FB04F53F",
+"2B1E8456",
+"ClosingBarrier:enable"
+]
+],
+"finished_closing": [
+[
+"32C8B78C",
+"FB04F53F",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"FB04F53F",
+"D2B3CC2B",
+"IsOpen:set_false"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"auto_close_delay": "F(5)",
+"request_close": "F(0.3)",
+"request_open": "F(0.3)",
+"is_auto": "B(True)"
+},
+"placement": {
+"Lock": "F(0.1)",
+"Unlock": "F(0.1)"
+},
+"parent_kind": "AYZ\\DOORS\\DOOR_SML_SCI",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Door_SML_SCI_2 / Door_Package_1"
+},
+{
+"id": "D11C160BDCE7BB82C",
+"kind": "ARCHETYPES\\MISC_SUBARCHETYPES\\DOOR_PACKAGE",
+"door": [
+"11C160BD",
+"CE7BB82C"
+],
+"lock": [
+"2DFF01B2",
+"CE7BB82C"
+],
+"is_auto": true,
+"pos": [
+-30.992,
+-0.502,
+38.191
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"32C8B78C",
+"CE7BB82C",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"CE7BB82C",
+"5EB0E648",
+"IsOpen:set_true"
+],
+[
+"A1F4BEAE",
+"CE7BB82C",
+"1BF58EB1",
+"LockStatus_Lights_Front:finished_waiting"
+],
+[
+"4C9DC3E0",
+"CE7BB82C",
+"1BF58EB1",
+"LockStatus_Lights_Rear:finished_waiting"
+],
+[
+"105CE735",
+"CE7BB82C",
+"300D495E",
+"ClosingBarrier:disable"
+]
+],
+"finished_opening": [
+[
+"4C9DC3E0",
+"CE7BB82C",
+"914BC214",
+"LockStatus_Lights_Rear:finished_opening"
+],
+[
+"2F0ACC6B",
+"CE7BB82C",
+"5EB0E648",
+"IsFullyOpen:set_true"
+],
+[
+"A1F4BEAE",
+"CE7BB82C",
+"914BC214",
+"LockStatus_Lights_Front:finished_opening"
+],
+[
+"FC88C96B",
+"CE7BB82C",
+"300D495E",
+"Door_Mechanism_Front:disable"
+],
+[
+"22032089",
+"CE7BB82C",
+"300D495E",
+"Door_Mechanism_Back:disable"
+]
+],
+"started_closing": [
+[
+"4C9DC3E0",
+"CE7BB82C",
+"934CE6E9",
+"LockStatus_Lights_Rear:started_closing"
+],
+[
+"A1F4BEAE",
+"CE7BB82C",
+"934CE6E9",
+"LockStatus_Lights_Front:started_closing"
+],
+[
+"FC88C96B",
+"CE7BB82C",
+"2B1E8456",
+"Door_Mechanism_Front:enable"
+],
+[
+"22032089",
+"CE7BB82C",
+"2B1E8456",
+"Door_Mechanism_Back:enable"
+],
+[
+"2F0ACC6B",
+"CE7BB82C",
+"D2B3CC2B",
+"IsFullyOpen:set_false"
+],
+[
+"105CE735",
+"CE7BB82C",
+"2B1E8456",
+"ClosingBarrier:enable"
+]
+],
+"finished_closing": [
+[
+"32C8B78C",
+"CE7BB82C",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"CE7BB82C",
+"D2B3CC2B",
+"IsOpen:set_false"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"auto_close_delay": "F(5)",
+"request_close": "F(0.3)",
+"request_open": "F(0.3)",
+"is_auto": "B(True)"
+},
+"placement": {
+"Lock": "F(0.1)",
+"Unlock": "F(0.1)"
+},
+"parent_kind": "AYZ\\DOORS\\DOOR_SML_SCI",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Door_SML_SCI_3 / Door_Package_1"
+},
+{
+"id": "D11C160BD83ACCDF4",
+"kind": "ARCHETYPES\\MISC_SUBARCHETYPES\\DOOR_PACKAGE",
+"door": [
+"11C160BD",
+"83ACCDF4"
+],
+"lock": [
+"2DFF01B2",
+"83ACCDF4"
+],
+"is_auto": true,
+"pos": [
+30.274,
+-0.525,
+52.643
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"32C8B78C",
+"83ACCDF4",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"83ACCDF4",
+"5EB0E648",
+"IsOpen:set_true"
+],
+[
+"A1F4BEAE",
+"83ACCDF4",
+"1BF58EB1",
+"LockStatus_Lights_Front:finished_waiting"
+],
+[
+"4C9DC3E0",
+"83ACCDF4",
+"1BF58EB1",
+"LockStatus_Lights_Rear:finished_waiting"
+],
+[
+"105CE735",
+"83ACCDF4",
+"300D495E",
+"ClosingBarrier:disable"
+]
+],
+"finished_opening": [
+[
+"4C9DC3E0",
+"83ACCDF4",
+"914BC214",
+"LockStatus_Lights_Rear:finished_opening"
+],
+[
+"2F0ACC6B",
+"83ACCDF4",
+"5EB0E648",
+"IsFullyOpen:set_true"
+],
+[
+"A1F4BEAE",
+"83ACCDF4",
+"914BC214",
+"LockStatus_Lights_Front:finished_opening"
+],
+[
+"FC88C96B",
+"83ACCDF4",
+"300D495E",
+"Door_Mechanism_Front:disable"
+],
+[
+"22032089",
+"83ACCDF4",
+"300D495E",
+"Door_Mechanism_Back:disable"
+]
+],
+"started_closing": [
+[
+"4C9DC3E0",
+"83ACCDF4",
+"934CE6E9",
+"LockStatus_Lights_Rear:started_closing"
+],
+[
+"A1F4BEAE",
+"83ACCDF4",
+"934CE6E9",
+"LockStatus_Lights_Front:started_closing"
+],
+[
+"FC88C96B",
+"83ACCDF4",
+"2B1E8456",
+"Door_Mechanism_Front:enable"
+],
+[
+"22032089",
+"83ACCDF4",
+"2B1E8456",
+"Door_Mechanism_Back:enable"
+],
+[
+"2F0ACC6B",
+"83ACCDF4",
+"D2B3CC2B",
+"IsFullyOpen:set_false"
+],
+[
+"105CE735",
+"83ACCDF4",
+"2B1E8456",
+"ClosingBarrier:enable"
+]
+],
+"finished_closing": [
+[
+"32C8B78C",
+"83ACCDF4",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"83ACCDF4",
+"D2B3CC2B",
+"IsOpen:set_false"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"auto_close_delay": "F(5)",
+"request_close": "F(0.3)",
+"request_open": "F(0.3)",
+"is_auto": "B(True)"
+},
+"placement": {
+"Lock": "F(0.1)",
+"Unlock": "F(0.1)"
+},
+"parent_kind": "AYZ\\DOORS\\DOOR_SML_SCI",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Door_SML_SCI_4 / Door_Package_1"
+},
+{
+"id": "D11C160BD8A1CA455",
+"kind": "ARCHETYPES\\MISC_SUBARCHETYPES\\DOOR_PACKAGE",
+"door": [
+"11C160BD",
+"8A1CA455"
+],
+"lock": [
+"2DFF01B2",
+"8A1CA455"
+],
+"is_auto": true,
+"pos": [
+37.52,
+-0.481,
+52.654
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"32C8B78C",
+"8A1CA455",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"8A1CA455",
+"5EB0E648",
+"IsOpen:set_true"
+],
+[
+"A1F4BEAE",
+"8A1CA455",
+"1BF58EB1",
+"LockStatus_Lights_Front:finished_waiting"
+],
+[
+"4C9DC3E0",
+"8A1CA455",
+"1BF58EB1",
+"LockStatus_Lights_Rear:finished_waiting"
+],
+[
+"105CE735",
+"8A1CA455",
+"300D495E",
+"ClosingBarrier:disable"
+]
+],
+"finished_opening": [
+[
+"4C9DC3E0",
+"8A1CA455",
+"914BC214",
+"LockStatus_Lights_Rear:finished_opening"
+],
+[
+"2F0ACC6B",
+"8A1CA455",
+"5EB0E648",
+"IsFullyOpen:set_true"
+],
+[
+"A1F4BEAE",
+"8A1CA455",
+"914BC214",
+"LockStatus_Lights_Front:finished_opening"
+],
+[
+"FC88C96B",
+"8A1CA455",
+"300D495E",
+"Door_Mechanism_Front:disable"
+],
+[
+"22032089",
+"8A1CA455",
+"300D495E",
+"Door_Mechanism_Back:disable"
+]
+],
+"started_closing": [
+[
+"4C9DC3E0",
+"8A1CA455",
+"934CE6E9",
+"LockStatus_Lights_Rear:started_closing"
+],
+[
+"A1F4BEAE",
+"8A1CA455",
+"934CE6E9",
+"LockStatus_Lights_Front:started_closing"
+],
+[
+"FC88C96B",
+"8A1CA455",
+"2B1E8456",
+"Door_Mechanism_Front:enable"
+],
+[
+"22032089",
+"8A1CA455",
+"2B1E8456",
+"Door_Mechanism_Back:enable"
+],
+[
+"2F0ACC6B",
+"8A1CA455",
+"D2B3CC2B",
+"IsFullyOpen:set_false"
+],
+[
+"105CE735",
+"8A1CA455",
+"2B1E8456",
+"ClosingBarrier:enable"
+]
+],
+"finished_closing": [
+[
+"32C8B78C",
+"8A1CA455",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"8A1CA455",
+"D2B3CC2B",
+"IsOpen:set_false"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"auto_close_delay": "F(5)",
+"request_close": "F(0.3)",
+"request_open": "F(0.3)",
+"is_auto": "B(True)"
+},
+"placement": {
+"Lock": "F(0.1)",
+"Unlock": "F(0.1)"
+},
+"parent_kind": "AYZ\\DOORS\\DOOR_SML",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Door_SML_2 / Door_Package_1"
+},
+{
+"id": "D11C160BD0C5BFAF4",
+"kind": "ARCHETYPES\\MISC_SUBARCHETYPES\\DOOR_PACKAGE",
+"door": [
+"11C160BD",
+"0C5BFAF4"
+],
+"lock": [
+"2DFF01B2",
+"0C5BFAF4"
+],
+"is_auto": true,
+"pos": [
+28.496,
+-0.52,
+67.385
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"32C8B78C",
+"0C5BFAF4",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"0C5BFAF4",
+"5EB0E648",
+"IsOpen:set_true"
+],
+[
+"A1F4BEAE",
+"0C5BFAF4",
+"1BF58EB1",
+"LockStatus_Lights_Front:finished_waiting"
+],
+[
+"4C9DC3E0",
+"0C5BFAF4",
+"1BF58EB1",
+"LockStatus_Lights_Rear:finished_waiting"
+],
+[
+"105CE735",
+"0C5BFAF4",
+"300D495E",
+"ClosingBarrier:disable"
+]
+],
+"finished_opening": [
+[
+"4C9DC3E0",
+"0C5BFAF4",
+"914BC214",
+"LockStatus_Lights_Rear:finished_opening"
+],
+[
+"2F0ACC6B",
+"0C5BFAF4",
+"5EB0E648",
+"IsFullyOpen:set_true"
+],
+[
+"A1F4BEAE",
+"0C5BFAF4",
+"914BC214",
+"LockStatus_Lights_Front:finished_opening"
+],
+[
+"FC88C96B",
+"0C5BFAF4",
+"300D495E",
+"Door_Mechanism_Front:disable"
+],
+[
+"22032089",
+"0C5BFAF4",
+"300D495E",
+"Door_Mechanism_Back:disable"
+]
+],
+"started_closing": [
+[
+"4C9DC3E0",
+"0C5BFAF4",
+"934CE6E9",
+"LockStatus_Lights_Rear:started_closing"
+],
+[
+"A1F4BEAE",
+"0C5BFAF4",
+"934CE6E9",
+"LockStatus_Lights_Front:started_closing"
+],
+[
+"FC88C96B",
+"0C5BFAF4",
+"2B1E8456",
+"Door_Mechanism_Front:enable"
+],
+[
+"22032089",
+"0C5BFAF4",
+"2B1E8456",
+"Door_Mechanism_Back:enable"
+],
+[
+"2F0ACC6B",
+"0C5BFAF4",
+"D2B3CC2B",
+"IsFullyOpen:set_false"
+],
+[
+"105CE735",
+"0C5BFAF4",
+"2B1E8456",
+"ClosingBarrier:enable"
+]
+],
+"finished_closing": [
+[
+"32C8B78C",
+"0C5BFAF4",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"0C5BFAF4",
+"D2B3CC2B",
+"IsOpen:set_false"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"auto_close_delay": "F(5)",
+"request_close": "F(0.3)",
+"request_open": "F(0.3)",
+"is_auto": "B(True)"
+},
+"placement": {
+"Lock": "F(0.1)",
+"Unlock": "F(0.1)"
+},
+"parent_kind": "AYZ\\DOORS\\DOOR_SML",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Door_SML_1 / Door_Package_1"
+},
+{
+"id": "D11C160BD4E0710C5",
+"kind": "ARCHETYPES\\MISC_SUBARCHETYPES\\DOOR_PACKAGE",
+"door": [
+"11C160BD",
+"4E0710C5"
+],
+"lock": [
+"2DFF01B2",
+"4E0710C5"
+],
+"is_auto": true,
+"pos": [
+46.497,
+-0.521,
+67.428
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"32C8B78C",
+"4E0710C5",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"4E0710C5",
+"5EB0E648",
+"IsOpen:set_true"
+],
+[
+"A1F4BEAE",
+"4E0710C5",
+"1BF58EB1",
+"LockStatus_Lights_Front:finished_waiting"
+],
+[
+"4C9DC3E0",
+"4E0710C5",
+"1BF58EB1",
+"LockStatus_Lights_Rear:finished_waiting"
+],
+[
+"105CE735",
+"4E0710C5",
+"300D495E",
+"ClosingBarrier:disable"
+]
+],
+"finished_opening": [
+[
+"4C9DC3E0",
+"4E0710C5",
+"914BC214",
+"LockStatus_Lights_Rear:finished_opening"
+],
+[
+"2F0ACC6B",
+"4E0710C5",
+"5EB0E648",
+"IsFullyOpen:set_true"
+],
+[
+"A1F4BEAE",
+"4E0710C5",
+"914BC214",
+"LockStatus_Lights_Front:finished_opening"
+],
+[
+"FC88C96B",
+"4E0710C5",
+"300D495E",
+"Door_Mechanism_Front:disable"
+],
+[
+"22032089",
+"4E0710C5",
+"300D495E",
+"Door_Mechanism_Back:disable"
+]
+],
+"started_closing": [
+[
+"4C9DC3E0",
+"4E0710C5",
+"934CE6E9",
+"LockStatus_Lights_Rear:started_closing"
+],
+[
+"A1F4BEAE",
+"4E0710C5",
+"934CE6E9",
+"LockStatus_Lights_Front:started_closing"
+],
+[
+"FC88C96B",
+"4E0710C5",
+"2B1E8456",
+"Door_Mechanism_Front:enable"
+],
+[
+"22032089",
+"4E0710C5",
+"2B1E8456",
+"Door_Mechanism_Back:enable"
+],
+[
+"2F0ACC6B",
+"4E0710C5",
+"D2B3CC2B",
+"IsFullyOpen:set_false"
+],
+[
+"105CE735",
+"4E0710C5",
+"2B1E8456",
+"ClosingBarrier:enable"
+]
+],
+"finished_closing": [
+[
+"32C8B78C",
+"4E0710C5",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"4E0710C5",
+"D2B3CC2B",
+"IsOpen:set_false"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"auto_close_delay": "F(5)",
+"request_close": "F(0.3)",
+"request_open": "F(0.3)",
+"is_auto": "B(True)"
+},
+"placement": {
+"Lock": "F(0.1)",
+"Unlock": "F(0.1)"
+},
+"parent_kind": "AYZ\\DOORS\\DOOR_SML",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Door_SML_1 / Door_Package_1"
+},
+{
+"id": "D11C160BD9A37D07B",
+"kind": "ARCHETYPES\\MISC_SUBARCHETYPES\\DOOR_PACKAGE",
+"door": [
+"11C160BD",
+"9A37D07B"
+],
+"lock": [
+"2DFF01B2",
+"9A37D07B"
+],
+"is_auto": true,
+"pos": [
+42.076,
+7.999,
+73.94
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"32C8B78C",
+"9A37D07B",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"9A37D07B",
+"5EB0E648",
+"IsOpen:set_true"
+],
+[
+"A1F4BEAE",
+"9A37D07B",
+"1BF58EB1",
+"LockStatus_Lights_Front:finished_waiting"
+],
+[
+"4C9DC3E0",
+"9A37D07B",
+"1BF58EB1",
+"LockStatus_Lights_Rear:finished_waiting"
+],
+[
+"105CE735",
+"9A37D07B",
+"300D495E",
+"ClosingBarrier:disable"
+]
+],
+"finished_opening": [
+[
+"4C9DC3E0",
+"9A37D07B",
+"914BC214",
+"LockStatus_Lights_Rear:finished_opening"
+],
+[
+"2F0ACC6B",
+"9A37D07B",
+"5EB0E648",
+"IsFullyOpen:set_true"
+],
+[
+"A1F4BEAE",
+"9A37D07B",
+"914BC214",
+"LockStatus_Lights_Front:finished_opening"
+],
+[
+"FC88C96B",
+"9A37D07B",
+"300D495E",
+"Door_Mechanism_Front:disable"
+],
+[
+"22032089",
+"9A37D07B",
+"300D495E",
+"Door_Mechanism_Back:disable"
+]
+],
+"started_closing": [
+[
+"4C9DC3E0",
+"9A37D07B",
+"934CE6E9",
+"LockStatus_Lights_Rear:started_closing"
+],
+[
+"A1F4BEAE",
+"9A37D07B",
+"934CE6E9",
+"LockStatus_Lights_Front:started_closing"
+],
+[
+"FC88C96B",
+"9A37D07B",
+"2B1E8456",
+"Door_Mechanism_Front:enable"
+],
+[
+"22032089",
+"9A37D07B",
+"2B1E8456",
+"Door_Mechanism_Back:enable"
+],
+[
+"2F0ACC6B",
+"9A37D07B",
+"D2B3CC2B",
+"IsFullyOpen:set_false"
+],
+[
+"105CE735",
+"9A37D07B",
+"2B1E8456",
+"ClosingBarrier:enable"
+]
+],
+"finished_closing": [
+[
+"32C8B78C",
+"9A37D07B",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"9A37D07B",
+"D2B3CC2B",
+"IsOpen:set_false"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"auto_close_delay": "F(5)",
+"request_close": "F(0.3)",
+"request_open": "F(0.3)",
+"is_auto": "B(True)"
+},
+"placement": {
+"Lock": "F(0.1)",
+"Unlock": "F(0.1)"
+},
+"parent_kind": "AYZ\\DOORS\\DOOR_SML",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Door_SML_3 / Door_Package_1"
+},
+{
+"id": "D11C160BDA4C50367",
+"kind": "ARCHETYPES\\MISC_SUBARCHETYPES\\DOOR_PACKAGE",
+"door": [
+"11C160BD",
+"A4C50367"
+],
+"lock": [
+"2DFF01B2",
+"A4C50367"
+],
+"is_auto": true,
+"pos": [
+37.025,
+7.999,
+68.91
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"32C8B78C",
+"A4C50367",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"A4C50367",
+"5EB0E648",
+"IsOpen:set_true"
+],
+[
+"A1F4BEAE",
+"A4C50367",
+"1BF58EB1",
+"LockStatus_Lights_Front:finished_waiting"
+],
+[
+"4C9DC3E0",
+"A4C50367",
+"1BF58EB1",
+"LockStatus_Lights_Rear:finished_waiting"
+],
+[
+"105CE735",
+"A4C50367",
+"300D495E",
+"ClosingBarrier:disable"
+]
+],
+"finished_opening": [
+[
+"4C9DC3E0",
+"A4C50367",
+"914BC214",
+"LockStatus_Lights_Rear:finished_opening"
+],
+[
+"2F0ACC6B",
+"A4C50367",
+"5EB0E648",
+"IsFullyOpen:set_true"
+],
+[
+"A1F4BEAE",
+"A4C50367",
+"914BC214",
+"LockStatus_Lights_Front:finished_opening"
+],
+[
+"FC88C96B",
+"A4C50367",
+"300D495E",
+"Door_Mechanism_Front:disable"
+],
+[
+"22032089",
+"A4C50367",
+"300D495E",
+"Door_Mechanism_Back:disable"
+]
+],
+"started_closing": [
+[
+"4C9DC3E0",
+"A4C50367",
+"934CE6E9",
+"LockStatus_Lights_Rear:started_closing"
+],
+[
+"A1F4BEAE",
+"A4C50367",
+"934CE6E9",
+"LockStatus_Lights_Front:started_closing"
+],
+[
+"FC88C96B",
+"A4C50367",
+"2B1E8456",
+"Door_Mechanism_Front:enable"
+],
+[
+"22032089",
+"A4C50367",
+"2B1E8456",
+"Door_Mechanism_Back:enable"
+],
+[
+"2F0ACC6B",
+"A4C50367",
+"D2B3CC2B",
+"IsFullyOpen:set_false"
+],
+[
+"105CE735",
+"A4C50367",
+"2B1E8456",
+"ClosingBarrier:enable"
+]
+],
+"finished_closing": [
+[
+"32C8B78C",
+"A4C50367",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"A4C50367",
+"D2B3CC2B",
+"IsOpen:set_false"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"auto_close_delay": "F(5)",
+"request_close": "F(0.3)",
+"request_open": "F(0.3)",
+"is_auto": "B(True)"
+},
+"placement": {
+"Lock": "F(0.1)",
+"Unlock": "F(0.1)"
+},
+"parent_kind": "AYZ\\DOORS\\DOOR_SML",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Door_SML_1 / Door_Package_1"
+},
+{
+"id": "D0EDD3A40BB46CCB0",
+"kind": "AYZ\\TRANSPORT\\ELEMENTS\\TUNNEL_END_EMERGENCYEXIT",
+"door": [
+"0EDD3A40",
+"BB46CCB0"
+],
+"lock": null,
+"is_auto": null,
+"pos": [
+4.682,
+-4.997,
+25.75
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"3F457741",
+"BB46CCB0",
+"830C2104",
+"DOORS_TRANSIT_TUNNEL_EMERGENCYEXIT_OpenStart:start"
+]
+],
+"finished_opening": [],
+"started_closing": [
+[
+"1138ABD0",
+"BB46CCB0",
+"830C2104",
+"DOORS_TRANSIT_TUNNEL_EMERGENCYEXIT_CloseStart:start"
+]
+],
+"finished_closing": [],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"force_close_on_reset": "B(True)"
+},
+"placement": {},
+"parent_kind": "AYZ\\DOORS\\SUICIDE_BARRIERS",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Suicide_Barriers / Tunnel_End_EmergencyExit_1"
+},
+{
+"id": "D11C160BDB987EF95",
+"kind": "ARCHETYPES\\MISC_SUBARCHETYPES\\DOOR_PACKAGE",
+"door": [
+"11C160BD",
+"B987EF95"
+],
+"lock": [
+"2DFF01B2",
+"B987EF95"
+],
+"is_auto": true,
+"pos": [
+2.939,
+-3.985,
+38.403
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"32C8B78C",
+"B987EF95",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"B987EF95",
+"5EB0E648",
+"IsOpen:set_true"
+],
+[
+"A1F4BEAE",
+"B987EF95",
+"1BF58EB1",
+"LockStatus_Lights_Front:finished_waiting"
+],
+[
+"4C9DC3E0",
+"B987EF95",
+"1BF58EB1",
+"LockStatus_Lights_Rear:finished_waiting"
+],
+[
+"105CE735",
+"B987EF95",
+"300D495E",
+"ClosingBarrier:disable"
+]
+],
+"finished_opening": [
+[
+"4C9DC3E0",
+"B987EF95",
+"914BC214",
+"LockStatus_Lights_Rear:finished_opening"
+],
+[
+"2F0ACC6B",
+"B987EF95",
+"5EB0E648",
+"IsFullyOpen:set_true"
+],
+[
+"A1F4BEAE",
+"B987EF95",
+"914BC214",
+"LockStatus_Lights_Front:finished_opening"
+],
+[
+"FC88C96B",
+"B987EF95",
+"300D495E",
+"Door_Mechanism_Front:disable"
+],
+[
+"22032089",
+"B987EF95",
+"300D495E",
+"Door_Mechanism_Back:disable"
+]
+],
+"started_closing": [
+[
+"4C9DC3E0",
+"B987EF95",
+"934CE6E9",
+"LockStatus_Lights_Rear:started_closing"
+],
+[
+"A1F4BEAE",
+"B987EF95",
+"934CE6E9",
+"LockStatus_Lights_Front:started_closing"
+],
+[
+"FC88C96B",
+"B987EF95",
+"2B1E8456",
+"Door_Mechanism_Front:enable"
+],
+[
+"22032089",
+"B987EF95",
+"2B1E8456",
+"Door_Mechanism_Back:enable"
+],
+[
+"2F0ACC6B",
+"B987EF95",
+"D2B3CC2B",
+"IsFullyOpen:set_false"
+],
+[
+"105CE735",
+"B987EF95",
+"2B1E8456",
+"ClosingBarrier:enable"
+]
+],
+"finished_closing": [
+[
+"32C8B78C",
+"B987EF95",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"B987EF95",
+"D2B3CC2B",
+"IsOpen:set_false"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"auto_close_delay": "F(5)",
+"request_close": "F(0.3)",
+"request_open": "F(0.3)",
+"is_auto": "B(True)"
+},
+"placement": {
+"Lock": "F(0.1)",
+"ShowPowerMessage": "B(False)",
+"ButtonType": "E(BUTTON_TYPE:1)",
+"HideStatusLights": "B(True)",
+"RearMechanism": "E(DOOR_MECHANISM:0)",
+"ForceClose": "B(True)",
+"FrontMechanism": "E(DOOR_MECHANISM:0)",
+"Unlock": "F(0.1)"
+},
+"parent_kind": "AYZ\\DOORS\\SUICIDE_BARRIERS",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Suicide_Barriers / Door_Package_1"
+},
+{
+"id": "D570DCD10F0935E6A",
+"kind": "AYZ\\MUNICIPAL\\FEATURE_SML\\TRAIN_DOORS",
+"door": [
+"570DCD10",
+"F0935E6A"
+],
+"lock": null,
+"is_auto": null,
+"pos": [
+4.828,
+-4.506,
+34.653
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"7024E4D9",
+"F0935E6A",
+"830C2104",
+"transit Open:start"
+]
+],
+"finished_opening": [],
+"started_closing": [
+[
+"336A993C",
+"F0935E6A",
+"830C2104",
+"Transit_Close:start"
+]
+],
+"finished_closing": [],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"request_lock_on_reset": "B(True)"
+},
+"placement": {
+"open": "F(3.5)"
+},
+"parent_kind": "AYZ\\DOORS\\SUICIDE_BARRIERS",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Suicide_Barriers / Train_doors_1"
+},
+{
+"id": "D570DCD108FC7A5DC",
+"kind": "AYZ\\MUNICIPAL\\FEATURE_SML\\TRAIN_DOORS",
+"door": [
+"570DCD10",
+"8FC7A5DC"
+],
+"lock": null,
+"is_auto": null,
+"pos": [
+4.817,
+-4.508,
+29.691
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"7024E4D9",
+"8FC7A5DC",
+"830C2104",
+"transit Open:start"
+]
+],
+"finished_opening": [],
+"started_closing": [
+[
+"336A993C",
+"8FC7A5DC",
+"830C2104",
+"Transit_Close:start"
+]
+],
+"finished_closing": [],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"request_lock_on_reset": "B(True)"
+},
+"placement": {},
+"parent_kind": "AYZ\\DOORS\\SUICIDE_BARRIERS",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Suicide_Barriers / Train_doors_2"
+},
+{
+"id": "D0EDD3A40A8ADFCAE",
+"kind": "AYZ\\TRANSPORT\\ELEMENTS\\TUNNEL_END_EMERGENCYEXIT",
+"door": [
+"0EDD3A40",
+"A8ADFCAE"
+],
+"lock": null,
+"is_auto": null,
+"pos": [
+-5.566,
+-4.997,
+25.751
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"3F457741",
+"A8ADFCAE",
+"830C2104",
+"DOORS_TRANSIT_TUNNEL_EMERGENCYEXIT_OpenStart:start"
+]
+],
+"finished_opening": [],
+"started_closing": [
+[
+"1138ABD0",
+"A8ADFCAE",
+"830C2104",
+"DOORS_TRANSIT_TUNNEL_EMERGENCYEXIT_CloseStart:start"
+]
+],
+"finished_closing": [],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"force_close_on_reset": "B(True)"
+},
+"placement": {},
+"parent_kind": "AYZ\\DOORS\\SUICIDE_BARRIERS",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Suicide_Barriers01 / Tunnel_End_EmergencyExit_1"
+},
+{
+"id": "D11C160BDF7F6C57F",
+"kind": "ARCHETYPES\\MISC_SUBARCHETYPES\\DOOR_PACKAGE",
+"door": [
+"11C160BD",
+"F7F6C57F"
+],
+"lock": [
+"2DFF01B2",
+"F7F6C57F"
+],
+"is_auto": true,
+"pos": [
+-7.308,
+-3.985,
+38.404
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"32C8B78C",
+"F7F6C57F",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"F7F6C57F",
+"5EB0E648",
+"IsOpen:set_true"
+],
+[
+"A1F4BEAE",
+"F7F6C57F",
+"1BF58EB1",
+"LockStatus_Lights_Front:finished_waiting"
+],
+[
+"4C9DC3E0",
+"F7F6C57F",
+"1BF58EB1",
+"LockStatus_Lights_Rear:finished_waiting"
+],
+[
+"105CE735",
+"F7F6C57F",
+"300D495E",
+"ClosingBarrier:disable"
+]
+],
+"finished_opening": [
+[
+"4C9DC3E0",
+"F7F6C57F",
+"914BC214",
+"LockStatus_Lights_Rear:finished_opening"
+],
+[
+"2F0ACC6B",
+"F7F6C57F",
+"5EB0E648",
+"IsFullyOpen:set_true"
+],
+[
+"A1F4BEAE",
+"F7F6C57F",
+"914BC214",
+"LockStatus_Lights_Front:finished_opening"
+],
+[
+"FC88C96B",
+"F7F6C57F",
+"300D495E",
+"Door_Mechanism_Front:disable"
+],
+[
+"22032089",
+"F7F6C57F",
+"300D495E",
+"Door_Mechanism_Back:disable"
+]
+],
+"started_closing": [
+[
+"4C9DC3E0",
+"F7F6C57F",
+"934CE6E9",
+"LockStatus_Lights_Rear:started_closing"
+],
+[
+"A1F4BEAE",
+"F7F6C57F",
+"934CE6E9",
+"LockStatus_Lights_Front:started_closing"
+],
+[
+"FC88C96B",
+"F7F6C57F",
+"2B1E8456",
+"Door_Mechanism_Front:enable"
+],
+[
+"22032089",
+"F7F6C57F",
+"2B1E8456",
+"Door_Mechanism_Back:enable"
+],
+[
+"2F0ACC6B",
+"F7F6C57F",
+"D2B3CC2B",
+"IsFullyOpen:set_false"
+],
+[
+"105CE735",
+"F7F6C57F",
+"2B1E8456",
+"ClosingBarrier:enable"
+]
+],
+"finished_closing": [
+[
+"32C8B78C",
+"F7F6C57F",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"F7F6C57F",
+"D2B3CC2B",
+"IsOpen:set_false"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"auto_close_delay": "F(5)",
+"request_close": "F(0.3)",
+"request_open": "F(0.3)",
+"is_auto": "B(True)"
+},
+"placement": {
+"Lock": "F(0.1)",
+"ShowPowerMessage": "B(False)",
+"ButtonType": "E(BUTTON_TYPE:1)",
+"HideStatusLights": "B(True)",
+"RearMechanism": "E(DOOR_MECHANISM:0)",
+"ForceClose": "B(True)",
+"FrontMechanism": "E(DOOR_MECHANISM:0)",
+"Unlock": "F(0.1)"
+},
+"parent_kind": "AYZ\\DOORS\\SUICIDE_BARRIERS",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Suicide_Barriers01 / Door_Package_1"
+},
+{
+"id": "D570DCD10D70ADC60",
+"kind": "AYZ\\MUNICIPAL\\FEATURE_SML\\TRAIN_DOORS",
+"door": [
+"570DCD10",
+"D70ADC60"
+],
+"lock": null,
+"is_auto": null,
+"pos": [
+-5.419,
+-4.506,
+34.653
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"7024E4D9",
+"D70ADC60",
+"830C2104",
+"transit Open:start"
+]
+],
+"finished_opening": [],
+"started_closing": [
+[
+"336A993C",
+"D70ADC60",
+"830C2104",
+"Transit_Close:start"
+]
+],
+"finished_closing": [],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"request_lock_on_reset": "B(True)"
+},
+"placement": {
+"open": "F(3.5)"
+},
+"parent_kind": "AYZ\\DOORS\\SUICIDE_BARRIERS",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Suicide_Barriers01 / Train_doors_1"
+},
+{
+"id": "D570DCD10240009D7",
+"kind": "AYZ\\MUNICIPAL\\FEATURE_SML\\TRAIN_DOORS",
+"door": [
+"570DCD10",
+"240009D7"
+],
+"lock": null,
+"is_auto": null,
+"pos": [
+-5.43,
+-4.508,
+29.692
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"7024E4D9",
+"240009D7",
+"830C2104",
+"transit Open:start"
+]
+],
+"finished_opening": [],
+"started_closing": [
+[
+"336A993C",
+"240009D7",
+"830C2104",
+"Transit_Close:start"
+]
+],
+"finished_closing": [],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"request_lock_on_reset": "B(True)"
+},
+"placement": {},
+"parent_kind": "AYZ\\DOORS\\SUICIDE_BARRIERS",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Suicide_Barriers01 / Train_doors_2"
+},
+{
+"id": "D0EDD3A40C3DB9E82",
+"kind": "AYZ\\TRANSPORT\\ELEMENTS\\TUNNEL_END_EMERGENCYEXIT",
+"door": [
+"0EDD3A40",
+"C3DB9E82"
+],
+"lock": null,
+"is_auto": null,
+"pos": [
+-5.432,
+-4.997,
+65.062
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"3F457741",
+"C3DB9E82",
+"830C2104",
+"DOORS_TRANSIT_TUNNEL_EMERGENCYEXIT_OpenStart:start"
+]
+],
+"finished_opening": [],
+"started_closing": [
+[
+"1138ABD0",
+"C3DB9E82",
+"830C2104",
+"DOORS_TRANSIT_TUNNEL_EMERGENCYEXIT_CloseStart:start"
+]
+],
+"finished_closing": [],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"force_close_on_reset": "B(True)"
+},
+"placement": {},
+"parent_kind": "AYZ\\DOORS\\SUICIDE_BARRIERS",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Suicide_Barriers03 / Tunnel_End_EmergencyExit_1"
+},
+{
+"id": "D11C160BD8E4A3CC5",
+"kind": "ARCHETYPES\\MISC_SUBARCHETYPES\\DOOR_PACKAGE",
+"door": [
+"11C160BD",
+"8E4A3CC5"
+],
+"lock": [
+"2DFF01B2",
+"8E4A3CC5"
+],
+"is_auto": true,
+"pos": [
+-3.689,
+-3.985,
+52.409
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"32C8B78C",
+"8E4A3CC5",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"8E4A3CC5",
+"5EB0E648",
+"IsOpen:set_true"
+],
+[
+"A1F4BEAE",
+"8E4A3CC5",
+"1BF58EB1",
+"LockStatus_Lights_Front:finished_waiting"
+],
+[
+"4C9DC3E0",
+"8E4A3CC5",
+"1BF58EB1",
+"LockStatus_Lights_Rear:finished_waiting"
+],
+[
+"105CE735",
+"8E4A3CC5",
+"300D495E",
+"ClosingBarrier:disable"
+]
+],
+"finished_opening": [
+[
+"4C9DC3E0",
+"8E4A3CC5",
+"914BC214",
+"LockStatus_Lights_Rear:finished_opening"
+],
+[
+"2F0ACC6B",
+"8E4A3CC5",
+"5EB0E648",
+"IsFullyOpen:set_true"
+],
+[
+"A1F4BEAE",
+"8E4A3CC5",
+"914BC214",
+"LockStatus_Lights_Front:finished_opening"
+],
+[
+"FC88C96B",
+"8E4A3CC5",
+"300D495E",
+"Door_Mechanism_Front:disable"
+],
+[
+"22032089",
+"8E4A3CC5",
+"300D495E",
+"Door_Mechanism_Back:disable"
+]
+],
+"started_closing": [
+[
+"4C9DC3E0",
+"8E4A3CC5",
+"934CE6E9",
+"LockStatus_Lights_Rear:started_closing"
+],
+[
+"A1F4BEAE",
+"8E4A3CC5",
+"934CE6E9",
+"LockStatus_Lights_Front:started_closing"
+],
+[
+"FC88C96B",
+"8E4A3CC5",
+"2B1E8456",
+"Door_Mechanism_Front:enable"
+],
+[
+"22032089",
+"8E4A3CC5",
+"2B1E8456",
+"Door_Mechanism_Back:enable"
+],
+[
+"2F0ACC6B",
+"8E4A3CC5",
+"D2B3CC2B",
+"IsFullyOpen:set_false"
+],
+[
+"105CE735",
+"8E4A3CC5",
+"2B1E8456",
+"ClosingBarrier:enable"
+]
+],
+"finished_closing": [
+[
+"32C8B78C",
+"8E4A3CC5",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"8E4A3CC5",
+"D2B3CC2B",
+"IsOpen:set_false"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"auto_close_delay": "F(5)",
+"request_close": "F(0.3)",
+"request_open": "F(0.3)",
+"is_auto": "B(True)"
+},
+"placement": {
+"Lock": "F(0.1)",
+"ShowPowerMessage": "B(False)",
+"ButtonType": "E(BUTTON_TYPE:1)",
+"HideStatusLights": "B(True)",
+"RearMechanism": "E(DOOR_MECHANISM:0)",
+"ForceClose": "B(True)",
+"FrontMechanism": "E(DOOR_MECHANISM:0)",
+"Unlock": "F(0.1)"
+},
+"parent_kind": "AYZ\\DOORS\\SUICIDE_BARRIERS",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Suicide_Barriers03 / Door_Package_1"
+},
+{
+"id": "D570DCD10F8D34543",
+"kind": "AYZ\\MUNICIPAL\\FEATURE_SML\\TRAIN_DOORS",
+"door": [
+"570DCD10",
+"F8D34543"
+],
+"lock": null,
+"is_auto": null,
+"pos": [
+-5.578,
+-4.506,
+56.16
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"7024E4D9",
+"F8D34543",
+"830C2104",
+"transit Open:start"
+]
+],
+"finished_opening": [],
+"started_closing": [
+[
+"336A993C",
+"F8D34543",
+"830C2104",
+"Transit_Close:start"
+]
+],
+"finished_closing": [],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"request_lock_on_reset": "B(True)"
+},
+"placement": {
+"open": "F(3.5)"
+},
+"parent_kind": "AYZ\\DOORS\\SUICIDE_BARRIERS",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Suicide_Barriers03 / Train_doors_1"
+},
+{
+"id": "D570DCD106B68925B",
+"kind": "AYZ\\MUNICIPAL\\FEATURE_SML\\TRAIN_DOORS",
+"door": [
+"570DCD10",
+"6B68925B"
+],
+"lock": null,
+"is_auto": null,
+"pos": [
+-5.567,
+-4.508,
+61.122
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"7024E4D9",
+"6B68925B",
+"830C2104",
+"transit Open:start"
+]
+],
+"finished_opening": [],
+"started_closing": [
+[
+"336A993C",
+"6B68925B",
+"830C2104",
+"Transit_Close:start"
+]
+],
+"finished_closing": [],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"request_lock_on_reset": "B(True)"
+},
+"placement": {},
+"parent_kind": "AYZ\\DOORS\\SUICIDE_BARRIERS",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Suicide_Barriers03 / Train_doors_2"
+},
+{
+"id": "D0EDD3A40879E3B54",
+"kind": "AYZ\\TRANSPORT\\ELEMENTS\\TUNNEL_END_EMERGENCYEXIT",
+"door": [
+"0EDD3A40",
+"879E3B54"
+],
+"lock": null,
+"is_auto": null,
+"pos": [
+4.816,
+-4.997,
+65.062
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"3F457741",
+"879E3B54",
+"830C2104",
+"DOORS_TRANSIT_TUNNEL_EMERGENCYEXIT_OpenStart:start"
+]
+],
+"finished_opening": [],
+"started_closing": [
+[
+"1138ABD0",
+"879E3B54",
+"830C2104",
+"DOORS_TRANSIT_TUNNEL_EMERGENCYEXIT_CloseStart:start"
+]
+],
+"finished_closing": [],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"force_close_on_reset": "B(True)"
+},
+"placement": {},
+"parent_kind": "AYZ\\DOORS\\SUICIDE_BARRIERS",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Suicide_Barriers03 / Tunnel_End_EmergencyExit_1"
+},
+{
+"id": "D11C160BD59D24C6E",
+"kind": "ARCHETYPES\\MISC_SUBARCHETYPES\\DOOR_PACKAGE",
+"door": [
+"11C160BD",
+"59D24C6E"
+],
+"lock": [
+"2DFF01B2",
+"59D24C6E"
+],
+"is_auto": true,
+"pos": [
+6.558,
+-3.985,
+52.409
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"32C8B78C",
+"59D24C6E",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"59D24C6E",
+"5EB0E648",
+"IsOpen:set_true"
+],
+[
+"A1F4BEAE",
+"59D24C6E",
+"1BF58EB1",
+"LockStatus_Lights_Front:finished_waiting"
+],
+[
+"4C9DC3E0",
+"59D24C6E",
+"1BF58EB1",
+"LockStatus_Lights_Rear:finished_waiting"
+],
+[
+"105CE735",
+"59D24C6E",
+"300D495E",
+"ClosingBarrier:disable"
+]
+],
+"finished_opening": [
+[
+"4C9DC3E0",
+"59D24C6E",
+"914BC214",
+"LockStatus_Lights_Rear:finished_opening"
+],
+[
+"2F0ACC6B",
+"59D24C6E",
+"5EB0E648",
+"IsFullyOpen:set_true"
+],
+[
+"A1F4BEAE",
+"59D24C6E",
+"914BC214",
+"LockStatus_Lights_Front:finished_opening"
+],
+[
+"FC88C96B",
+"59D24C6E",
+"300D495E",
+"Door_Mechanism_Front:disable"
+],
+[
+"22032089",
+"59D24C6E",
+"300D495E",
+"Door_Mechanism_Back:disable"
+]
+],
+"started_closing": [
+[
+"4C9DC3E0",
+"59D24C6E",
+"934CE6E9",
+"LockStatus_Lights_Rear:started_closing"
+],
+[
+"A1F4BEAE",
+"59D24C6E",
+"934CE6E9",
+"LockStatus_Lights_Front:started_closing"
+],
+[
+"FC88C96B",
+"59D24C6E",
+"2B1E8456",
+"Door_Mechanism_Front:enable"
+],
+[
+"22032089",
+"59D24C6E",
+"2B1E8456",
+"Door_Mechanism_Back:enable"
+],
+[
+"2F0ACC6B",
+"59D24C6E",
+"D2B3CC2B",
+"IsFullyOpen:set_false"
+],
+[
+"105CE735",
+"59D24C6E",
+"2B1E8456",
+"ClosingBarrier:enable"
+]
+],
+"finished_closing": [
+[
+"32C8B78C",
+"59D24C6E",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"59D24C6E",
+"D2B3CC2B",
+"IsOpen:set_false"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"auto_close_delay": "F(5)",
+"request_close": "F(0.3)",
+"request_open": "F(0.3)",
+"is_auto": "B(True)"
+},
+"placement": {
+"Lock": "F(0.1)",
+"ShowPowerMessage": "B(False)",
+"ButtonType": "E(BUTTON_TYPE:1)",
+"HideStatusLights": "B(True)",
+"RearMechanism": "E(DOOR_MECHANISM:0)",
+"ForceClose": "B(True)",
+"FrontMechanism": "E(DOOR_MECHANISM:0)",
+"Unlock": "F(0.1)"
+},
+"parent_kind": "AYZ\\DOORS\\SUICIDE_BARRIERS",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Suicide_Barriers03 / Door_Package_1"
+},
+{
+"id": "D570DCD10BA0DC736",
+"kind": "AYZ\\MUNICIPAL\\FEATURE_SML\\TRAIN_DOORS",
+"door": [
+"570DCD10",
+"BA0DC736"
+],
+"lock": null,
+"is_auto": null,
+"pos": [
+4.669,
+-4.506,
+56.16
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"7024E4D9",
+"BA0DC736",
+"830C2104",
+"transit Open:start"
+]
+],
+"finished_opening": [],
+"started_closing": [
+[
+"336A993C",
+"BA0DC736",
+"830C2104",
+"Transit_Close:start"
+]
+],
+"finished_closing": [],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"request_lock_on_reset": "B(True)"
+},
+"placement": {
+"open": "F(3.5)"
+},
+"parent_kind": "AYZ\\DOORS\\SUICIDE_BARRIERS",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Suicide_Barriers03 / Train_doors_1"
+},
+{
+"id": "D570DCD109971D538",
+"kind": "AYZ\\MUNICIPAL\\FEATURE_SML\\TRAIN_DOORS",
+"door": [
+"570DCD10",
+"9971D538"
+],
+"lock": null,
+"is_auto": null,
+"pos": [
+4.68,
+-4.508,
+61.122
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"7024E4D9",
+"9971D538",
+"830C2104",
+"transit Open:start"
+]
+],
+"finished_opening": [],
+"started_closing": [
+[
+"336A993C",
+"9971D538",
+"830C2104",
+"Transit_Close:start"
+]
+],
+"finished_closing": [],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"request_lock_on_reset": "B(True)"
+},
+"placement": {},
+"parent_kind": "AYZ\\DOORS\\SUICIDE_BARRIERS",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Suicide_Barriers03 / Train_doors_2"
+},
+{
+"id": "DBEC79C2E820B7110",
+"kind": "AYZ\\DOORS\\DOOR_LIFT_NO_WINDOWS",
+"door": [
+"BEC79C2E",
+"820B7110"
+],
+"lock": null,
+"is_auto": null,
+"pos": [
+-35.729,
+0.491,
+72.637
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"BBA52BA3",
+"820B7110",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"finished_opening": [
+[
+"D0CD17AC",
+"820B7110",
+"300D495E",
+"LiftDoorInt_R:disable"
+],
+[
+"5C191F1D",
+"820B7110",
+"300D495E",
+"Door_L:disable"
+]
+],
+"started_closing": [
+[
+"D0CD17AC",
+"820B7110",
+"2B1E8456",
+"LiftDoorInt_R:enable"
+],
+[
+"5C191F1D",
+"820B7110",
+"2B1E8456",
+"Door_L:enable"
+],
+[
+"BBA52BA3",
+"820B7110",
+"2B1E8456",
+"CollisionBarrier_1:enable"
+]
+],
+"finished_closing": [
+[
+"BBA52BA3",
+"820B7110",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {},
+"placement": {},
+"parent_kind": "ARCHETYPES\\ANIMATED_GEO\\LIFTS\\INTERNAL_LIFT",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Lift_logic_2 / bottom_floor / Door_Lift_No_Windows_2"
+},
+{
+"id": "DBEC79C2E4B5B7335",
+"kind": "AYZ\\DOORS\\DOOR_LIFT_NO_WINDOWS",
+"door": [
+"BEC79C2E",
+"4B5B7335"
+],
+"lock": null,
+"is_auto": null,
+"pos": [
+-35.729,
+0.491,
+72.105
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"BBA52BA3",
+"4B5B7335",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"finished_opening": [
+[
+"D0CD17AC",
+"4B5B7335",
+"300D495E",
+"LiftDoorInt_R:disable"
+],
+[
+"5C191F1D",
+"4B5B7335",
+"300D495E",
+"Door_L:disable"
+]
+],
+"started_closing": [
+[
+"D0CD17AC",
+"4B5B7335",
+"2B1E8456",
+"LiftDoorInt_R:enable"
+],
+[
+"5C191F1D",
+"4B5B7335",
+"2B1E8456",
+"Door_L:enable"
+],
+[
+"BBA52BA3",
+"4B5B7335",
+"2B1E8456",
+"CollisionBarrier_1:enable"
+]
+],
+"finished_closing": [
+[
+"BBA52BA3",
+"4B5B7335",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {},
+"placement": {},
+"parent_kind": "ARCHETYPES\\ANIMATED_GEO\\LIFTS\\INTERNAL_LIFT",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Lift_logic_2 / bottom_floor / Door_Lift_No_Windows_1"
+},
+{
+"id": "DBEC79C2E69B47D8D",
+"kind": "AYZ\\DOORS\\DOOR_LIFT_NO_WINDOWS",
+"door": [
+"BEC79C2E",
+"69B47D8D"
+],
+"lock": null,
+"is_auto": null,
+"pos": [
+-35.729,
+0.491,
+69.441
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"BBA52BA3",
+"69B47D8D",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"finished_opening": [
+[
+"D0CD17AC",
+"69B47D8D",
+"300D495E",
+"LiftDoorInt_R:disable"
+],
+[
+"5C191F1D",
+"69B47D8D",
+"300D495E",
+"Door_L:disable"
+]
+],
+"started_closing": [
+[
+"D0CD17AC",
+"69B47D8D",
+"2B1E8456",
+"LiftDoorInt_R:enable"
+],
+[
+"5C191F1D",
+"69B47D8D",
+"2B1E8456",
+"Door_L:enable"
+],
+[
+"BBA52BA3",
+"69B47D8D",
+"2B1E8456",
+"CollisionBarrier_1:enable"
+]
+],
+"finished_closing": [
+[
+"BBA52BA3",
+"69B47D8D",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {},
+"placement": {
+"force_open_on_reset": "B(True)"
+},
+"parent_kind": "ARCHETYPES\\ANIMATED_GEO\\LIFTS\\INTERNAL_LIFT",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Lift_logic_2 / bottom_floor / Door_Lift_No_Windows_4"
+},
+{
+"id": "DBEC79C2E0993E865",
+"kind": "AYZ\\DOORS\\DOOR_LIFT_NO_WINDOWS",
+"door": [
+"BEC79C2E",
+"0993E865"
+],
+"lock": null,
+"is_auto": null,
+"pos": [
+-35.729,
+0.491,
+69.974
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"BBA52BA3",
+"0993E865",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"finished_opening": [
+[
+"D0CD17AC",
+"0993E865",
+"300D495E",
+"LiftDoorInt_R:disable"
+],
+[
+"5C191F1D",
+"0993E865",
+"300D495E",
+"Door_L:disable"
+]
+],
+"started_closing": [
+[
+"D0CD17AC",
+"0993E865",
+"2B1E8456",
+"LiftDoorInt_R:enable"
+],
+[
+"5C191F1D",
+"0993E865",
+"2B1E8456",
+"Door_L:enable"
+],
+[
+"BBA52BA3",
+"0993E865",
+"2B1E8456",
+"CollisionBarrier_1:enable"
+]
+],
+"finished_closing": [
+[
+"BBA52BA3",
+"0993E865",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {},
+"placement": {},
+"parent_kind": "ARCHETYPES\\ANIMATED_GEO\\LIFTS\\INTERNAL_LIFT",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Lift_logic_2 / bottom_floor / Door_Lift_No_Windows_5"
+},
+{
+"id": "DBEC79C2EAE92CDFB",
+"kind": "AYZ\\DOORS\\DOOR_LIFT_NO_WINDOWS",
+"door": [
+"BEC79C2E",
+"AE92CDFB"
+],
+"lock": null,
+"is_auto": null,
+"pos": [
+-35.729,
+10.491,
+72.637
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"BBA52BA3",
+"AE92CDFB",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"finished_opening": [
+[
+"D0CD17AC",
+"AE92CDFB",
+"300D495E",
+"LiftDoorInt_R:disable"
+],
+[
+"5C191F1D",
+"AE92CDFB",
+"300D495E",
+"Door_L:disable"
+]
+],
+"started_closing": [
+[
+"D0CD17AC",
+"AE92CDFB",
+"2B1E8456",
+"LiftDoorInt_R:enable"
+],
+[
+"5C191F1D",
+"AE92CDFB",
+"2B1E8456",
+"Door_L:enable"
+],
+[
+"BBA52BA3",
+"AE92CDFB",
+"2B1E8456",
+"CollisionBarrier_1:enable"
+]
+],
+"finished_closing": [
+[
+"BBA52BA3",
+"AE92CDFB",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {},
+"placement": {},
+"parent_kind": "ARCHETYPES\\ANIMATED_GEO\\LIFTS\\INTERNAL_LIFT",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Lift_logic_2 / top_floor / Door_Lift_No_Windows_2"
+},
+{
+"id": "DBEC79C2E239F23BB",
+"kind": "AYZ\\DOORS\\DOOR_LIFT_NO_WINDOWS",
+"door": [
+"BEC79C2E",
+"239F23BB"
+],
+"lock": null,
+"is_auto": null,
+"pos": [
+-35.729,
+10.491,
+72.105
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"BBA52BA3",
+"239F23BB",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"finished_opening": [
+[
+"D0CD17AC",
+"239F23BB",
+"300D495E",
+"LiftDoorInt_R:disable"
+],
+[
+"5C191F1D",
+"239F23BB",
+"300D495E",
+"Door_L:disable"
+]
+],
+"started_closing": [
+[
+"D0CD17AC",
+"239F23BB",
+"2B1E8456",
+"LiftDoorInt_R:enable"
+],
+[
+"5C191F1D",
+"239F23BB",
+"2B1E8456",
+"Door_L:enable"
+],
+[
+"BBA52BA3",
+"239F23BB",
+"2B1E8456",
+"CollisionBarrier_1:enable"
+]
+],
+"finished_closing": [
+[
+"BBA52BA3",
+"239F23BB",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {},
+"placement": {},
+"parent_kind": "ARCHETYPES\\ANIMATED_GEO\\LIFTS\\INTERNAL_LIFT",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Lift_logic_2 / top_floor / Door_Lift_No_Windows_1"
+},
+{
+"id": "DBEC79C2E49BB1337",
+"kind": "AYZ\\DOORS\\DOOR_LIFT_NO_WINDOWS",
+"door": [
+"BEC79C2E",
+"49BB1337"
+],
+"lock": null,
+"is_auto": null,
+"pos": [
+-35.729,
+10.491,
+69.441
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"BBA52BA3",
+"49BB1337",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"finished_opening": [
+[
+"D0CD17AC",
+"49BB1337",
+"300D495E",
+"LiftDoorInt_R:disable"
+],
+[
+"5C191F1D",
+"49BB1337",
+"300D495E",
+"Door_L:disable"
+]
+],
+"started_closing": [
+[
+"D0CD17AC",
+"49BB1337",
+"2B1E8456",
+"LiftDoorInt_R:enable"
+],
+[
+"5C191F1D",
+"49BB1337",
+"2B1E8456",
+"Door_L:enable"
+],
+[
+"BBA52BA3",
+"49BB1337",
+"2B1E8456",
+"CollisionBarrier_1:enable"
+]
+],
+"finished_closing": [
+[
+"BBA52BA3",
+"49BB1337",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {},
+"placement": {
+"force_open_on_reset": "B(True)"
+},
+"parent_kind": "ARCHETYPES\\ANIMATED_GEO\\LIFTS\\INTERNAL_LIFT",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Lift_logic_2 / top_floor / Door_Lift_No_Windows_4"
+},
+{
+"id": "DBEC79C2E726E214D",
+"kind": "AYZ\\DOORS\\DOOR_LIFT_NO_WINDOWS",
+"door": [
+"BEC79C2E",
+"726E214D"
+],
+"lock": null,
+"is_auto": null,
+"pos": [
+-35.729,
+10.491,
+69.974
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"BBA52BA3",
+"726E214D",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"finished_opening": [
+[
+"D0CD17AC",
+"726E214D",
+"300D495E",
+"LiftDoorInt_R:disable"
+],
+[
+"5C191F1D",
+"726E214D",
+"300D495E",
+"Door_L:disable"
+]
+],
+"started_closing": [
+[
+"D0CD17AC",
+"726E214D",
+"2B1E8456",
+"LiftDoorInt_R:enable"
+],
+[
+"5C191F1D",
+"726E214D",
+"2B1E8456",
+"Door_L:enable"
+],
+[
+"BBA52BA3",
+"726E214D",
+"2B1E8456",
+"CollisionBarrier_1:enable"
+]
+],
+"finished_closing": [
+[
+"BBA52BA3",
+"726E214D",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {},
+"placement": {},
+"parent_kind": "ARCHETYPES\\ANIMATED_GEO\\LIFTS\\INTERNAL_LIFT",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Lift_logic_2 / top_floor / Door_Lift_No_Windows_5"
+},
+{
+"id": "DBEC79C2E7407F23F",
+"kind": "AYZ\\DOORS\\DOOR_LIFT_NO_WINDOWS",
+"door": [
+"BEC79C2E",
+"7407F23F"
+],
+"lock": null,
+"is_auto": null,
+"pos": [
+32.247,
+-0.49,
+71.651
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"BBA52BA3",
+"7407F23F",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"finished_opening": [
+[
+"D0CD17AC",
+"7407F23F",
+"300D495E",
+"LiftDoorInt_R:disable"
+],
+[
+"5C191F1D",
+"7407F23F",
+"300D495E",
+"Door_L:disable"
+]
+],
+"started_closing": [
+[
+"D0CD17AC",
+"7407F23F",
+"2B1E8456",
+"LiftDoorInt_R:enable"
+],
+[
+"5C191F1D",
+"7407F23F",
+"2B1E8456",
+"Door_L:enable"
+],
+[
+"BBA52BA3",
+"7407F23F",
+"2B1E8456",
+"CollisionBarrier_1:enable"
+]
+],
+"finished_closing": [
+[
+"BBA52BA3",
+"7407F23F",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {},
+"placement": {},
+"parent_kind": "ARCHETYPES\\ANIMATED_GEO\\LIFTS\\INTERNAL_LIFT",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Lift_logic_1 / bottom_floor / Door_Lift_No_Windows_2"
+},
+{
+"id": "DBEC79C2EB13980C1",
+"kind": "AYZ\\DOORS\\DOOR_LIFT_NO_WINDOWS",
+"door": [
+"BEC79C2E",
+"B13980C1"
+],
+"lock": null,
+"is_auto": null,
+"pos": [
+32.247,
+-0.49,
+71.119
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"BBA52BA3",
+"B13980C1",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"finished_opening": [
+[
+"D0CD17AC",
+"B13980C1",
+"300D495E",
+"LiftDoorInt_R:disable"
+],
+[
+"5C191F1D",
+"B13980C1",
+"300D495E",
+"Door_L:disable"
+]
+],
+"started_closing": [
+[
+"D0CD17AC",
+"B13980C1",
+"2B1E8456",
+"LiftDoorInt_R:enable"
+],
+[
+"5C191F1D",
+"B13980C1",
+"2B1E8456",
+"Door_L:enable"
+],
+[
+"BBA52BA3",
+"B13980C1",
+"2B1E8456",
+"CollisionBarrier_1:enable"
+]
+],
+"finished_closing": [
+[
+"BBA52BA3",
+"B13980C1",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {},
+"placement": {},
+"parent_kind": "ARCHETYPES\\ANIMATED_GEO\\LIFTS\\INTERNAL_LIFT",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Lift_logic_1 / bottom_floor / Door_Lift_No_Windows_1"
+},
+{
+"id": "DBEC79C2E5DCF34FE",
+"kind": "AYZ\\DOORS\\DOOR_LIFT_NO_WINDOWS",
+"door": [
+"BEC79C2E",
+"5DCF34FE"
+],
+"lock": null,
+"is_auto": null,
+"pos": [
+32.247,
+-0.49,
+68.455
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"BBA52BA3",
+"5DCF34FE",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"finished_opening": [
+[
+"D0CD17AC",
+"5DCF34FE",
+"300D495E",
+"LiftDoorInt_R:disable"
+],
+[
+"5C191F1D",
+"5DCF34FE",
+"300D495E",
+"Door_L:disable"
+]
+],
+"started_closing": [
+[
+"D0CD17AC",
+"5DCF34FE",
+"2B1E8456",
+"LiftDoorInt_R:enable"
+],
+[
+"5C191F1D",
+"5DCF34FE",
+"2B1E8456",
+"Door_L:enable"
+],
+[
+"BBA52BA3",
+"5DCF34FE",
+"2B1E8456",
+"CollisionBarrier_1:enable"
+]
+],
+"finished_closing": [
+[
+"BBA52BA3",
+"5DCF34FE",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {},
+"placement": {
+"force_open_on_reset": "B(True)"
+},
+"parent_kind": "ARCHETYPES\\ANIMATED_GEO\\LIFTS\\INTERNAL_LIFT",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Lift_logic_1 / bottom_floor / Door_Lift_No_Windows_4"
+},
+{
+"id": "DBEC79C2E632479ED",
+"kind": "AYZ\\DOORS\\DOOR_LIFT_NO_WINDOWS",
+"door": [
+"BEC79C2E",
+"632479ED"
+],
+"lock": null,
+"is_auto": null,
+"pos": [
+32.247,
+-0.49,
+68.988
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"BBA52BA3",
+"632479ED",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"finished_opening": [
+[
+"D0CD17AC",
+"632479ED",
+"300D495E",
+"LiftDoorInt_R:disable"
+],
+[
+"5C191F1D",
+"632479ED",
+"300D495E",
+"Door_L:disable"
+]
+],
+"started_closing": [
+[
+"D0CD17AC",
+"632479ED",
+"2B1E8456",
+"LiftDoorInt_R:enable"
+],
+[
+"5C191F1D",
+"632479ED",
+"2B1E8456",
+"Door_L:enable"
+],
+[
+"BBA52BA3",
+"632479ED",
+"2B1E8456",
+"CollisionBarrier_1:enable"
+]
+],
+"finished_closing": [
+[
+"BBA52BA3",
+"632479ED",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {},
+"placement": {},
+"parent_kind": "ARCHETYPES\\ANIMATED_GEO\\LIFTS\\INTERNAL_LIFT",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Lift_logic_1 / bottom_floor / Door_Lift_No_Windows_5"
+},
+{
+"id": "DBEC79C2E79A5E810",
+"kind": "AYZ\\DOORS\\DOOR_LIFT_NO_WINDOWS",
+"door": [
+"BEC79C2E",
+"79A5E810"
+],
+"lock": null,
+"is_auto": null,
+"pos": [
+32.247,
+9.51,
+71.651
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"BBA52BA3",
+"79A5E810",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"finished_opening": [
+[
+"D0CD17AC",
+"79A5E810",
+"300D495E",
+"LiftDoorInt_R:disable"
+],
+[
+"5C191F1D",
+"79A5E810",
+"300D495E",
+"Door_L:disable"
+]
+],
+"started_closing": [
+[
+"D0CD17AC",
+"79A5E810",
+"2B1E8456",
+"LiftDoorInt_R:enable"
+],
+[
+"5C191F1D",
+"79A5E810",
+"2B1E8456",
+"Door_L:enable"
+],
+[
+"BBA52BA3",
+"79A5E810",
+"2B1E8456",
+"CollisionBarrier_1:enable"
+]
+],
+"finished_closing": [
+[
+"BBA52BA3",
+"79A5E810",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {},
+"placement": {},
+"parent_kind": "ARCHETYPES\\ANIMATED_GEO\\LIFTS\\INTERNAL_LIFT",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Lift_logic_1 / top_floor / Door_Lift_No_Windows_2"
+},
+{
+"id": "DBEC79C2E4831152A",
+"kind": "AYZ\\DOORS\\DOOR_LIFT_NO_WINDOWS",
+"door": [
+"BEC79C2E",
+"4831152A"
+],
+"lock": null,
+"is_auto": null,
+"pos": [
+32.247,
+9.51,
+71.119
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"BBA52BA3",
+"4831152A",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"finished_opening": [
+[
+"D0CD17AC",
+"4831152A",
+"300D495E",
+"LiftDoorInt_R:disable"
+],
+[
+"5C191F1D",
+"4831152A",
+"300D495E",
+"Door_L:disable"
+]
+],
+"started_closing": [
+[
+"D0CD17AC",
+"4831152A",
+"2B1E8456",
+"LiftDoorInt_R:enable"
+],
+[
+"5C191F1D",
+"4831152A",
+"2B1E8456",
+"Door_L:enable"
+],
+[
+"BBA52BA3",
+"4831152A",
+"2B1E8456",
+"CollisionBarrier_1:enable"
+]
+],
+"finished_closing": [
+[
+"BBA52BA3",
+"4831152A",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {},
+"placement": {},
+"parent_kind": "ARCHETYPES\\ANIMATED_GEO\\LIFTS\\INTERNAL_LIFT",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Lift_logic_1 / top_floor / Door_Lift_No_Windows_1"
+},
+{
+"id": "DBEC79C2ED9668D1D",
+"kind": "AYZ\\DOORS\\DOOR_LIFT_NO_WINDOWS",
+"door": [
+"BEC79C2E",
+"D9668D1D"
+],
+"lock": null,
+"is_auto": null,
+"pos": [
+32.247,
+9.51,
+68.455
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"BBA52BA3",
+"D9668D1D",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"finished_opening": [
+[
+"D0CD17AC",
+"D9668D1D",
+"300D495E",
+"LiftDoorInt_R:disable"
+],
+[
+"5C191F1D",
+"D9668D1D",
+"300D495E",
+"Door_L:disable"
+]
+],
+"started_closing": [
+[
+"D0CD17AC",
+"D9668D1D",
+"2B1E8456",
+"LiftDoorInt_R:enable"
+],
+[
+"5C191F1D",
+"D9668D1D",
+"2B1E8456",
+"Door_L:enable"
+],
+[
+"BBA52BA3",
+"D9668D1D",
+"2B1E8456",
+"CollisionBarrier_1:enable"
+]
+],
+"finished_closing": [
+[
+"BBA52BA3",
+"D9668D1D",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {},
+"placement": {
+"force_open_on_reset": "B(True)"
+},
+"parent_kind": "ARCHETYPES\\ANIMATED_GEO\\LIFTS\\INTERNAL_LIFT",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Lift_logic_1 / top_floor / Door_Lift_No_Windows_4"
+},
+{
+"id": "DBEC79C2EBF81215C",
+"kind": "AYZ\\DOORS\\DOOR_LIFT_NO_WINDOWS",
+"door": [
+"BEC79C2E",
+"BF81215C"
+],
+"lock": null,
+"is_auto": null,
+"pos": [
+32.247,
+9.51,
+68.988
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"BBA52BA3",
+"BF81215C",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"finished_opening": [
+[
+"D0CD17AC",
+"BF81215C",
+"300D495E",
+"LiftDoorInt_R:disable"
+],
+[
+"5C191F1D",
+"BF81215C",
+"300D495E",
+"Door_L:disable"
+]
+],
+"started_closing": [
+[
+"D0CD17AC",
+"BF81215C",
+"2B1E8456",
+"LiftDoorInt_R:enable"
+],
+[
+"5C191F1D",
+"BF81215C",
+"2B1E8456",
+"Door_L:enable"
+],
+[
+"BBA52BA3",
+"BF81215C",
+"2B1E8456",
+"CollisionBarrier_1:enable"
+]
+],
+"finished_closing": [
+[
+"BBA52BA3",
+"BF81215C",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {},
+"placement": {},
+"parent_kind": "ARCHETYPES\\ANIMATED_GEO\\LIFTS\\INTERNAL_LIFT",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Lift_logic_1 / top_floor / Door_Lift_No_Windows_5"
+},
+{
+"id": "DBEC79C2E1B0EE861",
+"kind": "AYZ\\DOORS\\DOOR_LIFT_NO_WINDOWS",
+"door": [
+"BEC79C2E",
+"1B0EE861"
+],
+"lock": null,
+"is_auto": null,
+"pos": [
+-25.473,
+0.498,
+70.135
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"BBA52BA3",
+"1B0EE861",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"finished_opening": [
+[
+"D0CD17AC",
+"1B0EE861",
+"300D495E",
+"LiftDoorInt_R:disable"
+],
+[
+"5C191F1D",
+"1B0EE861",
+"300D495E",
+"Door_L:disable"
+]
+],
+"started_closing": [
+[
+"D0CD17AC",
+"1B0EE861",
+"2B1E8456",
+"LiftDoorInt_R:enable"
+],
+[
+"5C191F1D",
+"1B0EE861",
+"2B1E8456",
+"Door_L:enable"
+],
+[
+"BBA52BA3",
+"1B0EE861",
+"2B1E8456",
+"CollisionBarrier_1:enable"
+]
+],
+"finished_closing": [
+[
+"BBA52BA3",
+"1B0EE861",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {},
+"placement": {},
+"parent_kind": "ARCHETYPES\\ANIMATED_GEO\\LIFTS\\INTERNAL_LIFT",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Lift_logic_3 / bottom_floor / Door_Lift_No_Windows_2"
+},
+{
+"id": "DBEC79C2EBB928CCD",
+"kind": "AYZ\\DOORS\\DOOR_LIFT_NO_WINDOWS",
+"door": [
+"BEC79C2E",
+"BB928CCD"
+],
+"lock": null,
+"is_auto": null,
+"pos": [
+-25.473,
+0.498,
+69.603
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"BBA52BA3",
+"BB928CCD",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"finished_opening": [
+[
+"D0CD17AC",
+"BB928CCD",
+"300D495E",
+"LiftDoorInt_R:disable"
+],
+[
+"5C191F1D",
+"BB928CCD",
+"300D495E",
+"Door_L:disable"
+]
+],
+"started_closing": [
+[
+"D0CD17AC",
+"BB928CCD",
+"2B1E8456",
+"LiftDoorInt_R:enable"
+],
+[
+"5C191F1D",
+"BB928CCD",
+"2B1E8456",
+"Door_L:enable"
+],
+[
+"BBA52BA3",
+"BB928CCD",
+"2B1E8456",
+"CollisionBarrier_1:enable"
+]
+],
+"finished_closing": [
+[
+"BBA52BA3",
+"BB928CCD",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {},
+"placement": {},
+"parent_kind": "ARCHETYPES\\ANIMATED_GEO\\LIFTS\\INTERNAL_LIFT",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Lift_logic_3 / bottom_floor / Door_Lift_No_Windows_1"
+},
+{
+"id": "DBEC79C2EA0018464",
+"kind": "AYZ\\DOORS\\DOOR_LIFT_NO_WINDOWS",
+"door": [
+"BEC79C2E",
+"A0018464"
+],
+"lock": null,
+"is_auto": null,
+"pos": [
+-25.473,
+0.498,
+66.939
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"BBA52BA3",
+"A0018464",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"finished_opening": [
+[
+"D0CD17AC",
+"A0018464",
+"300D495E",
+"LiftDoorInt_R:disable"
+],
+[
+"5C191F1D",
+"A0018464",
+"300D495E",
+"Door_L:disable"
+]
+],
+"started_closing": [
+[
+"D0CD17AC",
+"A0018464",
+"2B1E8456",
+"LiftDoorInt_R:enable"
+],
+[
+"5C191F1D",
+"A0018464",
+"2B1E8456",
+"Door_L:enable"
+],
+[
+"BBA52BA3",
+"A0018464",
+"2B1E8456",
+"CollisionBarrier_1:enable"
+]
+],
+"finished_closing": [
+[
+"BBA52BA3",
+"A0018464",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {},
+"placement": {
+"force_open_on_reset": "B(True)"
+},
+"parent_kind": "ARCHETYPES\\ANIMATED_GEO\\LIFTS\\INTERNAL_LIFT",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Lift_logic_3 / bottom_floor / Door_Lift_No_Windows_4"
+},
+{
+"id": "DBEC79C2EF8C0AFF3",
+"kind": "AYZ\\DOORS\\DOOR_LIFT_NO_WINDOWS",
+"door": [
+"BEC79C2E",
+"F8C0AFF3"
+],
+"lock": null,
+"is_auto": null,
+"pos": [
+-25.473,
+0.498,
+67.473
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"BBA52BA3",
+"F8C0AFF3",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"finished_opening": [
+[
+"D0CD17AC",
+"F8C0AFF3",
+"300D495E",
+"LiftDoorInt_R:disable"
+],
+[
+"5C191F1D",
+"F8C0AFF3",
+"300D495E",
+"Door_L:disable"
+]
+],
+"started_closing": [
+[
+"D0CD17AC",
+"F8C0AFF3",
+"2B1E8456",
+"LiftDoorInt_R:enable"
+],
+[
+"5C191F1D",
+"F8C0AFF3",
+"2B1E8456",
+"Door_L:enable"
+],
+[
+"BBA52BA3",
+"F8C0AFF3",
+"2B1E8456",
+"CollisionBarrier_1:enable"
+]
+],
+"finished_closing": [
+[
+"BBA52BA3",
+"F8C0AFF3",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {},
+"placement": {},
+"parent_kind": "ARCHETYPES\\ANIMATED_GEO\\LIFTS\\INTERNAL_LIFT",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Lift_logic_3 / bottom_floor / Door_Lift_No_Windows_5"
+},
+{
+"id": "DBEC79C2EF310B6E6",
+"kind": "AYZ\\DOORS\\DOOR_LIFT_NO_WINDOWS",
+"door": [
+"BEC79C2E",
+"F310B6E6"
+],
+"lock": null,
+"is_auto": null,
+"pos": [
+-25.473,
+10.498,
+70.135
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"BBA52BA3",
+"F310B6E6",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"finished_opening": [
+[
+"D0CD17AC",
+"F310B6E6",
+"300D495E",
+"LiftDoorInt_R:disable"
+],
+[
+"5C191F1D",
+"F310B6E6",
+"300D495E",
+"Door_L:disable"
+]
+],
+"started_closing": [
+[
+"D0CD17AC",
+"F310B6E6",
+"2B1E8456",
+"LiftDoorInt_R:enable"
+],
+[
+"5C191F1D",
+"F310B6E6",
+"2B1E8456",
+"Door_L:enable"
+],
+[
+"BBA52BA3",
+"F310B6E6",
+"2B1E8456",
+"CollisionBarrier_1:enable"
+]
+],
+"finished_closing": [
+[
+"BBA52BA3",
+"F310B6E6",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {},
+"placement": {},
+"parent_kind": "ARCHETYPES\\ANIMATED_GEO\\LIFTS\\INTERNAL_LIFT",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Lift_logic_3 / top_floor / Door_Lift_No_Windows_2"
+},
+{
+"id": "DBEC79C2E163910B1",
+"kind": "AYZ\\DOORS\\DOOR_LIFT_NO_WINDOWS",
+"door": [
+"BEC79C2E",
+"163910B1"
+],
+"lock": null,
+"is_auto": null,
+"pos": [
+-25.473,
+10.498,
+69.603
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"BBA52BA3",
+"163910B1",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"finished_opening": [
+[
+"D0CD17AC",
+"163910B1",
+"300D495E",
+"LiftDoorInt_R:disable"
+],
+[
+"5C191F1D",
+"163910B1",
+"300D495E",
+"Door_L:disable"
+]
+],
+"started_closing": [
+[
+"D0CD17AC",
+"163910B1",
+"2B1E8456",
+"LiftDoorInt_R:enable"
+],
+[
+"5C191F1D",
+"163910B1",
+"2B1E8456",
+"Door_L:enable"
+],
+[
+"BBA52BA3",
+"163910B1",
+"2B1E8456",
+"CollisionBarrier_1:enable"
+]
+],
+"finished_closing": [
+[
+"BBA52BA3",
+"163910B1",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {},
+"placement": {},
+"parent_kind": "ARCHETYPES\\ANIMATED_GEO\\LIFTS\\INTERNAL_LIFT",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Lift_logic_3 / top_floor / Door_Lift_No_Windows_1"
+},
+{
+"id": "DBEC79C2E9F799776",
+"kind": "AYZ\\DOORS\\DOOR_LIFT_NO_WINDOWS",
+"door": [
+"BEC79C2E",
+"9F799776"
+],
+"lock": null,
+"is_auto": null,
+"pos": [
+-25.473,
+10.498,
+66.939
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"BBA52BA3",
+"9F799776",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"finished_opening": [
+[
+"D0CD17AC",
+"9F799776",
+"300D495E",
+"LiftDoorInt_R:disable"
+],
+[
+"5C191F1D",
+"9F799776",
+"300D495E",
+"Door_L:disable"
+]
+],
+"started_closing": [
+[
+"D0CD17AC",
+"9F799776",
+"2B1E8456",
+"LiftDoorInt_R:enable"
+],
+[
+"5C191F1D",
+"9F799776",
+"2B1E8456",
+"Door_L:enable"
+],
+[
+"BBA52BA3",
+"9F799776",
+"2B1E8456",
+"CollisionBarrier_1:enable"
+]
+],
+"finished_closing": [
+[
+"BBA52BA3",
+"9F799776",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {},
+"placement": {
+"force_open_on_reset": "B(True)"
+},
+"parent_kind": "ARCHETYPES\\ANIMATED_GEO\\LIFTS\\INTERNAL_LIFT",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Lift_logic_3 / top_floor / Door_Lift_No_Windows_4"
+},
+{
+"id": "DBEC79C2E3B9A72A3",
+"kind": "AYZ\\DOORS\\DOOR_LIFT_NO_WINDOWS",
+"door": [
+"BEC79C2E",
+"3B9A72A3"
+],
+"lock": null,
+"is_auto": null,
+"pos": [
+-25.473,
+10.498,
+67.473
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"BBA52BA3",
+"3B9A72A3",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"finished_opening": [
+[
+"D0CD17AC",
+"3B9A72A3",
+"300D495E",
+"LiftDoorInt_R:disable"
+],
+[
+"5C191F1D",
+"3B9A72A3",
+"300D495E",
+"Door_L:disable"
+]
+],
+"started_closing": [
+[
+"D0CD17AC",
+"3B9A72A3",
+"2B1E8456",
+"LiftDoorInt_R:enable"
+],
+[
+"5C191F1D",
+"3B9A72A3",
+"2B1E8456",
+"Door_L:enable"
+],
+[
+"BBA52BA3",
+"3B9A72A3",
+"2B1E8456",
+"CollisionBarrier_1:enable"
+]
+],
+"finished_closing": [
+[
+"BBA52BA3",
+"3B9A72A3",
+"300D495E",
+"CollisionBarrier_1:disable"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {},
+"placement": {},
+"parent_kind": "ARCHETYPES\\ANIMATED_GEO\\LIFTS\\INTERNAL_LIFT",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Lift_logic_3 / top_floor / Door_Lift_No_Windows_5"
+},
+{
+"id": "D11C160BDC999DFEB",
+"kind": "ARCHETYPES\\MISC_SUBARCHETYPES\\DOOR_PACKAGE",
+"door": [
+"11C160BD",
+"C999DFEB"
+],
+"lock": [
+"2DFF01B2",
+"C999DFEB"
+],
+"is_auto": true,
+"pos": [
+-67.742,
+-0.499,
+26.142
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"32C8B78C",
+"C999DFEB",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"C999DFEB",
+"5EB0E648",
+"IsOpen:set_true"
+],
+[
+"A1F4BEAE",
+"C999DFEB",
+"1BF58EB1",
+"LockStatus_Lights_Front:finished_waiting"
+],
+[
+"4C9DC3E0",
+"C999DFEB",
+"1BF58EB1",
+"LockStatus_Lights_Rear:finished_waiting"
+],
+[
+"105CE735",
+"C999DFEB",
+"300D495E",
+"ClosingBarrier:disable"
+]
+],
+"finished_opening": [
+[
+"4C9DC3E0",
+"C999DFEB",
+"914BC214",
+"LockStatus_Lights_Rear:finished_opening"
+],
+[
+"2F0ACC6B",
+"C999DFEB",
+"5EB0E648",
+"IsFullyOpen:set_true"
+],
+[
+"A1F4BEAE",
+"C999DFEB",
+"914BC214",
+"LockStatus_Lights_Front:finished_opening"
+],
+[
+"FC88C96B",
+"C999DFEB",
+"300D495E",
+"Door_Mechanism_Front:disable"
+],
+[
+"22032089",
+"C999DFEB",
+"300D495E",
+"Door_Mechanism_Back:disable"
+]
+],
+"started_closing": [
+[
+"4C9DC3E0",
+"C999DFEB",
+"934CE6E9",
+"LockStatus_Lights_Rear:started_closing"
+],
+[
+"A1F4BEAE",
+"C999DFEB",
+"934CE6E9",
+"LockStatus_Lights_Front:started_closing"
+],
+[
+"FC88C96B",
+"C999DFEB",
+"2B1E8456",
+"Door_Mechanism_Front:enable"
+],
+[
+"22032089",
+"C999DFEB",
+"2B1E8456",
+"Door_Mechanism_Back:enable"
+],
+[
+"2F0ACC6B",
+"C999DFEB",
+"D2B3CC2B",
+"IsFullyOpen:set_false"
+],
+[
+"105CE735",
+"C999DFEB",
+"2B1E8456",
+"ClosingBarrier:enable"
+]
+],
+"finished_closing": [
+[
+"32C8B78C",
+"C999DFEB",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"C999DFEB",
+"D2B3CC2B",
+"IsOpen:set_false"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"auto_close_delay": "F(5)",
+"request_close": "F(0.3)",
+"request_open": "F(0.3)",
+"is_auto": "B(True)"
+},
+"placement": {
+"Lock": "F(0.1)",
+"DeleteAudioPack": "B(True)",
+"Unlock": "F(0.1)"
+},
+"parent_kind": "AYZ\\DOORS\\DOOR_SML_C",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Door_SML_C_1 / Door_Package_1"
+},
+{
+"id": "D11C160BD39DD5DE3",
+"kind": "ARCHETYPES\\MISC_SUBARCHETYPES\\DOOR_PACKAGE",
+"door": [
+"11C160BD",
+"39DD5DE3"
+],
+"lock": [
+"2DFF01B2",
+"39DD5DE3"
+],
+"is_auto": true,
+"pos": [
+42.252,
+-0.5,
+45.395
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"32C8B78C",
+"39DD5DE3",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"39DD5DE3",
+"5EB0E648",
+"IsOpen:set_true"
+],
+[
+"A1F4BEAE",
+"39DD5DE3",
+"1BF58EB1",
+"LockStatus_Lights_Front:finished_waiting"
+],
+[
+"4C9DC3E0",
+"39DD5DE3",
+"1BF58EB1",
+"LockStatus_Lights_Rear:finished_waiting"
+],
+[
+"105CE735",
+"39DD5DE3",
+"300D495E",
+"ClosingBarrier:disable"
+]
+],
+"finished_opening": [
+[
+"4C9DC3E0",
+"39DD5DE3",
+"914BC214",
+"LockStatus_Lights_Rear:finished_opening"
+],
+[
+"2F0ACC6B",
+"39DD5DE3",
+"5EB0E648",
+"IsFullyOpen:set_true"
+],
+[
+"A1F4BEAE",
+"39DD5DE3",
+"914BC214",
+"LockStatus_Lights_Front:finished_opening"
+],
+[
+"FC88C96B",
+"39DD5DE3",
+"300D495E",
+"Door_Mechanism_Front:disable"
+],
+[
+"22032089",
+"39DD5DE3",
+"300D495E",
+"Door_Mechanism_Back:disable"
+]
+],
+"started_closing": [
+[
+"4C9DC3E0",
+"39DD5DE3",
+"934CE6E9",
+"LockStatus_Lights_Rear:started_closing"
+],
+[
+"A1F4BEAE",
+"39DD5DE3",
+"934CE6E9",
+"LockStatus_Lights_Front:started_closing"
+],
+[
+"FC88C96B",
+"39DD5DE3",
+"2B1E8456",
+"Door_Mechanism_Front:enable"
+],
+[
+"22032089",
+"39DD5DE3",
+"2B1E8456",
+"Door_Mechanism_Back:enable"
+],
+[
+"2F0ACC6B",
+"39DD5DE3",
+"D2B3CC2B",
+"IsFullyOpen:set_false"
+],
+[
+"105CE735",
+"39DD5DE3",
+"2B1E8456",
+"ClosingBarrier:enable"
+]
+],
+"finished_closing": [
+[
+"32C8B78C",
+"39DD5DE3",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"39DD5DE3",
+"D2B3CC2B",
+"IsOpen:set_false"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"auto_close_delay": "F(5)",
+"request_close": "F(0.3)",
+"request_open": "F(0.3)",
+"is_auto": "B(True)"
+},
+"placement": {
+"Lock": "F(0.1)",
+"Unlock": "F(0.1)"
+},
+"parent_kind": "AYZ\\DOORS\\DOOR_MED_SCI",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Door_MED_SCI_1 / Door_Package_1"
+},
+{
+"id": "D11C160BD0A5E3E68",
+"kind": "ARCHETYPES\\MISC_SUBARCHETYPES\\DOOR_PACKAGE",
+"door": [
+"11C160BD",
+"0A5E3E68"
+],
+"lock": [
+"2DFF01B2",
+"0A5E3E68"
+],
+"is_auto": true,
+"pos": [
+-14.76,
+-4.512,
+48.954
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"32C8B78C",
+"0A5E3E68",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"0A5E3E68",
+"5EB0E648",
+"IsOpen:set_true"
+],
+[
+"A1F4BEAE",
+"0A5E3E68",
+"1BF58EB1",
+"LockStatus_Lights_Front:finished_waiting"
+],
+[
+"4C9DC3E0",
+"0A5E3E68",
+"1BF58EB1",
+"LockStatus_Lights_Rear:finished_waiting"
+],
+[
+"105CE735",
+"0A5E3E68",
+"300D495E",
+"ClosingBarrier:disable"
+]
+],
+"finished_opening": [
+[
+"4C9DC3E0",
+"0A5E3E68",
+"914BC214",
+"LockStatus_Lights_Rear:finished_opening"
+],
+[
+"2F0ACC6B",
+"0A5E3E68",
+"5EB0E648",
+"IsFullyOpen:set_true"
+],
+[
+"A1F4BEAE",
+"0A5E3E68",
+"914BC214",
+"LockStatus_Lights_Front:finished_opening"
+],
+[
+"FC88C96B",
+"0A5E3E68",
+"300D495E",
+"Door_Mechanism_Front:disable"
+],
+[
+"22032089",
+"0A5E3E68",
+"300D495E",
+"Door_Mechanism_Back:disable"
+]
+],
+"started_closing": [
+[
+"4C9DC3E0",
+"0A5E3E68",
+"934CE6E9",
+"LockStatus_Lights_Rear:started_closing"
+],
+[
+"A1F4BEAE",
+"0A5E3E68",
+"934CE6E9",
+"LockStatus_Lights_Front:started_closing"
+],
+[
+"FC88C96B",
+"0A5E3E68",
+"2B1E8456",
+"Door_Mechanism_Front:enable"
+],
+[
+"22032089",
+"0A5E3E68",
+"2B1E8456",
+"Door_Mechanism_Back:enable"
+],
+[
+"2F0ACC6B",
+"0A5E3E68",
+"D2B3CC2B",
+"IsFullyOpen:set_false"
+],
+[
+"105CE735",
+"0A5E3E68",
+"2B1E8456",
+"ClosingBarrier:enable"
+]
+],
+"finished_closing": [
+[
+"32C8B78C",
+"0A5E3E68",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"0A5E3E68",
+"D2B3CC2B",
+"IsOpen:set_false"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"auto_close_delay": "F(5)",
+"request_close": "F(0.3)",
+"request_open": "F(0.3)",
+"is_auto": "B(True)"
+},
+"placement": {
+"Lock": "F(0.1)",
+"Unlock": "F(0.1)"
+},
+"parent_kind": "AYZ\\DOORS\\DOOR_MED_SCI",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Door_MED_SCI_1 / Door_Package_1"
+},
+{
+"id": "D11C160BD222DFDB7",
+"kind": "ARCHETYPES\\MISC_SUBARCHETYPES\\DOOR_PACKAGE",
+"door": [
+"11C160BD",
+"222DFDB7"
+],
+"lock": [
+"2DFF01B2",
+"222DFDB7"
+],
+"is_auto": true,
+"pos": [
+-25.767,
+-0.521,
+48.954
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"32C8B78C",
+"222DFDB7",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"222DFDB7",
+"5EB0E648",
+"IsOpen:set_true"
+],
+[
+"A1F4BEAE",
+"222DFDB7",
+"1BF58EB1",
+"LockStatus_Lights_Front:finished_waiting"
+],
+[
+"4C9DC3E0",
+"222DFDB7",
+"1BF58EB1",
+"LockStatus_Lights_Rear:finished_waiting"
+],
+[
+"105CE735",
+"222DFDB7",
+"300D495E",
+"ClosingBarrier:disable"
+]
+],
+"finished_opening": [
+[
+"4C9DC3E0",
+"222DFDB7",
+"914BC214",
+"LockStatus_Lights_Rear:finished_opening"
+],
+[
+"2F0ACC6B",
+"222DFDB7",
+"5EB0E648",
+"IsFullyOpen:set_true"
+],
+[
+"A1F4BEAE",
+"222DFDB7",
+"914BC214",
+"LockStatus_Lights_Front:finished_opening"
+],
+[
+"FC88C96B",
+"222DFDB7",
+"300D495E",
+"Door_Mechanism_Front:disable"
+],
+[
+"22032089",
+"222DFDB7",
+"300D495E",
+"Door_Mechanism_Back:disable"
+]
+],
+"started_closing": [
+[
+"4C9DC3E0",
+"222DFDB7",
+"934CE6E9",
+"LockStatus_Lights_Rear:started_closing"
+],
+[
+"A1F4BEAE",
+"222DFDB7",
+"934CE6E9",
+"LockStatus_Lights_Front:started_closing"
+],
+[
+"FC88C96B",
+"222DFDB7",
+"2B1E8456",
+"Door_Mechanism_Front:enable"
+],
+[
+"22032089",
+"222DFDB7",
+"2B1E8456",
+"Door_Mechanism_Back:enable"
+],
+[
+"2F0ACC6B",
+"222DFDB7",
+"D2B3CC2B",
+"IsFullyOpen:set_false"
+],
+[
+"105CE735",
+"222DFDB7",
+"2B1E8456",
+"ClosingBarrier:enable"
+]
+],
+"finished_closing": [
+[
+"32C8B78C",
+"222DFDB7",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"222DFDB7",
+"D2B3CC2B",
+"IsOpen:set_false"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"auto_close_delay": "F(5)",
+"request_close": "F(0.3)",
+"request_open": "F(0.3)",
+"is_auto": "B(True)"
+},
+"placement": {
+"Lock": "F(0.1)",
+"Unlock": "F(0.1)"
+},
+"parent_kind": "AYZ\\DOORS\\DOOR_MED_SCI",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Door_MED_SCI_2 / Door_Package_1"
+},
+{
+"id": "D11C160BDB2971959",
+"kind": "ARCHETYPES\\MISC_SUBARCHETYPES\\DOOR_PACKAGE",
+"door": [
+"11C160BD",
+"B2971959"
+],
+"lock": [
+"2DFF01B2",
+"B2971959"
+],
+"is_auto": true,
+"pos": [
+-14.76,
+-4.512,
+41.917
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"32C8B78C",
+"B2971959",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"B2971959",
+"5EB0E648",
+"IsOpen:set_true"
+],
+[
+"A1F4BEAE",
+"B2971959",
+"1BF58EB1",
+"LockStatus_Lights_Front:finished_waiting"
+],
+[
+"4C9DC3E0",
+"B2971959",
+"1BF58EB1",
+"LockStatus_Lights_Rear:finished_waiting"
+],
+[
+"105CE735",
+"B2971959",
+"300D495E",
+"ClosingBarrier:disable"
+]
+],
+"finished_opening": [
+[
+"4C9DC3E0",
+"B2971959",
+"914BC214",
+"LockStatus_Lights_Rear:finished_opening"
+],
+[
+"2F0ACC6B",
+"B2971959",
+"5EB0E648",
+"IsFullyOpen:set_true"
+],
+[
+"A1F4BEAE",
+"B2971959",
+"914BC214",
+"LockStatus_Lights_Front:finished_opening"
+],
+[
+"FC88C96B",
+"B2971959",
+"300D495E",
+"Door_Mechanism_Front:disable"
+],
+[
+"22032089",
+"B2971959",
+"300D495E",
+"Door_Mechanism_Back:disable"
+]
+],
+"started_closing": [
+[
+"4C9DC3E0",
+"B2971959",
+"934CE6E9",
+"LockStatus_Lights_Rear:started_closing"
+],
+[
+"A1F4BEAE",
+"B2971959",
+"934CE6E9",
+"LockStatus_Lights_Front:started_closing"
+],
+[
+"FC88C96B",
+"B2971959",
+"2B1E8456",
+"Door_Mechanism_Front:enable"
+],
+[
+"22032089",
+"B2971959",
+"2B1E8456",
+"Door_Mechanism_Back:enable"
+],
+[
+"2F0ACC6B",
+"B2971959",
+"D2B3CC2B",
+"IsFullyOpen:set_false"
+],
+[
+"105CE735",
+"B2971959",
+"2B1E8456",
+"ClosingBarrier:enable"
+]
+],
+"finished_closing": [
+[
+"32C8B78C",
+"B2971959",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"B2971959",
+"D2B3CC2B",
+"IsOpen:set_false"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"auto_close_delay": "F(5)",
+"request_close": "F(0.3)",
+"request_open": "F(0.3)",
+"is_auto": "B(True)"
+},
+"placement": {
+"Lock": "F(0.1)",
+"Unlock": "F(0.1)"
+},
+"parent_kind": "AYZ\\DOORS\\DOOR_MED_SCI",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Door_IntoTaylorScene / Door_Package_1"
+},
+{
+"id": "D11C160BDCC52AFD0",
+"kind": "ARCHETYPES\\MISC_SUBARCHETYPES\\DOOR_PACKAGE",
+"door": [
+"11C160BD",
+"CC52AFD0"
+],
+"lock": [
+"2DFF01B2",
+"CC52AFD0"
+],
+"is_auto": true,
+"pos": [
+-39.735,
+-0.492,
+52.648
+],
+"deleted": false,
+"watch": {
+"started_opening": [
+[
+"32C8B78C",
+"CC52AFD0",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"CC52AFD0",
+"5EB0E648",
+"IsOpen:set_true"
+],
+[
+"A1F4BEAE",
+"CC52AFD0",
+"1BF58EB1",
+"LockStatus_Lights_Front:finished_waiting"
+],
+[
+"4C9DC3E0",
+"CC52AFD0",
+"1BF58EB1",
+"LockStatus_Lights_Rear:finished_waiting"
+],
+[
+"105CE735",
+"CC52AFD0",
+"300D495E",
+"ClosingBarrier:disable"
+]
+],
+"finished_opening": [
+[
+"4C9DC3E0",
+"CC52AFD0",
+"914BC214",
+"LockStatus_Lights_Rear:finished_opening"
+],
+[
+"2F0ACC6B",
+"CC52AFD0",
+"5EB0E648",
+"IsFullyOpen:set_true"
+],
+[
+"A1F4BEAE",
+"CC52AFD0",
+"914BC214",
+"LockStatus_Lights_Front:finished_opening"
+],
+[
+"FC88C96B",
+"CC52AFD0",
+"300D495E",
+"Door_Mechanism_Front:disable"
+],
+[
+"22032089",
+"CC52AFD0",
+"300D495E",
+"Door_Mechanism_Back:disable"
+]
+],
+"started_closing": [
+[
+"4C9DC3E0",
+"CC52AFD0",
+"934CE6E9",
+"LockStatus_Lights_Rear:started_closing"
+],
+[
+"A1F4BEAE",
+"CC52AFD0",
+"934CE6E9",
+"LockStatus_Lights_Front:started_closing"
+],
+[
+"FC88C96B",
+"CC52AFD0",
+"2B1E8456",
+"Door_Mechanism_Front:enable"
+],
+[
+"22032089",
+"CC52AFD0",
+"2B1E8456",
+"Door_Mechanism_Back:enable"
+],
+[
+"2F0ACC6B",
+"CC52AFD0",
+"D2B3CC2B",
+"IsFullyOpen:set_false"
+],
+[
+"105CE735",
+"CC52AFD0",
+"2B1E8456",
+"ClosingBarrier:enable"
+]
+],
+"finished_closing": [
+[
+"32C8B78C",
+"CC52AFD0",
+"D9D0CA29",
+"RefreshIcon:trigger"
+],
+[
+"95DE1D55",
+"CC52AFD0",
+"D2B3CC2B",
+"IsOpen:set_false"
+]
+],
+"used_locked": [],
+"used_unlocked": []
+},
+"params": {
+"auto_close_delay": "F(5)",
+"request_close": "F(0.3)",
+"request_open": "F(0.3)",
+"is_auto": "B(True)"
+},
+"placement": {
+"Lock": "F(0.1)",
+"Unlock": "F(0.1)"
+},
+"parent_kind": "AYZ\\DOORS\\DOOR_MED_SCI",
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Door_MED_SCI_3 / Door_Package_1"
+}
+],
+"hatches": [
+{
+"id": "HC032F012",
+"kind": "AYZ\\CONTROLS\\CUTTING_VENTDOOR",
+"inst": "C032F012",
+"roles": {
+"UI_Icon_1": [
+"F8DF6B3D",
+"C032F012"
+],
+"UI_Icon_2": [
+"A005611E",
+"C032F012"
+],
+"HasUnlockedFromInside": [
+"F634D63B",
+"C032F012"
+],
+"HasUnlockedFromCut": [
+"46DB7E21",
+"C032F012"
+],
+"ventdoor_open": [
+"9FF492C7",
+"C032F012"
+],
+"cutting_ventdoor_push": [
+"E04089E5",
+"C032F012"
+],
+"UiSelectionBox_1": [
+"14733BEC",
+"C032F012"
+],
+"UiSelectionBox_2": [
+"9A1F047F",
+"C032F012"
+],
+"UiSelectionBox_3": [
+"14D32515",
+"C032F012"
+],
+"NavMeshBarrier_1": [
+"AE4910BB",
+"C032F012"
+],
+"PlayerTriggerBox_1": [
+"2080CF74",
+"C032F012"
+],
+"PlayerTriggerBox_2": [
+"0671BC9B",
+"C032F012"
+],
+"PlayerTriggerBox_3": [
+"42AC701B",
+"C032F012"
+],
+"Cover": [
+"D4E6218B",
+"C032F012"
+],
+"Cover_Cut": [
+"0C03AEF3",
+"C032F012"
+],
+"Cover_Hole": [
+"935A7226",
+"C032F012"
+]
+},
+"pos": [
+39.187,
+9.017,
+57.926
+],
+"deleted": false,
+"path": "ENVIRONMENT_SciHub_1 / Hub_Section_1 / Cutting_VentDoor_1"
+}
+],
+"flags": [
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_MED_SCI_Window_1/Door_Package_1/IsPowered",
+"family": "DOOR_PACKAGE",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"1EAC0E52",
+"0989FE2E"
+],
+"init": -1,
+"pos": [
+-48.751,
+-0.5,
+45.436
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_MED_SCI_Window_1/Door_Package_1/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"6E7F69C8"
+],
+"init": 0,
+"pos": [
+-48.751,
+-0.5,
+45.436
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_MED_SCI_Window_1/Door_Package_1/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"A6602B5E"
+],
+"init": -1,
+"pos": [
+-48.751,
+-0.5,
+45.436
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_MED_SCI_Window_1/Door_Package_1/Door_Mechanism_Back/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"387A4AEF"
+],
+"init": 0,
+"pos": [
+-48.752,
+-0.5,
+45.384
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_MED_SCI_Window_1/Door_Package_1/Door_Mechanism_Back/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"2B718935"
+],
+"init": -1,
+"pos": [
+-48.752,
+-0.5,
+45.384
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Rewire_2/IsPowered",
+"family": "REWIRE",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"8D404B74",
+"4DFEDBA4"
+],
+"init": 1,
+"pos": [
+-32.505,
+0.931,
+34.995
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Rewire_3/IsPowered",
+"family": "REWIRE",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"8D404B74",
+"5B3533EF"
+],
+"init": 1,
+"pos": [
+31.755,
+0.926,
+55.832
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Iris_2/vent_y_2/IsPowered",
+"family": "VENT_Y075",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"08F16E2C",
+"42B8867A"
+],
+"init": -1,
+"pos": [
+31.758,
+-0.511,
+54.474
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Iris_1/vent_y_2/IsPowered",
+"family": "VENT_Y075",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"08F16E2C",
+"D222DA8B"
+],
+"init": -1,
+"pos": [
+38.998,
+8.997,
+58.002
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Manual_B_1/Wall_Control_Package_1/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"DF62D6BD"
+],
+"init": 0,
+"pos": [
+29.054,
+8.497,
+70.22
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Manual_B_1/Wall_Control_Package_1/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"E5F955E7"
+],
+"init": -1,
+"pos": [
+29.054,
+8.497,
+70.22
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Wall_Control_Package_3/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"1FA1A1D9"
+],
+"init": 0,
+"pos": [
+-67.084,
+-0.5,
+27.12
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Wall_Control_Package_3/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"11B6EEE6"
+],
+"init": -1,
+"pos": [
+-67.084,
+-0.499,
+27.12
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Wall_Control_Package_4/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"370B863F"
+],
+"init": 0,
+"pos": [
+-36.62,
+0.733,
+68.742
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Wall_Control_Package_4/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"8079DC2D"
+],
+"init": -1,
+"pos": [
+-36.62,
+0.733,
+68.741
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_Brace_1/HasBeenUsed",
+"family": "DOOR_BRACE",
+"name": "HasBeenUsed",
+"type": "VariableBool",
+"key": [
+"35ECE6EE",
+"CB22EDCC"
+],
+"init": -1,
+"pos": [
+31.246,
+-0.579,
+69.005
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_Brace_1/LogicSwitch_BraceDone",
+"family": "DOOR_BRACE",
+"name": "LogicSwitch_BraceDone",
+"type": "LogicSwitch",
+"key": [
+"1579973A",
+"CB22EDCC"
+],
+"init": 0,
+"pos": [
+31.246,
+-0.579,
+69.005
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_SCI_1/Door_Package_1/IsPowered",
+"family": "DOOR_PACKAGE",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"1EAC0E52",
+"D10A2E21"
+],
+"init": -1,
+"pos": [
+-30.006,
+0.499,
+56.144
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_SCI_1/Door_Package_1/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"B1DBF42C"
+],
+"init": 0,
+"pos": [
+-30.006,
+0.499,
+56.144
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_SCI_1/Door_Package_1/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"E5B41F52"
+],
+"init": -1,
+"pos": [
+-30.006,
+0.499,
+56.144
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_SCI_1/Door_Package_1/Door_Mechanism_Back/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"FE825A30"
+],
+"init": 0,
+"pos": [
+-30.005,
+0.499,
+56.196
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_SCI_1/Door_Package_1/Door_Mechanism_Back/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"DE06ACFB"
+],
+"init": -1,
+"pos": [
+-30.005,
+0.499,
+56.196
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_SCI_2/Door_Package_1/IsPowered",
+"family": "DOOR_PACKAGE",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"1EAC0E52",
+"FB04F53F"
+],
+"init": -1,
+"pos": [
+-30.007,
+0.498,
+61.894
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_SCI_2/Door_Package_1/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"23CDFE0D"
+],
+"init": 0,
+"pos": [
+-30.007,
+0.498,
+61.894
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_SCI_2/Door_Package_1/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"59D69205"
+],
+"init": -1,
+"pos": [
+-30.007,
+0.498,
+61.894
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_SCI_2/Door_Package_1/Door_Mechanism_Back/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"84D5BC56"
+],
+"init": 0,
+"pos": [
+-30.006,
+0.498,
+61.946
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_SCI_2/Door_Package_1/Door_Mechanism_Back/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"33262D14"
+],
+"init": -1,
+"pos": [
+-30.006,
+0.498,
+61.946
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_SCI_3/Door_Package_1/IsPowered",
+"family": "DOOR_PACKAGE",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"1EAC0E52",
+"CE7BB82C"
+],
+"init": -1,
+"pos": [
+-30.992,
+-0.502,
+38.191
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_SCI_3/Door_Package_1/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"039C5ACF"
+],
+"init": 0,
+"pos": [
+-30.992,
+-0.502,
+38.191
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_SCI_3/Door_Package_1/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"E7F4E6A6"
+],
+"init": -1,
+"pos": [
+-30.992,
+-0.502,
+38.191
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_SCI_3/Door_Package_1/Door_Mechanism_Back/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"00F69797"
+],
+"init": 0,
+"pos": [
+-31.044,
+-0.502,
+38.192
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_SCI_3/Door_Package_1/Door_Mechanism_Back/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"49C1CEE3"
+],
+"init": -1,
+"pos": [
+-31.044,
+-0.502,
+38.192
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_SCI_4/Door_Package_1/IsPowered",
+"family": "DOOR_PACKAGE",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"1EAC0E52",
+"83ACCDF4"
+],
+"init": -1,
+"pos": [
+30.274,
+-0.525,
+52.643
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_SCI_4/Door_Package_1/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"3F2036FD"
+],
+"init": 0,
+"pos": [
+30.274,
+-0.525,
+52.643
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_SCI_4/Door_Package_1/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"7CF09CE7"
+],
+"init": -1,
+"pos": [
+30.274,
+-0.524,
+52.643
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_SCI_4/Door_Package_1/Door_Mechanism_Back/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"66F125DA"
+],
+"init": 0,
+"pos": [
+30.222,
+-0.525,
+52.644
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_SCI_4/Door_Package_1/Door_Mechanism_Back/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"690916FC"
+],
+"init": -1,
+"pos": [
+30.222,
+-0.524,
+52.644
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Terminal_SEV074/PoweredOff",
+"family": "TERMINAL_INTERACTION",
+"name": "PoweredOff",
+"type": "LogicSwitch",
+"key": [
+"8F56EE85",
+"47AF280B"
+],
+"init": -1,
+"pos": [
+39.823,
+9.249,
+76.363
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Terminal_SEV074/Locked",
+"family": "TERMINAL_INTERACTION",
+"name": "Locked",
+"type": "LogicSwitch",
+"key": [
+"5D6C779D",
+"47AF280B"
+],
+"init": 0,
+"pos": [
+39.823,
+9.249,
+76.363
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Terminal_SEV074/IsHackingCompleted",
+"family": "TERMINAL_INTERACTION",
+"name": "IsHackingCompleted",
+"type": "LogicSwitch",
+"key": [
+"914AD02A",
+"47AF280B"
+],
+"init": 0,
+"pos": [
+39.823,
+9.249,
+76.363
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Terminal_SEV074/PoweredOff_Hack",
+"family": "TERMINAL_INTERACTION",
+"name": "PoweredOff_Hack",
+"type": "LogicSwitch",
+"key": [
+"A8412912",
+"47AF280B"
+],
+"init": -1,
+"pos": [
+39.823,
+9.249,
+76.363
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Terminal_SEV074/HackFinished",
+"family": "TERMINAL_INTERACTION",
+"name": "HackFinished",
+"type": "LogicSwitch",
+"key": [
+"2E7A74CC",
+"47AF280B"
+],
+"init": 0,
+"pos": [
+39.823,
+9.249,
+76.363
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/ladder_scalable_2/VariableBool_1",
+"family": "LADDER_SCALABLE",
+"name": "VariableBool_1",
+"type": "VariableBool",
+"key": [
+"833D7AF6",
+"94C981B0"
+],
+"init": -1,
+"pos": [
+35.212,
+0.694,
+54.402
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_2/Door_Package_1/IsPowered",
+"family": "DOOR_PACKAGE",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"1EAC0E52",
+"8A1CA455"
+],
+"init": -1,
+"pos": [
+37.52,
+-0.481,
+52.654
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_2/Door_Package_1/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"34D6D2B2"
+],
+"init": 0,
+"pos": [
+37.52,
+-0.481,
+52.654
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_2/Door_Package_1/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"36F707A9"
+],
+"init": -1,
+"pos": [
+37.52,
+-0.481,
+52.654
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_2/Door_Package_1/Door_Mechanism_Back/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"D6A9E5A6"
+],
+"init": 0,
+"pos": [
+37.468,
+-0.481,
+52.655
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_2/Door_Package_1/Door_Mechanism_Back/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"CD1BA3D9"
+],
+"init": -1,
+"pos": [
+37.468,
+-0.481,
+52.655
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_1/Door_Package_1/IsPowered",
+"family": "DOOR_PACKAGE",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"1EAC0E52",
+"0C5BFAF4"
+],
+"init": -1,
+"pos": [
+28.496,
+-0.52,
+67.385
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_1/Door_Package_1/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"3C936342"
+],
+"init": 0,
+"pos": [
+28.496,
+-0.52,
+67.385
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_1/Door_Package_1/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"A2954AD6"
+],
+"init": -1,
+"pos": [
+28.496,
+-0.52,
+67.385
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_1/Door_Package_1/Door_Mechanism_Back/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"707DAB6D"
+],
+"init": 0,
+"pos": [
+28.497,
+-0.52,
+67.437
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_1/Door_Package_1/Door_Mechanism_Back/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"DBE837F4"
+],
+"init": -1,
+"pos": [
+28.497,
+-0.52,
+67.436
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_1/Door_Package_1/IsPowered",
+"family": "DOOR_PACKAGE",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"1EAC0E52",
+"4E0710C5"
+],
+"init": -1,
+"pos": [
+46.497,
+-0.521,
+67.428
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_1/Door_Package_1/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"AD0E5C95"
+],
+"init": 0,
+"pos": [
+46.497,
+-0.521,
+67.428
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_1/Door_Package_1/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"012DD256"
+],
+"init": -1,
+"pos": [
+46.497,
+-0.521,
+67.428
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_1/Door_Package_1/Door_Mechanism_Back/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"0D52F3CC"
+],
+"init": 0,
+"pos": [
+46.496,
+-0.521,
+67.376
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_1/Door_Package_1/Door_Mechanism_Back/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"5708B4DC"
+],
+"init": -1,
+"pos": [
+46.496,
+-0.521,
+67.376
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_3/Door_Package_1/IsPowered",
+"family": "DOOR_PACKAGE",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"1EAC0E52",
+"9A37D07B"
+],
+"init": -1,
+"pos": [
+42.076,
+7.999,
+73.94
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_3/Door_Package_1/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"0229DFE1"
+],
+"init": 0,
+"pos": [
+42.076,
+7.999,
+73.94
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_3/Door_Package_1/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"3738645E"
+],
+"init": -1,
+"pos": [
+42.076,
+7.999,
+73.94
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_3/Door_Package_1/Door_Mechanism_Back/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"BEF8FC35"
+],
+"init": 0,
+"pos": [
+42.075,
+7.999,
+73.888
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_3/Door_Package_1/Door_Mechanism_Back/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"EC43D5B5"
+],
+"init": -1,
+"pos": [
+42.075,
+7.999,
+73.888
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_1/Door_Package_1/IsPowered",
+"family": "DOOR_PACKAGE",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"1EAC0E52",
+"A4C50367"
+],
+"init": -1,
+"pos": [
+37.025,
+7.999,
+68.91
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_1/Door_Package_1/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"84BA9D77"
+],
+"init": 0,
+"pos": [
+37.025,
+7.999,
+68.91
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_1/Door_Package_1/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"B5B672E7"
+],
+"init": -1,
+"pos": [
+37.025,
+7.999,
+68.91
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_1/Door_Package_1/Door_Mechanism_Back/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"FD3E446E"
+],
+"init": 0,
+"pos": [
+36.973,
+7.999,
+68.911
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_1/Door_Package_1/Door_Mechanism_Back/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"C34CCC23"
+],
+"init": -1,
+"pos": [
+36.973,
+7.999,
+68.911
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers/Door_Package_1/IsPowered",
+"family": "DOOR_PACKAGE",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"1EAC0E52",
+"B987EF95"
+],
+"init": -1,
+"pos": [
+2.939,
+-3.985,
+38.403
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers/Door_Package_1/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"334C6355"
+],
+"init": 0,
+"pos": [
+2.939,
+-3.985,
+38.403
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers/Door_Package_1/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"E3CAE325"
+],
+"init": -1,
+"pos": [
+2.939,
+-3.984,
+38.403
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers/Door_Package_1/Door_Mechanism_Back/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"6854C7A0"
+],
+"init": 0,
+"pos": [
+2.991,
+-3.985,
+38.402
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers/Door_Package_1/Door_Mechanism_Back/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"4FB3D7B4"
+],
+"init": -1,
+"pos": [
+2.991,
+-3.984,
+38.402
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers01/Door_Package_1/IsPowered",
+"family": "DOOR_PACKAGE",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"1EAC0E52",
+"F7F6C57F"
+],
+"init": -1,
+"pos": [
+-7.308,
+-3.985,
+38.404
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers01/Door_Package_1/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"762641DF"
+],
+"init": 0,
+"pos": [
+-7.308,
+-3.985,
+38.404
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers01/Door_Package_1/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"F9CB7E57"
+],
+"init": -1,
+"pos": [
+-7.308,
+-3.984,
+38.404
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers01/Door_Package_1/Door_Mechanism_Back/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"55E765C4"
+],
+"init": 0,
+"pos": [
+-7.256,
+-3.985,
+38.403
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers01/Door_Package_1/Door_Mechanism_Back/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"D50D4571"
+],
+"init": -1,
+"pos": [
+-7.256,
+-3.984,
+38.403
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers03/Door_Package_1/IsPowered",
+"family": "DOOR_PACKAGE",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"1EAC0E52",
+"8E4A3CC5"
+],
+"init": -1,
+"pos": [
+-3.689,
+-3.985,
+52.409
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers03/Door_Package_1/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"1036E7DC"
+],
+"init": 0,
+"pos": [
+-3.689,
+-3.985,
+52.409
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers03/Door_Package_1/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"D1F930DF"
+],
+"init": -1,
+"pos": [
+-3.689,
+-3.984,
+52.409
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers03/Door_Package_1/Door_Mechanism_Back/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"1EFAE52E"
+],
+"init": 0,
+"pos": [
+-3.741,
+-3.985,
+52.41
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers03/Door_Package_1/Door_Mechanism_Back/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"227BEB32"
+],
+"init": -1,
+"pos": [
+-3.741,
+-3.984,
+52.411
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers03/Door_Package_1/IsPowered",
+"family": "DOOR_PACKAGE",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"1EAC0E52",
+"59D24C6E"
+],
+"init": -1,
+"pos": [
+6.558,
+-3.985,
+52.409
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers03/Door_Package_1/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"7438DCDD"
+],
+"init": 0,
+"pos": [
+6.558,
+-3.985,
+52.409
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers03/Door_Package_1/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"14357E34"
+],
+"init": -1,
+"pos": [
+6.558,
+-3.984,
+52.409
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers03/Door_Package_1/Door_Mechanism_Back/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"C78F201A"
+],
+"init": 0,
+"pos": [
+6.506,
+-3.985,
+52.41
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers03/Door_Package_1/Door_Mechanism_Back/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"143DBF29"
+],
+"init": -1,
+"pos": [
+6.506,
+-3.984,
+52.411
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Lift_logic_2/IsPowered",
+"family": "LIFT_LOGIC",
+"name": "IsPowered",
+"type": "VariableBool",
+"key": [
+"93852783",
+"AA7DAB9D"
+],
+"init": -1,
+"pos": [
+-35.729,
+0.491,
+71.161
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Lift_logic_1/IsPowered",
+"family": "LIFT_LOGIC",
+"name": "IsPowered",
+"type": "VariableBool",
+"key": [
+"93852783",
+"70333B8D"
+],
+"init": -1,
+"pos": [
+32.247,
+-0.49,
+70.176
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Lift_logic_3/IsPowered",
+"family": "LIFT_LOGIC",
+"name": "IsPowered",
+"type": "VariableBool",
+"key": [
+"93852783",
+"5B5FE7B0"
+],
+"init": -1,
+"pos": [
+-25.473,
+0.498,
+68.66
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/CCTV_Camera_Passive_1/IsEnabled",
+"family": "CCTV_CAMERA_PASSIVE",
+"name": "IsEnabled",
+"type": "LogicSwitch",
+"key": [
+"F9A29977",
+"D52ED4FE"
+],
+"init": 1,
+"pos": [
+-37.463,
+2.821,
+57.52
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/CCTV_Camera_Passive_2/IsEnabled",
+"family": "CCTV_CAMERA_PASSIVE",
+"name": "IsEnabled",
+"type": "LogicSwitch",
+"key": [
+"F9A29977",
+"65E0F962"
+],
+"init": 1,
+"pos": [
+-34.27,
+3.13,
+68.412
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/CCTV_Camera_Passive_3/IsEnabled",
+"family": "CCTV_CAMERA_PASSIVE",
+"name": "IsEnabled",
+"type": "LogicSwitch",
+"key": [
+"F9A29977",
+"A8F2A2CD"
+],
+"init": 1,
+"pos": [
+-42.743,
+2.782,
+46.876
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_C_1/Door_Package_1/IsPowered",
+"family": "DOOR_PACKAGE",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"1EAC0E52",
+"C999DFEB"
+],
+"init": -1,
+"pos": [
+-67.742,
+-0.499,
+26.142
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_C_1/Door_Package_1/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"1173CBA3"
+],
+"init": 0,
+"pos": [
+-67.742,
+-0.499,
+26.142
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_C_1/Door_Package_1/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"1004CE36"
+],
+"init": -1,
+"pos": [
+-67.742,
+-0.499,
+26.142
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_C_1/Door_Package_1/Door_Mechanism_Back/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"1D610DAA"
+],
+"init": 0,
+"pos": [
+-67.741,
+-0.499,
+26.194
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_SML_C_1/Door_Package_1/Door_Mechanism_Back/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"C4032AA4"
+],
+"init": -1,
+"pos": [
+-67.741,
+-0.499,
+26.194
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Boombox/Boombox/IsOn",
+"family": "BOOMBOX",
+"name": "IsOn",
+"type": "VariableBool",
+"key": [
+"FFED9308",
+"47B265C7"
+],
+"init": -1,
+"pos": [
+48.39,
+9.599,
+73.881
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_MED_SCI_1/Door_Package_1/IsPowered",
+"family": "DOOR_PACKAGE",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"1EAC0E52",
+"39DD5DE3"
+],
+"init": -1,
+"pos": [
+42.252,
+-0.5,
+45.395
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_MED_SCI_1/Door_Package_1/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"CC926607"
+],
+"init": 0,
+"pos": [
+42.252,
+-0.5,
+45.395
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_MED_SCI_1/Door_Package_1/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"9EF2A61A"
+],
+"init": -1,
+"pos": [
+42.252,
+-0.5,
+45.395
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_MED_SCI_1/Door_Package_1/Door_Mechanism_Back/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"3A262C2C"
+],
+"init": 0,
+"pos": [
+42.253,
+-0.5,
+45.447
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_MED_SCI_1/Door_Package_1/Door_Mechanism_Back/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"53D5E6A7"
+],
+"init": -1,
+"pos": [
+42.253,
+-0.5,
+45.447
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_MED_SCI_1/Door_Package_1/IsPowered",
+"family": "DOOR_PACKAGE",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"1EAC0E52",
+"0A5E3E68"
+],
+"init": -1,
+"pos": [
+-14.76,
+-4.512,
+48.954
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_MED_SCI_1/Door_Package_1/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"8958DF69"
+],
+"init": 0,
+"pos": [
+-14.76,
+-4.512,
+48.954
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_MED_SCI_1/Door_Package_1/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"99DE8840"
+],
+"init": -1,
+"pos": [
+-14.76,
+-4.512,
+48.953
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_MED_SCI_1/Door_Package_1/Door_Mechanism_Back/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"BA780BBB"
+],
+"init": 0,
+"pos": [
+-14.761,
+-4.512,
+48.902
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_MED_SCI_1/Door_Package_1/Door_Mechanism_Back/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"919516A0"
+],
+"init": -1,
+"pos": [
+-14.761,
+-4.512,
+48.902
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_MED_SCI_2/Door_Package_1/IsPowered",
+"family": "DOOR_PACKAGE",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"1EAC0E52",
+"222DFDB7"
+],
+"init": -1,
+"pos": [
+-25.767,
+-0.521,
+48.954
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_MED_SCI_2/Door_Package_1/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"011DD438"
+],
+"init": 0,
+"pos": [
+-25.767,
+-0.521,
+48.954
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_MED_SCI_2/Door_Package_1/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"2DB6A74D"
+],
+"init": -1,
+"pos": [
+-25.767,
+-0.521,
+48.953
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_MED_SCI_2/Door_Package_1/Door_Mechanism_Back/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"DD240E80"
+],
+"init": 0,
+"pos": [
+-25.768,
+-0.521,
+48.902
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_MED_SCI_2/Door_Package_1/Door_Mechanism_Back/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"1BBEB3F6"
+],
+"init": -1,
+"pos": [
+-25.768,
+-0.521,
+48.902
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_IntoTaylorScene/Door_Package_1/IsPowered",
+"family": "DOOR_PACKAGE",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"1EAC0E52",
+"B2971959"
+],
+"init": -1,
+"pos": [
+-14.76,
+-4.512,
+41.917
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_IntoTaylorScene/Door_Package_1/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"EA65F85D"
+],
+"init": 0,
+"pos": [
+-14.76,
+-4.512,
+41.917
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_IntoTaylorScene/Door_Package_1/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"06B6635A"
+],
+"init": -1,
+"pos": [
+-14.76,
+-4.512,
+41.917
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_IntoTaylorScene/Door_Package_1/Door_Mechanism_Back/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"38B81A5D"
+],
+"init": 0,
+"pos": [
+-14.761,
+-4.512,
+41.865
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_IntoTaylorScene/Door_Package_1/Door_Mechanism_Back/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"607A56A5"
+],
+"init": -1,
+"pos": [
+-14.761,
+-4.512,
+41.865
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_MED_SCI_3/Door_Package_1/IsPowered",
+"family": "DOOR_PACKAGE",
+"name": "IsPowered",
+"type": "LogicSwitch",
+"key": [
+"1EAC0E52",
+"CC52AFD0"
+],
+"init": -1,
+"pos": [
+-39.735,
+-0.492,
+52.648
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_MED_SCI_3/Door_Package_1/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"5BC8AA21"
+],
+"init": 0,
+"pos": [
+-39.735,
+-0.492,
+52.648
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_MED_SCI_3/Door_Package_1/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"23F22448"
+],
+"init": -1,
+"pos": [
+-39.735,
+-0.492,
+52.648
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_MED_SCI_3/Door_Package_1/Door_Mechanism_Back/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"FE5EC793"
+],
+"init": 0,
+"pos": [
+-39.787,
+-0.492,
+52.649
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Door_MED_SCI_3/Door_Package_1/Door_Mechanism_Back/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"7D3C9DCE"
+],
+"init": -1,
+"pos": [
+-39.787,
+-0.492,
+52.649
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Wall_D_02/Manual_B/Wall_Control_Package_1/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"6A8BC24C"
+],
+"init": 0,
+"pos": [
+29.064,
+8.498,
+70.217
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Wall_D_02/Manual_B/Wall_Control_Package_1/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"5A21645B"
+],
+"init": -1,
+"pos": [
+29.064,
+8.498,
+70.217
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Wall_D_02/Wall_Control_Package_1/Door_Mechanism_Front/IsCuttingCompleted",
+"family": "DOOR_MECHANISM",
+"name": "IsCuttingCompleted",
+"type": "LogicSwitch",
+"key": [
+"26DBCE33",
+"AE9A8894"
+],
+"init": 0,
+"pos": [
+29.071,
+8.368,
+70.217
+]
+},
+{
+"id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Wall_D_02/Wall_Control_Package_1/Door_Mechanism_Front/CuttingPanel_Small/HasBeenCut",
+"family": "CUTTINGPANEL_SMALL",
+"name": "HasBeenCut",
+"type": "VariableBool",
+"key": [
+"9B437B6F",
+"1EC3F123"
+],
+"init": -1,
+"pos": [
+29.071,
+8.368,
+70.217
+]
+}
+],
+"prog": [
+{
+"id": "MISSIONS_SciHub_1/M12_Pt01/SetPrimaryObjective_1",
+"type": "SetPrimaryObjective",
+"key": [
+"D053FA57",
+"2FB7CD5F"
+],
+"params": {
+"title": "S()",
+"show_message": "B(False)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/M12_Pt01/SetPrimaryObjective_3",
+"type": "SetPrimaryObjective",
+"key": [
+"A92EEF07",
+"2FB7CD5F"
+],
+"params": {
+"title": "S()",
+"show_message": "B(False)",
+"trigger": "F(5)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/M12_Pt01/SetPrimaryObjective_4",
+"type": "SetPrimaryObjective",
+"key": [
+"6D96688C",
+"2FB7CD5F"
+],
+"params": {
+"title": "S()",
+"show_message": "B(False)",
+"trigger": "F(0.5)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/M12_Pt01/UpdateSubObj_7_BackToStation",
+"type": "UpdateSubObjective",
+"key": [
+"F5A70BDE",
+"2FB7CD5F"
+],
+"params": {
+"show_message": "B(False)",
+"slot_number": "I(7)",
+"trigger": "F(1)",
+"clear_objective": "B(True)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/M12_Pt01/Update_SubObj_5_SecurityLockdown",
+"type": "UpdateSubObjective",
+"key": [
+"B12A69E8",
+"2FB7CD5F"
+],
+"params": {
+"show_message": "B(False)",
+"slot_number": "I(5)",
+"trigger": "F(1)",
+"clear_objective": "B(True)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/M12_Pt01/UpdateSubObjective_1_BackToTaylor",
+"type": "UpdateSubObjective",
+"key": [
+"02B7E701",
+"2FB7CD5F"
+],
+"params": {
+"show_message": "B(False)",
+"slot_number": "I(1)",
+"clear_objective": "B(True)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/M12_Pt01/UpdateSubObjective_2_GetToCentre",
+"type": "UpdateSubObjective",
+"key": [
+"24052112",
+"2FB7CD5F"
+],
+"params": {
+"show_message": "B(False)",
+"slot_number": "I(2)",
+"clear_objective": "B(True)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/M12_Pt01/Update_SubObj_3_ConsoleBroken",
+"type": "UpdateSubObjective",
+"key": [
+"A2B99E5E",
+"2FB7CD5F"
+],
+"params": {
+"show_message": "B(False)",
+"slot_number": "I(3)",
+"trigger": "F(1)",
+"clear_objective": "B(True)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/M12_Pt01/Update_SubObj_4_BackupPower",
+"type": "UpdateSubObjective",
+"key": [
+"59216386",
+"2FB7CD5F"
+],
+"params": {
+"show_message": "B(False)",
+"slot_number": "I(4)",
+"clear_objective": "B(True)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/M12_Pt01/UpdateSubObj_6_ActivateTransit",
+"type": "UpdateSubObjective",
+"key": [
+"89B8EB82",
+"2FB7CD5F"
+],
+"params": {
+"show_message": "B(False)",
+"slot_number": "I(6)",
+"trigger": "F(1)",
+"clear_objective": "B(True)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/M12_Pt01/UpdateSubObj_8_UseTrain",
+"type": "UpdateSubObjective",
+"key": [
+"4E02524A",
+"2FB7CD5F"
+],
+"params": {
+"show_message": "B(False)",
+"slot_number": "I(8)",
+"trigger": "F(0)",
+"clear_objective": "B(True)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/M12_Pt01/SetSubObjective_1_BackToTaylor",
+"type": "SetSubObjective",
+"key": [
+"7E3606E1",
+"2FB7CD5F"
+],
+"params": {
+"title": "S()",
+"objective_type": "E(SUB_OBJECTIVE_TYPE:1)",
+"slot_number": "I(1)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/M12_Pt01/SetSubObj_6_ActivateTransit",
+"type": "SetSubObjective",
+"key": [
+"9EC0BBEC",
+"2FB7CD5F"
+],
+"params": {
+"title": "S()",
+"objective_type": "E(SUB_OBJECTIVE_TYPE:1)",
+"slot_number": "I(6)",
+"trigger": "F(0.5)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/M12_Pt01/SetSubObjective_2_GetToControl",
+"type": "SetSubObjective",
+"key": [
+"8181EF0F",
+"2FB7CD5F"
+],
+"params": {
+"title": "S()",
+"objective_type": "E(SUB_OBJECTIVE_TYPE:1)",
+"slot_number": "I(2)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/M12_Pt01/SetSubObjective_3_UseMainConsole",
+"type": "SetSubObjective",
+"key": [
+"592D1365",
+"2FB7CD5F"
+],
+"params": {
+"title": "S()",
+"objective_type": "E(SUB_OBJECTIVE_TYPE:1)",
+"slot_number": "I(3)",
+"trigger": "F(0.5)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/M12_Pt01/SetSubObj_4_BackupPower",
+"type": "SetSubObjective",
+"key": [
+"7AAE6695",
+"2FB7CD5F"
+],
+"params": {
+"title": "S()",
+"show_message": "B(False)",
+"objective_type": "E(SUB_OBJECTIVE_TYPE:1)",
+"slot_number": "I(4)",
+"trigger": "F(0.5)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/M12_Pt01/SetSubObj_5_SecurityLockdown",
+"type": "SetSubObjective",
+"key": [
+"26FD2E5E",
+"2FB7CD5F"
+],
+"params": {
+"title": "S()",
+"show_message": "B(False)",
+"objective_type": "E(SUB_OBJECTIVE_TYPE:1)",
+"slot_number": "I(5)",
+"trigger": "F(0.5)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/M12_Pt01/SetSubObjective_7_BackToStation",
+"type": "SetSubObjective",
+"key": [
+"44C02058",
+"2FB7CD5F"
+],
+"params": {
+"title": "S()",
+"objective_type": "E(SUB_OBJECTIVE_TYPE:1)",
+"slot_number": "I(7)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/M12_Pt01/SetSubObjective_8_TakeTrain",
+"type": "SetSubObjective",
+"key": [
+"D248BD93",
+"2FB7CD5F"
+],
+"params": {
+"title": "S()",
+"objective_type": "E(SUB_OBJECTIVE_TYPE:1)",
+"slot_number": "I(8)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/MissionComplete_M09_Pt01/ClearSubObjective_1",
+"type": "ClearSubObjective",
+"key": [
+"E609F591",
+"62CCBBA7"
+],
+"params": {}
+},
+{
+"id": "MISSIONS_SciHub_1/MissionComplete_M09_Pt01/ClearSubObjective_2",
+"type": "ClearSubObjective",
+"key": [
+"1638DAB3",
+"62CCBBA7"
+],
+"params": {
+"slot_number": "I(1)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/MissionComplete_M09_Pt01/ClearSubObjective_3",
+"type": "ClearSubObjective",
+"key": [
+"1CBA8742",
+"62CCBBA7"
+],
+"params": {
+"slot_number": "I(2)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/MissionComplete_M09_Pt01/ClearSubObjective_4",
+"type": "ClearSubObjective",
+"key": [
+"22538FB7",
+"62CCBBA7"
+],
+"params": {
+"slot_number": "I(3)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/MissionComplete_M09_Pt01/ClearPrimaryObjective_1",
+"type": "ClearPrimaryObjective",
+"key": [
+"74B3F265",
+"62CCBBA7"
+],
+"params": {}
+},
+{
+"id": "MISSIONS_SciHub_1/MissionComplete_M27Pt_1/ClearSubObjective_1",
+"type": "ClearSubObjective",
+"key": [
+"E609F591",
+"57AE8C85"
+],
+"params": {}
+},
+{
+"id": "MISSIONS_SciHub_1/MissionComplete_M27Pt_1/ClearSubObjective_2",
+"type": "ClearSubObjective",
+"key": [
+"1638DAB3",
+"57AE8C85"
+],
+"params": {
+"slot_number": "I(1)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/MissionComplete_M27Pt_1/ClearSubObjective_3",
+"type": "ClearSubObjective",
+"key": [
+"1CBA8742",
+"57AE8C85"
+],
+"params": {
+"slot_number": "I(2)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/MissionComplete_M27Pt_1/ClearSubObjective_4",
+"type": "ClearSubObjective",
+"key": [
+"22538FB7",
+"57AE8C85"
+],
+"params": {
+"slot_number": "I(3)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/MissionComplete_M27Pt_1/ClearPrimaryObjective_1",
+"type": "ClearPrimaryObjective",
+"key": [
+"74B3F265",
+"57AE8C85"
+],
+"params": {}
+},
+{
+"id": "MISSIONS_SciHub_1/MissionComplete_M12_Pt01/ClearSubObjective_1",
+"type": "ClearSubObjective",
+"key": [
+"E609F591",
+"0F998327"
+],
+"params": {}
+},
+{
+"id": "MISSIONS_SciHub_1/MissionComplete_M12_Pt01/ClearSubObjective_2",
+"type": "ClearSubObjective",
+"key": [
+"1638DAB3",
+"0F998327"
+],
+"params": {
+"slot_number": "I(1)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/MissionComplete_M12_Pt01/ClearSubObjective_3",
+"type": "ClearSubObjective",
+"key": [
+"1CBA8742",
+"0F998327"
+],
+"params": {
+"slot_number": "I(2)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/MissionComplete_M12_Pt01/ClearSubObjective_4",
+"type": "ClearSubObjective",
+"key": [
+"22538FB7",
+"0F998327"
+],
+"params": {
+"slot_number": "I(3)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/MissionComplete_M12_Pt01/ClearPrimaryObjective_1",
+"type": "ClearPrimaryObjective",
+"key": [
+"74B3F265",
+"0F998327"
+],
+"params": {}
+},
+{
+"id": "MISSIONS_SciHub_1/MissionComplete_M21Pt_1/ClearSubObjective_1",
+"type": "ClearSubObjective",
+"key": [
+"E609F591",
+"72CE3427"
+],
+"params": {}
+},
+{
+"id": "MISSIONS_SciHub_1/MissionComplete_M21Pt_1/ClearSubObjective_2",
+"type": "ClearSubObjective",
+"key": [
+"1638DAB3",
+"72CE3427"
+],
+"params": {
+"slot_number": "I(1)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/MissionComplete_M21Pt_1/ClearSubObjective_3",
+"type": "ClearSubObjective",
+"key": [
+"1CBA8742",
+"72CE3427"
+],
+"params": {
+"slot_number": "I(2)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/MissionComplete_M21Pt_1/ClearSubObjective_4",
+"type": "ClearSubObjective",
+"key": [
+"22538FB7",
+"72CE3427"
+],
+"params": {
+"slot_number": "I(3)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/MissionComplete_M21Pt_1/ClearPrimaryObjective_1",
+"type": "ClearPrimaryObjective",
+"key": [
+"74B3F265",
+"72CE3427"
+],
+"params": {}
+},
+{
+"id": "MISSIONS_SciHub_1/M21_Pt01/find sams",
+"type": "SetPrimaryObjective",
+"key": [
+"97175B37",
+"6C988426"
+],
+"params": {
+"title": "S(A1_OBJ_M21_4214)",
+"additional_info": "S(A1_OBJ_M21_4199)",
+"trigger": "F(2)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/M21_Pt01/ClearSubObjective_2",
+"type": "ClearSubObjective",
+"key": [
+"93CD4201",
+"6C988426"
+],
+"params": {}
+},
+{
+"id": "MISSIONS_SciHub_1/M21_Pt01/SetSubObjective_2",
+"type": "SetSubObjective",
+"key": [
+"D64A1E13",
+"6C988426"
+],
+"params": {
+"title": "S(A1_OBJ_M21_4551)",
+"map_description": "S(A1_OBJ_M21_4551)",
+"objective_type": "E(SUB_OBJECTIVE_TYPE:1)",
+"trigger": "F(5)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/M09_Pt01/SetPrimaryObjective_1_HelpTaylor",
+"type": "SetPrimaryObjective",
+"key": [
+"C1686A70",
+"D9583E71"
+],
+"params": {
+"title": "S(A1_OBJ_M09_3514)",
+"show_message": "B(False)",
+"additional_info": "S(A1_OBJ_M09_9616)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/M09_Pt01/SetPrimaryObjective_2_Taylor",
+"type": "SetPrimaryObjective",
+"key": [
+"52329EB3",
+"D9583E71"
+],
+"params": {
+"title": "S(A1_OBJ_M09_7891)",
+"show_message": "B(False)",
+"additional_info": "S(A1_OBJ_M09_1655)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/M09_Pt01/ClearSubObjective_1",
+"type": "ClearSubObjective",
+"key": [
+"8066E1FE",
+"D9583E71"
+],
+"params": {
+"slot_number": "I(0)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/M09_Pt01/SetSubObjective_1_Taylor",
+"type": "SetSubObjective",
+"key": [
+"C8334577",
+"D9583E71"
+],
+"params": {
+"title": "S(A1_OBJ_M09_3514)",
+"map_description": "S(A1_OBJ_M09_3514)",
+"objective_type": "E(SUB_OBJECTIVE_TYPE:3)",
+"slot_number": "I(0)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/M09_Pt01/SetSubObjective_2_Hospital",
+"type": "SetSubObjective",
+"key": [
+"C6B99B65",
+"D9583E71"
+],
+"params": {
+"title": "S(A1_OBJ_M09_0001)",
+"map_description": "S(A1_OBJ_M09_0001)",
+"show_message": "B(False)",
+"objective_type": "E(SUB_OBJECTIVE_TYPE:4)",
+"trigger": "F(0)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/M09_Pt01/ClearPrimaryObjective_1",
+"type": "ClearPrimaryObjective",
+"key": [
+"62A83025",
+"D9583E71"
+],
+"params": {}
+},
+{
+"id": "MISSIONS_SciHub_1/M27_Pt01_1/SetPrimaryObjective_2",
+"type": "SetPrimaryObjective",
+"key": [
+"5B89819D",
+"A7F65A81"
+],
+"params": {
+"title": "S(A1_OBJ_M27_4958)",
+"additional_info": "S(A1_OBJ_M27_6815)"
+}
+},
+{
+"id": "MISSIONS_SciHub_1/M27_Pt01_1/SetSubObjective_1",
+"type": "SetSubObjective",
+"key": [
+"609EC7C2",
+"A7F65A81"
+],
+"params": {
+"title": "S(A1_OBJ_M27_4958)",
+"map_description": "S()",
+"show_message": "B(False)",
+"objective_type": "E(SUB_OBJECTIVE_TYPE:1)"
+}
+}
+],
+"scripts": [
+{
+"id": "PlayerTriggerBox_5>VariableBool_3.set_true",
+"key": [
+"C4563EC0",
+"D9583E71"
+],
+"input": "set_true",
+"source": "PlayerTriggerBox_5",
+"before": [
+{
+"name": "PlayerTriggerBox_5",
+"key": [
+"F011AAB8",
+"D9583E71"
+],
+"input": "disable"
+}
+],
+"host_only": false,
+"presence": "LogicGateAnd_1",
+"once": true
+},
+{
+"id": "Taylor_and_Samuels.start",
+"key": [
+"405A6D53",
+"D9583E71"
+],
+"input": "start",
+"source": "native chain",
+"before": [],
+"host_only": true,
+"alien_s": 0.0
+},
+{
+"id": "TriggerCameraViewCone_1.enter>LogicDelay_10.trigger",
+"key": [
+"51C6B0D0",
+"D9583E71"
+],
+"input": "trigger",
+"source": "TriggerCameraViewCone_1",
+"before": [],
+"host_only": false,
+"kind": "player_cond",
+"phase": "M09"
+},
+{
+"id": "MoviePlayer_1.trigger",
+"key": [
+"1B7FA82F",
+"2FB7CD5F"
+],
+"input": "trigger",
+"source": "movie",
+"before": [
+{
+"name": "Trigger_CutsceneStart",
+"key": [
+"DA6F53E0",
+"2FB7CD5F"
+],
+"input": "disable"
+}
+],
+"host_only": false,
+"kind": "movie_start",
+"phase": "M12",
+"consume": [
+"Trigger_CutsceneStart"
+],
+"once": true,
+"s109b_enable_once": true
+},
+{
+"id": "CMD_GoTo_1.succeeded>NPC_ForceNextJob_2.apply_start",
+"key": [
+"654456C9",
+"2FB7CD5F"
+],
+"input": "apply_start",
+"source": "CMD_GoTo_1",
+"before": [
+{
+"name": "CHR_SetMood_4",
+"key": [
+"8D18424C",
+"D9583E71"
+],
+"input": "trigger"
+}
+],
+"host_only": true,
+"kind": "event_chain",
+"phase": "M12",
+"s106": true,
+"s108_merged": [
+"CHR_SetMood_4.trigger"
+],
+"s108_npc_host": true
+},
+{
+"id": "CMD_GoTo_10.succeeded>NPC_ForceNextJob_1.apply_start",
+"key": [
+"B0FB05F6",
+"2FB7CD5F"
+],
+"input": "apply_start",
+"source": "CMD_GoTo_10",
+"before": [],
+"host_only": true,
+"kind": "event_chain",
+"phase": "M12",
+"s106": true,
+"s108_npc_host": true
+},
+{
+"id": "CMD_GoTo_11.succeeded>NPC_ForceNextJob_4.apply_start",
+"key": [
+"CB44A1AC",
+"2FB7CD5F"
+],
+"input": "apply_start",
+"source": "CMD_GoTo_11",
+"before": [],
+"host_only": true,
+"kind": "event_chain",
+"phase": "M12",
+"s106": true,
+"s108_npc_host": true
+},
+{
+"id": "CMD_GoTo_14.succeeded>NPC_ForceNextJob_5.apply_start",
+"key": [
+"540E91AF",
+"2FB7CD5F"
+],
+"input": "apply_start",
+"source": "CMD_GoTo_14",
+"before": [],
+"host_only": true,
+"kind": "event_chain",
+"phase": "M12",
+"s106": true,
+"s108_npc_host": true
+},
+{
+"id": "CMD_GoTo_5.succeeded>NPC_ForceNextJob_3.apply_start",
+"key": [
+"86C99268",
+"2FB7CD5F"
+],
+"input": "apply_start",
+"source": "CMD_GoTo_5",
+"before": [],
+"host_only": true,
+"kind": "event_chain",
+"phase": "M12",
+"s106": true,
+"s108_npc_host": true
+},
+{
+"id": "Door_SML_1.finished_opening>TriggerBindCharacter_14.trigger",
+"key": [
+"199C377C",
+"2FB7CD5F"
+],
+"input": "trigger",
+"source": "Door_SML_1",
+"before": [],
+"host_only": false,
+"kind": "event_chain",
+"phase": "M12",
+"s106": true
+},
+{
+"id": "NPC_Aggression_Monitor_1.on_aggressive>h_BanditsGetsAgressive.trigger",
+"key": [
+"D61ED31B",
+"2FB7CD5F"
+],
+"input": "trigger",
+"source": "NPC_Aggression_Monitor_1",
+"before": [],
+"host_only": true,
+"kind": "event_chain",
+"phase": "M12",
+"s106": true,
+"s108_npc_host": true
+},
+{
+"id": "Suicide_Barriers01.call_succeeded>LogicDelay_Checkpoint2.trigger",
+"key": [
+"D7010187",
+"2FB7CD5F"
+],
+"input": "trigger",
+"source": "Suicide_Barriers01",
+"before": [],
+"host_only": false,
+"kind": "event_chain",
+"phase": "M12",
+"s106": true
+},
+{
+"id": "TASK_Search_ControlCentre_1.task_started>LogicGate_2.trigger",
+"key": [
+"C8E1B020",
+"2FB7CD5F"
+],
+"input": "trigger",
+"source": "TASK_Search_ControlCentre_1",
+"before": [],
+"host_only": true,
+"kind": "event_chain",
+"phase": "M12",
+"s106": true,
+"s108_npc_host": true
+},
+{
+"id": "TASK_Search_ControlCentre_2.task_started>LogicGate_1.trigger",
+"key": [
+"24408AE1",
+"2FB7CD5F"
+],
+"input": "trigger",
+"source": "TASK_Search_ControlCentre_2",
+"before": [],
+"host_only": true,
+"kind": "event_chain",
+"phase": "M12",
+"s106": true,
+"s108_npc_host": true
+},
+{
+"id": "TASK_Search_ControlCentre_3.task_started>LogicGate_3.trigger",
+"key": [
+"AD139049",
+"2FB7CD5F"
+],
+"input": "trigger",
+"source": "TASK_Search_ControlCentre_3",
+"before": [],
+"host_only": true,
+"kind": "event_chain",
+"phase": "M12",
+"s106": true,
+"s108_npc_host": true
+},
+{
+"id": "TASK_Search_ControlCentre_5.task_started>LogicGate_4.trigger",
+"key": [
+"E623C07A",
+"2FB7CD5F"
+],
+"input": "trigger",
+"source": "TASK_Search_ControlCentre_5",
+"before": [],
+"host_only": true,
+"kind": "event_chain",
+"phase": "M12",
+"s106": true,
+"s108_npc_host": true
+},
+{
+"id": "Use_Keyboard_SecurityTerminal.AnimFinished>TerminalUsedToUnlockControlConsole.trigger",
+"key": [
+"458B1413",
+"2FB7CD5F"
+],
+"input": "trigger",
+"source": "Use_Keyboard_SecurityTerminal",
+"before": [],
+"host_only": false,
+"kind": "event_chain",
+"phase": "M12",
+"s106": true,
+"repeat": true
+},
+{
+"id": "Use_Keyboard_TransitMainConsole.AnimFinished>LogicGate_IsConsoleFixed.trigger",
+"key": [
+"6EC8CEC2",
+"2FB7CD5F"
+],
+"input": "trigger",
+"source": "Use_Keyboard_TransitMainConsole",
+"before": [],
+"host_only": false,
+"kind": "event_chain",
+"phase": "M12",
+"s106": true,
+"repeat": true
+},
+{
+"id": "Wall_Control_Package_1.Unlocked>TerminalPowered.trigger",
+"key": [
+"3AB56AF7",
+"2FB7CD5F"
+],
+"input": "trigger",
+"source": "Wall_Control_Package_1",
+"before": [],
+"host_only": false,
+"kind": "event_chain",
+"phase": "M12",
+"s106": true
+},
+{
+"id": "Trigger_DialogueBeforeCutscene>h_DialogueBeforeCutscene.trigger",
+"key": [
+"8DD5D4FF",
+"2FB7CD5F"
+],
+"input": "trigger",
+"source": "Trigger_DialogueBeforeCutscene",
+"before": [
+{
+"name": "Trigger_DialogueBeforeCutscene",
+"key": [
+"F98F6AF1",
+"2FB7CD5F"
+],
+"input": "disable"
+}
+],
+"host_only": false,
+"kind": "volume_chain",
+"phase": "M12",
+"s106": true,
+"once": true
+},
+{
+"id": "Trigger_EnterControlRoom>LogicDelay_ControlCentreCheckpoint.trigger",
+"key": [
+"73DA9619",
+"2FB7CD5F"
+],
+"input": "trigger",
+"source": "Trigger_EnterControlRoom",
+"before": [],
+"host_only": false,
+"kind": "volume_chain",
+"phase": "M12",
+"s106": true,
+"once": true,
+"s109_keep_volume": true
+},
+{
+"id": "Trigger_ReturnToStation>h_RipleyBackAtTransitStation.trigger",
+"key": [
+"8EFBBC1E",
+"2FB7CD5F"
+],
+"input": "trigger",
+"source": "Trigger_ReturnToStation",
+"before": [
+{
+"name": "NPC_Bandit_A",
+"key": [
+"1AC81E57",
+"2FB7CD5F"
+],
+"input": "spawn_npc"
+},
+{
+"name": "NPC_Bandit_B",
+"key": [
+"7324CFBB",
+"2FB7CD5F"
+],
+"input": "spawn_npc"
+},
+{
+"name": "NPC_Bandit_C",
+"key": [
+"1D6B1EDD",
+"2FB7CD5F"
+],
+"input": "spawn_npc"
+},
+{
+"name": "NPC_Bandit_D",
+"key": [
+"5C139BDC",
+"2FB7CD5F"
+],
+"input": "spawn_npc"
+},
+{
+"name": "Trigger_ReturnToStation",
+"key": [
+"A1F0D62A",
+"2FB7CD5F"
+],
+"input": "disable"
+}
+],
+"host_only": false,
+"kind": "volume_chain",
+"phase": "M12",
+"s106": true,
+"s108_merged": [
+"NPC_Bandit_A.spawn_npc",
+"NPC_Bandit_B.spawn_npc",
+"NPC_Bandit_C.spawn_npc",
+"NPC_Bandit_D.spawn_npc"
+],
+"once": true
+},
+{
+"id": "Trigger_RicardoChat>Speech_Ric_A1_M1201_RIC_0040.start",
+"key": [
+"5E0A88CA",
+"2FB7CD5F"
+],
+"input": "start",
+"source": "Trigger_RicardoChat",
+"before": [
+{
+"name": "Trigger_RicardoChat",
+"key": [
+"8B416DDB",
+"2FB7CD5F"
+],
+"input": "disable"
+}
+],
+"host_only": false,
+"kind": "volume_chain",
+"phase": "M12",
+"s106": true,
+"once": true
+},
+{
+"id": "Trigger_SamuelsChat>Speech_Sam_A1_M1201_SAM_0110.start",
+"key": [
+"DD209DE1",
+"2FB7CD5F"
+],
+"input": "start",
+"source": "Trigger_SamuelsChat",
+"before": [
+{
+"name": "Trigger_SamuelsChat",
+"key": [
+"A6A4D4F0",
+"2FB7CD5F"
+],
+"input": "disable"
+}
+],
+"host_only": false,
+"kind": "volume_chain",
+"phase": "M12",
+"s106": true,
+"once": true
+},
+{
+"id": "Trigger_VentCollapse>h_RadioChatInVents.trigger",
+"key": [
+"FB801AEF",
+"2FB7CD5F"
+],
+"input": "trigger",
+"source": "Trigger_VentCollapse",
+"before": [
+{
+"name": "Trigger_VentCollapse",
+"key": [
+"985E7C30",
+"2FB7CD5F"
+],
+"input": "disable"
+}
+],
+"host_only": false,
+"kind": "volume_chain",
+"phase": "M12",
+"s106": true,
+"once": true
+},
+{
+"id": "CMD_GoTo_1.command_started>A1_M0901_CutsceneReplacementpartALT.start",
+"key": [
+"426C3BAB",
+"D9583E71"
+],
+"input": "start",
+"source": "CMD_GoTo_1",
+"before": [],
+"host_only": true,
+"kind": "event_chain",
+"phase": "M09",
+"s106": true,
+"s108_npc_host": true,
+"s112_actor": "7B005054",
+"s112_src": "cmd"
+},
+{
+"id": "CMD_GoTo_1.succeeded>CHR_SetMood_4.trigger",
+"key": [
+"8D18424C",
+"D9583E71"
+],
+"input": "trigger",
+"source": "CMD_GoTo_1",
+"before": [],
+"host_only": true,
+"kind": "event_chain",
+"phase": "M09",
+"s106": true,
+"s108_npc_host": true,
+"s112_actor": "7B005054",
+"s112_src": "cmd"
+},
+{
+"id": "CMD_GoTo_2.succeeded>LogicOnce_2.trigger",
+"key": [
+"182B157B",
+"D9583E71"
+],
+"input": "trigger",
+"source": "CMD_GoTo_2",
+"before": [],
+"host_only": true,
+"kind": "event_chain",
+"phase": "M09",
+"s106": true,
+"s108_npc_host": true,
+"s112_actor": "7B005054",
+"s112_src": "cmd"
+},
+{
+"id": "Taylor_and_Samuels.animation_finished>TriggerBindCharacter_12.trigger",
+"key": [
+"88FBBB64",
+"D9583E71"
+],
+"input": "trigger",
+"source": "Taylor_and_Samuels",
+"before": [
+{
+"name": "TriggerBindCharacter_7",
+"key": [
+"ADF8A8E2",
+"D9583E71"
+],
+"input": "trigger"
+},
+{
+"name": "TriggerBindCharacter_11",
+"key": [
+"052EF427",
+"D9583E71"
+],
+"input": "trigger"
+}
+],
+"host_only": false,
+"kind": "event_chain",
+"phase": "M09",
+"s106": true,
+"native_both": true,
+"s109_cage_both": true
+},
+{
+"id": "Wall_Control_Package_4.Unlocked>LogicOnce_6.trigger",
+"key": [
+"E227EF4C",
+"D9583E71"
+],
+"input": "trigger",
+"source": "Wall_Control_Package_4",
+"before": [],
+"host_only": false,
+"kind": "event_chain",
+"phase": "M09",
+"s106": true
+},
+{
+"id": "PlayerTriggerBox_1>TriggerBindCharacter_5.trigger",
+"key": [
+"022E35FC",
+"D9583E71"
+],
+"input": "trigger",
+"source": "PlayerTriggerBox_1",
+"before": [],
+"host_only": false,
+"kind": "volume_chain",
+"phase": "M09",
+"s106": true,
+"s112_binds": "7B005054"
+},
+{
+"id": "PlayerTriggerBox_6>LogicOnce_3.trigger",
+"key": [
+"1A7C53D3",
+"D9583E71"
+],
+"input": "trigger",
+"source": "PlayerTriggerBox_6",
+"before": [],
+"host_only": false,
+"kind": "volume_chain",
+"phase": "M09",
+"s106": true
+},
+{
+"id": "PlayerTriggerBox_8>LogicGate_6.trigger",
+"key": [
+"B174FB73",
+"D9583E71"
+],
+"input": "trigger",
+"source": "PlayerTriggerBox_8",
+"before": [
+{
+"name": "LogicGate_7",
+"key": [
+"068ED9A7",
+"D9583E71"
+],
+"input": "trigger"
+}
+],
+"host_only": false,
+"kind": "volume_chain",
+"phase": "M09",
+"s106": true
+},
+{
+"id": "PlayerTriggerBox_9>TriggerBindCharacter_9.trigger",
+"key": [
+"3D7F5DC3",
+"D9583E71"
+],
+"input": "trigger",
+"source": "PlayerTriggerBox_9",
+"before": [
+{
+"name": "PlayerTriggerBox_9",
+"key": [
+"8C6DADA9",
+"D9583E71"
+],
+"input": "disable"
+}
+],
+"host_only": false,
+"kind": "volume_chain",
+"phase": "M09",
+"s106": true,
+"once": true,
+"s112_binds": "7B005054"
+},
+{
+"id": "Trigger_CutsceneStart>h_CutsceneAtStation_Start.trigger",
+"key": [
+"964BB638",
+"2FB7CD5F"
+],
+"input": "trigger",
+"source": "Trigger_CutsceneStart",
+"before": [
+{
+"name": "SceneTaylorAtStation",
+"key": [
+"30C5DCA2",
+"2FB7CD5F"
+],
+"input": "trigger"
+},
+{
+"name": "Trigger_CutsceneStart",
+"key": [
+"DA6F53E0",
+"2FB7CD5F"
+],
+"input": "disable"
+}
+],
+"host_only": false,
+"kind": "volume_once",
+"once": true,
+"phase": "M12",
+"s106": true
+},
+{
+"id": "S111_TransitCall:ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers#570C8833",
+"key": [
+"3C2075EA",
+"570C8833"
+],
+"input": "trigger",
+"source": "ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers",
+"before": [],
+"host_only": false,
+"kind": "event_chain",
+"s111_call": "LogicOnce_3",
+"s111_apply": [
+{
+"key": [
+"DAD2DE95",
+"570C8833"
+],
+"input": "trigger",
+"name": "LogicOnce_3"
+},
+{
+"key": [
+"B1064104",
+"570C8833"
+],
+"input": "hide",
+"name": "UI_Icon_1"
+},
+{
+"key": [
+"3C23F16C",
+"570C8833"
+],
+"input": "called",
+"name": "Transit_CallBox"
+}
+],
+"repeat": true,
+"pos": [
+4.75,
+-3.98,
+38.41
+]
+},
+{
+"id": "S111_TransitCall:ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers01#128123F7",
+"key": [
+"3C2075EA",
+"128123F7"
+],
+"input": "trigger",
+"source": "ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers01",
+"before": [],
+"host_only": false,
+"kind": "event_chain",
+"s111_call": "LogicOnce_3",
+"s111_apply": [
+{
+"key": [
+"DAD2DE95",
+"128123F7"
+],
+"input": "trigger",
+"name": "LogicOnce_3"
+},
+{
+"key": [
+"B1064104",
+"128123F7"
+],
+"input": "hide",
+"name": "UI_Icon_1"
+},
+{
+"key": [
+"3C23F16C",
+"128123F7"
+],
+"input": "called",
+"name": "Transit_CallBox"
+}
+],
+"repeat": true,
+"pos": [
+-5.5,
+-3.98,
+38.41
+]
+},
+{
+"id": "S111_TransitCall:ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers03#575ADA46",
+"key": [
+"3C2075EA",
+"575ADA46"
+],
+"input": "trigger",
+"source": "ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers03",
+"before": [],
+"host_only": false,
+"kind": "event_chain",
+"s111_call": "LogicOnce_3",
+"s111_apply": [
+{
+"key": [
+"DAD2DE95",
+"575ADA46"
+],
+"input": "trigger",
+"name": "LogicOnce_3"
+},
+{
+"key": [
+"B1064104",
+"575ADA46"
+],
+"input": "hide",
+"name": "UI_Icon_1"
+},
+{
+"key": [
+"3C23F16C",
+"575ADA46"
+],
+"input": "called",
+"name": "Transit_CallBox"
+}
+],
+"repeat": true,
+"pos": [
+-5.5,
+-3.98,
+52.4
+]
+},
+{
+"id": "S111_TransitCall:ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers03#1ECCBB7F",
+"key": [
+"3C2075EA",
+"1ECCBB7F"
+],
+"input": "trigger",
+"source": "ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers03",
+"before": [],
+"host_only": false,
+"kind": "event_chain",
+"s111_call": "LogicOnce_3",
+"s111_apply": [
+{
+"key": [
+"DAD2DE95",
+"1ECCBB7F"
+],
+"input": "trigger",
+"name": "LogicOnce_3"
+},
+{
+"key": [
+"B1064104",
+"1ECCBB7F"
+],
+"input": "hide",
+"name": "UI_Icon_1"
+},
+{
+"key": [
+"3C23F16C",
+"1ECCBB7F"
+],
+"input": "called",
+"name": "Transit_CallBox"
+}
+],
+"repeat": true,
+"pos": [
+4.75,
+-3.98,
+52.4
+]
+},
+{
+"id": "S112_TrainArrive:ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers#570C8833",
+"key": [
+"EC4D0541",
+"570C8833"
+],
+"input": "trigger",
+"source": "ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers",
+"before": [],
+"host_only": true,
+"kind": "event_chain",
+"s112_actor": "00000000",
+"s112_src": "sync",
+"s112_timer": "LogicDelay_1",
+"pos": [
+4.75,
+-3.98,
+38.41
+]
+},
+{
+"id": "S112_TrainArrive:ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers01#128123F7",
+"key": [
+"EC4D0541",
+"128123F7"
+],
+"input": "trigger",
+"source": "ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers01",
+"before": [],
+"host_only": true,
+"kind": "event_chain",
+"s112_actor": "00000000",
+"s112_src": "sync",
+"s112_timer": "LogicDelay_1",
+"pos": [
+-5.5,
+-3.98,
+38.41
+]
+},
+{
+"id": "S112_TrainArrive:ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers03#575ADA46",
+"key": [
+"EC4D0541",
+"575ADA46"
+],
+"input": "trigger",
+"source": "ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers03",
+"before": [],
+"host_only": true,
+"kind": "event_chain",
+"s112_actor": "00000000",
+"s112_src": "sync",
+"s112_timer": "LogicDelay_1",
+"pos": [
+-5.5,
+-3.98,
+52.4
+]
+},
+{
+"id": "S112_TrainArrive:ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers03#1ECCBB7F",
+"key": [
+"EC4D0541",
+"1ECCBB7F"
+],
+"input": "trigger",
+"source": "ENVIRONMENT_SciHub_1/Hub_Section_1/Suicide_Barriers03",
+"before": [],
+"host_only": true,
+"kind": "event_chain",
+"s112_actor": "00000000",
+"s112_src": "sync",
+"s112_timer": "LogicDelay_1",
+"pos": [
+4.75,
+-3.98,
+52.4
+]
+}
+],
+"player_cond": {
+"source": "section 100 tools/add_player_conditions.py (appended after the 4 existing entries)",
+"n": 0
+},
+"movies": [
+{
+"id": "MoviePlayer_1",
+"key": [
+"1B7FA82F",
+"2FB7CD5F"
+],
+"file": "movies\\cutscene_20.usm",
+"started": {
+"key": [
+"C62AD518",
+"2FB7CD5F"
+],
+"input": "trigger",
+"name": "Play_Game_Fade_OUT"
+},
+"skipped": {
+"key": [
+"F890446E",
+"2FB7CD5F"
+],
+"input": "trigger",
+"name": "Music_Silence_1"
+},
+"finished": {
+"key": [
+"5BC238D1",
+"2FB7CD5F"
+],
+"input": "trigger",
+"name": "Default"
+},
+"start_shared": true
+},
+{
+"id": "Cutscene_16",
+"key": [
+"A9BD1915",
+"D9583E71"
+],
+"file": "movies\\Cutscene_16.usm",
+"started": {
+"key": [
+"055477CF",
+"D9583E71"
+],
+"input": "start",
+"name": "play_m09_cutscene_01_start"
+},
+"skipped": null,
+"finished": {
+"key": [
+"8B86B7FC",
+"D9583E71"
+],
+"input": "start",
+"name": "play_m09_cutscene_01_finish"
+},
+"start_shared": false
+}
+],
+"s106_scripts": {
+"source": "section 106 tools/add_missing_scripts.py (appended after the 34 existing entries)",
+"n": 1,
+"kinds": {
+"volume_once": 1
+},
+"movie_consume": []
+},
+"s108_merged": [
+{
+"s109_once": [
+"PlayerTriggerBox_5>VariableBool_3.set_true"
+]
+},
+{
+"s109b_enable_once": [
+"MoviePlayer_1.trigger"
+]
+},
+{
+"s110_cage_scene": [
+"Use_Keyboard_SecurityTerminal.AnimFinished>TerminalUsedToUnlockControlConsole.trigger",
+"Use_Keyboard_TransitMainConsole.AnimFinished>LogicGate_IsConsoleFixed.trigger"
+]
+}
+]
+}

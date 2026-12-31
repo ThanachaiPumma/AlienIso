@@ -1,0 +1,2623 @@
+{
+ "androids": {
+  "03B98110": {
+   "arch": "ANDROID_NPC",
+   "candidate": true,
+   "entity": "03B98110",
+   "excluded_by": [],
+   "flags": [
+    "audio_monitor",
+    "death_outputs",
+    "local_position_triggers",
+    "perception_monitor_world_effects",
+    "shared_gates",
+    "speech"
+   ],
+   "id58": "8065D711",
+   "key": "B360341C:8065D711",
+   "name": "NPC_Corridor_droid",
+   "pos": [
+    -26.31,
+    7.75,
+    -76.36
+   ],
+   "spawn_outputs": [
+    {
+     "guid": "EADB26EC",
+     "input": "add_character",
+     "input_guid": "FEE36B9E",
+     "n_out": 0,
+     "target": "NPC_Corridor_group",
+     "type": "NPC_Coordinator"
+    },
+    {
+     "guid": "E468EB34",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "n_out": 0,
+     "target": "CMD_Idle_CorStart",
+     "type": "CMD_Idle"
+    },
+    {
+     "guid": "6F30A8DA",
+     "input": "add_character",
+     "input_guid": "FEE36B9E",
+     "n_out": 0,
+     "target": "NPC_Coordinator_1",
+     "type": "NPC_Coordinator"
+    },
+    {
+     "guid": "1460896E",
+     "input": "Start_Monitor",
+     "input_guid": "BD532813",
+     "n_out": 13,
+     "target": "Audio_AI_Monitor_FirstAndroids",
+     "type": "ARCHETYPES\\AUDIO_ARCHETYPES\\AUDIO_AI_MONITOR"
+    }
+   ],
+   "spawn_safe": false,
+   "zone": "downstairs"
+  },
+  "096D32DA": {
+   "arch": "ANDROID_NPC",
+   "candidate": false,
+   "entity": "096D32DA",
+   "excluded_by": [
+    "scene_actor"
+   ],
+   "flags": [
+    "death_outputs",
+    "local_position_triggers",
+    "perception_monitor_world_effects",
+    "scene_actor",
+    "speech"
+   ],
+   "id58": "21052983",
+   "key": "B360341C:21052983",
+   "name": "NPC_Front_desk_Droid",
+   "pos": [
+    10.75,
+    8.76,
+    -61.31
+   ],
+   "spawn_outputs": [
+    {
+     "guid": "4CCDABFA",
+     "input": "add_character",
+     "input_guid": "FEE36B9E",
+     "n_out": 0,
+     "target": "NPC_Lonely_desk_droid",
+     "type": "NPC_Coordinator"
+    },
+    {
+     "guid": "B7E2A462",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "n_out": 2,
+     "target": "NPC_Aggression_Monitor_2",
+     "type": "NPC_Aggression_Monitor"
+    }
+   ],
+   "spawn_safe": false,
+   "zone": "downstairs"
+  },
+  "1D1C6D44": {
+   "arch": "ANDROID_NPC",
+   "candidate": true,
+   "entity": "1D1C6D44",
+   "excluded_by": [],
+   "flags": [
+    "audio_monitor",
+    "local_position_triggers",
+    "perception_monitor_world_effects",
+    "position_volume_world_effects",
+    "shared_gates"
+   ],
+   "id58": "B793D5EF",
+   "key": "B360341C:B793D5EF",
+   "name": "NPC_Corridor_to_room_droid",
+   "pos": [
+    -27.15,
+    7.75,
+    -75.56
+   ],
+   "spawn_outputs": [
+    {
+     "guid": "37DE409F",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "n_out": 1,
+     "target": "CMD_Idle_CorToRoomStart",
+     "type": "CMD_Idle"
+    },
+    {
+     "guid": "6F30A8DA",
+     "input": "add_character",
+     "input_guid": "FEE36B9E",
+     "n_out": 0,
+     "target": "NPC_Coordinator_1",
+     "type": "NPC_Coordinator"
+    },
+    {
+     "guid": "EADB26EC",
+     "input": "add_character",
+     "input_guid": "FEE36B9E",
+     "n_out": 0,
+     "target": "NPC_Corridor_group",
+     "type": "NPC_Coordinator"
+    },
+    {
+     "guid": "1460896E",
+     "input": "Start_Monitor",
+     "input_guid": "BD532813",
+     "n_out": 13,
+     "target": "Audio_AI_Monitor_FirstAndroids",
+     "type": "ARCHETYPES\\AUDIO_ARCHETYPES\\AUDIO_AI_MONITOR"
+    }
+   ],
+   "spawn_safe": false,
+   "zone": "downstairs"
+  },
+  "35787403": {
+   "arch": "ANDROID_NPC",
+   "candidate": true,
+   "entity": "35787403",
+   "excluded_by": [],
+   "flags": [],
+   "id58": "DFACACDA",
+   "key": "B360341C:DFACACDA",
+   "name": "Android_NPC_Lift_Killer",
+   "pos": [
+    -6.2,
+    12.72,
+    13.89
+   ],
+   "spawn_outputs": [
+    {
+     "guid": "383D68FA",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "n_out": 0,
+     "target": "NPC_SetAlertness_Androids_2",
+     "type": "NPC_SetAlertness"
+    },
+    {
+     "guid": "DBD8AD39",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "n_out": 1,
+     "target": "CMD_Idle_PauseBeforeGoto_1",
+     "type": "CMD_Idle"
+    },
+    {
+     "guid": "1B3A8599",
+     "input": "set_false",
+     "input_guid": "D2B3CC2B",
+     "n_out": 0,
+     "target": "CHR_SetShowInMotionTracker_3",
+     "type": "CHR_SetShowInMotionTracker"
+    }
+   ],
+   "spawn_safe": false,
+   "zone": "downstairs"
+  },
+  "35C82791": {
+   "arch": "ANDROID_NPC",
+   "candidate": true,
+   "entity": "35C82791",
+   "excluded_by": [],
+   "flags": [
+    "audio_monitor",
+    "jobs_from_spawn",
+    "local_position_triggers",
+    "shared_gates"
+   ],
+   "id58": "2C0CE658",
+   "key": "B360341C:2C0CE658",
+   "name": "NPC_Android_Array_2",
+   "pos": [
+    -0.3,
+    25.75,
+    49.06
+   ],
+   "spawn_outputs": [
+    {
+     "guid": "5AA8D37C",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "n_out": 9,
+     "target": "NPC_SetPursuitArea_Array",
+     "type": "NPC_SetPursuitArea"
+    },
+    {
+     "guid": "A3D031CC",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "n_out": 0,
+     "target": "NPC_SetAlertness_upstairs_droids",
+     "type": "NPC_SetAlertness"
+    },
+    {
+     "guid": "4C96F8F8",
+     "input": "add_character",
+     "input_guid": "FEE36B9E",
+     "n_out": 0,
+     "target": "NPC_Array_group",
+     "type": "NPC_Coordinator"
+    },
+    {
+     "guid": "792B41E8",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "n_out": 8,
+     "target": "NPC_SetPursuitArea_Array_1",
+     "type": "NPC_SetPursuitArea"
+    }
+   ],
+   "spawn_safe": false,
+   "zone": "upstairs"
+  },
+  "37A52ECF": {
+   "arch": "ANDROID_NPC",
+   "candidate": true,
+   "entity": "37A52ECF",
+   "excluded_by": [],
+   "flags": [],
+   "id58": "CA8A8E88",
+   "key": "B360341C:CA8A8E88",
+   "name": "NPC_Droid_Manny",
+   "pos": [
+    46.67,
+    22.23,
+    48.16
+   ],
+   "spawn_outputs": [
+    {
+     "guid": "B7E94510",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "n_out": 0,
+     "target": "NPC_set_behaviour_tree_flags_8",
+     "type": "NPC_set_behaviour_tree_flags"
+    },
+    {
+     "guid": "37A52ECF",
+     "input": "eyes_off",
+     "input_guid": "8BF8B6AC",
+     "n_out": 5,
+     "target": "NPC_Droid_Manny",
+     "type": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC"
+    },
+    {
+     "guid": "B77ED609",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "n_out": 0,
+     "target": "NPC_set_behaviour_tree_flags_12",
+     "type": "NPC_set_behaviour_tree_flags"
+    },
+    {
+     "guid": "1ED87363",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "n_out": 1,
+     "target": "CMD_PlayAnimation_1",
+     "type": "CMD_PlayAnimation"
+    },
+    {
+     "guid": "7878C876",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "n_out": 0,
+     "target": "NPC_set_behaviour_tree_flags_16",
+     "type": "NPC_set_behaviour_tree_flags"
+    }
+   ],
+   "spawn_safe": false,
+   "zone": "upstairs"
+  },
+  "399F51C0": {
+   "arch": "ANDROID_NPC",
+   "candidate": false,
+   "entity": "399F51C0",
+   "excluded_by": [
+    "scene_actor"
+   ],
+   "flags": [
+    "audio_monitor",
+    "jobs_from_spawn",
+    "perception_monitor_world_effects",
+    "scene_actor",
+    "shared_gates",
+    "speech"
+   ],
+   "id58": "4E04F71A",
+   "key": "B360341C:4E04F71A",
+   "name": "NPC_Security_checkpoint_droid",
+   "pos": [
+    -11.62,
+    13.76,
+    -21.29
+   ],
+   "spawn_outputs": [
+    {
+     "guid": "22F29578",
+     "input": "Enable Threat",
+     "input_guid": "AB78E19E",
+     "n_out": 3,
+     "target": "Audio_AI_Monitor_GatAndroids",
+     "type": "ARCHETYPES\\AUDIO_ARCHETYPES\\AUDIO_AI_MONITOR"
+    },
+    {
+     "guid": "97B36E13",
+     "input": "add_character",
+     "input_guid": "FEE36B9E",
+     "n_out": 0,
+     "target": "NPC_Security_group",
+     "type": "NPC_Coordinator"
+    },
+    {
+     "guid": "22F29578",
+     "input": "Start_Monitor",
+     "input_guid": "BD532813",
+     "n_out": 3,
+     "target": "Audio_AI_Monitor_GatAndroids",
+     "type": "ARCHETYPES\\AUDIO_ARCHETYPES\\AUDIO_AI_MONITOR"
+    },
+    {
+     "guid": "90438113",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "n_out": 0,
+     "target": "NPC_set_behaviour_tree_flags_7",
+     "type": "NPC_set_behaviour_tree_flags"
+    },
+    {
+     "guid": "3D855E4E",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "n_out": 1,
+     "target": "LogicOnce_31",
+     "type": "LogicOnce"
+    },
+    {
+     "guid": "54D13363",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "n_out": 2,
+     "target": "LogicGate_6",
+     "type": "LogicGate"
+    },
+    {
+     "guid": "9DA58981",
+     "input": "Input",
+     "input_guid": "76A15196",
+     "n_out": 14,
+     "target": "PreStartMissionSetup_1",
+     "type": "ARCHETYPES\\SCRIPT\\MISSION\\PRESTARTMISSIONSETUP"
+    }
+   ],
+   "spawn_safe": false,
+   "zone": "downstairs"
+  },
+  "482E2B36": {
+   "arch": "ANDROID_NPC",
+   "candidate": true,
+   "entity": "482E2B36",
+   "excluded_by": [],
+   "flags": [],
+   "id58": "4B199578",
+   "key": "B360341C:4B199578",
+   "name": "NPC_Droid_corpse_trap",
+   "pos": [
+    47.13,
+    23.25,
+    24.71
+   ],
+   "spawn_outputs": [
+    {
+     "guid": "482E2B36",
+     "input": "eyes_off",
+     "input_guid": "8BF8B6AC",
+     "n_out": 1,
+     "target": "NPC_Droid_corpse_trap",
+     "type": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC"
+    }
+   ],
+   "spawn_safe": false,
+   "zone": "upstairs"
+  },
+  "4A1A783D": {
+   "arch": "ANDROID_NPC",
+   "candidate": true,
+   "entity": "4A1A783D",
+   "excluded_by": [],
+   "flags": [
+    "jobs_from_spawn",
+    "master_shared",
+    "perception_monitor_world_effects",
+    "shared_gates"
+   ],
+   "id58": "3FB677DF",
+   "key": "B360341C:3FB677DF",
+   "name": "NPC_Monitoring_rm2_droid_1",
+   "pos": [
+    -42.19,
+    6.75,
+    -53.68
+   ],
+   "spawn_outputs": [
+    {
+     "guid": "D132366B",
+     "input": "add_character",
+     "input_guid": "FEE36B9E",
+     "n_out": 0,
+     "target": "NPC_Monitoring_2_group",
+     "type": "NPC_Coordinator"
+    }
+   ],
+   "spawn_safe": true,
+   "zone": "downstairs"
+  },
+  "744FF0C3": {
+   "arch": "ANDROID_NPC",
+   "candidate": true,
+   "entity": "744FF0C3",
+   "excluded_by": [],
+   "flags": [
+    "death_outputs",
+    "jobs_from_spawn",
+    "local_position_triggers",
+    "perception_monitor_world_effects",
+    "position_volume_world_effects",
+    "shared_gates",
+    "speech"
+   ],
+   "id58": "8C32ECA4",
+   "key": "B360341C:8C32ECA4",
+   "name": "NPC_Android_Monitoring_room",
+   "pos": [
+    24.99,
+    24.75,
+    29.38
+   ],
+   "spawn_outputs": [
+    {
+     "guid": "273C1B9F",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "n_out": 2,
+     "target": "NPC_SetPursuitArea_Monitoring_room",
+     "type": "NPC_SetPursuitArea"
+    },
+    {
+     "guid": "A3D031CC",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "n_out": 0,
+     "target": "NPC_SetAlertness_upstairs_droids",
+     "type": "NPC_SetAlertness"
+    },
+    {
+     "guid": "38CF36C9",
+     "input": "add_character",
+     "input_guid": "FEE36B9E",
+     "n_out": 0,
+     "target": "NPC_Monitoring_room",
+     "type": "NPC_Coordinator"
+    },
+    {
+     "guid": "E0987710",
+     "input": "enter",
+     "input_guid": "92A3D98F",
+     "n_out": 6,
+     "target": "NPC_SuspiciousItem_Room",
+     "type": "NPC_SuspiciousItem"
+    },
+    {
+     "guid": "0AF6A570",
+     "input": "enter",
+     "input_guid": "92A3D98F",
+     "n_out": 3,
+     "target": "NPC_SuspiciousItem_Corridor",
+     "type": "NPC_SuspiciousItem"
+    }
+   ],
+   "spawn_safe": false,
+   "zone": "upstairs"
+  },
+  "A401A2F7": {
+   "arch": "ANDROID_NPC",
+   "candidate": true,
+   "entity": "A401A2F7",
+   "excluded_by": [],
+   "flags": [
+    "jobs_from_spawn",
+    "local_position_triggers",
+    "perception_monitor_world_effects",
+    "shared_gates",
+    "speech"
+   ],
+   "id58": "4727195B",
+   "key": "B360341C:4727195B",
+   "name": "NPC_Monitoring_rm2_droid_2",
+   "pos": [
+    -33.01,
+    7.25,
+    -59.22
+   ],
+   "spawn_outputs": [
+    {
+     "guid": "D132366B",
+     "input": "add_character",
+     "input_guid": "FEE36B9E",
+     "n_out": 0,
+     "target": "NPC_Monitoring_2_group",
+     "type": "NPC_Coordinator"
+    }
+   ],
+   "spawn_safe": true,
+   "zone": "downstairs"
+  },
+  "AA257894": {
+   "arch": "ANDROID_NPC",
+   "candidate": true,
+   "entity": "AA257894",
+   "excluded_by": [],
+   "flags": [],
+   "id58": "93A99084",
+   "key": "B360341C:93A99084",
+   "name": "NPC_Droid_Manny_2",
+   "pos": [
+    46.67,
+    22.23,
+    43.92
+   ],
+   "spawn_outputs": [
+    {
+     "guid": "A70F467C",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "n_out": 0,
+     "target": "NPC_set_behaviour_tree_flags_14",
+     "type": "NPC_set_behaviour_tree_flags"
+    },
+    {
+     "guid": "74178CCA",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "n_out": 0,
+     "target": "NPC_set_behaviour_tree_flags_13",
+     "type": "NPC_set_behaviour_tree_flags"
+    },
+    {
+     "guid": "9A49314E",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "n_out": 1,
+     "target": "CMD_PlayAnimation_3",
+     "type": "CMD_PlayAnimation"
+    },
+    {
+     "guid": "AA257894",
+     "input": "eyes_off",
+     "input_guid": "8BF8B6AC",
+     "n_out": 5,
+     "target": "NPC_Droid_Manny_2",
+     "type": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC"
+    },
+    {
+     "guid": "494E9275",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "n_out": 0,
+     "target": "NPC_set_behaviour_tree_flags_15",
+     "type": "NPC_set_behaviour_tree_flags"
+    }
+   ],
+   "spawn_safe": false,
+   "zone": "upstairs"
+  },
+  "B589C6B3": {
+   "arch": "ANDROID_NPC",
+   "candidate": true,
+   "entity": "B589C6B3",
+   "excluded_by": [],
+   "flags": [],
+   "id58": "D36924E9",
+   "key": "B360341C:D36924E9",
+   "name": "NPC_Internal_Corridor_Droid",
+   "pos": [
+    37.36,
+    25.75,
+    49.56
+   ],
+   "spawn_outputs": [
+    {
+     "guid": "421F64B8",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "n_out": 0,
+     "target": "NPC_SetAlertness_Androids_3",
+     "type": "NPC_SetAlertness"
+    }
+   ],
+   "spawn_safe": false,
+   "zone": "upstairs"
+  },
+  "B648E794": {
+   "arch": "ANDROID_NPC",
+   "candidate": false,
+   "entity": "B648E794",
+   "excluded_by": [
+    "scene_actor"
+   ],
+   "flags": [
+    "audio_monitor",
+    "death_outputs",
+    "local_position_triggers",
+    "position_volume_world_effects",
+    "scene_actor",
+    "speech"
+   ],
+   "id58": "D626D13D",
+   "key": "B360341C:D626D13D",
+   "name": "NPC_Human_killer_droid",
+   "pos": [
+    -6.4,
+    13.77,
+    -16.38
+   ],
+   "spawn_outputs": [
+    {
+     "guid": "E5810F98",
+     "input": "add_character",
+     "input_guid": "FEE36B9E",
+     "n_out": 0,
+     "target": "NPC_Coordinator_2_Android",
+     "type": "NPC_Coordinator"
+    },
+    {
+     "guid": "EB8F6DEA",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "n_out": 0,
+     "target": "NPC_set_behaviour_tree_flags_10",
+     "type": "NPC_set_behaviour_tree_flags"
+    },
+    {
+     "guid": "1AECF22F",
+     "input": "Bind_Specific _NPCs",
+     "input_guid": "72620538",
+     "n_out": 0,
+     "target": "CCTV_Camera_1",
+     "type": "PROXY[152EA5B6,2A690B1C,729B5F5C,D2282260,00000000]"
+    },
+    {
+     "guid": "FBB8CC81",
+     "input": "set_true",
+     "input_guid": "5EB0E648",
+     "n_out": 0,
+     "target": "VariableBool_14",
+     "type": "VariableBool"
+    },
+    {
+     "guid": "BF516688",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "n_out": 1,
+     "target": "CMD_Droid_Idle",
+     "type": "CMD_Idle"
+    },
+    {
+     "guid": "22F29578",
+     "input": "Enable Threat",
+     "input_guid": "AB78E19E",
+     "n_out": 3,
+     "target": "Audio_AI_Monitor_GatAndroids",
+     "type": "ARCHETYPES\\AUDIO_ARCHETYPES\\AUDIO_AI_MONITOR"
+    }
+   ],
+   "spawn_safe": false,
+   "zone": "downstairs"
+  },
+  "CBB09D48": {
+   "arch": "ANDROID_NPC",
+   "candidate": true,
+   "entity": "CBB09D48",
+   "excluded_by": [],
+   "flags": [
+    "jobs_from_spawn",
+    "master_shared",
+    "shared_gates"
+   ],
+   "id58": "315B6826",
+   "key": "B360341C:315B6826",
+   "name": "NPC_Monitoring_rm1_droid_2",
+   "pos": [
+    -21.14,
+    6.75,
+    -67.05
+   ],
+   "spawn_outputs": [
+    {
+     "guid": "0DEF95B6",
+     "input": "add_character",
+     "input_guid": "FEE36B9E",
+     "n_out": 0,
+     "target": "NPC_Monitoring_1_group",
+     "type": "NPC_Coordinator"
+    }
+   ],
+   "spawn_safe": true,
+   "zone": "downstairs"
+  },
+  "CCB941E5": {
+   "arch": "ANDROID_NPC",
+   "candidate": true,
+   "entity": "CCB941E5",
+   "excluded_by": [],
+   "flags": [
+    "shared_gates"
+   ],
+   "id58": "85A95F62",
+   "key": "B360341C:85A95F62",
+   "name": "NPC_Static_Corr_downstairs_droid",
+   "pos": [
+    2.56,
+    7.75,
+    -68.78
+   ],
+   "spawn_outputs": [
+    {
+     "guid": "B501BE9A",
+     "input": "add_character",
+     "input_guid": "FEE36B9E",
+     "n_out": 0,
+     "target": "NPC_Corridor_droids",
+     "type": "NPC_Coordinator"
+    },
+    {
+     "guid": "83B90DCD",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "n_out": 0,
+     "target": "NPC_SetAlertness_8",
+     "type": "NPC_SetAlertness"
+    },
+    {
+     "guid": "7A3763DB",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "n_out": 11,
+     "target": "NPC_SetPursuitArea_3",
+     "type": "NPC_SetPursuitArea"
+    }
+   ],
+   "spawn_safe": false,
+   "zone": "downstairs"
+  },
+  "E0FF3E62": {
+   "arch": "ANDROID_NPC",
+   "candidate": true,
+   "entity": "E0FF3E62",
+   "excluded_by": [],
+   "flags": [
+    "local_position_triggers",
+    "master_shared",
+    "shared_gates"
+   ],
+   "id58": "D29F3F43",
+   "key": "B360341C:D29F3F43",
+   "name": "NPC_Corridor_2_droid",
+   "pos": [
+    -12.14,
+    7.75,
+    -75.3
+   ],
+   "spawn_outputs": [
+    {
+     "guid": "B501BE9A",
+     "input": "add_character",
+     "input_guid": "FEE36B9E",
+     "n_out": 0,
+     "target": "NPC_Corridor_droids",
+     "type": "NPC_Coordinator"
+    },
+    {
+     "guid": "A93A0E81",
+     "input": "enable",
+     "input_guid": "2B1E8456",
+     "n_out": 1,
+     "target": "Trigger_Corridor_2_start",
+     "type": "PlayerTriggerBox"
+    },
+    {
+     "guid": "50C86DCE",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "n_out": 0,
+     "target": "CMD_Idle_Cor2WaitSeen",
+     "type": "CMD_Idle"
+    },
+    {
+     "guid": "83B90DCD",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "n_out": 0,
+     "target": "NPC_SetAlertness_8",
+     "type": "NPC_SetAlertness"
+    },
+    {
+     "guid": "7A3763DB",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "n_out": 11,
+     "target": "NPC_SetPursuitArea_3",
+     "type": "NPC_SetPursuitArea"
+    }
+   ],
+   "spawn_safe": false,
+   "zone": "downstairs"
+  },
+  "E41DD6B9": {
+   "arch": "ANDROID_NPC",
+   "candidate": false,
+   "entity": "E41DD6B9",
+   "excluded_by": [
+    "never_spawned_by_script"
+   ],
+   "flags": [
+    "never_spawned_by_script"
+   ],
+   "id58": "6D6709B0",
+   "key": "B360341C:6D6709B0",
+   "name": "NPC_Monitoring_rm2_droid_3",
+   "pos": [
+    -38.88,
+    5.75,
+    -77.09
+   ],
+   "spawn_outputs": [],
+   "spawn_safe": true,
+   "zone": "downstairs"
+  },
+  "E429DA05": {
+   "arch": "ANDROID_NPC",
+   "candidate": true,
+   "entity": "E429DA05",
+   "excluded_by": [],
+   "flags": [
+    "audio_monitor",
+    "death_outputs",
+    "local_position_triggers",
+    "perception_monitor_world_effects",
+    "position_volume_world_effects",
+    "shared_gates"
+   ],
+   "id58": "DE5526BB",
+   "key": "B360341C:DE5526BB",
+   "name": "NPC_Android_Array_1",
+   "pos": [
+    -0.56,
+    26.75,
+    36.03
+   ],
+   "spawn_outputs": [
+    {
+     "guid": "A3D031CC",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "n_out": 0,
+     "target": "NPC_SetAlertness_upstairs_droids",
+     "type": "NPC_SetAlertness"
+    },
+    {
+     "guid": "5AA8D37C",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "n_out": 9,
+     "target": "NPC_SetPursuitArea_Array",
+     "type": "NPC_SetPursuitArea"
+    },
+    {
+     "guid": "4C96F8F8",
+     "input": "add_character",
+     "input_guid": "FEE36B9E",
+     "n_out": 0,
+     "target": "NPC_Array_group",
+     "type": "NPC_Coordinator"
+    },
+    {
+     "guid": "8A12FBFD",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "n_out": 3,
+     "target": "CMD_GoTo_Array_1_jobs",
+     "type": "CMD_GoTo"
+    },
+    {
+     "guid": "E0987710",
+     "input": "enter",
+     "input_guid": "92A3D98F",
+     "n_out": 6,
+     "target": "NPC_SuspiciousItem_Room",
+     "type": "NPC_SuspiciousItem"
+    },
+    {
+     "guid": "0AF6A570",
+     "input": "enter",
+     "input_guid": "92A3D98F",
+     "n_out": 3,
+     "target": "NPC_SuspiciousItem_Corridor",
+     "type": "NPC_SuspiciousItem"
+    },
+    {
+     "guid": null,
+     "input": "Start_Monitor",
+     "input_guid": "BD532813",
+     "n_out": null,
+     "target": "Audio_AI Array Androids",
+     "type": null
+    }
+   ],
+   "spawn_safe": false,
+   "zone": "upstairs"
+  },
+  "FA736757": {
+   "arch": "ANDROID_NPC",
+   "candidate": true,
+   "entity": "FA736757",
+   "excluded_by": [],
+   "flags": [
+    "jobs_from_spawn",
+    "master_shared",
+    "shared_gates"
+   ],
+   "id58": "5665D18F",
+   "key": "B360341C:5665D18F",
+   "name": "NPC_Monitoring_rm1_droid_1",
+   "pos": [
+    -13.25,
+    7.25,
+    -66.25
+   ],
+   "spawn_outputs": [
+    {
+     "guid": "0DEF95B6",
+     "input": "add_character",
+     "input_guid": "FEE36B9E",
+     "n_out": 0,
+     "target": "NPC_Monitoring_1_group",
+     "type": "NPC_Coordinator"
+    }
+   ],
+   "spawn_safe": true,
+   "zone": "downstairs"
+  },
+  "FB8AD2BD": {
+   "arch": "ANDROID_NPC",
+   "candidate": true,
+   "entity": "FB8AD2BD",
+   "excluded_by": [],
+   "flags": [
+    "local_position_triggers",
+    "master_shared",
+    "shared_gates"
+   ],
+   "id58": "286BECEB",
+   "key": "B360341C:286BECEB",
+   "name": "NPC_Corridor_1_droid",
+   "pos": [
+    -28.36,
+    7.75,
+    -53.98
+   ],
+   "spawn_outputs": [
+    {
+     "guid": "B501BE9A",
+     "input": "add_character",
+     "input_guid": "FEE36B9E",
+     "n_out": 0,
+     "target": "NPC_Corridor_droids",
+     "type": "NPC_Coordinator"
+    },
+    {
+     "guid": "7FF0B87F",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "n_out": 0,
+     "target": "CMD_Idle_Cor1WaitSeen",
+     "type": "CMD_Idle"
+    },
+    {
+     "guid": "5B284F58",
+     "input": "enable",
+     "input_guid": "2B1E8456",
+     "n_out": 5,
+     "target": "Trigger_Corridor_1_start",
+     "type": "PlayerTriggerBox"
+    },
+    {
+     "guid": "83B90DCD",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "n_out": 0,
+     "target": "NPC_SetAlertness_8",
+     "type": "NPC_SetAlertness"
+    },
+    {
+     "guid": "7A3763DB",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "n_out": 11,
+     "target": "NPC_SetPursuitArea_3",
+     "type": "NPC_SetPursuitArea"
+    }
+   ],
+   "spawn_safe": false,
+   "zone": "downstairs"
+  }
+ },
+ "composite": "M07_PT1",
+ "crc": "020E2917",
+ "gate_binds": {
+  "007E1BC4": {
+   "androids": [
+    "03B98110"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "1804308E",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "CMD_Idle_StopChatting",
+     "type": "CMD_Idle"
+    }
+   ],
+   "name": "TriggerBindCharacter_34",
+   "promote": false,
+   "pure": true
+  },
+  "0D6FEFFA": {
+   "androids": [
+    "744FF0C3"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "C800C230",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_SetStartPos_1",
+     "type": "NPC_SetStartPos"
+    },
+    {
+     "guid": "CB2AFA73",
+     "input": "start",
+     "input_guid": "830C2104",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "SPEECH_announcement_A1_M0701_SAM_0620",
+     "type": "Speech"
+    }
+   ],
+   "name": "TriggerBindCharacter_15",
+   "promote": false,
+   "pure": false
+  },
+  "11DB0F5F": {
+   "androids": [
+    "A401A2F7"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "2EA5E99F",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "Monitor_for_scripted_dialogue_1",
+     "type": "NPC_Highest_Awareness_Monitor"
+    },
+    {
+     "guid": "27CAA639",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_Aggression_Monitor_5",
+     "type": "NPC_Aggression_Monitor"
+    }
+   ],
+   "name": "TriggerBindCharacter_76",
+   "promote": false,
+   "pure": true
+  },
+  "1269D8DA": {
+   "androids": [
+    "096D32DA"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "42588A77",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_set_behaviour_tree_flags_2",
+     "type": "NPC_set_behaviour_tree_flags"
+    }
+   ],
+   "name": "TriggerBindCharacter_11",
+   "promote": false,
+   "pure": true
+  },
+  "1299745E": {
+   "androids": [
+    "03B98110"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "AF0BBC97",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": true,
+     "suspend_safe": false,
+     "target": "CMD_Idle_PauseBeforeTracker_2",
+     "type": "CMD_Idle"
+    }
+   ],
+   "name": "TriggerBindCharacter_72",
+   "promote": true,
+   "pure": true
+  },
+  "14C18AD3": {
+   "androids": [
+    "03B98110"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "E78B6497",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_set_behaviour_tree_flags_6",
+     "type": "NPC_set_behaviour_tree_flags"
+    }
+   ],
+   "name": "TriggerBindCharacter_18",
+   "promote": false,
+   "pure": true
+  },
+  "163947E0": {
+   "androids": [
+    "744FF0C3"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "DF1DCBFA",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": true,
+     "suspend_safe": false,
+     "target": "CMD_Idle_MonOneDoorOff",
+     "type": "CMD_Idle"
+    },
+    {
+     "guid": "AA7DC45E",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "LogicOnce_19",
+     "type": "LogicOnce"
+    }
+   ],
+   "name": "TriggerBindCharacter_40",
+   "promote": true,
+   "pure": false
+  },
+  "17AD822A": {
+   "androids": [
+    "744FF0C3"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "2EB95BCE",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_SetStartPos_2",
+     "type": "NPC_SetStartPos"
+    }
+   ],
+   "name": "TriggerBindCharacter_42",
+   "promote": false,
+   "pure": true
+  },
+  "1AAEC509": {
+   "androids": [
+    "03B98110"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "051ADF3D",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_set_behaviour_tree_flags_5",
+     "type": "NPC_set_behaviour_tree_flags"
+    }
+   ],
+   "name": "TriggerBindCharacter_17",
+   "promote": false,
+   "pure": true
+  },
+  "1B26EB45": {
+   "androids": [
+    "096D32DA"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "A865ED0F",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_Highest_Awareness_Monitor_1",
+     "type": "NPC_Highest_Awareness_Monitor"
+    },
+    {
+     "guid": "769EE8C6",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_Aggression_Monitor_3",
+     "type": "NPC_Aggression_Monitor"
+    }
+   ],
+   "name": "TriggerBindCharacter_63",
+   "promote": false,
+   "pure": true
+  },
+  "226096BF": {
+   "androids": [
+    "399F51C0"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "43285DA7",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_SetAlertness_3",
+     "type": "NPC_SetAlertness"
+    }
+   ],
+   "name": "TriggerBindCharacter_4",
+   "promote": false,
+   "pure": true
+  },
+  "2934CD2C": {
+   "androids": [
+    "B648E794"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "C1DBBCD7",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_set_behaviour_tree_flags_9",
+     "type": "NPC_set_behaviour_tree_flags"
+    }
+   ],
+   "name": "TriggerBindCharacter_30",
+   "promote": false,
+   "pure": true
+  },
+  "293CBB00": {
+   "androids": [
+    "CBB09D48"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "A6E45178",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_ForceNextJob_11",
+     "type": "NPC_ForceNextJob"
+    }
+   ],
+   "name": "TriggerBindCharacter_58",
+   "promote": false,
+   "pure": true
+  },
+  "2D1B8B96": {
+   "androids": [
+    "B648E794"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "92BB7968",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "LogicGate_3",
+     "type": "LogicGate"
+    }
+   ],
+   "name": "TriggerBindCharacter_22",
+   "promote": false,
+   "pure": false
+  },
+  "2FB51B12": {
+   "androids": [
+    "E429DA05"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "38CE3900",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_ForceNextJob_16",
+     "type": "NPC_ForceNextJob"
+    }
+   ],
+   "name": "TriggerBindCharacter_68",
+   "promote": false,
+   "pure": true
+  },
+  "30CFBA56": {
+   "androids": [
+    "FB8AD2BD"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "7A3763DB",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_SetPursuitArea_3",
+     "type": "NPC_SetPursuitArea"
+    }
+   ],
+   "name": "TriggerBindCharacter_82",
+   "promote": false,
+   "pure": true
+  },
+  "36C7FE0D": {
+   "androids": [
+    "A401A2F7"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "800F8FA4",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_ForceNextJob_13",
+     "type": "NPC_ForceNextJob"
+    }
+   ],
+   "name": "TriggerBindCharacter_61",
+   "promote": false,
+   "pure": true
+  },
+  "4EF1F350": {
+   "androids": [
+    "03B98110"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "20BE235A",
+     "input": "apply_stop",
+     "input_guid": "BFBB8B7D",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "CMD_Idle_CorStopStop",
+     "type": "CMD_Idle"
+    }
+   ],
+   "name": "TriggerBindCharacter_35",
+   "promote": false,
+   "pure": true
+  },
+  "603711D9": {
+   "androids": [
+    "FA736757"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "159FD3E7",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_ForceNextJob_9",
+     "type": "NPC_ForceNextJob"
+    }
+   ],
+   "name": "TriggerBindCharacter_51",
+   "promote": false,
+   "pure": true
+  },
+  "62A5A79A": {
+   "androids": [
+    "744FF0C3",
+    "E429DA05"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "59D22903",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "Montioring_droid_suspicion",
+     "type": "NPC_Highest_Awareness_Monitor"
+    }
+   ],
+   "name": "TriggerBindCharacter_37",
+   "promote": false,
+   "pure": true
+  },
+  "68304BDB": {
+   "androids": [
+    "4A1A783D"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "E3310378",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_ForceNextJob_14",
+     "type": "NPC_ForceNextJob"
+    }
+   ],
+   "name": "TriggerBindCharacter_60",
+   "promote": false,
+   "pure": true
+  },
+  "68A80D52": {
+   "androids": [
+    "744FF0C3"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "848C8AB2",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": true,
+     "suspend_safe": false,
+     "target": "CMD_GoTo_AfterSamuels_7",
+     "type": "CMD_GoTo"
+    }
+   ],
+   "name": "TriggerBindCharacter_74",
+   "promote": true,
+   "pure": true
+  },
+  "696CB0D9": {
+   "androids": [
+    "E429DA05"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "7F206EE7",
+     "input": "add_character",
+     "input_guid": "FEE36B9E",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_Going_to_internal_comms_group",
+     "type": "NPC_Coordinator"
+    },
+    {
+     "guid": "4C96F8F8",
+     "input": "remove_character",
+     "input_guid": "DA240BB6",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_Array_group",
+     "type": "NPC_Coordinator"
+    },
+    {
+     "guid": "D5A84115",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": true,
+     "suspend_safe": false,
+     "target": "CMD_GoTo_AfterSamuels_6",
+     "type": "CMD_GoTo"
+    }
+   ],
+   "name": "TriggerBindCharacter_26",
+   "promote": true,
+   "pure": true
+  },
+  "6A09339C": {
+   "androids": [
+    "B648E794"
+   ],
+   "bound_trigger": [],
+   "name": "TriggerBindCharacter_45",
+   "promote": false,
+   "pure": false
+  },
+  "6DD02203": {
+   "androids": [
+    "03B98110"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "81A5CFF9",
+     "input": "suspend",
+     "input_guid": "9684C5D7",
+     "override_all_ai": null,
+     "suspend_safe": true,
+     "target": "Corridor_droid_jobs",
+     "type": "Master"
+    },
+    {
+     "guid": "3A6E1AF7",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": true,
+     "suspend_safe": false,
+     "target": "CMD_Idle_PauseBeforeTracker",
+     "type": "CMD_Idle"
+    }
+   ],
+   "name": "TriggerBindCharacter_50",
+   "promote": true,
+   "pure": true
+  },
+  "7659FF14": {
+   "androids": [
+    "744FF0C3"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "38CF36C9",
+     "input": "remove_character",
+     "input_guid": "DA240BB6",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_Monitoring_room",
+     "type": "NPC_Coordinator"
+    },
+    {
+     "guid": "AE6AECCD",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": true,
+     "suspend_safe": false,
+     "target": "CMD_GoTo_AfterSamuels_5",
+     "type": "CMD_GoTo"
+    },
+    {
+     "guid": "7F206EE7",
+     "input": "add_character",
+     "input_guid": "FEE36B9E",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_Going_to_internal_comms_group",
+     "type": "NPC_Coordinator"
+    }
+   ],
+   "name": "TriggerBindCharacter_25",
+   "promote": true,
+   "pure": true
+  },
+  "78EB492D": {
+   "androids": [
+    "03B98110"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "D7739195",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_set_behaviour_tree_flags_4",
+     "type": "NPC_set_behaviour_tree_flags"
+    }
+   ],
+   "name": "TriggerBindCharacter_14",
+   "promote": false,
+   "pure": true
+  },
+  "7D007144": {
+   "androids": [
+    "399F51C0"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "82DD7614",
+     "input": "apply_stop",
+     "input_guid": "BFBB8B7D",
+     "override_all_ai": false,
+     "suspend_safe": false,
+     "target": "CMD_Idle_SecuStopMove",
+     "type": "CMD_Idle"
+    }
+   ],
+   "name": "TriggerBindCharacter_48",
+   "promote": false,
+   "pure": true
+  },
+  "8069E7C6": {
+   "androids": [
+    "1D1C6D44"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "37DE409F",
+     "input": "apply_stop",
+     "input_guid": "BFBB8B7D",
+     "override_all_ai": false,
+     "suspend_safe": false,
+     "target": "CMD_Idle_CorToRoomStart",
+     "type": "CMD_Idle"
+    }
+   ],
+   "name": "TriggerBindCharacter_10",
+   "promote": false,
+   "pure": true
+  },
+  "8122BAE1": {
+   "androids": [
+    "E429DA05"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "7F206EE7",
+     "input": "add_character",
+     "input_guid": "FEE36B9E",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_Going_to_internal_comms_group",
+     "type": "NPC_Coordinator"
+    },
+    {
+     "guid": "D5A84115",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": true,
+     "suspend_safe": false,
+     "target": "CMD_GoTo_AfterSamuels_6",
+     "type": "CMD_GoTo"
+    },
+    {
+     "guid": "4C96F8F8",
+     "input": "remove_character",
+     "input_guid": "DA240BB6",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_Array_group",
+     "type": "NPC_Coordinator"
+    }
+   ],
+   "name": "TriggerBindCharacter_20",
+   "promote": true,
+   "pure": true
+  },
+  "817BF210": {
+   "androids": [
+    "E429DA05"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "21BE6B44",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": true,
+     "suspend_safe": false,
+     "target": "CMD_GoTo_AfterSamuels_9",
+     "type": "CMD_GoTo"
+    }
+   ],
+   "name": "TriggerBindCharacter_29",
+   "promote": true,
+   "pure": true
+  },
+  "8224A1B6": {
+   "androids": [
+    "E0FF3E62"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "7A3763DB",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_SetPursuitArea_3",
+     "type": "NPC_SetPursuitArea"
+    }
+   ],
+   "name": "TriggerBindCharacter_83",
+   "promote": false,
+   "pure": true
+  },
+  "83C626C3": {
+   "androids": [
+    "E429DA05"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "F93DCFD8",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": true,
+     "suspend_safe": false,
+     "target": "CMD_Idle_ArrayOneDoorOff",
+     "type": "CMD_Idle"
+    },
+    {
+     "guid": "AA7DC45E",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "LogicOnce_19",
+     "type": "LogicOnce"
+    }
+   ],
+   "name": "TriggerBindCharacter_41",
+   "promote": true,
+   "pure": false
+  },
+  "87501ACB": {
+   "androids": [
+    "35C82791"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "333067C0",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "LogicOnce_34",
+     "type": "LogicOnce"
+    }
+   ],
+   "name": "TriggerBindCharacter_46",
+   "promote": false,
+   "pure": false
+  },
+  "88E5521A": {
+   "androids": [
+    "399F51C0"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "82DD7614",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": false,
+     "suspend_safe": false,
+     "target": "CMD_Idle_SecuStopMove",
+     "type": "CMD_Idle"
+    },
+    {
+     "guid": "83B90DCD",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_SetAlertness_8",
+     "type": "NPC_SetAlertness"
+    },
+    {
+     "guid": "432495F1",
+     "input": "add_character",
+     "input_guid": "FEE36B9E",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_Security_point_droids",
+     "type": "NPC_Coordinator"
+    }
+   ],
+   "name": "TriggerBindCharacter_5",
+   "promote": false,
+   "pure": true
+  },
+  "89042BF3": {
+   "androids": [
+    "A401A2F7"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "61B13957",
+     "input": "suspend",
+     "input_guid": "9684C5D7",
+     "override_all_ai": null,
+     "suspend_safe": true,
+     "target": "Monitoring_rm_2_jobs_2",
+     "type": "Master"
+    },
+    {
+     "guid": "5A1193F9",
+     "input": "suspend",
+     "input_guid": "9684C5D7",
+     "override_all_ai": null,
+     "suspend_safe": true,
+     "target": "Monitoring_rm_2_jobs_2_VDUs",
+     "type": "Master"
+    },
+    {
+     "guid": "9A79505B",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": true,
+     "suspend_safe": false,
+     "target": "CMD_Idle_PauseBeforeTracker_1",
+     "type": "CMD_Idle"
+    }
+   ],
+   "name": "TriggerBindCharacter_21",
+   "promote": true,
+   "pure": true
+  },
+  "8907F6A3": {
+   "androids": [
+    "03B98110"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "B8862495",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_Aggression_Monitor_1",
+     "type": "NPC_Aggression_Monitor"
+    },
+    {
+     "guid": "678352DD",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "Monitor_for_scripted_dialogue",
+     "type": "NPC_Highest_Awareness_Monitor"
+    }
+   ],
+   "name": "TriggerBindCharacter_64",
+   "promote": false,
+   "pure": true
+  },
+  "890D5F37": {
+   "androids": [
+    "744FF0C3"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "38CF36C9",
+     "input": "remove_character",
+     "input_guid": "DA240BB6",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_Monitoring_room",
+     "type": "NPC_Coordinator"
+    },
+    {
+     "guid": "AE6AECCD",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": true,
+     "suspend_safe": false,
+     "target": "CMD_GoTo_AfterSamuels_5",
+     "type": "CMD_GoTo"
+    },
+    {
+     "guid": "7F206EE7",
+     "input": "add_character",
+     "input_guid": "FEE36B9E",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_Going_to_internal_comms_group",
+     "type": "NPC_Coordinator"
+    }
+   ],
+   "name": "TriggerBindCharacter_6",
+   "promote": true,
+   "pure": true
+  },
+  "89A9E7D9": {
+   "androids": [
+    "35C82791"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "7D037BD7",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_ForceNextJob_18",
+     "type": "NPC_ForceNextJob"
+    }
+   ],
+   "name": "TriggerBindCharacter_1",
+   "promote": false,
+   "pure": true
+  },
+  "90746F05": {
+   "androids": [
+    "03B98110"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "E468EB34",
+     "input": "apply_stop",
+     "input_guid": "BFBB8B7D",
+     "override_all_ai": false,
+     "suspend_safe": false,
+     "target": "CMD_Idle_CorStart",
+     "type": "CMD_Idle"
+    }
+   ],
+   "name": "TriggerBindCharacter_43",
+   "promote": false,
+   "pure": true
+  },
+  "97DAFCC8": {
+   "androids": [
+    "096D32DA"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "13BA5470",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": true,
+     "suspend_safe": false,
+     "target": "CMD_Runaway_1",
+     "type": "CMD_GoTo"
+    },
+    {
+     "guid": "7104CE5D",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_SetAlertness_1",
+     "type": "NPC_SetAlertness"
+    }
+   ],
+   "name": "TriggerBindCharacter_19",
+   "promote": true,
+   "pure": true
+  },
+  "9CC68674": {
+   "androids": [
+    "B648E794"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "1F9E9E51",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": false,
+     "suspend_safe": false,
+     "target": "CMD_HumanKiller_GoTo_Room",
+     "type": "CMD_GoTo"
+    }
+   ],
+   "name": "TriggerBindCharacter_49",
+   "promote": false,
+   "pure": true
+  },
+  "9E23006F": {
+   "androids": [
+    "E429DA05"
+   ],
+   "bound_trigger": [],
+   "name": "TriggerBindCharacter_28",
+   "promote": false,
+   "pure": false
+  },
+  "9EEDCED1": {
+   "androids": [
+    "03B98110"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "E49586E8",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_set_behaviour_tree_flags_3",
+     "type": "NPC_set_behaviour_tree_flags"
+    }
+   ],
+   "name": "TriggerBindCharacter_13",
+   "promote": false,
+   "pure": true
+  },
+  "9FB472B4": {
+   "androids": [
+    "03B98110"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "678352DD",
+     "input": "apply_stop",
+     "input_guid": "BFBB8B7D",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "Monitor_for_scripted_dialogue",
+     "type": "NPC_Highest_Awareness_Monitor"
+    },
+    {
+     "guid": "B8862495",
+     "input": "apply_stop",
+     "input_guid": "BFBB8B7D",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_Aggression_Monitor_1",
+     "type": "NPC_Aggression_Monitor"
+    }
+   ],
+   "name": "TriggerBindCharacter_78",
+   "promote": false,
+   "pure": true
+  },
+  "A431ABF2": {
+   "androids": [
+    "CCB941E5"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "7A3763DB",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_SetPursuitArea_3",
+     "type": "NPC_SetPursuitArea"
+    }
+   ],
+   "name": "TriggerBindCharacter_84",
+   "promote": false,
+   "pure": true
+  },
+  "A718B571": {
+   "androids": [
+    "E429DA05"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "2BD31CDB",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_ForceNextJob_17",
+     "type": "NPC_ForceNextJob"
+    }
+   ],
+   "name": "TriggerBindCharacter_69",
+   "promote": false,
+   "pure": true
+  },
+  "AAC5EF3B": {
+   "androids": [
+    "A401A2F7"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "C5CBFFCB",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": true,
+     "suspend_safe": false,
+     "target": "CMD_Idle_PauseBeforeTracker_3",
+     "type": "CMD_Idle"
+    }
+   ],
+   "name": "TriggerBindCharacter_73",
+   "promote": true,
+   "pure": true
+  },
+  "AC1606C5": {
+   "androids": [
+    "096D32DA"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "4EC9A6F9",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_set_behaviour_tree_flags_1",
+     "type": "NPC_set_behaviour_tree_flags"
+    }
+   ],
+   "name": "TriggerBindCharacter_55",
+   "promote": false,
+   "pure": true
+  },
+  "AC8469B4": {
+   "androids": [
+    "35C82791"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "10788794",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "CMD_GoTo_Array2_AfterSamuels",
+     "type": "CMD_GoTo"
+    }
+   ],
+   "name": "TriggerBindCharacter_32",
+   "promote": false,
+   "pure": true
+  },
+  "B3FC95A5": {
+   "androids": [
+    "399F51C0"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "F588961E",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_ResetSensesAndMemory_1",
+     "type": "NPC_ResetSensesAndMemory"
+    }
+   ],
+   "name": "TriggerBindCharacter_12",
+   "promote": false,
+   "pure": false
+  },
+  "B76D93D2": {
+   "androids": [
+    "A401A2F7"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "E252B263",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_ForceNextJob_12",
+     "type": "NPC_ForceNextJob"
+    }
+   ],
+   "name": "TriggerBindCharacter_59",
+   "promote": false,
+   "pure": true
+  },
+  "C03C639F": {
+   "androids": [
+    "744FF0C3"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "2EB95BCE",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_SetStartPos_2",
+     "type": "NPC_SetStartPos"
+    }
+   ],
+   "name": "TriggerBindCharacter_27",
+   "promote": false,
+   "pure": true
+  },
+  "C2EFDC68": {
+   "androids": [
+    "35C82791"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "D3C7E365",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_ForceNextJob_19",
+     "type": "NPC_ForceNextJob"
+    }
+   ],
+   "name": "TriggerBindCharacter_39",
+   "promote": false,
+   "pure": true
+  },
+  "C3097863": {
+   "androids": [
+    "03B98110"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "004AAE34",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_Aggression_Monitor_4",
+     "type": "NPC_Aggression_Monitor"
+    },
+    {
+     "guid": "2C61E565",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "Monitor_for_scripted_dialogue_2",
+     "type": "NPC_Highest_Awareness_Monitor"
+    }
+   ],
+   "name": "TriggerBindCharacter_77",
+   "promote": false,
+   "pure": true
+  },
+  "C746B665": {
+   "androids": [
+    "03B98110"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "1804308E",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "CMD_Idle_StopChatting",
+     "type": "CMD_Idle"
+    }
+   ],
+   "name": "TriggerBindCharacter_36",
+   "promote": false,
+   "pure": true
+  },
+  "C7919709": {
+   "androids": [
+    "B648E794"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "8180B6E2",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": true,
+     "suspend_safe": false,
+     "target": "CMD_Idle_Refresh",
+     "type": "CMD_Idle"
+    },
+    {
+     "guid": "29867CAA",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_SetStartPos_4",
+     "type": "NPC_SetStartPos"
+    }
+   ],
+   "name": "TriggerBindCharacter_9",
+   "promote": true,
+   "pure": true
+  },
+  "C9B0E072": {
+   "androids": [
+    "744FF0C3"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "2EB95BCE",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_SetStartPos_2",
+     "type": "NPC_SetStartPos"
+    }
+   ],
+   "name": "TriggerBindCharacter_81",
+   "promote": false,
+   "pure": true
+  },
+  "CD6AEB8C": {
+   "androids": [
+    "35C82791"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "956E4C59",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": true,
+     "suspend_safe": false,
+     "target": "CMD_GoTo_AfterSamuels_8",
+     "type": "CMD_GoTo"
+    }
+   ],
+   "name": "TriggerBindCharacter_16",
+   "promote": true,
+   "pure": true
+  },
+  "CDC83872": {
+   "androids": [
+    "4A1A783D"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "93B1D5BB",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_ForceNextJob_15",
+     "type": "NPC_ForceNextJob"
+    }
+   ],
+   "name": "TriggerBindCharacter_62",
+   "promote": false,
+   "pure": true
+  },
+  "CFDF3DE6": {
+   "androids": [
+    "B648E794"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "401A6BB1",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": true,
+     "suspend_safe": false,
+     "target": "CMD_Idle_PauseBeforeGoto",
+     "type": "CMD_Idle"
+    }
+   ],
+   "name": "TriggerBindCharacter_65",
+   "promote": true,
+   "pure": true
+  },
+  "D0FE4D2E": {
+   "androids": [
+    "FA736757"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "702AB292",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_ForceNextJob_8",
+     "type": "NPC_ForceNextJob"
+    }
+   ],
+   "name": "TriggerBindCharacter_56",
+   "promote": false,
+   "pure": true
+  },
+  "D278A36C": {
+   "androids": [
+    "FB8AD2BD"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "AE0D4A04",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "LogicOnce_33",
+     "type": "LogicOnce"
+    }
+   ],
+   "name": "TriggerBindCharacter_31",
+   "promote": false,
+   "pure": false
+  },
+  "D5BC1EA6": {
+   "androids": [
+    "B648E794"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "B0977BD5",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": true,
+     "suspend_safe": false,
+     "target": "CMD_Droid_spawn",
+     "type": "CMD_Idle"
+    },
+    {
+     "guid": "BF516688",
+     "input": "apply_stop",
+     "input_guid": "BFBB8B7D",
+     "override_all_ai": true,
+     "suspend_safe": false,
+     "target": "CMD_Droid_Idle",
+     "type": "CMD_Idle"
+    }
+   ],
+   "name": "TriggerBindCharacter_53",
+   "promote": true,
+   "pure": true
+  },
+  "DC2051E6": {
+   "androids": [
+    "CBB09D48"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "DBD401F2",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "NPC_ForceNextJob_10",
+     "type": "NPC_ForceNextJob"
+    }
+   ],
+   "name": "TriggerBindCharacter_57",
+   "promote": false,
+   "pure": true
+  },
+  "E08037AB": {
+   "androids": [
+    "096D32DA"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "A88AD005",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": true,
+     "suspend_safe": false,
+     "target": "CMD_GoTo_Front_Desk",
+     "type": "CMD_GoTo"
+    }
+   ],
+   "name": "TriggerBindCharacter_8",
+   "promote": true,
+   "pure": true
+  },
+  "E777B545": {
+   "androids": [
+    "03B98110"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "ABDE3F8F",
+     "input": "apply_start",
+     "input_guid": "40F9CC50",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "CMD_Idle_Chatting",
+     "type": "CMD_Idle"
+    }
+   ],
+   "name": "TriggerBindCharacter_33",
+   "promote": false,
+   "pure": true
+  },
+  "E9B8D478": {
+   "androids": [
+    "E0FF3E62"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "E26B5F51",
+     "input": "trigger",
+     "input_guid": "D9D0CA29",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "LogicOnce_5",
+     "type": "LogicOnce"
+    }
+   ],
+   "name": "TriggerBindCharacter_3",
+   "promote": false,
+   "pure": false
+  },
+  "EA3C8C08": {
+   "androids": [
+    "399F51C0"
+   ],
+   "bound_trigger": [],
+   "name": "TriggerBindCharacter_23",
+   "promote": false,
+   "pure": false
+  },
+  "EB93449A": {
+   "androids": [
+    "399F51C0"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "02E528C3",
+     "input": "set_true",
+     "input_guid": "5EB0E648",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "CHR_SetShowInMotionTracker_1",
+     "type": "CHR_SetShowInMotionTracker"
+    }
+   ],
+   "name": "TriggerBindCharacter_44",
+   "promote": false,
+   "pure": false
+  },
+  "F2EE13FA": {
+   "androids": [
+    "399F51C0"
+   ],
+   "bound_trigger": [],
+   "name": "TriggerBindCharacter_24",
+   "promote": false,
+   "pure": false
+  },
+  "FC7CBA52": {
+   "androids": [
+    "399F51C0"
+   ],
+   "bound_trigger": [
+    {
+     "guid": "D897D164",
+     "input": "set_true",
+     "input_guid": "5EB0E648",
+     "override_all_ai": null,
+     "suspend_safe": false,
+     "target": "CHR_SetShowInMotionTracker_2",
+     "type": "CHR_SetShowInMotionTracker"
+    }
+   ],
+   "name": "TriggerBindCharacter_47",
+   "promote": false,
+   "pure": false
+  }
+ },
+ "id54": "B360341C",
+ "inputs": {
+  "add_character": "FEE36B9E",
+  "suspend": "9684C5D7"
+ },
+ "inst": "7BA207BC",
+ "level": "TECH_COMMS",
+ "safe_spawn_types": [
+  "NPC_Coordinator"
+ ],
+ "schema": 1,
+ "selection": "archetype ANDROID_NPC ; exclusions par drapeau ('scene_actor', 'never_spawned_by_script')"
+}

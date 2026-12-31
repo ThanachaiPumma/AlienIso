@@ -1,0 +1,524 @@
+{
+ "level": "SCI_HOSPITALUPPER",
+ "source": "section 98 tools/build_actor_catalogue.py (CathodeLib walk from the entry point, Steam original)",
+ "actors": [
+  {
+   "id": "MISSIONS_HospitalUpper_1/AMB_01_SCRIPT/HOSPLIFT_Worker_Pistol2",
+   "key": [
+    "B360341C",
+    "19F8AF47"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    59.878,
+    6.017,
+    -2.74
+   ]
+  },
+  {
+   "id": "MISSIONS_HospitalUpper_1/AMB_01_SCRIPT/HOSPLIFT_Worker_Pistol3",
+   "key": [
+    "B360341C",
+    "953DB02E"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    61.878,
+    6.017,
+    -2.74
+   ]
+  },
+  {
+   "id": "MISSIONS_HospitalUpper_1/AMB_01_SCRIPT/HOSPLIFT_Worker_Pistol1",
+   "key": [
+    "B360341C",
+    "D0CF6C2A"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    60.878,
+    6.017,
+    -3.74
+   ]
+  },
+  {
+   "id": "MISSIONS_HospitalUpper_1/AMB_01_SCRIPT/HOSPLIFT_Worker_Pistol4",
+   "key": [
+    "B360341C",
+    "FAC840CB"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    60.878,
+    6.017,
+    -2.74
+   ]
+  },
+  {
+   "id": "MISSIONS_HospitalUpper_1/AMB_01_SCRIPT/WARD_Worker_Pistol2",
+   "key": [
+    "B360341C",
+    "765957A5"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    -0.171,
+    7.026,
+    -8.562
+   ]
+  },
+  {
+   "id": "MISSIONS_HospitalUpper_1/AMB_01_SCRIPT/WARD_Worker_Pistol1",
+   "key": [
+    "B360341C",
+    "437E0661"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    0.829,
+    7.026,
+    -9.562
+   ]
+  },
+  {
+   "id": "MISSIONS_HospitalUpper_1/AMB_01_SCRIPT/WARD_Worker_Pistol3",
+   "key": [
+    "B360341C",
+    "DE3AC7D1"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    1.829,
+    7.026,
+    -8.563
+   ]
+  },
+  {
+   "id": "MISSIONS_HospitalUpper_1/AMB_01_SCRIPT/WARD_Worker_Pistol4",
+   "key": [
+    "B360341C",
+    "4FB9F285"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    0.829,
+    7.026,
+    -8.562
+   ]
+  },
+  {
+   "id": "MISSIONS_HospitalUpper_1/AMB_01_SCRIPT/UPPERDECK_Worker_Pistol2",
+   "key": [
+    "B360341C",
+    "AC000BC2"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    74.396,
+    6.0,
+    -27.771
+   ]
+  },
+  {
+   "id": "MISSIONS_HospitalUpper_1/AMB_01_SCRIPT/UPPERDECK_Worker_Pistol1",
+   "key": [
+    "B360341C",
+    "6B9BBBEE"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    74.396,
+    6.0,
+    -29.185
+   ]
+  },
+  {
+   "id": "MISSIONS_HospitalUpper_1/AMB_01_SCRIPT/UPPERDECK_Worker_Pistol3",
+   "key": [
+    "B360341C",
+    "7206A60E"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    75.81,
+    6.0,
+    -29.185
+   ]
+  },
+  {
+   "id": "MISSIONS_HospitalUpper_1/AMB_01_SCRIPT/UPPERDECK_Worker_Pistol4",
+   "key": [
+    "B360341C",
+    "D5277954"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    75.103,
+    6.0,
+    -28.478
+   ]
+  },
+  {
+   "id": "MISSIONS_HospitalUpper_1/AMB_01_SCRIPT/HOSPLIFT_Worker_Pistol5",
+   "key": [
+    "B360341C",
+    "F612867C"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    61.878,
+    6.017,
+    -3.74
+   ]
+  },
+  {
+   "id": "MISSIONS_HospitalUpper_1/AMB_01_SCRIPT/WARD_Worker_Pistol5",
+   "key": [
+    "B360341C",
+    "F7D6A648"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    1.829,
+    7.026,
+    -9.562
+   ]
+  },
+  {
+   "id": "MISSIONS_HospitalUpper_1/AMB_01_SCRIPT/UPPERDECK_Worker_Pistol5",
+   "key": [
+    "B360341C",
+    "EDEE5CDF"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_PISTOL",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    75.103,
+    6.0,
+    -29.892
+   ]
+  },
+  {
+   "id": "MISSIONS_HospitalUpper_1/AMB_01_SCRIPT/BackstagePlayerDetection/BackstageAlien",
+   "key": [
+    "B360341C",
+    "4D840EFB"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ALIEN\\XENOMORPH_NPC",
+   "category": "xenomorph",
+   "control": "helper",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    42.057,
+    10.012,
+    -7.395
+   ]
+  },
+  {
+   "id": "MISSIONS_HospitalUpper_1/AMB_01_SCRIPT/HOSPLIFT_Android2",
+   "key": [
+    "B360341C",
+    "5F70C907"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    61.702,
+    6.017,
+    -11.69
+   ]
+  },
+  {
+   "id": "MISSIONS_HospitalUpper_1/AMB_01_SCRIPT/HOSPLIFT_Android1",
+   "key": [
+    "B360341C",
+    "A41B1095"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    60.202,
+    6.017,
+    -11.69
+   ]
+  },
+  {
+   "id": "MISSIONS_HospitalUpper_1/AMB_01_SCRIPT/WARD_Android1",
+   "key": [
+    "B360341C",
+    "5C26AEC9"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    0.381,
+    7.026,
+    -12.502
+   ]
+  },
+  {
+   "id": "MISSIONS_HospitalUpper_1/AMB_01_SCRIPT/WARD_Android2",
+   "key": [
+    "B360341C",
+    "2CC630BB"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    1.631,
+    7.026,
+    -12.502
+   ]
+  },
+  {
+   "id": "MISSIONS_HospitalUpper_1/AMB_01_SCRIPT/UPPERDECK_Android1",
+   "key": [
+    "B360341C",
+    "C02C160C"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    79.308,
+    6.0,
+    -33.187
+   ]
+  },
+  {
+   "id": "MISSIONS_HospitalUpper_1/AMB_01_SCRIPT/UPPERDECK_Android2",
+   "key": [
+    "B360341C",
+    "820A54C5"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ANDROID\\ANDROID_NPC",
+   "category": "android",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [],
+   "pos": [
+    78.424,
+    6.0,
+    -32.303
+   ]
+  },
+  {
+   "id": "MISSIONS_HospitalUpper_1/AMB_01_SCRIPT/UPPERDECK_Worker_Shotgun",
+   "key": [
+    "B360341C",
+    "B5981BC9"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_SHOTGUN",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [
+    {
+     "character_type": "CIVILIAN",
+     "display_model": "WORKER",
+     "anim_set": "MALE",
+     "attribute_set": "CIVILIAN",
+     "alliance_group": "ALLIANCE_GROUP -> 5"
+    }
+   ],
+   "pos": [
+    73.689,
+    6.0,
+    -28.478
+   ]
+  },
+  {
+   "id": "MISSIONS_HospitalUpper_1/AMB_01_SCRIPT/HOSPLIFT_Worker_Shotgun",
+   "key": [
+    "B360341C",
+    "F3640C86"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_SHOTGUN",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [
+    {
+     "character_type": "CIVILIAN",
+     "display_model": "WORKER",
+     "anim_set": "MALE",
+     "attribute_set": "CIVILIAN",
+     "alliance_group": "ALLIANCE_GROUP -> 5"
+    }
+   ],
+   "pos": [
+    59.878,
+    6.017,
+    -3.74
+   ]
+  },
+  {
+   "id": "MISSIONS_HospitalUpper_1/AMB_01_SCRIPT/WARD_Worker_Shotgun",
+   "key": [
+    "B360341C",
+    "CFC2CB21"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC_SHOTGUN",
+   "category": "human",
+   "control": "ai",
+   "mission": "AMB_01_SCRIPT",
+   "characters": [
+    {
+     "character_type": "CIVILIAN",
+     "display_model": "WORKER",
+     "anim_set": "MALE",
+     "attribute_set": "CIVILIAN",
+     "alliance_group": "ALLIANCE_GROUP -> 5"
+    }
+   ],
+   "pos": [
+    -0.171,
+    7.026,
+    -9.562
+   ]
+  },
+  {
+   "id": "MISSIONS_HospitalUpper_1/M09_Pt02/NPC_Dr_Khulman",
+   "key": [
+    "B360341C",
+    "31CA07D8"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\HUMAN\\CIVILIAN\\WORKER_NPC",
+   "category": "human",
+   "control": "ai",
+   "mission": "M09_Pt02",
+   "characters": [],
+   "pos": [
+    31.172,
+    6.982,
+    -12.268
+   ]
+  },
+  {
+   "id": "MISSIONS_HospitalUpper_1/M09_Pt02/Xenomorph_NPC_1",
+   "key": [
+    "B360341C",
+    "636C841D"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ALIEN\\XENOMORPH_NPC",
+   "category": "xenomorph",
+   "control": "ai",
+   "mission": "M09_Pt02",
+   "characters": [],
+   "pos": [
+    23.263,
+    12.824,
+    -21.496
+   ]
+  }
+ ],
+ "summary": {
+  "AMB_01_SCRIPT|android|ai": 6,
+  "AMB_01_SCRIPT|human|ai": 18,
+  "AMB_01_SCRIPT|xenomorph|helper": 1,
+  "M09_Pt02|human|ai": 1,
+  "M09_Pt02|xenomorph|ai": 1
+ },
+ "secs": 42.7
+}

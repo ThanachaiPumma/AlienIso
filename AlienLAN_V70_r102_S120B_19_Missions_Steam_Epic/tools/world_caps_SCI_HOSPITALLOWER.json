@@ -1,0 +1,64 @@
+{
+ "level": "SCI_HOSPITALLOWER",
+ "source": "section 98 tools/build_campaign_catalogue.py (generated, no hand-written mission list)",
+ "phases": {
+  "M10": {
+   "campaign_mission": 6,
+   "systems": [
+    "human_ai",
+    "android_ai",
+    "xenomorph_ai",
+    "b_noise",
+    "scripted_actors",
+    "native_cinematics",
+    "video_cinematics",
+    "dialogues",
+    "objectives",
+    "progress_volumes",
+    "native_interactions"
+   ],
+   "humans_ai": 7,
+   "androids_ai": 2,
+   "xenomorphs_ai": 4,
+   "facehuggers": 0,
+   "actors_human": 0,
+   "actors_android": 0,
+   "helpers": 1,
+   "cinematics": 6,
+   "videos": 1,
+   "dialogues": 31,
+   "objectives": 10,
+   "keycards": 3,
+   "player_volumes": 37,
+   "ui_interactions": 4,
+   "scripted_commands": 465,
+   "actor_names": []
+  },
+  "M27": {
+   "campaign_mission": null,
+   "systems": [
+    "android_ai",
+    "scripted_actors",
+    "dialogues",
+    "objectives",
+    "progress_volumes"
+   ],
+   "humans_ai": 0,
+   "androids_ai": 1,
+   "xenomorphs_ai": 0,
+   "facehuggers": 0,
+   "actors_human": 0,
+   "actors_android": 0,
+   "helpers": 1,
+   "cinematics": 0,
+   "videos": 0,
+   "dialogues": 60,
+   "objectives": 3,
+   "keycards": 0,
+   "player_volumes": 4,
+   "ui_interactions": 0,
+   "scripted_commands": 27,
+   "actor_names": []
+  }
+ }
+}

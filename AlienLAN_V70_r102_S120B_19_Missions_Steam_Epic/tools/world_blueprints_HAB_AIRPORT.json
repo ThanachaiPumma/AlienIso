@@ -1,0 +1,131 @@
+{
+ "level": "HAB_AIRPORT",
+ "blueprints": [
+  {
+   "id": "ENVIRONMENT_Airport_1/Blueprint_EMP_Tier3_1",
+   "archetype": "BLUEPRINT_EMP_TIER3",
+   "recipe": "EMP_IED_recipe",
+   "tier": 3,
+   "inst": [
+    "A1A75ED8",
+    "6D8D3A38"
+   ],
+   "sbi": [
+    "ED784F47",
+    "2CC354B2"
+   ],
+   "pos": [
+    -20.746,
+    20.272,
+    30.369
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_Airport_1/Blueprint_Medikit_Tier_1",
+   "archetype": "BLUEPRINT_MEDIKIT_TIER1",
+   "recipe": "medikit_recipe",
+   "tier": 1,
+   "inst": [
+    "7F3640C7",
+    "6D8D3A38"
+   ],
+   "sbi": [
+    "09EAE789",
+    "FA604E2D"
+   ],
+   "pos": [
+    -36.328,
+    19.213,
+    43.824
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_Airport_1/Blueprint_Medikit_Tier_1",
+   "archetype": "BLUEPRINT_MEDIKIT_TIER1",
+   "recipe": "medikit_recipe",
+   "tier": 1,
+   "inst": [
+    "E01F99C7",
+    "6D8D3A38"
+   ],
+   "sbi": [
+    "09EAE789",
+    "0A4D7E29"
+   ],
+   "pos": [
+    49.706,
+    4.9,
+    4.1
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_Airport_1/Blueprint_Medikit_Tier_1",
+   "archetype": "BLUEPRINT_MEDIKIT_TIER1",
+   "recipe": "medikit_recipe",
+   "tier": 1,
+   "inst": [
+    "F1765824",
+    "6D8D3A38"
+   ],
+   "sbi": [
+    "09EAE789",
+    "26C9F0B1"
+   ],
+   "pos": [
+    -97.258,
+    16.787,
+    17.112
+   ]
+  }
+ ],
+ "tools": [
+  {
+   "id": "MISSIONS_Airport_1/M04_Pt01/Crowbar_pickup",
+   "archetype": "CROWBAR",
+   "tool_type": "GATING_TOOL_TYPE -> 2",
+   "level": "1",
+   "observe": [
+    "5F2AF832",
+    "9CD10AD2"
+   ],
+   "apply": [
+    {
+     "key": [
+      "23D9A753",
+      "9CD10AD2"
+     ],
+     "input": "trigger"
+    }
+   ],
+   "pos": [
+    31.525,
+    23.8,
+    -73.547
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_Airport_1/Shotgun_Corpse_Pickup_1/WEAPON_GiveToPlayer_1",
+   "archetype": "WEAPON_GiveToPlayer",
+   "type": "Weapon",
+   "observe": [
+    "3B5A8AC1",
+    "198CE962"
+   ],
+   "starting_ammo": "4",
+   "apply": [
+    {
+     "key": [
+      "3B5A8AC1",
+      "198CE962"
+     ],
+     "input": "trigger"
+    }
+   ],
+   "pos": [
+    -28.253,
+    20.499,
+    -65.141
+   ]
+  }
+ ]
+}

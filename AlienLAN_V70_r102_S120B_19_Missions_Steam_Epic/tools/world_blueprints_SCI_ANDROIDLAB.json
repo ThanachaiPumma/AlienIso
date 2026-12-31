@@ -1,0 +1,169 @@
+{
+ "level": "SCI_ANDROIDLAB",
+ "blueprints": [
+  {
+   "id": "ENVIRONMENT_AndroidLab_2/Blueprint_Molotov_Tier1_1",
+   "archetype": "BLUEPRINT_MOLOTOV_TIER1",
+   "recipe": "incendiary_IED_recipe",
+   "tier": 1,
+   "inst": [
+    "20638ECB",
+    "BF691DEE"
+   ],
+   "sbi": [
+    "669B702C",
+    "5144AFE1"
+   ],
+   "pos": [
+    -3.515,
+    -13.803,
+    8.88
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_AndroidLab_2/Blueprint_Flashbang_Tier1",
+   "archetype": "BLUEPRINT_FLASHBANG_TIER1",
+   "recipe": "flashbang_device_recipe",
+   "tier": 1,
+   "inst": [
+    "2EBF899B",
+    "BF691DEE"
+   ],
+   "sbi": [
+    "BDF7BCE8",
+    "01D4D5EA"
+   ],
+   "pos": [
+    -70.841,
+    18.421,
+    42.41
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_AndroidLab_2/Blueprint_SmokeBomb_Tier2_1",
+   "archetype": "BLUEPRINT_SMOKEBOMB_TIER2",
+   "recipe": "smoke_device_recipe",
+   "tier": 2,
+   "inst": [
+    "FCBB1352",
+    "BF691DEE"
+   ],
+   "sbi": [
+    "6140067B",
+    "533EDEC2"
+   ],
+   "pos": [
+    -34.822,
+    -10.854,
+    24.166
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_AndroidLab_2/Blueprint_PipeBomb_Tier1_1",
+   "archetype": "BLUEPRINT_PIPEBOMB_TIER1",
+   "recipe": "explosive_IED_recipe",
+   "tier": 1,
+   "inst": [
+    "5F2A4B93",
+    "BF691DEE"
+   ],
+   "sbi": [
+    "3471F7DD",
+    "21E359B1"
+   ],
+   "pos": [
+    10.448,
+    -15.729,
+    -12.117
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_AndroidLab_2/Blueprint_Noisemaker_Tier1",
+   "archetype": "BLUEPRINT_NOISEMAKER_TIER1",
+   "recipe": "noisemaker_device_recipe",
+   "tier": 1,
+   "inst": [
+    "D651CCD8",
+    "BF691DEE"
+   ],
+   "sbi": [
+    "CD31600E",
+    "854087A0"
+   ],
+   "pos": [
+    -31.208,
+    19.526,
+    -7.161
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_AndroidLab_2/Blueprint_Molotov_Tier2_1",
+   "archetype": "BLUEPRINT_MOLOTOV_TIER2",
+   "recipe": "incendiary_IED_recipe",
+   "tier": 2,
+   "inst": [
+    "A2F503D2",
+    "BF691DEE"
+   ],
+   "sbi": [
+    "187399C2",
+    "E8387236"
+   ],
+   "pos": [
+    -30.198,
+    18.857,
+    2.27
+   ]
+  }
+ ],
+ "tools": [
+  {
+   "id": "ENVIRONMENT_AndroidLab_2/HackingTool_Tier2_2",
+   "archetype": "HACKINGTOOL_TIER2",
+   "tool_type": "GATING_TOOL_TYPE -> 5",
+   "level": "2",
+   "observe": [
+    "83F78070",
+    "58B2C13A"
+   ],
+   "apply": [
+    {
+     "key": [
+      "91FF1E6C",
+      "58B2C13A"
+     ],
+     "input": "trigger"
+    }
+   ],
+   "pos": [
+    17.288,
+    -14.278,
+    38.292
+   ]
+  },
+  {
+   "id": "MISSIONS_AndroidLab_1/M21_Pt01",
+   "archetype": "M21_PT01",
+   "tool_type": "GATING_TOOL_TYPE -> 4",
+   "level": "2",
+   "observe": [
+    "C82034F0",
+    "30B2F915"
+   ],
+   "apply": [
+    {
+     "key": [
+      "00362779",
+      "30B2F915"
+     ],
+     "input": "trigger"
+    }
+   ],
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ ]
+}

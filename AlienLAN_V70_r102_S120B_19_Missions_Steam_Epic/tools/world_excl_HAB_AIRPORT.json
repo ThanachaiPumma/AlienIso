@@ -1,0 +1,1934 @@
+{
+"level": "HAB_AIRPORT",
+"source": "S108 tools/build_excl_world.py (UI_Icon prompts of the composite above each player CMD_PlayAnimation)",
+"by_inst": {
+"8C463E27": {
+"mech": "vent_y_2",
+"icons": [
+[
+"046A82A5",
+"8C463E27"
+],
+[
+"50096612",
+"8C463E27"
+],
+[
+"E8767FC5",
+"8C463E27"
+]
+]
+},
+"C8A3672E": {
+"mech": "vent_y_2",
+"icons": [
+[
+"046A82A5",
+"C8A3672E"
+],
+[
+"50096612",
+"C8A3672E"
+],
+[
+"E8767FC5",
+"C8A3672E"
+]
+]
+},
+"5C63DB1B": {
+"mech": "vent_y_2",
+"icons": [
+[
+"046A82A5",
+"5C63DB1B"
+],
+[
+"50096612",
+"5C63DB1B"
+],
+[
+"E8767FC5",
+"5C63DB1B"
+]
+]
+},
+"CA6E86D4": {
+"mech": "vent_y_2",
+"icons": [
+[
+"046A82A5",
+"CA6E86D4"
+],
+[
+"50096612",
+"CA6E86D4"
+],
+[
+"E8767FC5",
+"CA6E86D4"
+]
+]
+},
+"9C109955": {
+"mech": "vent_y_2",
+"icons": [
+[
+"046A82A5",
+"9C109955"
+],
+[
+"50096612",
+"9C109955"
+],
+[
+"E8767FC5",
+"9C109955"
+]
+]
+},
+"625380A4": {
+"mech": "vent_y_2",
+"icons": [
+[
+"046A82A5",
+"625380A4"
+],
+[
+"50096612",
+"625380A4"
+],
+[
+"E8767FC5",
+"625380A4"
+]
+]
+},
+"7DE549CD": {
+"mech": "vent_y_2",
+"icons": [
+[
+"046A82A5",
+"7DE549CD"
+],
+[
+"50096612",
+"7DE549CD"
+],
+[
+"E8767FC5",
+"7DE549CD"
+]
+]
+},
+"C26D6F80": {
+"mech": "vent_y_2",
+"icons": [
+[
+"046A82A5",
+"C26D6F80"
+],
+[
+"50096612",
+"C26D6F80"
+],
+[
+"E8767FC5",
+"C26D6F80"
+]
+]
+},
+"9DC1DA0D": {
+"mech": "vent_y_2",
+"icons": [
+[
+"046A82A5",
+"9DC1DA0D"
+],
+[
+"50096612",
+"9DC1DA0D"
+],
+[
+"E8767FC5",
+"9DC1DA0D"
+]
+]
+},
+"9A64A8FA": {
+"mech": "TinyButton_1",
+"icons": [
+[
+"A4126B28",
+"F0A2581B"
+],
+[
+"D95EAF5A",
+"F0A2581B"
+]
+]
+},
+"D74BAF91": {
+"mech": "TinyButton_1",
+"icons": [
+[
+"A4126B28",
+"F0A2581B"
+],
+[
+"D95EAF5A",
+"F0A2581B"
+]
+]
+},
+"AE4AD6A2": {
+"mech": "TinyButton_1",
+"icons": [
+[
+"A4126B28",
+"F0A2581B"
+],
+[
+"D95EAF5A",
+"F0A2581B"
+]
+]
+},
+"4BD4417B": {
+"mech": "TinyButton_1",
+"icons": [
+[
+"A4126B28",
+"F0A2581B"
+],
+[
+"D95EAF5A",
+"F0A2581B"
+]
+]
+},
+"17E8A224": {
+"mech": "TinyButton_1",
+"icons": [
+[
+"A4126B28",
+"F0A2581B"
+],
+[
+"D95EAF5A",
+"F0A2581B"
+]
+]
+},
+"269C4F20": {
+"mech": "TinyButton_1",
+"icons": [
+[
+"A4126B28",
+"F0A2581B"
+],
+[
+"D95EAF5A",
+"F0A2581B"
+]
+]
+},
+"FC559801": {
+"mech": "TinyButton_1",
+"icons": [
+[
+"A4126B28",
+"F0A2581B"
+],
+[
+"D95EAF5A",
+"F0A2581B"
+]
+]
+},
+"D652DA0C": {
+"mech": "TinyButton_1",
+"icons": [
+[
+"A4126B28",
+"F0A2581B"
+],
+[
+"D95EAF5A",
+"F0A2581B"
+]
+]
+},
+"592E61CC": {
+"mech": "SuitCupboard_4",
+"icons": [
+[
+"1CD39A0C",
+"592E61CC"
+]
+]
+},
+"9E631DCB": {
+"mech": "SuitCupboard_4",
+"icons": [
+[
+"1CD39A0C",
+"592E61CC"
+]
+]
+},
+"1EC7D2E0": {
+"mech": "SuitCupboard_3",
+"icons": [
+[
+"1CD39A0C",
+"1EC7D2E0"
+]
+]
+},
+"2E4BC649": {
+"mech": "SuitCupboard_3",
+"icons": [
+[
+"1CD39A0C",
+"1EC7D2E0"
+]
+]
+},
+"29A1C43B": {
+"mech": "Terminal_Interaction_1",
+"icons": [
+[
+"023A6349",
+"29A1C43B"
+],
+[
+"EB790540",
+"29A1C43B"
+]
+]
+},
+"2DE50CFC": {
+"mech": "Terminal_Interaction_1",
+"icons": [
+[
+"023A6349",
+"29A1C43B"
+],
+[
+"EB790540",
+"29A1C43B"
+]
+]
+},
+"D5D9E7B5": {
+"mech": "Wall_Control_Package_1",
+"icons": [
+[
+"A4126B28",
+"64E559D7"
+],
+[
+"D95EAF5A",
+"64E559D7"
+]
+]
+},
+"0443F5AA": {
+"mech": "Wall_Control_Package_1",
+"icons": [
+[
+"A4126B28",
+"64E559D7"
+],
+[
+"D95EAF5A",
+"64E559D7"
+]
+]
+},
+"14F64E91": {
+"mech": "Wall_Control_Package_1",
+"icons": [
+[
+"A4126B28",
+"64E559D7"
+],
+[
+"D95EAF5A",
+"64E559D7"
+]
+]
+},
+"53A9C13C": {
+"mech": "Wall_Control_Package_1",
+"icons": [
+[
+"A4126B28",
+"64E559D7"
+],
+[
+"D95EAF5A",
+"64E559D7"
+]
+]
+},
+"532197D7": {
+"mech": "Wall_Control_Package_1",
+"icons": [
+[
+"A4126B28",
+"64E559D7"
+],
+[
+"D95EAF5A",
+"64E559D7"
+]
+]
+},
+"437A2EA0": {
+"mech": "Wall_Control_Package_1",
+"icons": [
+[
+"A4126B28",
+"64E559D7"
+],
+[
+"D95EAF5A",
+"64E559D7"
+]
+]
+},
+"FC69A284": {
+"mech": "Wall_Control_Package_1",
+"icons": [
+[
+"A4126B28",
+"64E559D7"
+],
+[
+"D95EAF5A",
+"64E559D7"
+]
+]
+},
+"9C28078D": {
+"mech": "Wall_Control_Package_1",
+"icons": [
+[
+"A4126B28",
+"64E559D7"
+],
+[
+"D95EAF5A",
+"64E559D7"
+]
+]
+},
+"6B596B6A": {
+"mech": "Door_Brace_side_door",
+"icons": [
+[
+"035C8524",
+"6B596B6A"
+]
+]
+},
+"F7C72DB0": {
+"mech": "Door_Brace_side_door",
+"icons": [
+[
+"035C8524",
+"6B596B6A"
+]
+]
+},
+"4F015010": {
+"mech": "Door_Brace_side_door_jg",
+"icons": [
+[
+"035C8524",
+"4F015010"
+]
+]
+},
+"285248F2": {
+"mech": "Door_Brace_side_door_jg",
+"icons": [
+[
+"035C8524",
+"4F015010"
+]
+]
+},
+"B716683D": {
+"mech": "TinyButton_1",
+"icons": [
+[
+"9D15338A",
+"B716683D"
+]
+]
+},
+"817AB40A": {
+"mech": "Wall_Control_Package_1",
+"icons": [
+[
+"A4126B28",
+"AECD3595"
+],
+[
+"D95EAF5A",
+"AECD3595"
+]
+]
+},
+"8F3F2845": {
+"mech": "Wall_Control_Package_1",
+"icons": [
+[
+"A4126B28",
+"AECD3595"
+],
+[
+"D95EAF5A",
+"AECD3595"
+]
+]
+},
+"70961DB1": {
+"mech": "Wall_Control_Package_1",
+"icons": [
+[
+"A4126B28",
+"AECD3595"
+],
+[
+"D95EAF5A",
+"AECD3595"
+]
+]
+},
+"EC79E0EA": {
+"mech": "Wall_Control_Package_1",
+"icons": [
+[
+"A4126B28",
+"AECD3595"
+],
+[
+"D95EAF5A",
+"AECD3595"
+]
+]
+},
+"8F630B30": {
+"mech": "Wall_Control_Package_1",
+"icons": [
+[
+"A4126B28",
+"AECD3595"
+],
+[
+"D95EAF5A",
+"AECD3595"
+]
+]
+},
+"6C33C035": {
+"mech": "Wall_Control_Package_1",
+"icons": [
+[
+"A4126B28",
+"AECD3595"
+],
+[
+"D95EAF5A",
+"AECD3595"
+]
+]
+},
+"A5A8D19D": {
+"mech": "Wall_Control_Package_1",
+"icons": [
+[
+"A4126B28",
+"AECD3595"
+],
+[
+"D95EAF5A",
+"AECD3595"
+]
+]
+},
+"FA093042": {
+"mech": "Wall_Control_Package_1",
+"icons": [
+[
+"A4126B28",
+"AECD3595"
+],
+[
+"D95EAF5A",
+"AECD3595"
+]
+]
+},
+"99634643": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"28C532AC"
+]
+]
+},
+"3BD042EE": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"28C532AC"
+]
+]
+},
+"01543F1F": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"28C532AC"
+]
+]
+},
+"99A2346D": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"28C532AC"
+]
+]
+},
+"9C536D85": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"28C532AC"
+]
+]
+},
+"D4E3659A": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"28C532AC"
+]
+]
+},
+"B895E440": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"28C532AC"
+]
+]
+},
+"B01285A5": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"28C532AC"
+]
+]
+},
+"C33566B8": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"28C532AC"
+]
+]
+},
+"064DC84B": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"0AD22D42"
+]
+]
+},
+"1BA46046": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"0AD22D42"
+]
+]
+},
+"63D07FE1": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"0AD22D42"
+]
+]
+},
+"F0EEF0C7": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"0AD22D42"
+]
+]
+},
+"9AFC23B3": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"0AD22D42"
+]
+]
+},
+"8F19DA4C": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"0AD22D42"
+]
+]
+},
+"7859C9C2": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"0AD22D42"
+]
+]
+},
+"01370E5D": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"0AD22D42"
+]
+]
+},
+"67B14AF0": {
+"mech": "Hiding_Door",
+"icons": [
+[
+"5DC33E3E",
+"0AD22D42"
+]
+]
+},
+"6224CAEC": {
+"mech": "Door_Brace_lockup",
+"icons": [
+[
+"035C8524",
+"6224CAEC"
+]
+]
+},
+"840E2FD7": {
+"mech": "Door_Brace_lockup",
+"icons": [
+[
+"035C8524",
+"6224CAEC"
+]
+]
+},
+"23B9ABC4": {
+"mech": "Door_Brace_interrog_room",
+"icons": [
+[
+"035C8524",
+"23B9ABC4"
+]
+]
+},
+"867BA75A": {
+"mech": "Door_Brace_interrog_room",
+"icons": [
+[
+"035C8524",
+"23B9ABC4"
+]
+]
+},
+"8922A192": {
+"mech": "SuitCupboard_3",
+"icons": [
+[
+"1CD39A0C",
+"8922A192"
+]
+]
+},
+"1987C22F": {
+"mech": "SuitCupboard_3",
+"icons": [
+[
+"1CD39A0C",
+"8922A192"
+]
+]
+},
+"514524A2": {
+"mech": "SuitCupboard_4",
+"icons": [
+[
+"1CD39A0C",
+"514524A2"
+]
+]
+},
+"20880595": {
+"mech": "SuitCupboard_4",
+"icons": [
+[
+"1CD39A0C",
+"514524A2"
+]
+]
+},
+"52D0CBCB": {
+"mech": "b4 luggage tunels",
+"icons": [
+[
+"023A6349",
+"52D0CBCB"
+],
+[
+"EB790540",
+"52D0CBCB"
+]
+]
+},
+"2130149E": {
+"mech": "b4 luggage tunels",
+"icons": [
+[
+"023A6349",
+"52D0CBCB"
+],
+[
+"EB790540",
+"52D0CBCB"
+]
+]
+},
+"D18BAAA7": {
+"mech": "Bottom_Floor",
+"icons": [
+[
+"04C35EE9",
+"7DD7D7DE"
+],
+[
+"00639559",
+"7DD7D7DE"
+],
+[
+"E76B301C",
+"7DD7D7DE"
+],
+[
+"77A50F36",
+"7DD7D7DE"
+]
+]
+},
+"3C3B5B5A": {
+"mech": "Bottom_Floor",
+"icons": [
+[
+"04C35EE9",
+"7DD7D7DE"
+],
+[
+"00639559",
+"7DD7D7DE"
+],
+[
+"E76B301C",
+"7DD7D7DE"
+],
+[
+"77A50F36",
+"7DD7D7DE"
+]
+]
+},
+"15A8336B": {
+"mech": "LiftNumbers_1",
+"icons": [
+[
+"DB209023",
+"15A8336B"
+]
+]
+},
+"468154FF": {
+"mech": "LiftNumbers_1",
+"icons": [
+[
+"DB209023",
+"15A8336B"
+]
+]
+},
+"CBEA8D96": {
+"mech": "Top Floor",
+"icons": [
+[
+"04C35EE9",
+"8CE67CCD"
+],
+[
+"00639559",
+"8CE67CCD"
+],
+[
+"E76B301C",
+"8CE67CCD"
+],
+[
+"77A50F36",
+"8CE67CCD"
+]
+]
+},
+"C4FAFB1A": {
+"mech": "Top Floor",
+"icons": [
+[
+"04C35EE9",
+"8CE67CCD"
+],
+[
+"00639559",
+"8CE67CCD"
+],
+[
+"E76B301C",
+"8CE67CCD"
+],
+[
+"77A50F36",
+"8CE67CCD"
+]
+]
+},
+"130A3D6A": {
+"mech": "LiftNumbers_1",
+"icons": [
+[
+"DB209023",
+"130A3D6A"
+]
+]
+},
+"FE0FB736": {
+"mech": "LiftNumbers_1",
+"icons": [
+[
+"DB209023",
+"130A3D6A"
+]
+]
+},
+"1ADC7E7F": {
+"mech": "Bottom_Floor",
+"icons": [
+[
+"04C35EE9",
+"779570F2"
+],
+[
+"00639559",
+"779570F2"
+],
+[
+"E76B301C",
+"779570F2"
+],
+[
+"77A50F36",
+"779570F2"
+],
+[
+"04C35EE9",
+"9F63DCA2"
+],
+[
+"00639559",
+"9F63DCA2"
+],
+[
+"E76B301C",
+"9F63DCA2"
+],
+[
+"77A50F36",
+"9F63DCA2"
+]
+]
+},
+"D4AC8F59": {
+"mech": "Bottom_Floor",
+"icons": [
+[
+"04C35EE9",
+"779570F2"
+],
+[
+"00639559",
+"779570F2"
+],
+[
+"E76B301C",
+"779570F2"
+],
+[
+"77A50F36",
+"779570F2"
+],
+[
+"04C35EE9",
+"9F63DCA2"
+],
+[
+"00639559",
+"9F63DCA2"
+],
+[
+"E76B301C",
+"9F63DCA2"
+],
+[
+"77A50F36",
+"9F63DCA2"
+]
+]
+},
+"B0781264": {
+"mech": "LiftNumbers_1",
+"icons": [
+[
+"DB209023",
+"B0781264"
+],
+[
+"DB209023",
+"32046D4B"
+]
+]
+},
+"D6F58859": {
+"mech": "LiftNumbers_1",
+"icons": [
+[
+"DB209023",
+"B0781264"
+],
+[
+"DB209023",
+"32046D4B"
+]
+]
+},
+"554D9A20": {
+"mech": "Top Floor",
+"icons": [
+[
+"04C35EE9",
+"0EA74B84"
+],
+[
+"00639559",
+"0EA74B84"
+],
+[
+"E76B301C",
+"0EA74B84"
+],
+[
+"77A50F36",
+"0EA74B84"
+],
+[
+"04C35EE9",
+"C29D9A1D"
+],
+[
+"00639559",
+"C29D9A1D"
+],
+[
+"E76B301C",
+"C29D9A1D"
+],
+[
+"77A50F36",
+"C29D9A1D"
+]
+]
+},
+"BD891847": {
+"mech": "Top Floor",
+"icons": [
+[
+"04C35EE9",
+"0EA74B84"
+],
+[
+"00639559",
+"0EA74B84"
+],
+[
+"E76B301C",
+"0EA74B84"
+],
+[
+"77A50F36",
+"0EA74B84"
+],
+[
+"04C35EE9",
+"C29D9A1D"
+],
+[
+"00639559",
+"C29D9A1D"
+],
+[
+"E76B301C",
+"C29D9A1D"
+],
+[
+"77A50F36",
+"C29D9A1D"
+]
+]
+},
+"5F422301": {
+"mech": "LiftNumbers_1",
+"icons": [
+[
+"DB209023",
+"5F422301"
+],
+[
+"DB209023",
+"06F7C938"
+]
+]
+},
+"511D3E66": {
+"mech": "LiftNumbers_1",
+"icons": [
+[
+"DB209023",
+"5F422301"
+],
+[
+"DB209023",
+"06F7C938"
+]
+]
+},
+"39F915B5": {
+"mech": "Bottom_Floor",
+"icons": [
+[
+"04C35EE9",
+"B61BD48A"
+],
+[
+"00639559",
+"B61BD48A"
+],
+[
+"E76B301C",
+"B61BD48A"
+],
+[
+"77A50F36",
+"B61BD48A"
+]
+]
+},
+"43533CDB": {
+"mech": "Bottom_Floor",
+"icons": [
+[
+"04C35EE9",
+"B61BD48A"
+],
+[
+"00639559",
+"B61BD48A"
+],
+[
+"E76B301C",
+"B61BD48A"
+],
+[
+"77A50F36",
+"B61BD48A"
+]
+]
+},
+"23A888F3": {
+"mech": "LiftNumbers_1",
+"icons": [
+[
+"DB209023",
+"23A888F3"
+]
+]
+},
+"34863EAF": {
+"mech": "LiftNumbers_1",
+"icons": [
+[
+"DB209023",
+"23A888F3"
+]
+]
+},
+"70005998": {
+"mech": "Top Floor",
+"icons": [
+[
+"04C35EE9",
+"B036FB10"
+],
+[
+"00639559",
+"B036FB10"
+],
+[
+"E76B301C",
+"B036FB10"
+],
+[
+"77A50F36",
+"B036FB10"
+]
+]
+},
+"1AFA82EA": {
+"mech": "Top Floor",
+"icons": [
+[
+"04C35EE9",
+"B036FB10"
+],
+[
+"00639559",
+"B036FB10"
+],
+[
+"E76B301C",
+"B036FB10"
+],
+[
+"77A50F36",
+"B036FB10"
+]
+]
+},
+"9A271E42": {
+"mech": "LiftNumbers_1",
+"icons": [
+[
+"DB209023",
+"9A271E42"
+]
+]
+},
+"0FE95A29": {
+"mech": "LiftNumbers_1",
+"icons": [
+[
+"DB209023",
+"9A271E42"
+]
+]
+},
+"6E400912": {
+"mech": "Bottom_Floor",
+"icons": [
+[
+"04C35EE9",
+"779570F2"
+],
+[
+"00639559",
+"779570F2"
+],
+[
+"E76B301C",
+"779570F2"
+],
+[
+"77A50F36",
+"779570F2"
+],
+[
+"04C35EE9",
+"9F63DCA2"
+],
+[
+"00639559",
+"9F63DCA2"
+],
+[
+"E76B301C",
+"9F63DCA2"
+],
+[
+"77A50F36",
+"9F63DCA2"
+]
+]
+},
+"1A23E718": {
+"mech": "Bottom_Floor",
+"icons": [
+[
+"04C35EE9",
+"779570F2"
+],
+[
+"00639559",
+"779570F2"
+],
+[
+"E76B301C",
+"779570F2"
+],
+[
+"77A50F36",
+"779570F2"
+],
+[
+"04C35EE9",
+"9F63DCA2"
+],
+[
+"00639559",
+"9F63DCA2"
+],
+[
+"E76B301C",
+"9F63DCA2"
+],
+[
+"77A50F36",
+"9F63DCA2"
+]
+]
+},
+"32046D4B": {
+"mech": "LiftNumbers_1",
+"icons": [
+[
+"DB209023",
+"B0781264"
+],
+[
+"DB209023",
+"32046D4B"
+]
+]
+},
+"08943DB9": {
+"mech": "LiftNumbers_1",
+"icons": [
+[
+"DB209023",
+"B0781264"
+],
+[
+"DB209023",
+"32046D4B"
+]
+]
+},
+"2E1D990E": {
+"mech": "Top Floor",
+"icons": [
+[
+"04C35EE9",
+"0EA74B84"
+],
+[
+"00639559",
+"0EA74B84"
+],
+[
+"E76B301C",
+"0EA74B84"
+],
+[
+"77A50F36",
+"0EA74B84"
+],
+[
+"04C35EE9",
+"C29D9A1D"
+],
+[
+"00639559",
+"C29D9A1D"
+],
+[
+"E76B301C",
+"C29D9A1D"
+],
+[
+"77A50F36",
+"C29D9A1D"
+]
+]
+},
+"C715327D": {
+"mech": "Top Floor",
+"icons": [
+[
+"04C35EE9",
+"0EA74B84"
+],
+[
+"00639559",
+"0EA74B84"
+],
+[
+"E76B301C",
+"0EA74B84"
+],
+[
+"77A50F36",
+"0EA74B84"
+],
+[
+"04C35EE9",
+"C29D9A1D"
+],
+[
+"00639559",
+"C29D9A1D"
+],
+[
+"E76B301C",
+"C29D9A1D"
+],
+[
+"77A50F36",
+"C29D9A1D"
+]
+]
+},
+"06F7C938": {
+"mech": "LiftNumbers_1",
+"icons": [
+[
+"DB209023",
+"5F422301"
+],
+[
+"DB209023",
+"06F7C938"
+]
+]
+},
+"88F03F79": {
+"mech": "LiftNumbers_1",
+"icons": [
+[
+"DB209023",
+"5F422301"
+],
+[
+"DB209023",
+"06F7C938"
+]
+]
+},
+"40F1AF2E": {
+"mech": "ladder_scalable_2",
+"icons": [
+[
+"AC4C0267",
+"18F1D241"
+],
+[
+"A66736D8",
+"18F1D241"
+]
+]
+},
+"C2870C41": {
+"mech": "ladder_scalable_1",
+"icons": [
+[
+"AC4C0267",
+"9770AF88"
+],
+[
+"A66736D8",
+"9770AF88"
+]
+]
+},
+"650B23FF": {
+"mech": "Door_floor_vent_logic_1",
+"icons": [
+[
+"DD77E326",
+"650B23FF"
+]
+]
+},
+"4CC92B41": {
+"mech": "Door_floor_vent_logic_1",
+"icons": [
+[
+"DD77E326",
+"4CC92B41"
+]
+]
+},
+"149A2455": {
+"mech": "Terminal_Interaction_1",
+"icons": [
+[
+"023A6349",
+"149A2455"
+],
+[
+"EB790540",
+"149A2455"
+]
+]
+},
+"64EE8CCE": {
+"mech": "Terminal_Interaction_1",
+"icons": [
+[
+"023A6349",
+"149A2455"
+],
+[
+"EB790540",
+"149A2455"
+]
+]
+},
+"0A1694B3": {
+"mech": "TinyButton_4",
+"icons": [
+[
+"9D15338A",
+"0A1694B3"
+]
+]
+},
+"DABBDE85": {
+"mech": "TinyButton_1",
+"icons": [
+[
+"9D15338A",
+"DABBDE85"
+]
+]
+},
+"6E097DDF": {
+"mech": "TinyButton_2",
+"icons": [
+[
+"9D15338A",
+"6E097DDF"
+]
+]
+},
+"399D2C4E": {
+"mech": "TinyButton_3",
+"icons": [
+[
+"9D15338A",
+"399D2C4E"
+]
+]
+},
+"EE80195E": {
+"mech": "Door_floor_vent_logic_1",
+"icons": [
+[
+"DD77E326",
+"EE80195E"
+]
+]
+},
+"0F0C6D9E": {
+"mech": "Door_floor_vent_logic_1",
+"icons": [
+[
+"DD77E326",
+"0F0C6D9E"
+]
+]
+},
+"2733F10A": {
+"mech": "Terminal_Interaction_1",
+"icons": [
+[
+"023A6349",
+"2733F10A"
+],
+[
+"EB790540",
+"2733F10A"
+]
+]
+},
+"6C741466": {
+"mech": "Terminal_Interaction_1",
+"icons": [
+[
+"023A6349",
+"2733F10A"
+],
+[
+"EB790540",
+"2733F10A"
+]
+]
+},
+"58525716": {
+"mech": "Suicide_Barriers_Techub",
+"icons": [
+[
+"B1064104",
+"58525716"
+]
+]
+},
+"09D9705D": {
+"mech": "Suicide_Barriers_Techub",
+"icons": [
+[
+"B1064104",
+"58525716"
+]
+]
+},
+"0BBB679C": {
+"mech": "Suicide_Barriers_Techub",
+"icons": [
+[
+"B1064104",
+"58525716"
+]
+]
+},
+"4580F200": {
+"mech": "Suicide_Barriers_Techub",
+"icons": [
+[
+"B1064104",
+"58525716"
+]
+]
+},
+"6545071B": {
+"mech": "Suicide_Barriers_Techub",
+"icons": [
+[
+"B1064104",
+"58525716"
+]
+]
+},
+"A1BA4870": {
+"mech": "Suicide_Barriers_Techub",
+"icons": [
+[
+"B1064104",
+"58525716"
+]
+]
+},
+"1EDFBA55": {
+"mech": "Suicide_Barriers_Techub",
+"icons": [
+[
+"B1064104",
+"58525716"
+]
+]
+},
+"354A1D6B": {
+"mech": "Suicide_Barriers_Techub",
+"icons": [
+[
+"B1064104",
+"58525716"
+]
+]
+},
+"D246520C": {
+"mech": "Suicide_Barriers_Techub",
+"icons": [
+[
+"B1064104",
+"58525716"
+]
+]
+},
+"5210C09E": {
+"mech": "Suicide_Barriers_Techub",
+"icons": [
+[
+"B1064104",
+"58525716"
+]
+]
+},
+"F774A7BF": {
+"mech": "Suicide_Barriers_Techub",
+"icons": [
+[
+"B1064104",
+"58525716"
+]
+]
+},
+"0232ADEB": {
+"mech": "Suicide_Barriers_Techub",
+"icons": [
+[
+"B1064104",
+"58525716"
+]
+]
+},
+"30E45F57": {
+"mech": "Suicide_Barriers_Techub",
+"icons": [
+[
+"B1064104",
+"58525716"
+]
+]
+},
+"E5D6D93B": {
+"mech": "Suicide_Barriers_Techub",
+"icons": [
+[
+"B1064104",
+"58525716"
+]
+]
+},
+"1AEB536B": {
+"mech": "Suicide_Barriers_Techub",
+"icons": [
+[
+"B1064104",
+"58525716"
+]
+]
+},
+"C05726AD": {
+"mech": "Suicide_Barriers_Techub",
+"icons": [
+[
+"B1064104",
+"58525716"
+]
+]
+},
+"03410495": {
+"mech": "Suicide_Barriers_Techub",
+"icons": [
+[
+"B1064104",
+"58525716"
+]
+]
+},
+"F68B0EE9": {
+"mech": "Suicide_Barriers_Offline",
+"icons": [
+[
+"B1064104",
+"F68B0EE9"
+]
+]
+},
+"46E0DD8E": {
+"mech": "Suicide_Barriers_Offline",
+"icons": [
+[
+"B1064104",
+"F68B0EE9"
+]
+]
+},
+"59183498": {
+"mech": "Suicide_Barriers_Offline",
+"icons": [
+[
+"B1064104",
+"F68B0EE9"
+]
+]
+},
+"DB975637": {
+"mech": "Suicide_Barriers_Offline",
+"icons": [
+[
+"B1064104",
+"F68B0EE9"
+]
+]
+},
+"07E5D976": {
+"mech": "Suicide_Barriers_Offline",
+"icons": [
+[
+"B1064104",
+"F68B0EE9"
+]
+]
+},
+"7C2EF8E9": {
+"mech": "Suicide_Barriers_Offline",
+"icons": [
+[
+"B1064104",
+"F68B0EE9"
+]
+]
+},
+"F3E42D18": {
+"mech": "Suicide_Barriers_Offline",
+"icons": [
+[
+"B1064104",
+"F68B0EE9"
+]
+]
+},
+"FC91D32B": {
+"mech": "Suicide_Barriers_Offline",
+"icons": [
+[
+"B1064104",
+"F68B0EE9"
+]
+]
+},
+"45A7D8AB": {
+"mech": "Suicide_Barriers_Offline",
+"icons": [
+[
+"B1064104",
+"F68B0EE9"
+]
+]
+},
+"425D432A": {
+"mech": "Suicide_Barriers_Offline",
+"icons": [
+[
+"B1064104",
+"F68B0EE9"
+]
+]
+},
+"BE151D12": {
+"mech": "Suicide_Barriers_Offline",
+"icons": [
+[
+"B1064104",
+"F68B0EE9"
+]
+]
+},
+"0665D707": {
+"mech": "Suicide_Barriers_Offline",
+"icons": [
+[
+"B1064104",
+"F68B0EE9"
+]
+]
+},
+"A31DEFD4": {
+"mech": "Suicide_Barriers_Offline",
+"icons": [
+[
+"B1064104",
+"F68B0EE9"
+]
+]
+},
+"0FDDFD9B": {
+"mech": "Suicide_Barriers_Offline",
+"icons": [
+[
+"B1064104",
+"F68B0EE9"
+]
+]
+},
+"5C1B939E": {
+"mech": "Suicide_Barriers_Offline",
+"icons": [
+[
+"B1064104",
+"F68B0EE9"
+]
+]
+},
+"F232F478": {
+"mech": "Suicide_Barriers_Offline",
+"icons": [
+[
+"B1064104",
+"F68B0EE9"
+]
+]
+},
+"EC3A1178": {
+"mech": "Suicide_Barriers_Offline",
+"icons": [
+[
+"B1064104",
+"F68B0EE9"
+]
+]
+}
+}
+}

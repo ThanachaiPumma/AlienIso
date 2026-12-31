@@ -1,0 +1,36 @@
+{
+ "level": "SCI_HOSPITALUPPER",
+ "source": "section 98 tools/build_campaign_catalogue.py (generated, no hand-written mission list)",
+ "phases": {
+  "M09": {
+   "campaign_mission": 5,
+   "systems": [
+    "human_ai",
+    "xenomorph_ai",
+    "b_noise",
+    "scripted_actors",
+    "native_cinematics",
+    "dialogues",
+    "objectives",
+    "progress_volumes",
+    "native_interactions"
+   ],
+   "humans_ai": 1,
+   "androids_ai": 0,
+   "xenomorphs_ai": 1,
+   "facehuggers": 0,
+   "actors_human": 0,
+   "actors_android": 0,
+   "helpers": 0,
+   "cinematics": 3,
+   "videos": 0,
+   "dialogues": 31,
+   "objectives": 16,
+   "keycards": 1,
+   "player_volumes": 55,
+   "ui_interactions": 1,
+   "scripted_commands": 85,
+   "actor_names": []
+  }
+ }
+}

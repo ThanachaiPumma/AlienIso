@@ -1,0 +1,856 @@
+{
+ "level": "SCI_HOSPITALUPPER",
+ "source": "section 105 tools/build_cut_world.py",
+ "families": {
+  "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL": {
+   "cutting": "961BC928",
+   "has_been_cut": "9B437B6F",
+   "targets": [
+    [
+     "5C86B57E",
+     "start",
+     "FloatLinearInterpolateTimed"
+    ],
+    [
+     "13546913",
+     "start",
+     "Sound"
+    ],
+    [
+     "E16259AB",
+     "hide",
+     "ModelReference"
+    ],
+    [
+     "1DDB81CB",
+     "show",
+     "ModelReference"
+    ],
+    [
+     "85F25469",
+     "hide",
+     "ModelReference"
+    ],
+    [
+     "E16259AB",
+     "disable",
+     "ModelReference"
+    ],
+    [
+     "5913F0D1",
+     "start",
+     "VectorLinearInterpolateTimed"
+    ],
+    [
+     "68DBFFB1",
+     "apply_start",
+     "PlayEnvironmentAnimation"
+    ],
+    [
+     "215F695C",
+     "show",
+     "ModelReference"
+    ],
+    [
+     "9B437B6F",
+     "set_true",
+     "VariableBool"
+    ]
+   ]
+  }
+ },
+ "cuts": {
+  "3490FDB8": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "99D8A1F9",
+   [
+    92.9,
+    0.48,
+    -52.8
+   ]
+  ],
+  "2F9790E4": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "C994430F",
+   [
+    92.96,
+    0.48,
+    -52.8
+   ]
+  ],
+  "10E9CF62": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "11646F96",
+   [
+    77.94,
+    0.49,
+    -41.11
+   ]
+  ],
+  "575AA9EE": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "367E05CD",
+   [
+    77.88,
+    0.49,
+    -41.1
+   ]
+  ],
+  "7B15B0D0": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "F500CF87",
+   [
+    77.66,
+    0.5,
+    -54.54
+   ]
+  ],
+  "C9E5282D": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "102EF6A7",
+   [
+    77.71,
+    0.5,
+    -54.54
+   ]
+  ],
+  "2C630484": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "819E153C",
+   [
+    68.41,
+    -0.5,
+    -23.06
+   ]
+  ],
+  "3BB93FD3": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "04A52E25",
+   [
+    68.46,
+    -0.5,
+    -23.06
+   ]
+  ],
+  "F2561F5E": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "CB2FA8E6",
+   [
+    61.44,
+    0.5,
+    -35.8
+   ]
+  ],
+  "5C9A837B": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "C4E43571",
+   [
+    61.39,
+    0.5,
+    -35.8
+   ]
+  ],
+  "58C87B80": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "A06C256F",
+   [
+    61.4,
+    0.5,
+    -23.03
+   ]
+  ],
+  "A65E8111": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "9AAC9B84",
+   [
+    61.46,
+    0.5,
+    -23.03
+   ]
+  ],
+  "35C0B7DA": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "3FEEF0B7",
+   [
+    79.54,
+    0.48,
+    -49.82
+   ]
+  ],
+  "EE0EF22F": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "1BBB173C",
+   [
+    79.55,
+    0.48,
+    -49.77
+   ]
+  ],
+  "2B9768BE": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "81EBD43A",
+   [
+    49.44,
+    0.48,
+    -45.1
+   ]
+  ],
+  "4E362961": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "D81AE2F2",
+   [
+    49.44,
+    0.48,
+    -45.05
+   ]
+  ],
+  "81C20756": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "F240F0AC",
+   [
+    60.97,
+    5.51,
+    -22.54
+   ]
+  ],
+  "4740885B": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "037F2AD1",
+   [
+    61.03,
+    5.51,
+    -22.54
+   ]
+  ],
+  "D73B2BE8": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "E1CFB4B4",
+   [
+    38.86,
+    5.52,
+    -45.44
+   ]
+  ],
+  "E8C7D12C": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "B0164628",
+   [
+    38.86,
+    5.52,
+    -45.39
+   ]
+  ],
+  "F98A0A6D": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "CF74F6F5",
+   [
+    64.94,
+    5.67,
+    -9.19
+   ]
+  ],
+  "66E1B413": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "E8F031A4",
+   [
+    64.94,
+    -4.33,
+    -9.19
+   ]
+  ],
+  "32F84357": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "1A24E579",
+   [
+    17.22,
+    6.5,
+    -39.48
+   ]
+  ],
+  "B2039E1C": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "195B131E",
+   [
+    17.28,
+    6.5,
+    -39.49
+   ]
+  ],
+  "B09425F9": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "A5357C0E",
+   [
+    44.03,
+    5.5,
+    -15.49
+   ]
+  ],
+  "A9D1B915": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "E03F324E",
+   [
+    43.97,
+    5.5,
+    -15.49
+   ]
+  ],
+  "5E34C3F8": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "FDDB087C",
+   [
+    17.28,
+    6.5,
+    -24.52
+   ]
+  ],
+  "5683AC2D": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "AC164FC2",
+   [
+    17.22,
+    6.5,
+    -24.52
+   ]
+  ],
+  "86D3A2C6": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "93BA5A2A",
+   [
+    45.71,
+    5.52,
+    -61.63
+   ]
+  ],
+  "ABCA1446": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "CFB8ABB5",
+   [
+    45.75,
+    5.52,
+    -61.66
+   ]
+  ],
+  "23DB5CE4": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "FA30B00F",
+   [
+    33.77,
+    6.5,
+    -27.72
+   ]
+  ],
+  "F3B803FF": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "5D92C6BE",
+   [
+    33.71,
+    6.5,
+    -27.72
+   ]
+  ],
+  "6F346733": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "8B9D33BC",
+   [
+    17.23,
+    6.5,
+    -66.0
+   ]
+  ],
+  "3CC1B256": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "36979E1B",
+   [
+    17.29,
+    6.5,
+    -66.0
+   ]
+  ],
+  "4577B653": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "8D3ABC1E",
+   [
+    30.77,
+    5.5,
+    -65.01
+   ]
+  ],
+  "0BC731D9": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "ECA62EFE",
+   [
+    30.72,
+    5.5,
+    -65.01
+   ]
+  ],
+  "990C3C8E": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "38BD627A",
+   [
+    40.03,
+    5.51,
+    -12.48
+   ]
+  ],
+  "82194AFE": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "22EB7112",
+   [
+    40.03,
+    5.51,
+    -12.53
+   ]
+  ],
+  "EF7568A0": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "8B61B148",
+   [
+    35.73,
+    6.5,
+    -5.48
+   ]
+  ],
+  "C7CC4F7D": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "5EE2ED69",
+   [
+    35.73,
+    6.5,
+    -5.53
+   ]
+  ],
+  "8CBDF1E5": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "84F9A5AD",
+   [
+    17.31,
+    6.51,
+    -45.5
+   ]
+  ],
+  "D5D2ABE5": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "2F46C7EC",
+   [
+    17.36,
+    6.51,
+    -45.5
+   ]
+  ],
+  "1F30E328": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "BBF8C3EA",
+   [
+    20.29,
+    6.5,
+    -54.52
+   ]
+  ],
+  "683AB5D5": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "F75B61D8",
+   [
+    20.29,
+    6.5,
+    -54.46
+   ]
+  ],
+  "B4EBDE67": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "C33A9100",
+   [
+    35.0,
+    5.5,
+    -53.02
+   ]
+  ],
+  "8A1A0EDA": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "90668748",
+   [
+    35.0,
+    5.5,
+    -52.97
+   ]
+  ],
+  "FF2971D2": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "06A8DA29",
+   [
+    40.0,
+    6.51,
+    8.77
+   ]
+  ],
+  "1DD70923": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "9BAAE85D",
+   [
+    40.0,
+    6.51,
+    8.71
+   ]
+  ],
+  "DF12EABB": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "C0A95CDA",
+   [
+    27.75,
+    6.5,
+    -34.99
+   ]
+  ],
+  "3C15CE04": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "0BFDB383",
+   [
+    27.75,
+    6.5,
+    -35.04
+   ]
+  ],
+  "2CA79E12": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "4F77FF86",
+   [
+    50.27,
+    5.51,
+    -2.0
+   ]
+  ],
+  "1BA5E18C": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "5377BBF6",
+   [
+    50.22,
+    5.51,
+    -2.0
+   ]
+  ],
+  "E5909BFF": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "47CD2BFA",
+   [
+    47.03,
+    5.5,
+    -17.98
+   ]
+  ],
+  "A0677E0C": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "304F1707",
+   [
+    47.03,
+    5.5,
+    -18.03
+   ]
+  ],
+  "FF467F19": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "C50CB511",
+   [
+    36.51,
+    5.5,
+    -63.49
+   ]
+  ],
+  "664707F0": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "09087D40",
+   [
+    36.48,
+    5.5,
+    -63.53
+   ]
+  ],
+  "92F76909": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "4DEAD1C6",
+   [
+    33.76,
+    6.51,
+    -12.53
+   ]
+  ],
+  "38303422": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "8629189B",
+   [
+    33.76,
+    6.51,
+    -12.48
+   ]
+  ],
+  "3485F097": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "11C346EF",
+   [
+    8.3,
+    6.5,
+    -43.98
+   ]
+  ],
+  "09090C1A": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "0773E2D4",
+   [
+    8.26,
+    6.5,
+    -43.94
+   ]
+  ],
+  "490743C5": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "7B6925F6",
+   [
+    6.79,
+    6.5,
+    -35.02
+   ]
+  ],
+  "A183DE69": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "602F98CE",
+   [
+    6.79,
+    6.5,
+    -34.96
+   ]
+  ],
+  "2B3AE4BD": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "24BBF25E",
+   [
+    26.85,
+    6.5,
+    -43.35
+   ]
+  ],
+  "F2AF70E3": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "2C09C924",
+   [
+    26.81,
+    6.5,
+    -43.39
+   ]
+  ],
+  "4CEE2587": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "476716B7",
+   [
+    73.03,
+    5.23,
+    -28.67
+   ]
+  ],
+  "0D4B51A3": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "67969207",
+   [
+    72.99,
+    5.23,
+    -28.71
+   ]
+  ],
+  "31B798AF": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "51FD5186",
+   [
+    71.26,
+    5.21,
+    -63.4
+   ]
+  ],
+  "D16175F0": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "10F02C68",
+   [
+    71.3,
+    5.21,
+    -63.44
+   ]
+  ],
+  "3211925D": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "34EBE51C",
+   [
+    0.5,
+    6.5,
+    -7.28
+   ]
+  ],
+  "7E7ECF12": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "82093E1B",
+   [
+    0.45,
+    6.5,
+    -7.28
+   ]
+  ],
+  "5C1E8F23": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "28CA04FA",
+   [
+    20.72,
+    6.5,
+    -5.48
+   ]
+  ],
+  "699FD659": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "42B19CAB",
+   [
+    20.72,
+    6.5,
+    -5.54
+   ]
+  ],
+  "70C2B58A": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "62385BEE",
+   [
+    72.59,
+    5.51,
+    -57.63
+   ]
+  ],
+  "7B4AFE80": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "DC4132B5",
+   [
+    72.55,
+    5.51,
+    -57.66
+   ]
+  ],
+  "A4D05B1E": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "955C88F3",
+   [
+    60.24,
+    5.51,
+    -61.68
+   ]
+  ],
+  "10560F2D": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "6BDC7DC0",
+   [
+    60.29,
+    5.51,
+    -61.68
+   ]
+  ],
+  "DEFB39C8": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "5A22F10C",
+   [
+    74.01,
+    5.51,
+    -34.04
+   ]
+  ],
+  "C7953D20": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "BAA1E74F",
+   [
+    74.04,
+    5.51,
+    -34.07
+   ]
+  ],
+  "C31129A6": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "CCAAFD6E",
+   [
+    78.04,
+    5.51,
+    -46.38
+   ]
+  ],
+  "5D319381": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "76A1D2BA",
+   [
+    78.04,
+    5.51,
+    -46.44
+   ]
+  ],
+  "356F98C9": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "7BBC4454",
+   [
+    44.94,
+    5.51,
+    -43.93
+   ]
+  ],
+  "2A2377D6": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "05B48C58",
+   [
+    44.94,
+    5.51,
+    -43.88
+   ]
+  ],
+  "2EB5FF4D": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "393291E7",
+   [
+    62.49,
+    5.5,
+    -28.63
+   ]
+  ],
+  "73155749": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "4C174D0B",
+   [
+    62.54,
+    5.5,
+    -28.63
+   ]
+  ],
+  "019F2DD8": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "53B7DD03",
+   [
+    50.4,
+    5.51,
+    -32.66
+   ]
+  ],
+  "2F4544F9": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "D5804429",
+   [
+    50.44,
+    5.51,
+    -32.63
+   ]
+  ],
+  "6A97AAEC": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "3FCAD649",
+   [
+    49.01,
+    5.51,
+    -56.27
+   ]
+  ],
+  "6C65AEBB": [
+   "AYZ\\CONTROLS\\CUTTINGPANEL_SMALL",
+   "FAB26CE4",
+   [
+    48.97,
+    5.51,
+    -56.24
+   ]
+  ]
+ }
+}

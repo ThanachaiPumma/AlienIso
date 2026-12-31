@@ -1,0 +1,514 @@
+{
+ "level": "SCI_HUB",
+ "source": "section 101 tools/build_level_world.py (section 47 / 76 rule: CathodeLib walk of the level COMMANDS.PAK, TECH_COMMS templates) ; section 104: lockers marked Is_decoration by the native script left out (hiding_decoration)",
+ "commands_sha256": "5119DCF0FF79B4AB4F6E9A3BA8D8BF0BCF5A06668DF64164F28FF40E562269F8",
+ "saves": [
+  "4D2FFE18",
+  "BB90B714"
+ ],
+ "saves_pos": [
+  [
+   13.24,
+   -4.03,
+   45.41
+  ],
+  [
+   45.61,
+   8.45,
+   77.24
+  ]
+ ],
+ "saves_name": [
+  "ENVIRONMENT_SciHub_1/Hub_Section_1/Save_Terminal_1",
+  "ENVIRONMENT_SciHub_1/Hub_Section_1/Save_Terminal_2"
+ ],
+ "hiding": [
+  {
+   "id": "Hiding_Cupboard_1/Hiding_Cupboard_Freestanding/Hiding_Door#66BB0F3F",
+   "pos": [
+    21.83,
+    7.5,
+    72.36
+   ],
+   "gate": [
+    "2BB02854",
+    "66BB0F3F"
+   ],
+   "enter": [
+    "45A72956",
+    "66BB0F3F"
+   ],
+   "exits": [
+    [
+     "3911F0F0",
+     "66BB0F3F"
+    ],
+    [
+     "547ADF04",
+     "66BB0F3F"
+    ],
+    [
+     "A8165FE8",
+     "66BB0F3F"
+    ],
+    [
+     "23153066",
+     "66BB0F3F"
+    ],
+    [
+     "6730EDAB",
+     "66BB0F3F"
+    ],
+    [
+     "76DE7AF4",
+     "66BB0F3F"
+    ]
+   ]
+  },
+  {
+   "id": "Hiding_Cupboard/Hiding_Cupboard_Freestanding/Hiding_Door#9B0763C6",
+   "pos": [
+    20.83,
+    7.5,
+    72.36
+   ],
+   "gate": [
+    "2BB02854",
+    "9B0763C6"
+   ],
+   "enter": [
+    "45A72956",
+    "9B0763C6"
+   ],
+   "exits": [
+    [
+     "3911F0F0",
+     "9B0763C6"
+    ],
+    [
+     "547ADF04",
+     "9B0763C6"
+    ],
+    [
+     "A8165FE8",
+     "9B0763C6"
+    ],
+    [
+     "23153066",
+     "9B0763C6"
+    ],
+    [
+     "6730EDAB",
+     "9B0763C6"
+    ],
+    [
+     "76DE7AF4",
+     "9B0763C6"
+    ]
+   ]
+  },
+  {
+   "id": "Hiding_Cupboard02/Hiding_Cupboard_Freestanding/Hiding_Door#8B7F7343",
+   "pos": [
+    23.16,
+    7.5,
+    53.47
+   ],
+   "gate": [
+    "2BB02854",
+    "8B7F7343"
+   ],
+   "enter": [
+    "45A72956",
+    "8B7F7343"
+   ],
+   "exits": [
+    [
+     "3911F0F0",
+     "8B7F7343"
+    ],
+    [
+     "547ADF04",
+     "8B7F7343"
+    ],
+    [
+     "A8165FE8",
+     "8B7F7343"
+    ],
+    [
+     "23153066",
+     "8B7F7343"
+    ],
+    [
+     "6730EDAB",
+     "8B7F7343"
+    ],
+    [
+     "76DE7AF4",
+     "8B7F7343"
+    ]
+   ]
+  },
+  {
+   "id": "Hiding_Cupboard03/Hiding_Cupboard_Freestanding/Hiding_Door#0E60C429",
+   "pos": [
+    22.16,
+    7.5,
+    53.47
+   ],
+   "gate": [
+    "2BB02854",
+    "0E60C429"
+   ],
+   "enter": [
+    "45A72956",
+    "0E60C429"
+   ],
+   "exits": [
+    [
+     "3911F0F0",
+     "0E60C429"
+    ],
+    [
+     "547ADF04",
+     "0E60C429"
+    ],
+    [
+     "A8165FE8",
+     "0E60C429"
+    ],
+    [
+     "23153066",
+     "0E60C429"
+    ],
+    [
+     "6730EDAB",
+     "0E60C429"
+    ],
+    [
+     "76DE7AF4",
+     "0E60C429"
+    ]
+   ]
+  },
+  {
+   "id": "Hub_Section_1/Hiding_Cupboard_Freestanding07/Hiding_Door#54588EDD",
+   "pos": [
+    -11.42,
+    -4.5,
+    53.11
+   ],
+   "gate": [
+    "2BB02854",
+    "54588EDD"
+   ],
+   "enter": [
+    "45A72956",
+    "54588EDD"
+   ],
+   "exits": [
+    [
+     "3911F0F0",
+     "54588EDD"
+    ],
+    [
+     "547ADF04",
+     "54588EDD"
+    ],
+    [
+     "A8165FE8",
+     "54588EDD"
+    ],
+    [
+     "23153066",
+     "54588EDD"
+    ],
+    [
+     "6730EDAB",
+     "54588EDD"
+    ],
+    [
+     "76DE7AF4",
+     "54588EDD"
+    ]
+   ]
+  },
+  {
+   "id": "Hub_Section_1/Hiding_Cupboard_Freestanding08/Hiding_Door#105C67E2",
+   "pos": [
+    11.08,
+    -4.53,
+    53.11
+   ],
+   "gate": [
+    "2BB02854",
+    "105C67E2"
+   ],
+   "enter": [
+    "45A72956",
+    "105C67E2"
+   ],
+   "exits": [
+    [
+     "3911F0F0",
+     "105C67E2"
+    ],
+    [
+     "547ADF04",
+     "105C67E2"
+    ],
+    [
+     "A8165FE8",
+     "105C67E2"
+    ],
+    [
+     "23153066",
+     "105C67E2"
+    ],
+    [
+     "6730EDAB",
+     "105C67E2"
+    ],
+    [
+     "76DE7AF4",
+     "105C67E2"
+    ]
+   ]
+  },
+  {
+   "id": "Hub_Section_1/Hiding_Cupboard_Freestanding09/Hiding_Door#C0679BA7",
+   "pos": [
+    11.42,
+    -4.53,
+    37.71
+   ],
+   "gate": [
+    "2BB02854",
+    "C0679BA7"
+   ],
+   "enter": [
+    "45A72956",
+    "C0679BA7"
+   ],
+   "exits": [
+    [
+     "3911F0F0",
+     "C0679BA7"
+    ],
+    [
+     "547ADF04",
+     "C0679BA7"
+    ],
+    [
+     "A8165FE8",
+     "C0679BA7"
+    ],
+    [
+     "23153066",
+     "C0679BA7"
+    ],
+    [
+     "6730EDAB",
+     "C0679BA7"
+    ],
+    [
+     "76DE7AF4",
+     "C0679BA7"
+    ]
+   ]
+  },
+  {
+   "id": "Hub_Section_1/Hiding_Cupboard_Freestanding10/Hiding_Door#64532DB9",
+   "pos": [
+    -10.83,
+    -4.53,
+    37.72
+   ],
+   "gate": [
+    "2BB02854",
+    "64532DB9"
+   ],
+   "enter": [
+    "45A72956",
+    "64532DB9"
+   ],
+   "exits": [
+    [
+     "3911F0F0",
+     "64532DB9"
+    ],
+    [
+     "547ADF04",
+     "64532DB9"
+    ],
+    [
+     "A8165FE8",
+     "64532DB9"
+    ],
+    [
+     "23153066",
+     "64532DB9"
+    ],
+    [
+     "6730EDAB",
+     "64532DB9"
+    ],
+    [
+     "76DE7AF4",
+     "64532DB9"
+    ]
+   ]
+  }
+ ],
+ "alien_vents": [
+  {
+   "inst": "7AE86072",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -31.03,
+    3.72,
+    41.91
+   ],
+   "name": "Hub_Section_1/Ceiling_StationFoyer_VENT01/Vent_T_Alien01"
+  },
+  {
+   "inst": "0B2ACE98",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -31.03,
+    3.72,
+    48.91
+   ],
+   "name": "Hub_Section_1/Ceiling_StationFoyer_VENT01/Vent_T_Alien02"
+  },
+  {
+   "inst": "0FD23014",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    30.28,
+    3.72,
+    48.92
+   ],
+   "name": "Hub_Section_1/Ceiling_StationFoyer_VENT02/Vent_T_Alien01"
+  },
+  {
+   "inst": "C1D837F7",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    30.28,
+    3.72,
+    41.91
+   ],
+   "name": "Hub_Section_1/Ceiling_StationFoyer_VENT02/Vent_T_Alien02"
+  },
+  {
+   "inst": "E8C315F0",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    23.05,
+    11.78,
+    66.5
+   ],
+   "name": "ENVIRONMENT_SciHub_1/Hub_Section_1/Vent_T_Alien_3"
+  },
+  {
+   "inst": "689AE2C2",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    23.05,
+    11.78,
+    59.32
+   ],
+   "name": "ENVIRONMENT_SciHub_1/Hub_Section_1/Vent_T_Alien_4"
+  },
+  {
+   "inst": "5EDACA48",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -62.25,
+    2.25,
+    45.41
+   ],
+   "name": "ENVIRONMENT_SciHub_1/Hub_Section_1/Vent_T_Alien_1"
+  },
+  {
+   "inst": "9C261DB5",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -24.0,
+    3.25,
+    61.91
+   ],
+   "name": "ENVIRONMENT_SciHub_1/Hub_Section_1/Vent_T_Alien_2"
+  },
+  {
+   "inst": "A515074B",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -56.24,
+    3.95,
+    26.66
+   ],
+   "name": "Hub_Section_1/Ceiling_3x4_VENT/Vent_T_Alien"
+  },
+  {
+   "inst": "640AA731",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN_02",
+   "pos": [
+    -34.32,
+    4.4,
+    56.42
+   ],
+   "name": "Hub_Section_1/Ceiling_Reception_Interior/Vent_T_Alien_02"
+  },
+  {
+   "inst": "67DC3F8C",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    11.26,
+    -0.27,
+    48.92
+   ],
+   "name": "Hub_Section_1/Transit_Station_Ceiling_VENT01/Vent_T_Alien01"
+  },
+  {
+   "inst": "6861F3DA",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    11.26,
+    -0.27,
+    41.93
+   ],
+   "name": "Hub_Section_1/Transit_Station_Ceiling_VENT01/Vent_T_Alien02"
+  },
+  {
+   "inst": "9286E184",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -11.49,
+    -0.27,
+    41.93
+   ],
+   "name": "Hub_Section_1/Transit_Station_Ceiling_VENT01/Vent_T_Alien03"
+  },
+  {
+   "inst": "7460F528",
+   "composite": "AYZ\\MAINTENANCE\\VENTS\\VENT_T_ALIEN",
+   "pos": [
+    -11.49,
+    -0.27,
+    48.93
+   ],
+   "name": "Hub_Section_1/Transit_Station_Ceiling_VENT01/Vent_T_Alien04"
+  }
+ ],
+ "hiding_decoration": [
+  "Hub_Section_1/Hiding_Cupboard_Freestanding_2/Hiding_Door#C267838A",
+  "Hub_Section_1/Hiding_Cupboard_Freestanding_10/Hiding_Door#02A76ED0",
+  "Hub_Section_1/Hiding_Cupboard_Freestanding_11/Hiding_Door#B2B2C2F5",
+  "Hub_Section_1/Hiding_Cupboard_Freestanding_8/Hiding_Door#9AFCE62F",
+  "Hub_Section_1/Hiding_Cupboard_Freestanding_7/Hiding_Door#0969398E",
+  "Hub_Section_1/Hiding_Cupboard_Freestanding_5/Hiding_Door#4A7C239E",
+  "Hub_Section_1/Hiding_Cupboard_Freestanding_3/Hiding_Door#CA2D1878"
+ ]
+}

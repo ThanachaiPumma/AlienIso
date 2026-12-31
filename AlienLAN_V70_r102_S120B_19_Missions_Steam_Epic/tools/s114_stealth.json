@@ -1,0 +1,76 @@
+{
+ "source": "S114B tmp70/s114/stealth1.py (CathodeLib, 11 levels): PlayerTriggerBox whose on_entered and on_exited / disabled bind NPCs to a senses setting; c = box centre, ax = unit axes (rows of the native world matrix), half = half extents; S114C tmp70/s114c/s114c_scan.py: invisible = the level shared hiding logic NPC_SetInvisible_1 (High) used per player (apply_hide / apply_show)",
+ "levels": {
+  "HAB_AIRPORT": [
+   {
+    "box": "dampen_for_vent_pass",
+    "i": "5F472BEB",
+    "c": [
+     27.1869,
+     4.3768,
+     -66.5939
+    ],
+    "ax": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "half": [
+     2.57349,
+     0.574541,
+     3.82241
+    ],
+    "enter": [
+     [
+      "D871EB26",
+      "5F472BEB"
+     ]
+    ],
+    "exit": [
+     [
+      "28014196",
+      "5F472BEB"
+     ]
+    ],
+    "invisible": [
+     [
+      "EB72150F",
+      "D81F56E7"
+     ],
+     [
+      "EB72150F",
+      "DEC070DF"
+     ],
+     [
+      "EB72150F",
+      "99634643"
+     ],
+     [
+      "EB72150F",
+      "9C536D85"
+     ],
+     [
+      "EB72150F",
+      "064DC84B"
+     ],
+     [
+      "EB72150F",
+      "9AFC23B3"
+     ]
+    ]
+   }
+  ]
+ }
+}

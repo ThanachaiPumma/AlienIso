@@ -1,0 +1,69 @@
+{
+ "level": "SCI_HUB",
+ "blueprints": [
+  {
+   "id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Blueprint_PipeBomb_Tier3_1",
+   "archetype": "BLUEPRINT_PIPEBOMB_TIER3",
+   "recipe": "explosive_IED_recipe",
+   "tier": 3,
+   "inst": [
+    "A2669BC9",
+    "E702AF4A"
+   ],
+   "sbi": [
+    "292C5DA9",
+    "187B9EB1"
+   ],
+   "pos": [
+    -35.891,
+    2.594,
+    52.946
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_SciHub_1/Hub_Section_1/Blueprint_Flashbang_Tier2_1",
+   "archetype": "BLUEPRINT_FLASHBANG_TIER2",
+   "recipe": "flashbang_device_recipe",
+   "tier": 2,
+   "inst": [
+    "5FA68717",
+    "E702AF4A"
+   ],
+   "sbi": [
+    "71ACFD29",
+    "469650AB"
+   ],
+   "pos": [
+    33.455,
+    10.501,
+    64.779
+   ]
+  }
+ ],
+ "tools": [
+  {
+   "id": "MISSIONS_SciHub_1/M12_Pt01/CuttingTool_Tier1_MapIcon",
+   "archetype": "CUTTINGTOOL_TIER1",
+   "tool_type": "GATING_TOOL_TYPE -> 4",
+   "level": "1",
+   "observe": [
+    "C6143DDB",
+    "76185A0C"
+   ],
+   "apply": [
+    {
+     "key": [
+      "50B3E807",
+      "76185A0C"
+     ],
+     "input": "trigger"
+    }
+   ],
+   "pos": [
+    47.387,
+    9.41,
+    74.176
+   ]
+  }
+ ]
+}

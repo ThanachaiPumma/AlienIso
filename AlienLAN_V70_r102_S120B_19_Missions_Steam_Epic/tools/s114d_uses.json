@@ -1,0 +1,747 @@
+{
+ "source": "S114D tools/s114d_uses_gen.py from the CathodeLib scan of the native USE composites (tmp70/s114d/s114d_uses.py)",
+ "levels": {
+  "BSP_LV426_PT02": [
+   {
+    "name": "USE_InteractBeacon",
+    "path": "MISSIONS_LV426_Pt2_1/M13_Pt02",
+    "use": [
+     "83FDA9AF",
+     "8B8544DC"
+    ],
+    "once": true,
+    "text": "AI_UI_CUSTOM_PROMPT_M1301_0080",
+    "gate": null,
+    "chains": [
+     "USE_InteractBeacon>BIND_InteractBeacon.trigger"
+    ],
+    "progs": [],
+    "consume": [
+     [
+      "83FDA9AF",
+      "8B8544DC",
+      "disable_use"
+     ]
+    ]
+   },
+   {
+    "name": "USE_UseWinch",
+    "path": "MISSIONS_LV426_Pt2_1/M13_Pt02",
+    "use": [
+     "F133D046",
+     "8B8544DC"
+    ],
+    "once": true,
+    "text": "AI_UI_CUSTOM_PROMPT_M1301_0090",
+    "gate": null,
+    "chains": [
+     "USE_UseWinch>BIND_UseWinch.trigger"
+    ],
+    "progs": [],
+    "consume": [
+     [
+      "F133D046",
+      "8B8544DC",
+      "disable_use"
+     ],
+     [
+      "2F2D23D0",
+      "8B8544DC",
+      "hide"
+     ]
+    ]
+   }
+  ],
+  "BSP_TORRENS": [
+   {
+    "name": "USE_SignIn",
+    "path": "MISSIONS_Torrens_1/M01_Pt01",
+    "use": [
+     "FE6E6B81",
+     "2EE58F60"
+    ],
+    "once": true,
+    "text": "AI_UI_CUSTOM_PROMPT_M0101_0030",
+    "gate": null,
+    "chains": [
+     "USE_SignIn>PTB_InteractTutorial.disable"
+    ],
+    "progs": [],
+    "consume": [
+     [
+      "FE6E6B81",
+      "2EE58F60",
+      "disable_use"
+     ]
+    ]
+   }
+  ],
+  "HAB_AIRPORT": [
+   {
+    "name": "Use_two_man_switch",
+    "path": "MISSIONS_Airport_1/M04_Pt01",
+    "use": [
+     "4E3202AF",
+     "5F472BEB"
+    ],
+    "once": true,
+    "text": "AI_UI_CUSTOM_PROMPT_M0401_0030",
+    "gate": null,
+    "chains": [
+     "Use_two_man_switch>TriggerBindCharacter_182.trigger"
+    ],
+    "progs": [],
+    "consume": [
+     [
+      "4E3202AF",
+      "5F472BEB",
+      "disable_use"
+     ]
+    ]
+   },
+   {
+    "name": "Use_FAKE_main_brace",
+    "path": "MISSIONS_Airport_1/M04_Pt01",
+    "use": [
+     "912DCB46",
+     "5F472BEB"
+    ],
+    "once": true,
+    "text": "AI_UI_INTERACT_REMOVE_BRACE",
+    "gate": null,
+    "chains": [
+     "Use_FAKE_main_brace>LogicOnce_82.trigger"
+    ],
+    "progs": [],
+    "consume": [
+     [
+      "912DCB46",
+      "5F472BEB",
+      "disable_use"
+     ],
+     [
+      "17005AEE",
+      "5F472BEB",
+      "disable"
+     ]
+    ]
+   },
+   {
+    "name": "Use_distraction",
+    "path": "MISSIONS_Airport_1/M04_Pt01",
+    "use": [
+     "99E917AD",
+     "5F472BEB"
+    ],
+    "once": true,
+    "text": "AI_UI_CUSTOM_PROMPT_M0401_0020",
+    "gate": null,
+    "chains": [
+     "Use_distraction>PlayerTriggerBox_aggressive.disable"
+    ],
+    "progs": [],
+    "consume": [
+     [
+      "99E917AD",
+      "5F472BEB",
+      "disable_use"
+     ]
+    ]
+   },
+   {
+    "name": "Use_6",
+    "path": "MISSIONS_Airport_1/M04_Pt01",
+    "use": [
+     "02D3AE8A",
+     "5F472BEB"
+    ],
+    "once": true,
+    "text": "AI_UI_CUSTOM_PROMPT_M0401_0050",
+    "gate": null,
+    "chains": [
+     "Use_6>LogicDelay_105.trigger"
+    ],
+    "progs": [],
+    "consume": [
+     [
+      "02D3AE8A",
+      "5F472BEB",
+      "disable_use"
+     ],
+     [
+      "528483AF",
+      "5F472BEB",
+      "HideIcon"
+     ]
+    ]
+   },
+   {
+    "name": "Use_1",
+    "path": "MISSIONS_Airport_1/M04_Pt01/Crowbar_pickup",
+    "use": [
+     "7F58AF1C",
+     "9CD10AD2"
+    ],
+    "once": true,
+    "text": "Pick up Maintenance Jack",
+    "gate": null,
+    "chains": [],
+    "progs": [
+     "MISSIONS_Airport_1/M04_Pt01/Crowbar_pickup"
+    ],
+    "consume": [
+     [
+      "7F58AF1C",
+      "9CD10AD2",
+      "disable_use"
+     ],
+     [
+      "797B5A90",
+      "9CD10AD2",
+      "disable"
+     ],
+     [
+      "D4A16371",
+      "9CD10AD2",
+      "hide_ui"
+     ]
+    ]
+   },
+   {
+    "name": "Use_1",
+    "path": "ENVIRONMENT_Airport_1/Terminal_Section_1",
+    "use": [
+     "245519E7",
+     "F113E696"
+    ],
+    "once": true,
+    "text": null,
+    "gate": null,
+    "chains": [
+     "Use_1>sweeper.start"
+    ],
+    "progs": [],
+    "consume": [
+     [
+      "245519E7",
+      "F113E696",
+      "disable_use"
+     ]
+    ]
+   },
+   {
+    "name": "Use_1",
+    "path": "ENVIRONMENT_Airport_1/Shotgun_Corpse_Pickup_1",
+    "use": [
+     "F0F1C312",
+     "198CE962"
+    ],
+    "once": false,
+    "text": "AI_UI_ITEM_SHOTGUN",
+    "gate": [
+     "9979BED8",
+     "198CE962",
+     "SetPlayer"
+    ],
+    "chains": [],
+    "progs": [
+     "ENVIRONMENT_Airport_1/Shotgun_Corpse_Pickup_1/WEAPON_GiveToPlayer_1"
+    ],
+    "consume": [
+     [
+      "F0F1C312",
+      "198CE962",
+      "disable_use"
+     ],
+     [
+      "88DF5959",
+      "198CE962",
+      "hide_ui"
+     ],
+     [
+      "F42127FC",
+      "198CE962",
+      "hide"
+     ]
+    ]
+   }
+  ],
+  "SCI_ANDROIDLAB": [
+   {
+    "name": "Use_2",
+    "path": "ENVIRONMENT_AndroidLab_2",
+    "use": [
+     "860BB63A",
+     "BF691DEE"
+    ],
+    "once": true,
+    "text": null,
+    "gate": [
+     "3F67B5FB",
+     "BF691DEE",
+     "SetPlayer"
+    ],
+    "chains": [],
+    "progs": [],
+    "consume": [
+     [
+      "860BB63A",
+      "BF691DEE",
+      "disable_use"
+     ],
+     [
+      "39FC06F3",
+      "BF691DEE",
+      "HideIcon"
+     ],
+     [
+      "1DB4C0CD",
+      "BF691DEE",
+      "hide"
+     ]
+    ]
+   },
+   {
+    "name": "Use_1",
+    "path": "ENVIRONMENT_AndroidLab_2/HackingTool_Tier2_2",
+    "use": [
+     "DF355885",
+     "58B2C13A"
+    ],
+    "once": true,
+    "text": "Get Hacking Tool Tier 2",
+    "gate": null,
+    "chains": [],
+    "progs": [
+     "ENVIRONMENT_AndroidLab_2/HackingTool_Tier2_2"
+    ],
+    "consume": [
+     [
+      "DF355885",
+      "58B2C13A",
+      "disable_use"
+     ],
+     [
+      "8B7F2829",
+      "58B2C13A",
+      "disable"
+     ]
+    ]
+   }
+  ],
+  "SCI_HOSPITALLOWER": [
+   {
+    "name": "Use_2",
+    "path": "ENVIRONMENT_HospitalLower_1",
+    "use": [
+     "059E88A9",
+     "71E277F1"
+    ],
+    "once": true,
+    "text": null,
+    "gate": [
+     "CCA944E3",
+     "71E277F1",
+     "SetPlayer"
+    ],
+    "chains": [],
+    "progs": [],
+    "consume": [
+     [
+      "059E88A9",
+      "71E277F1",
+      "disable_use"
+     ],
+     [
+      "8D281EC6",
+      "71E277F1",
+      "hide"
+     ],
+     [
+      "759914CE",
+      "71E277F1",
+      "hide"
+     ]
+    ]
+   },
+   {
+    "name": "Use_2",
+    "path": "ENVIRONMENT_HospitalLower_1/Emergency_Section_1/_AmbulanceShuttle_Animated_1",
+    "use": [
+     "32B43FE8",
+     "DA047063"
+    ],
+    "once": false,
+    "text": "AI_UI_CUSTOM_PROMPT_M2701_0010",
+    "gate": [
+     "43916012",
+     "DA047063",
+     "SetPlayer"
+    ],
+    "chains": [],
+    "progs": [],
+    "consume": [
+     [
+      "32B43FE8",
+      "DA047063",
+      "disable_use"
+     ]
+    ]
+   },
+   {
+    "name": "Use_A1",
+    "path": "ENVIRONMENT_HospitalLower_1/Staff_Section_1",
+    "use": [
+     "54819128",
+     "D4355329"
+    ],
+    "once": true,
+    "text": "AI_UI_CUSTOM_PROMPT_M1001_0010",
+    "gate": null,
+    "chains": [
+     "Use_A1>CAGEAnim_CoolantA1.start"
+    ],
+    "progs": [],
+    "consume": [
+     [
+      "54819128",
+      "D4355329",
+      "disable_use"
+     ]
+    ]
+   },
+   {
+    "name": "Use_B1",
+    "path": "ENVIRONMENT_HospitalLower_1/Staff_Section_1",
+    "use": [
+     "9F085D16",
+     "D4355329"
+    ],
+    "once": true,
+    "text": "AI_UI_CUSTOM_PROMPT_M1001_0010",
+    "gate": null,
+    "chains": [
+     "Use_B1>CAGEAnim_CoolantB1.start"
+    ],
+    "progs": [],
+    "consume": [
+     [
+      "9F085D16",
+      "D4355329",
+      "disable_use"
+     ]
+    ]
+   },
+   {
+    "name": "Use_B2",
+    "path": "ENVIRONMENT_HospitalLower_1/Staff_Section_1",
+    "use": [
+     "22BB3C6A",
+     "D4355329"
+    ],
+    "once": true,
+    "text": "AI_UI_CUSTOM_PROMPT_M1001_0010",
+    "gate": null,
+    "chains": [
+     "Use_B2>CAGEAnim_CoolantB2.start"
+    ],
+    "progs": [],
+    "consume": [
+     [
+      "22BB3C6A",
+      "D4355329",
+      "disable_use"
+     ]
+    ]
+   },
+   {
+    "name": "Use_A2",
+    "path": "ENVIRONMENT_HospitalLower_1/Staff_Section_1",
+    "use": [
+     "F5D6F216",
+     "D4355329"
+    ],
+    "once": true,
+    "text": "AI_UI_CUSTOM_PROMPT_M1001_0020",
+    "gate": null,
+    "chains": [
+     "Use_A2>CAGEAnim_CoolantA2.start"
+    ],
+    "progs": [],
+    "consume": [
+     [
+      "F5D6F216",
+      "D4355329",
+      "disable_use"
+     ]
+    ]
+   },
+   {
+    "name": "M10_Use_Collant",
+    "path": "ENVIRONMENT_HospitalLower_1/Staff_Section_1",
+    "use": [
+     "564FC16C",
+     "D4355329"
+    ],
+    "once": true,
+    "text": "AI_UI_COLLECT",
+    "gate": null,
+    "chains": [
+     "M10_Use_Collant>Coolant_A2.hide"
+    ],
+    "progs": [],
+    "consume": [
+     [
+      "564FC16C",
+      "D4355329",
+      "disable_use"
+     ]
+    ]
+   },
+   {
+    "name": "[M10]Use_EscapeLadder",
+    "path": "MISSIONS_HospitalLower_1/M10_E3",
+    "use": [
+     "E7857C95",
+     "6D42B763"
+    ],
+    "once": true,
+    "text": "AI_UI_INTERACT_CLIMB_TEXT",
+    "gate": null,
+    "chains": [
+     "[M10]Use_EscapeLadder>[M10]Triggger_Ladder_Escape.disable"
+    ],
+    "progs": [],
+    "consume": [
+     [
+      "E7857C95",
+      "6D42B763",
+      "disable_use"
+     ]
+    ]
+   },
+   {
+    "name": "Use_1",
+    "path": "MISSIONS_HospitalLower_1/M10_E3/Cattleprod_Door_Pickup_1",
+    "use": [
+     "F9A26FCC",
+     "D2A69F40"
+    ],
+    "once": false,
+    "text": "AI_UI_ITEM_CATTLEPROD",
+    "gate": [
+     "95C0E6DB",
+     "D2A69F40",
+     "SetPlayer"
+    ],
+    "chains": [],
+    "progs": [
+     "MISSIONS_HospitalLower_1/M10_E3/Cattleprod_Door_Pickup_1/WEAPON_GiveToPlayer_3"
+    ],
+    "consume": [
+     [
+      "F9A26FCC",
+      "D2A69F40",
+      "disable_use"
+     ],
+     [
+      "5939C9A0",
+      "D2A69F40",
+      "hide_ui"
+     ],
+     [
+      "AF4FADFA",
+      "D2A69F40",
+      "hide"
+     ]
+    ]
+   }
+  ],
+  "SCI_HOSPITALUPPER": [
+   {
+    "name": "Use_1",
+    "path": "MISSIONS_HospitalUpper_1/M09_Pt02",
+    "use": [
+     "5F7813EB",
+     "9D0BF494"
+    ],
+    "once": true,
+    "text": "AI_UI_INTERACT_TINY_BUTTON",
+    "gate": null,
+    "chains": [
+     "Use_1>TriggerBindCharacter_31.trigger"
+    ],
+    "progs": [],
+    "consume": [
+     [
+      "5F7813EB",
+      "9D0BF494",
+      "disable_use"
+     ]
+    ]
+   }
+  ],
+  "SCI_HUB": [
+   {
+    "name": "Use_PickupCuttingTool_T1",
+    "path": "MISSIONS_SciHub_1/M12_Pt01",
+    "use": [
+     "CA46E811",
+     "2FB7CD5F"
+    ],
+    "once": false,
+    "text": "",
+    "gate": [
+     "927E4868",
+     "2FB7CD5F",
+     "SetPlayer"
+    ],
+    "chains": [],
+    "progs": [],
+    "consume": [
+     [
+      "CA46E811",
+      "2FB7CD5F",
+      "disable_use"
+     ],
+     [
+      "C35A1794",
+      "2FB7CD5F",
+      "disable"
+     ],
+     [
+      "2AB4F7F8",
+      "2FB7CD5F",
+      "hide"
+     ]
+    ]
+   },
+   {
+    "name": "Use_1",
+    "path": "MISSIONS_SciHub_1/M12_Pt01/CuttingTool_Tier1_MapIcon",
+    "use": [
+     "30DAF934",
+     "76185A0C"
+    ],
+    "once": true,
+    "text": "AI_UI_WEAPONSTUFF_GAS_TORCH",
+    "gate": null,
+    "chains": [],
+    "progs": [
+     "MISSIONS_SciHub_1/M12_Pt01/CuttingTool_Tier1_MapIcon"
+    ],
+    "consume": [
+     [
+      "30DAF934",
+      "76185A0C",
+      "disable_use"
+     ],
+     [
+      "B72F0B7A",
+      "76185A0C",
+      "disable"
+     ],
+     [
+      "EB378AEA",
+      "76185A0C",
+      "hide_ui"
+     ]
+    ]
+   }
+  ],
+  "TECH_COMMS": [
+   {
+    "name": "Use_2",
+    "path": "MISSIONS_Comms_2/M07_Pt1",
+    "use": [
+     "6227619F",
+     "7BA207BC"
+    ],
+    "once": true,
+    "text": "AI_UI_CUSTOM_PROMPT_M0701_0010",
+    "gate": null,
+    "chains": [
+     "Use_2>PlayerTriggerBox_2.disable"
+    ],
+    "progs": [],
+    "consume": [
+     [
+      "6227619F",
+      "7BA207BC",
+      "disable_use"
+     ]
+    ]
+   }
+  ],
+  "TECH_HUB": [
+   {
+    "name": "Use_2",
+    "path": "MISSIONS_TechHub_1/M06_Pt02",
+    "use": [
+     "D3E9CED1",
+     "1B12AF8C"
+    ],
+    "once": true,
+    "text": "AI_UI_CUSTOM_PROMPT_M0601_0010",
+    "gate": [
+     "4B07D1F4",
+     "1B12AF8C",
+     "SetPlayer"
+    ],
+    "chains": [
+     "hackingupgradecap_2.finished>Scene_HackToolRepairedAtWorkbench.trigger"
+    ],
+    "progs": [],
+    "consume": [
+     [
+      "D3E9CED1",
+      "1B12AF8C",
+      "disable_use"
+     ],
+     [
+      "89CED165",
+      "1B12AF8C",
+      "hide"
+     ],
+     [
+      "022962A7",
+      "1B12AF8C",
+      "HideIcon"
+     ],
+     [
+      "DBD75A9D",
+      "1B12AF8C",
+      "hide"
+     ]
+    ]
+   },
+   {
+    "name": "Use_ShutterConsole",
+    "path": "MISSIONS_TechHub_1/M06_Pt02",
+    "use": [
+     "5CA37892",
+     "1B12AF8C"
+    ],
+    "once": true,
+    "text": "Disable Security Lockdown",
+    "gate": null,
+    "chains": [
+     "Use_ShutterConsole>h_SecurityLockdownOFF.trigger"
+    ],
+    "progs": [],
+    "consume": [
+     [
+      "5CA37892",
+      "1B12AF8C",
+      "disable_use"
+     ],
+     [
+      "FA2A277D",
+      "1B12AF8C",
+      "HideIcon"
+     ]
+    ]
+   }
+  ]
+ }
+}

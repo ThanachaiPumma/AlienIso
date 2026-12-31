@@ -1,0 +1,316 @@
+{
+  "timestamp": "2026-09-23 16:30:00 (Steam reset)",
+  "file_count": 63,
+  "golden_manifest": {
+    "RENDERABLE/LEVEL_MODELS.CST": {
+      "size": 1799712,
+      "hash": "ab4783fe4ec0f1c76488365d71aee543ae0916e55dd7837593723b86eda55f4e"
+    },
+    "RENDERABLE/LEVEL_MODELS.MTL": {
+      "size": 3644060,
+      "hash": "f1f81c44a2d93f79f495f11bbdd8a54c9f19fce0a21256afd7808e291fd1bda7"
+    },
+    "RENDERABLE/LEVEL_MODELS.PAK": {
+      "size": 278660000,
+      "hash": "522aae81c871a90d2057fdcba841e293d3a1037ec4fcb8bec467f950e50ed72f"
+    },
+    "RENDERABLE/LEVEL_SHADERS_DX11.PAK": {
+      "size": 1093488,
+      "hash": "4480afa5aca002eed752b88034f8137621c8c88343e20a30021718db5814c313"
+    },
+    "RENDERABLE/LEVEL_SHADERS_DX11_BIN.PAK": {
+      "size": 16085104,
+      "hash": "fe9776204ecf07fc4c6251502daff9fe1a8e2e9f699f0e56bc3e2c0c5a681e3d"
+    },
+    "RENDERABLE/LEVEL_SHADERS_DX11_IDX_REMAP.PAK": {
+      "size": 142752,
+      "hash": "e52068b7846f73f0329872394b4bb253eac9279800d2a444085386bb77d48a2d"
+    },
+    "RENDERABLE/LEVEL_TEXTURES.ALL.PAK": {
+      "size": 442085950,
+      "hash": "d065333c2b7b5d66d34ecd4a194b64292a42d118ce3a20d5cdcd2772bcca7b3b"
+    },
+    "RENDERABLE/LEVEL_TEXTURES.DX11.PAK": {
+      "size": 32,
+      "hash": "9c1dc51e3fd6d7336d6848131bc6363a69af562282645a7e7fc4b3b46d0edb8d"
+    },
+    "RENDERABLE/LEVEL_TEXTURE_HEADERS.ALL.BIN": {
+      "size": 124016,
+      "hash": "c5619858042cd17701d158a3ee06312044e2179f5310afa9bc68a241b9b56d8e"
+    },
+    "RENDERABLE/LEVEL_TEXTURE_HEADERS.DX11.BIN": {
+      "size": 8,
+      "hash": "72976ee8f1497b6bcf1c12b3fdaf0cdc41ceab14646fe0fb49f37895b5889895"
+    },
+    "RENDERABLE/MODELS_LEVEL.BIN": {
+      "size": 1631096,
+      "hash": "dca5921b72a20e91f3673f4117253a942d7606947ce5d8ee87a57a0ffe13cea7"
+    },
+    "RENDERABLE/RADIOSITY_INSTANCE_MAP.TXT": {
+      "size": 381453,
+      "hash": "675aa7e46c4bba2c27f0a2ddb73a786a030cf7b39cab590b38309732e6e21f1b"
+    },
+    "RENDERABLE/RADIOSITY_RUNTIME.BIN": {
+      "size": 25995972,
+      "hash": "eebdf006267b1e5a8a72d948bd5953eab81c64b720f097cc11c2310545825a90"
+    },
+    "RENDERABLE/REDS.BIN": {
+      "size": 2540285,
+      "hash": "109b26240afb05f7c435f5448461fd56348baca1cac3140bbd0b3edfdec49523"
+    },
+    "RENDERABLE/DAMAGE/DAMAGE_MAPPING_INFO.BIN": {
+      "size": 4732,
+      "hash": "8a503d1ad7821a6f4443d90259f371cfdc235ba173751d93d49cd44778cf9bcc"
+    },
+    "RENDERABLE/GALAXY/GALAXY.DEFINITION_BIN": {
+      "size": 204,
+      "hash": "b87b4ea3a513863186497284b18217c2db4896f2788c781deb0feb956d089cd8"
+    },
+    "RENDERABLE/GALAXY/GALAXY.ITEMS_BIN": {
+      "size": 524296,
+      "hash": "aaeea95225db3fea6650fe3ffdce92b0b34252682eb99509d5244e5e6a2ac78f"
+    },
+    "WORLD/ALPHALIGHT_LEVEL.BIN": {
+      "size": 524304,
+      "hash": "854cd709a8660c02dc15b2487673f07146293df83d4d4c8b0f536242671cee3f"
+    },
+    "WORLD/BEHAVIOR_TREE.DB": {
+      "size": 175,
+      "hash": "d6415f32bb65680147753ae8f0b1a9d3fb0387181171062910bf8d49c5627c6b"
+    },
+    "WORLD/CHARACTERACCESSORYSETS.BIN": {
+      "size": 16424,
+      "hash": "e8518ffe97b1fcc4af15a96c4cc03324bdb6cbef56faae62c1ee823a36eced9e"
+    },
+    "WORLD/COLLISION.BIN": {
+      "size": 841766,
+      "hash": "2b0c3264059625103f724f9343b247d513dfcf4bce30f694c49fbdeab3419819"
+    },
+    "WORLD/COLLISION.HKX": {
+      "size": 7119024,
+      "hash": "7933949eeb2278fbc71d6549a1ad1e79d6f4ef41dd4e48a04d320af20721c2b5"
+    },
+    "WORLD/COLLISION.HKX64": {
+      "size": 7914896,
+      "hash": "ed42ffbc9c2848f96a62b473715f78e19091522e59a83b85650035850f7b6d57"
+    },
+    "WORLD/COLLISION.MAP": {
+      "size": 1142408,
+      "hash": "25f2c06579b76297c75e7c0aae115109407557b1051acbd15d14c54395ef3058"
+    },
+    "WORLD/COMMANDS.PAK": {
+      "size": 6214904,
+      "hash": "42fd34d7faf7ea9a22b961d7c6a0c12700fa90327ca1f796f445cc958ecbdd3a"
+    },
+    "WORLD/COMMANDS.PAK.ORIGINAL_VANILLA_BAK": {
+      "size": 6214904,
+      "hash": "42fd34d7faf7ea9a22b961d7c6a0c12700fa90327ca1f796f445cc958ecbdd3a"
+    },
+    "WORLD/COMMANDS.PAK.TEMP_TEST_BACKUP": {
+      "size": 6214904,
+      "hash": "42fd34d7faf7ea9a22b961d7c6a0c12700fa90327ca1f796f445cc958ecbdd3a"
+    },
+    "WORLD/CUTSCENE_DIRECTOR_DATA.BIN": {
+      "size": 48,
+      "hash": "765bde3a17b51e9ba1bd4090935be986190844d9389a24a38b0de6f1e07ee92f"
+    },
+    "WORLD/ENVIRONMENTMAP.BIN": {
+      "size": 125568,
+      "hash": "2e48c09615eedd9764ceefb4d4ad8d7310b513e43bf473b06ffc9928ee2328fe"
+    },
+    "WORLD/ENVIRONMENT_ANIMATION.DAT": {
+      "size": 871400,
+      "hash": "0382256604c0fbe75ceea5a94c36d44f10cc002b297cac8e44b0cbb3d34e31f0"
+    },
+    "WORLD/EXCLUSIVE_MASTER_RESOURCE_INDICES": {
+      "size": 12,
+      "hash": "4721256687faf7e3a3326406f5450138763aaf6c66b92740232ce479a563b0e9"
+    },
+    "WORLD/LEVEL.STR": {
+      "size": 356172,
+      "hash": "42132728757be85e1599a3750ad89f6c801f6e11cc8fb83318bc67af30ec67d4"
+    },
+    "WORLD/LIGHTS.BIN": {
+      "size": 256733,
+      "hash": "7a19fe1df0604ef33ce5cc8368708f3bf8d890aa6c676289175dc58d546d0013"
+    },
+    "WORLD/MATERIAL_MAPPINGS.PAK": {
+      "size": 421732,
+      "hash": "084429befa9ebc0341f4217d4470e9bef6b78008ed74131c79849b5a8c1c64c7"
+    },
+    "WORLD/MODELS.MVR": {
+      "size": 10135712,
+      "hash": "4da9bf2976a2f3223ff62bfc1e5a3a3340103800fd8a8ff3bb906349033afe04"
+    },
+    "WORLD/MORPH_TARGET_DB.BIN": {
+      "size": 78009,
+      "hash": "4cd0076140420c33eecd1ca613c6f99200b7b01c175ac6dd9cabc95c15c13936"
+    },
+    "WORLD/OCCLUDER_TRIANGLE_BVH.BIN": {
+      "size": 1400800,
+      "hash": "e98285381d703cbbd6fd3719e65a42a0aae8f9b6370d011582d5e49339c09874"
+    },
+    "WORLD/PATH_BARRIER_RESOURCES": {
+      "size": 1608,
+      "hash": "c5a578900ec17eaab7e14fa78d123a61f950748c2d24a3c17d0512939526baf4"
+    },
+    "WORLD/PHYSICS.HKX": {
+      "size": 330304,
+      "hash": "bb4515b63cdd34cd7c7f2589f2819d85019a64415baff26fe07d7cbac6ac2249"
+    },
+    "WORLD/PHYSICS.HKX64": {
+      "size": 392720,
+      "hash": "70eb4f07b90dae630ea93aa5abfafb13042d94d976bbb7451e691a4f491d62b0"
+    },
+    "WORLD/PHYSICS.MAP": {
+      "size": 24488,
+      "hash": "a882db79f0da095e8b778ae8149f88285de9b7439e4654f8e57d87f00d80a631"
+    },
+    "WORLD/RADIOSITY_COLLISION_MAPPING.BIN": {
+      "size": 4,
+      "hash": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "WORLD/REDS.BIN": {
+      "size": 2540285,
+      "hash": "96d6707d681d03e24ed95bd3f105bb5dab8903df2e86e1e6698b49f55ac5b3e0"
+    },
+    "WORLD/RESOURCES.BIN": {
+      "size": 547276,
+      "hash": "1ed784b71f82a81087ed2560bca5657e1c195d928a5ff83b014a9f6464651408"
+    },
+    "WORLD/SNDNODENETWORK.DAT": {
+      "size": 568636,
+      "hash": "1b6f9c6ab1bbce4b865f5b20a7a8fc22574fbcf223a0e4a3bb9f94762b620416"
+    },
+    "WORLD/SOUNDBANKDATA.DAT": {
+      "size": 7297,
+      "hash": "0111209adc1d8accabc9d7040532fb65ba34e605ece7660c6eb228758dea00c8"
+    },
+    "WORLD/SOUNDDIALOGUELOOKUPS.DAT": {
+      "size": 38096,
+      "hash": "099aff59c005e307fb7be627c90928b38231f46780ee0b0879259119e2ca4288"
+    },
+    "WORLD/SOUNDENVIRONMENTDATA.DAT": {
+      "size": 712,
+      "hash": "55468970cf11d33ae4be2104514306615875ddc2672ac41ae85505c08a01b3f1"
+    },
+    "WORLD/SOUNDEVENTDATA.DAT": {
+      "size": 382840,
+      "hash": "a98b183ce35815b94d825e8a693f0d4ce8775305b4d615937a3e6ddbf3fcaeee"
+    },
+    "WORLD/SOUNDFLASHMODELS.DAT": {
+      "size": 344,
+      "hash": "6898c06464adf6f46cbc3d3e7ba9414890105c2df81c1e2b52cd2b2e83fd6643"
+    },
+    "WORLD/SOUNDLOADZONES.DAT": {
+      "size": 1304,
+      "hash": "75b10e72e9a7902ec839268eac525088154d40713cc8d52005a64aed026a1543"
+    },
+    "WORLD/STATE_0/ASSAULT_POSITIONS": {
+      "size": 5324,
+      "hash": "9dae4d3291fd180898b943a8b150212197168cb6c5852975662a4ed2f80b08ee"
+    },
+    "WORLD/STATE_0/COVER": {
+      "size": 50010,
+      "hash": "8ea7e2d4c876e465af00faabab052c11f02e48ccf81309b12342d9dbebed1448"
+    },
+    "WORLD/STATE_0/CRAWL_SPACE_SPOTTING_POSITIONS": {
+      "size": 1996,
+      "hash": "cb8a8709dd96e2d802aeccd8dce3d40efdfc85e463e13c3221740cf703f56ffe"
+    },
+    "WORLD/STATE_0/NAV_MESH": {
+      "size": 535824,
+      "hash": "9e5dd22332bda7b660f4785c725c6ba4d8db5dd193ca6220da44994bdca17540"
+    },
+    "WORLD/STATE_0/SPOTTING_POSITIONS": {
+      "size": 32916,
+      "hash": "51dd0fa946aeaf908ac772497536ddf7a7d2323065cc999646122c4e1fe86187"
+    },
+    "WORLD/STATE_0/TRAVERSAL": {
+      "size": 28,
+      "hash": "888803370485516c2a85e33535aacf26e9f36bf1bfd7a2c92eccee0551c5f2ba"
+    },
+    "WORLD/STATE_1/ASSAULT_POSITIONS": {
+      "size": 5276,
+      "hash": "ad2b22a1288342342945bbe0c8cd2694b4f41595ca27d264093345d5d43f9a21"
+    },
+    "WORLD/STATE_1/COVER": {
+      "size": 48490,
+      "hash": "36e50f2bdc00ee813e2b2d3842db0c01a2233b8cd75d7360e3caa36fda484586"
+    },
+    "WORLD/STATE_1/CRAWL_SPACE_SPOTTING_POSITIONS": {
+      "size": 1948,
+      "hash": "de2d0854c329f5167f1c1a71be1118f706908802c800bafdc683fa9cd8240114"
+    },
+    "WORLD/STATE_1/NAV_MESH": {
+      "size": 521224,
+      "hash": "28cc72e6ba7c3f949e3751d3dc8ca26bd534a179ce329743bfca2cc13dce1e21"
+    },
+    "WORLD/STATE_1/SPOTTING_POSITIONS": {
+      "size": 32124,
+      "hash": "72549dd3b2387daeda39e280992f1d7fb2b50d044e97090a526b373cb68f2f2c"
+    },
+    "WORLD/STATE_1/TRAVERSAL": {
+      "size": 28,
+      "hash": "888803370485516c2a85e33535aacf26e9f36bf1bfd7a2c92eccee0551c5f2ba"
+    }
+  },
+  "differing": [
+    {
+      "path": "RENDERABLE/LEVEL_MODELS.MTL",
+      "golden_size": 3644060,
+      "current_size": 3644060,
+      "golden_hash": "f1f81c44a2d93f79f495f11bbdd8a54c9f19fce0a21256afd7808e291fd1bda7",
+      "current_hash": "7837e353a79d3bac4c948742c589eebf849f77c887f1a4ba1c5378732015dd96"
+    },
+    {
+      "path": "WORLD/CHARACTERACCESSORYSETS.BIN",
+      "golden_size": 16424,
+      "current_size": 16424,
+      "golden_hash": "e8518ffe97b1fcc4af15a96c4cc03324bdb6cbef56faae62c1ee823a36eced9e",
+      "current_hash": "588ab56a39a259981850e9473ccaebd7e6656670d1f8091016e903400ac70a7b"
+    },
+    {
+      "path": "WORLD/COLLISION.BIN",
+      "golden_size": 841766,
+      "current_size": 841766,
+      "golden_hash": "2b0c3264059625103f724f9343b247d513dfcf4bce30f694c49fbdeab3419819",
+      "current_hash": "7d78b9a1358609cfb8e4ee402829e3cf5340095259fe67723846bba29be8b8c3"
+    },
+    {
+      "path": "WORLD/MODELS.MVR",
+      "golden_size": 10135712,
+      "current_size": 10135712,
+      "golden_hash": "4da9bf2976a2f3223ff62bfc1e5a3a3340103800fd8a8ff3bb906349033afe04",
+      "current_hash": "8335a3e08b8453478d28bb717d0c50bf0a4c4aae9fa97a67ed6c900252299fca"
+    },
+    {
+      "path": "WORLD/OCCLUDER_TRIANGLE_BVH.BIN",
+      "golden_size": 1400800,
+      "current_size": 1400800,
+      "golden_hash": "e98285381d703cbbd6fd3719e65a42a0aae8f9b6370d011582d5e49339c09874",
+      "current_hash": "5d1d008cc24c0cb6f58effec25d11b79a9400a0f452586508978f1b6acbf8cde"
+    },
+    {
+      "path": "WORLD/PHYSICS.HKX",
+      "golden_size": 330304,
+      "current_size": 330288,
+      "golden_hash": "bb4515b63cdd34cd7c7f2589f2819d85019a64415baff26fe07d7cbac6ac2249",
+      "current_hash": "66e53b2a0586cb3bbe31a9b69458d7716e11b01af4379ab60ec0f0860085f42b"
+    },
+    {
+      "path": "WORLD/PHYSICS.HKX64",
+      "golden_size": 392720,
+      "current_size": 392704,
+      "golden_hash": "70eb4f07b90dae630ea93aa5abfafb13042d94d976bbb7451e691a4f491d62b0",
+      "current_hash": "c2836a63621b1a5d878246fbabef6bfb8eba528e87994bcf8a920e7ecc49d4ce"
+    },
+    {
+      "path": "WORLD/SNDNODENETWORK.DAT",
+      "golden_size": 568636,
+      "current_size": 568636,
+      "golden_hash": "1b6f9c6ab1bbce4b865f5b20a7a8fc22574fbcf223a0e4a3bb9f94762b620416",
+      "current_hash": "1500422ae6caaaea55c774e0102de87004603616df9bc7d50c5734d73830d8c5"
+    }
+  ]
+}

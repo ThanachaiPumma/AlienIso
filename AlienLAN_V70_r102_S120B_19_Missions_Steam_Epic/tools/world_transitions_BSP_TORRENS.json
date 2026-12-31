@@ -1,0 +1,119 @@
+{
+ "level": "BSP_TORRENS",
+ "transitions": [
+  {
+   "id": "MISSIONS_Torrens_1/SwitchLevel_2",
+   "start": [
+    "729BCA33",
+    "2A141B55"
+   ],
+   "switch": [
+    "92D9160A",
+    "D3F8EA5F"
+   ],
+   "dest": "Production\\HAB_Airport",
+   "spawn": 0,
+   "save": false,
+   "movie": "AIRPORT_M02Load",
+   "lift": null
+  }
+ ],
+ "spawns": [
+  {
+   "id": "MISSIONS_Torrens_1/M01_Pt01/SpawnPositionSelect_1",
+   "inst": "B47464B6",
+   "spawn": 0,
+   "position": "<30,1436\u202f 7,62336\u202f 10,0434>, <6,469231E-07\u202f 135\u202f -2,50342E-07>"
+  },
+  {
+   "id": "MISSIONS_Torrens_1/Spawn_from_sleep",
+   "inst": "F22B562C",
+   "spawn": 0,
+   "position": "<4,34031\u202f 7,60257\u202f 10,3822>, <9,76702E-07\u202f 150\u202f 4,89104E-07>"
+  }
+ ],
+ "mission_complete": [
+  {
+   "id": "MISSIONS_Torrens_1/MissionComplete_M01_Pt01",
+   "next": 4.099999904632568,
+   "key": [
+    "6069AEDB",
+    "2A141B55"
+   ]
+  },
+  {
+   "id": "MISSIONS_Torrens_1/MissionComplete_M01_Pt_1",
+   "next": 35.0,
+   "key": [
+    "DE1CE540",
+    "2A141B55"
+   ]
+  }
+ ],
+ "mission_select": [
+  {
+   "id": "MISSIONS_Torrens_1/M01_Pt01/Mission_01_01_ItemDistribution_1/GCIP_DifficultyLevelSetup_1",
+   "type": "GCIP_DIFFICULTYLEVELSETUP",
+   "mission": 1.100000023841858,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_Torrens_1/M01_FromCryoBed",
+   "type": "STARTMISSION",
+   "mission": 1.100000023841858,
+   "name": "M01_FromCryoBed",
+   "spawn": 0
+  },
+  {
+   "id": "MISSIONS_Torrens_1/EPILOGUE_FromAirlock",
+   "type": "STARTMISSION",
+   "mission": 34.099998474121094,
+   "name": "EPILOGUE_FromAirlock",
+   "spawn": 2
+  },
+  {
+   "id": "MISSIONS_Torrens_1/SM_AMB01",
+   "type": "STARTMISSION",
+   "mission": 0.0,
+   "name": "SM_AMB01",
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_Torrens_1/MISSIONSELECT_M01_Pt01",
+   "type": "MISSIONSELECT",
+   "mission": 1.100000023841858,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_Torrens_1/MISSIONSELECT_AMB_01",
+   "type": "MISSIONSELECT",
+   "mission": 0.0,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_Torrens_1/MISSIONSELECT_M34_Pt01",
+   "type": "MISSIONSELECT",
+   "mission": 34.099998474121094,
+   "name": null,
+   "spawn": null
+  }
+ ],
+ "xenomorphs": [
+  {
+   "id": "MISSIONS_Torrens_1/M34_Pt01_1/Alien",
+   "key": [
+    "B360341C",
+    "DDBB3096"
+   ],
+   "mission": "M34_Pt01_1",
+   "type": "ARCHETYPES\\NPCS\\ALIEN\\XENOMORPH_NPC"
+  }
+ ],
+ "lifts": [],
+ "secs": 25.9,
+ "transit_doors": [],
+ "transit_doors_note": "section 77 tools/build_transit_doors.py: DOOR_PACKAGE doors inside the composite holding a transit SwitchLevel (no lift)"
+}

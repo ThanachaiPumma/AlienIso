@@ -1,0 +1,11 @@
+{
+ "level": "BSP_LV426_PT01",
+ "source": "section 101 tools/build_level_world.py (section 47 / 76 rule: CathodeLib walk of the level COMMANDS.PAK, TECH_COMMS templates) ; section 104: lockers marked Is_decoration by the native script left out (hiding_decoration)",
+ "commands_sha256": "EB9FDBF197308941F6E43CDE7BD1712024011A16967A4819C71F2FB49076ED77",
+ "saves": [],
+ "saves_pos": [],
+ "saves_name": [],
+ "hiding": [],
+ "alien_vents": [],
+ "hiding_decoration": []
+}

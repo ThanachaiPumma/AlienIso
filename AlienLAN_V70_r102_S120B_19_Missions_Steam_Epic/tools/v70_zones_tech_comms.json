@@ -1,0 +1,3902 @@
+[
+{
+"e": "7C621615",
+"i": "D2E84144",
+"name": "MISSIONS_Comms_2 / AMB01_SCRIPT / ZONE_HubCorr3_Android_Jobs",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "922626D3",
+"i": "D2E84144",
+"name": "MISSIONS_Comms_2 / AMB01_SCRIPT / ZONE_SecCheckCorner1_Android_Jobs",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "AADD30C1",
+"i": "D2E84144",
+"name": "MISSIONS_Comms_2 / AMB01_SCRIPT / ZONE_HubLift_Human_Jobs",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "F02347B0",
+"i": "D2E84144",
+"name": "MISSIONS_Comms_2 / AMB01_SCRIPT / ZONE_HubLift_Android_Jobs",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "A02E3DA0",
+"i": "D2E84144",
+"name": "MISSIONS_Comms_2 / AMB01_SCRIPT / ZONE_HubCommRoom1_Human_Jobs",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "698930C5",
+"i": "D2E84144",
+"name": "MISSIONS_Comms_2 / AMB01_SCRIPT / ZONE_HubCorr1_Human_Jobs",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "9ED9C451",
+"i": "D2E84144",
+"name": "MISSIONS_Comms_2 / AMB01_SCRIPT / ZONE_HubCorr1_Android_Jobs",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "92A29FC5",
+"i": "D2E84144",
+"name": "MISSIONS_Comms_2 / AMB01_SCRIPT / ZONE_HubCommRoom1_Android_Jobs",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "DB61302C",
+"i": "D2E84144",
+"name": "MISSIONS_Comms_2 / AMB01_SCRIPT / ZONE_HubCorr2_Human_Jobs",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "4DE14733",
+"i": "D2E84144",
+"name": "MISSIONS_Comms_2 / AMB01_SCRIPT / ZONE_HubCorr2_Android_Jobs",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "3C448021",
+"i": "D2E84144",
+"name": "MISSIONS_Comms_2 / AMB01_SCRIPT / ZONE_HubCorr3_Human_Jobs",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "7398434A",
+"i": "D2E84144",
+"name": "MISSIONS_Comms_2 / AMB01_SCRIPT / ZONE_HubCommRoom2_Human_Jobs",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "B39B7AE4",
+"i": "D2E84144",
+"name": "MISSIONS_Comms_2 / AMB01_SCRIPT / ZONE_HubCommRoom2_Android_Jobs",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "0A8B70F4",
+"i": "D2E84144",
+"name": "MISSIONS_Comms_2 / AMB01_SCRIPT / ZONE_SecCheck_Human_Jobs",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "150BE416",
+"i": "D2E84144",
+"name": "MISSIONS_Comms_2 / AMB01_SCRIPT / ZONE_SecCheckCorner1_Human_Jobs",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "7FFD90D9",
+"i": "D2E84144",
+"name": "MISSIONS_Comms_2 / AMB01_SCRIPT / ZONE_SecCheckInner_Human_Jobs",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "96E9AE41",
+"i": "D2E84144",
+"name": "MISSIONS_Comms_2 / AMB01_SCRIPT / ZONE_SecCheck_Android_Jobs",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "70B44BC4",
+"i": "D2E84144",
+"name": "MISSIONS_Comms_2 / AMB01_SCRIPT / ZONE_InternalCommsLift_Human_Jobs",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "EC462A82",
+"i": "D2E84144",
+"name": "MISSIONS_Comms_2 / AMB01_SCRIPT / ZONE_InternalCommsLift_Android_Jobs",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "6466ED4F",
+"i": "D2E84144",
+"name": "MISSIONS_Comms_2 / AMB01_SCRIPT / ZONE_SecCheckInner_Android_Jobs",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "A978D30D",
+"i": "D2E84144",
+"name": "MISSIONS_Comms_2 / AMB01_SCRIPT / ZONE_SecCheckCorner2_Human_Jobs",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "1C9FF20F",
+"i": "D2E84144",
+"name": "MISSIONS_Comms_2 / AMB01_SCRIPT / ZONE_SecCheckCorner2_Android_Jobs",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "AA666D9F",
+"i": "81DBADAF",
+"name": "MISSIONS_Comms_2 / MissionSelect_AMB01 / ZONE_mission_composite",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "AA666D9F",
+"i": "4EAA301C",
+"name": "MISSIONS_Comms_2 / MissionSelect_M07Pt01 / ZONE_mission_composite",
+"pos": [
+1.0,
+0.0,
+0.0
+]
+},
+{
+"e": "AA666D9F",
+"i": "E079B3D7",
+"name": "MISSIONS_Comms_2 / MissionSelect_M30_Pt01 / ZONE_mission_composite",
+"pos": [
+1.0,
+0.0,
+0.0
+]
+},
+{
+"e": "51F8E89B",
+"i": "84D870A9",
+"name": "MISSIONS_Comms_2 / M30_Pt01 / Zone_Anim_Dish_Start_Pos",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "EC481DE7",
+"i": "84D870A9",
+"name": "MISSIONS_Comms_2 / M30_Pt01 / Zone_Anim_Align_Dish",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "CCBE3C30",
+"i": "84D870A9",
+"name": "MISSIONS_Comms_2 / M30_Pt01 / Zone_Anim_Dish_Reset",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "6024E13C",
+"i": "84D870A9",
+"name": "MISSIONS_Comms_2 / M30_Pt01 / Zone_Anim_Alien_Array_Reveal",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "8018C9D2",
+"i": "84D870A9",
+"name": "MISSIONS_Comms_2 / M30_Pt01 / idle",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "7FC2C524",
+"i": "84D870A9",
+"name": "MISSIONS_Comms_2 / M30_Pt01 / idle_3",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "0F51CFF5",
+"i": "7BA207BC",
+"name": "MISSIONS_Comms_2 / M07_Pt1 / Zone_Android_Human_Encounter",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "7E12BC0A",
+"i": "7BA207BC",
+"name": "MISSIONS_Comms_2 / M07_Pt1 / Zone_Android_Turn_Off_Samuels",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "605B8119",
+"i": "7BA207BC",
+"name": "MISSIONS_Comms_2 / M07_Pt1 / Zone_Motion_Tracker_Pickup",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "9E789103",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Left_Stair_Top_Damaged",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "57111304",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Monitoring_2_Store_Damaged",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "94006BCE",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_ShuttleBay_Entrance_C",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "E327E255",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Main_Corridor_B",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "7A717560",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Array_ControlEntrance_Damaged",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "F7AD1124",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Off_Cor_Room",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "B12AD916",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Array_Monitor_Cor",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "8FC1BE19",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Right_Stair_Cor",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "C994CE02",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Interior_View",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "4E4F5F16",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Monitoring_Room_2",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "720262A7",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Security_Vent_Start",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "025E30F7",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Array_ControlRoom",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "80AB24F7",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Internal_Comms_Vent_1A",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "196969DD",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Array_Control_To_InternalComms_Damaged",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "DD737938",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Left_Hab_Area_RecRoom",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "24A9DCBF",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Internal_Comms",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "4BACE853",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Maintenance_Room",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "0BD82CB7",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Internal_Comms_Cor_1",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "33B18F92",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Internal_Rewire_Room",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "A54B555E",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Airlock",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "4ABEB45B",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Reception",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "D7332FC5",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Walkway_Exterior",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "A7B736F4",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Internal_Comms_Cor_3",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "ADFFCD55",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Internal_Comms_Vent_2A",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "3A8182DD",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Security_Corridor_End",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "ED96B9C4",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Monitoring_2_Shortcut_A",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "990CF413",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Security_Desk",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "B7383455",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Telescope_Room_Bottom",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "2565487F",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Array_Monitoring",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "62E57F43",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Array_Vent_Bottom",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "021D987E",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Observation_Room_Corridor_Damaged",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "85D3D842",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Airlock_Room_Upper",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "EAD97A31",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Main_Corridor_A",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "F1B29893",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Monitoring_Room_1",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "2F4FF8BF",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Monitoring_2_Store",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "BCD9B22E",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Left_Stair",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "436D69BF",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Left_Stair_Cor_Start",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "06916D29",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Security_Corridor_Mid",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "3F98D4A8",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Security_Room",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "A9AF6EEA",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Internal_Comms_Cor_6",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "A0A22CC8",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Internal_Comms_Office",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "6EF5B37C",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Inbetween_Office_Entrance",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "DFA66EB6",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Observation_Room_Stairs",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "03D214C2",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Reception_Back",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "B1EC6BC2",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Reception_Room",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "21045E6A",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Inbetween_Office",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "4E0A87B1",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Array_Vent_Top",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "721C7335",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Internal_Comms_Vent_2C",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "8BDF63AA",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Monitoring_2_Store_1",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "04D2D312",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Observation_Store",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "B32C3AF7",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Cor_to_Tele",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "91C15A82",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Left_Hab_Area_Corridor_B",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "0CF30AF2",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Reception_Tech_Lift",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "1EA8751C",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Reception_Vent_B1",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "18B21E28",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Corridor_to_Airlock",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "A15D5C7D",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Left_Hab_Area_Lockers",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "BC354664",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_ShuttleBay",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "DDD99896",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Reception_Corridor",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "C7776842",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Reception_Vent_A3",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "B77CE398",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Reception_Vent_A2",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "7FD73F49",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Reception_Vent_A1",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "9A69F7FE",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Main_Corridor_Corner_A",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "887C9119",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Main_Corridor_Start",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "1B78DF0B",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Reception_Vent_B2",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "2D9C5819",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Monitoring_2_Shortcut_B",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "4A0C8A16",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Monitoring_2_Shortcut_D",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "470856CC",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Main_Corridor_Corner_B",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "A3EA359F",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Shuttle",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "9EC70455",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Main_Corridor_Ramp",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "BA7B1A6A",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Main_Corridor_End",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "2D868D5D",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Reception_Office_A",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "0E6C3186",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Monitoring_2_Store_Vent",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "FFF9FF34",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Left_Stair_Cor_Corner",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "07E10CEE",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Left_Stair_Cor_End",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "83290129",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Left_Hab_Area_Corridor_A",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "0A848191",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Left_Hab_Area_Corner",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "64DC2316",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Security_Vent_Mid",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "58C7EE94",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Security_Vent_End",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "0E3ADD9B",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Security_Corridor_Start",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "B22528F1",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Security_Room_Corner",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "16D66067",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Array_ControlEntrance",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "26090F26",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Observation_Room_Corridor",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "6D880AF0",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Observation_Room",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "9344187C",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Airlock_Room_Lower",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "1A508704",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Array_Control_To_InternalComms",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "04B80F8B",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Internal_Comms_Cor_2",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "DB1914F2",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Internal_Comms_Cor_4",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "9B1B410C",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Internal_Comms_Storage",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "CED9BB43",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Internal_Comms_Cor_5",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "E5792B62",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Internal_Comms_Vent_2B",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "B4DC77A1",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Internal_Comms_Vent_1B",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "05ED44DF",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Internal_Comms_Vent_1C",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "8A65B8DD",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Internal_Rewire_Room_2",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "22B7C8FF",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_ShuttleBay_Entrance_A",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "9466EFF6",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_ShuttleBay_Entrance_B",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "1A07ACD7",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Monitoring_2_Corridor",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "AF181640",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Monitoring_2_Shortcut_C",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "0A69F50A",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Main_Corridor_A_Damaged",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "278C1169",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Vista_FarTowers",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "8F75457C",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Vista_MainArray",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "93F282BE",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Exterior_Room",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "82AC1034",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Exterior_View",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "078803AC",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Cheap_Dish",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "B2646DFA",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Left_Stair_Cor_End_Damage",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "FE0C7669",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_EVA_Locker",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "86BEC6F9",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Observatory_Shell",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "790C7608",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Walkway_Cheap",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "A82CD771",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Reception_Back_Cor",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "0C9931A5",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Left_Stair_Top",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "0A6C039E",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Reception_Damaged",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "0F262A2B",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Main_Corridor_Start_Damaged",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "08DDC056",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_ShuttleBay_Entrance_B_Damaged",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "4935421D",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Main_Corridor_Corner_B_Damaged",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "97387A34",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Monitoring_2_Shortcut_D_Damaged",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "AD043BDC",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Monitoring_Room_1_Damaged",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "15221DE9",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Main_Corridor_B_Damaged",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "C212AA64",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Main_Corridor_End_Damaged",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "D625DAAE",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Left_Stair_Cor_Start_Damaged",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "CCEAAD07",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Right_Stair_Cor_Damaged",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "8E6AC1AD",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Security_Desk_Damaged",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "3CDCB7DC",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Security_Corridor_Start_Damaged",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "1D087FB4",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Security_Room_Damaged",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "A8C696E8",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Security_Corridor_Mid_Damaged",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "B2CCD9C4",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Security_Corridor_End_Damaged",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "D22C2565",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Observation_Room_Damaged",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "8B58A6A9",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Array_ControlRoom_Damaged",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "0A49F0BA",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Reception_Back_Damaged",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "F50F0BA0",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Reception_Corridor_Damaged",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "FCE8F0A6",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Main_Corridor_Corner_A_Damaged",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "51601DBF",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Telescope_Room_Top",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "28C8DACE",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Airlock_Exit",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "EE1D2632",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Cabinet_Display",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "B0E2916B",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Telescope_Entrance_1",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "1089735D",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Large_Debris",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "22EB8E09",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Expensive_Dish",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "876B009C",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Walkway_Exterior_2",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "F644A630",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Telescope_Entrance_2",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "AE8E2B4D",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_Decompress_Anim",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "AF3F7470",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Zone_DecOmpress_Off",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "3AF27B2F",
+"i": "508606BF",
+"name": "ENVIRONMENT_Comms_1 / Ambulance_bay",
+"pos": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"e": "DF2E8D16",
+"i": "083E68B0",
+"name": "Hiding_Door / Hiding_logic_common_1 / LowAnims",
+"pos": [
+-2.03,
+31.5,
+12.96
+]
+},
+{
+"e": "67C62A08",
+"i": "083E68B0",
+"name": "Hiding_Door / Hiding_logic_common_1 / HighAnims",
+"pos": [
+-2.03,
+31.5,
+12.96
+]
+},
+{
+"e": "DF2E8D16",
+"i": "A78D400D",
+"name": "Hiding_Door / Hiding_logic_common_1 / LowAnims",
+"pos": [
+-2.03,
+31.5,
+11.96
+]
+},
+{
+"e": "67C62A08",
+"i": "A78D400D",
+"name": "Hiding_Door / Hiding_logic_common_1 / HighAnims",
+"pos": [
+-2.03,
+31.5,
+11.96
+]
+},
+{
+"e": "DF2E8D16",
+"i": "698799A9",
+"name": "Hiding_Door / Hiding_logic_common_1 / LowAnims",
+"pos": [
+-15.83,
+26.75,
+19.03
+]
+},
+{
+"e": "67C62A08",
+"i": "698799A9",
+"name": "Hiding_Door / Hiding_logic_common_1 / HighAnims",
+"pos": [
+-15.83,
+26.75,
+19.03
+]
+},
+{
+"e": "DF2E8D16",
+"i": "F85DA76D",
+"name": "Hiding_Door / Hiding_logic_common_1 / LowAnims",
+"pos": [
+-15.83,
+31.5,
+19.03
+]
+},
+{
+"e": "67C62A08",
+"i": "F85DA76D",
+"name": "Hiding_Door / Hiding_logic_common_1 / HighAnims",
+"pos": [
+-15.83,
+31.5,
+19.03
+]
+},
+{
+"e": "DF2E8D16",
+"i": "03A0A857",
+"name": "Hiding_Door / Hiding_logic_common_1 / LowAnims",
+"pos": [
+-15.83,
+31.5,
+20.03
+]
+},
+{
+"e": "67C62A08",
+"i": "03A0A857",
+"name": "Hiding_Door / Hiding_logic_common_1 / HighAnims",
+"pos": [
+-15.83,
+31.5,
+20.03
+]
+},
+{
+"e": "DF2E8D16",
+"i": "7CC5D21E",
+"name": "Hiding_Door / Hiding_logic_common_1 / LowAnims",
+"pos": [
+-15.83,
+26.75,
+20.03
+]
+},
+{
+"e": "67C62A08",
+"i": "7CC5D21E",
+"name": "Hiding_Door / Hiding_logic_common_1 / HighAnims",
+"pos": [
+-15.83,
+26.75,
+20.03
+]
+},
+{
+"e": "DF2E8D16",
+"i": "38909777",
+"name": "Hiding_Door / Hiding_logic_common_1 / LowAnims",
+"pos": [
+-30.81,
+27.75,
+48.35
+]
+},
+{
+"e": "67C62A08",
+"i": "38909777",
+"name": "Hiding_Door / Hiding_logic_common_1 / HighAnims",
+"pos": [
+-30.81,
+27.75,
+48.35
+]
+},
+{
+"e": "DF2E8D16",
+"i": "D37F9EB9",
+"name": "Hiding_Trolley_1 / Hiding_logic_common_1 / LowAnims",
+"pos": [
+-18.55,
+26.78,
+53.63
+]
+},
+{
+"e": "67C62A08",
+"i": "D37F9EB9",
+"name": "Hiding_Trolley_1 / Hiding_logic_common_1 / HighAnims",
+"pos": [
+-18.55,
+26.78,
+53.63
+]
+},
+{
+"e": "DF2E8D16",
+"i": "84526539",
+"name": "Hiding_Trolley_2 / Hiding_logic_common_1 / LowAnims",
+"pos": [
+-8.65,
+27.78,
+34.38
+]
+},
+{
+"e": "67C62A08",
+"i": "84526539",
+"name": "Hiding_Trolley_2 / Hiding_logic_common_1 / HighAnims",
+"pos": [
+-8.65,
+27.78,
+34.38
+]
+},
+{
+"e": "DF2E8D16",
+"i": "6B4F907D",
+"name": "Hiding_Trolley_1 / Hiding_logic_common_1 / LowAnims",
+"pos": [
+12.7,
+25.78,
+46.99
+]
+},
+{
+"e": "67C62A08",
+"i": "6B4F907D",
+"name": "Hiding_Trolley_1 / Hiding_logic_common_1 / HighAnims",
+"pos": [
+12.7,
+25.78,
+46.99
+]
+},
+{
+"e": "1C55EE56",
+"i": "AFD71EA1",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+-38.71,
+26.25,
+54.8
+]
+},
+{
+"e": "1C55EE56",
+"i": "E8A353F2",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+-38.76,
+26.25,
+54.8
+]
+},
+{
+"e": "1C55EE56",
+"i": "1247946D",
+"name": "Terminal_Interaction_1 / KeyPadHacking_1 / Zone_Animations",
+"pos": [
+-5.23,
+30.06,
+9.76
+]
+},
+{
+"e": "1C55EE56",
+"i": "3AF3EF65",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+-25.7,
+26.25,
+48.85
+]
+},
+{
+"e": "1C55EE56",
+"i": "6E015470",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+-25.76,
+26.25,
+48.86
+]
+},
+{
+"e": "1C55EE56",
+"i": "B3631C76",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+-38.71,
+26.25,
+49.04
+]
+},
+{
+"e": "1C55EE56",
+"i": "5E3419CC",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+-38.76,
+26.25,
+49.04
+]
+},
+{
+"e": "1C55EE56",
+"i": "BA91D6E2",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+-5.7,
+30.0,
+15.26
+]
+},
+{
+"e": "1C55EE56",
+"i": "E258B275",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+-5.76,
+30.0,
+15.27
+]
+},
+{
+"e": "1C55EE56",
+"i": "9D742819",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+-8.98,
+30.0,
+19.82
+]
+},
+{
+"e": "1C55EE56",
+"i": "2A333238",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+-8.98,
+30.0,
+19.76
+]
+},
+{
+"e": "1C55EE56",
+"i": "982D4BF8",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+-8.98,
+25.25,
+19.82
+]
+},
+{
+"e": "1C55EE56",
+"i": "DDCACADE",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+-8.98,
+25.25,
+19.76
+]
+},
+{
+"e": "1C55EE56",
+"i": "BC317C45",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+-33.22,
+15.97,
+55.28
+]
+},
+{
+"e": "1C55EE56",
+"i": "9C095398",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+-33.27,
+15.97,
+55.28
+]
+},
+{
+"e": "1C55EE56",
+"i": "B70F5D3D",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+9.02,
+25.25,
+50.54
+]
+},
+{
+"e": "1C55EE56",
+"i": "B588AB0B",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+9.02,
+25.25,
+50.49
+]
+},
+{
+"e": "DF2E8D16",
+"i": "4C3D7586",
+"name": "Hiding_Door / Hiding_logic_common_1 / LowAnims",
+"pos": [
+-20.05,
+7.73,
+-82.4
+]
+},
+{
+"e": "67C62A08",
+"i": "4C3D7586",
+"name": "Hiding_Door / Hiding_logic_common_1 / HighAnims",
+"pos": [
+-20.05,
+7.73,
+-82.4
+]
+},
+{
+"e": "DF2E8D16",
+"i": "7D96ED30",
+"name": "Hiding_Door / Hiding_logic_common_1 / LowAnims",
+"pos": [
+-22.93,
+7.75,
+-66.4
+]
+},
+{
+"e": "67C62A08",
+"i": "7D96ED30",
+"name": "Hiding_Door / Hiding_logic_common_1 / HighAnims",
+"pos": [
+-22.93,
+7.75,
+-66.4
+]
+},
+{
+"e": "DF2E8D16",
+"i": "1DF0F492",
+"name": "Hiding_Door / Hiding_logic_common_1 / LowAnims",
+"pos": [
+-22.93,
+7.75,
+-65.4
+]
+},
+{
+"e": "67C62A08",
+"i": "1DF0F492",
+"name": "Hiding_Door / Hiding_logic_common_1 / HighAnims",
+"pos": [
+-22.93,
+7.75,
+-65.4
+]
+},
+{
+"e": "DF2E8D16",
+"i": "6C97121D",
+"name": "Hiding_Door / Hiding_logic_common_1 / LowAnims",
+"pos": [
+-5.02,
+7.75,
+-61.74
+]
+},
+{
+"e": "67C62A08",
+"i": "6C97121D",
+"name": "Hiding_Door / Hiding_logic_common_1 / HighAnims",
+"pos": [
+-5.02,
+7.75,
+-61.74
+]
+},
+{
+"e": "DF2E8D16",
+"i": "B5C816C8",
+"name": "Hiding_Door / Hiding_logic_common_1 / LowAnims",
+"pos": [
+-37.62,
+6.74,
+-40.6
+]
+},
+{
+"e": "67C62A08",
+"i": "B5C816C8",
+"name": "Hiding_Door / Hiding_logic_common_1 / HighAnims",
+"pos": [
+-37.62,
+6.74,
+-40.6
+]
+},
+{
+"e": "DF2E8D16",
+"i": "32C0076F",
+"name": "Hiding_Door / Hiding_logic_common_1 / LowAnims",
+"pos": [
+21.63,
+9.74,
+-67.94
+]
+},
+{
+"e": "67C62A08",
+"i": "32C0076F",
+"name": "Hiding_Door / Hiding_logic_common_1 / HighAnims",
+"pos": [
+21.63,
+9.74,
+-67.94
+]
+},
+{
+"e": "DF2E8D16",
+"i": "E4FB83DF",
+"name": "Hiding_Door / Hiding_logic_common_1 / LowAnims",
+"pos": [
+18.97,
+9.74,
+-68.62
+]
+},
+{
+"e": "67C62A08",
+"i": "E4FB83DF",
+"name": "Hiding_Door / Hiding_logic_common_1 / HighAnims",
+"pos": [
+18.97,
+9.74,
+-68.62
+]
+},
+{
+"e": "DF2E8D16",
+"i": "BB697062",
+"name": "Hiding_Door / Hiding_logic_common_1 / LowAnims",
+"pos": [
+15.89,
+8.74,
+-81.67
+]
+},
+{
+"e": "67C62A08",
+"i": "BB697062",
+"name": "Hiding_Door / Hiding_logic_common_1 / HighAnims",
+"pos": [
+15.89,
+8.74,
+-81.67
+]
+},
+{
+"e": "DF2E8D16",
+"i": "C6F5A0F1",
+"name": "Hiding_Door / Hiding_logic_common_1 / LowAnims",
+"pos": [
+15.89,
+8.74,
+-79.73
+]
+},
+{
+"e": "67C62A08",
+"i": "C6F5A0F1",
+"name": "Hiding_Door / Hiding_logic_common_1 / HighAnims",
+"pos": [
+15.89,
+8.74,
+-79.73
+]
+},
+{
+"e": "DF2E8D16",
+"i": "AA3BB4BB",
+"name": "Hiding_Door / Hiding_logic_common_1 / LowAnims",
+"pos": [
+20.13,
+9.74,
+-68.62
+]
+},
+{
+"e": "67C62A08",
+"i": "AA3BB4BB",
+"name": "Hiding_Door / Hiding_logic_common_1 / HighAnims",
+"pos": [
+20.13,
+9.74,
+-68.62
+]
+},
+{
+"e": "DF2E8D16",
+"i": "2F5A0040",
+"name": "Hiding_Door / Hiding_logic_common_1 / LowAnims",
+"pos": [
+-3.19,
+9.25,
+-46.21
+]
+},
+{
+"e": "67C62A08",
+"i": "2F5A0040",
+"name": "Hiding_Door / Hiding_logic_common_1 / HighAnims",
+"pos": [
+-3.19,
+9.25,
+-46.21
+]
+},
+{
+"e": "DF2E8D16",
+"i": "B960253E",
+"name": "Hiding_Door / Hiding_logic_common_1 / LowAnims",
+"pos": [
+-43.14,
+7.77,
+-69.61
+]
+},
+{
+"e": "67C62A08",
+"i": "B960253E",
+"name": "Hiding_Door / Hiding_logic_common_1 / HighAnims",
+"pos": [
+-43.14,
+7.77,
+-69.61
+]
+},
+{
+"e": "DF2E8D16",
+"i": "A0DCB65E",
+"name": "Hiding_Door / Hiding_logic_common_1 / LowAnims",
+"pos": [
+-42.14,
+7.77,
+-69.61
+]
+},
+{
+"e": "67C62A08",
+"i": "A0DCB65E",
+"name": "Hiding_Door / Hiding_logic_common_1 / HighAnims",
+"pos": [
+-42.14,
+7.77,
+-69.61
+]
+},
+{
+"e": "04EC3038",
+"i": "9378FEEB",
+"name": "Reception_Section_1 / Lift_logic_Large_1 / Zone_bottomfloorlift",
+"pos": [
+9.0,
+8.75,
+-31.78
+]
+},
+{
+"e": "18520AD0",
+"i": "9378FEEB",
+"name": "Reception_Section_1 / Lift_logic_Large_1 / Zone_bottomfloorlift_1",
+"pos": [
+9.0,
+8.75,
+-31.78
+]
+},
+{
+"e": "73DCAA48",
+"i": "9378FEEB",
+"name": "Reception_Section_1 / Lift_logic_Large_1 / Zone_topfloorlift",
+"pos": [
+9.0,
+8.75,
+-31.78
+]
+},
+{
+"e": "FCC9834D",
+"i": "9378FEEB",
+"name": "Reception_Section_1 / Lift_logic_Large_1 / Zone_bottomfloorlift_2",
+"pos": [
+9.0,
+8.75,
+-31.78
+]
+},
+{
+"e": "1C55EE56",
+"i": "F80136A8",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+16.52,
+9.25,
+-46.53
+]
+},
+{
+"e": "1C55EE56",
+"i": "D7EB96EB",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+16.52,
+9.25,
+-46.47
+]
+},
+{
+"e": "1C55EE56",
+"i": "7B53849D",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+34.47,
+9.32,
+-44.36
+]
+},
+{
+"e": "1C55EE56",
+"i": "0A8B0BFB",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+34.52,
+9.32,
+-44.36
+]
+},
+{
+"e": "DF2E8D16",
+"i": "5024C9ED",
+"name": "Hiding_Trolley_1 / Hiding_logic_common_1 / LowAnims",
+"pos": [
+5.74,
+9.78,
+-54.89
+]
+},
+{
+"e": "67C62A08",
+"i": "5024C9ED",
+"name": "Hiding_Trolley_1 / Hiding_logic_common_1 / HighAnims",
+"pos": [
+5.74,
+9.78,
+-54.89
+]
+},
+{
+"e": "1C55EE56",
+"i": "A8109CF3",
+"name": "Terminal_Interaction_3 / KeyPadHacking_1 / Zone_Animations",
+"pos": [
+-22.73,
+8.34,
+-32.94
+]
+},
+{
+"e": "1C55EE56",
+"i": "038FAB18",
+"name": "Terminal_Interaction_2 / KeyPadHacking_1 / Zone_Animations",
+"pos": [
+-40.41,
+5.49,
+-78.79
+]
+},
+{
+"e": "1C55EE56",
+"i": "BBF460B9",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+-0.29,
+7.22,
+-65.98
+]
+},
+{
+"e": "1C55EE56",
+"i": "9C8C8DFF",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+-0.29,
+7.22,
+-66.03
+]
+},
+{
+"e": "1C55EE56",
+"i": "3ABD1EBF",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+-6.46,
+7.25,
+-73.25
+]
+},
+{
+"e": "1C55EE56",
+"i": "E2AE461C",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+-6.51,
+7.25,
+-73.25
+]
+},
+{
+"e": "1C55EE56",
+"i": "C105E7BB",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+-20.96,
+7.25,
+-73.25
+]
+},
+{
+"e": "1C55EE56",
+"i": "E483F8DE",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+-21.02,
+7.25,
+-73.25
+]
+},
+{
+"e": "1C55EE56",
+"i": "8F6412F4",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+-29.47,
+7.25,
+-78.28
+]
+},
+{
+"e": "1C55EE56",
+"i": "BC74B347",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+-29.5,
+7.25,
+-78.25
+]
+},
+{
+"e": "1C55EE56",
+"i": "1431A45E",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+-31.5,
+7.24,
+-68.22
+]
+},
+{
+"e": "1C55EE56",
+"i": "F2A9E58B",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+-31.5,
+7.24,
+-68.27
+]
+},
+{
+"e": "1C55EE56",
+"i": "01782767",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+-31.5,
+7.25,
+-53.72
+]
+},
+{
+"e": "1C55EE56",
+"i": "AA90ABCA",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+-31.5,
+7.25,
+-53.77
+]
+},
+{
+"e": "1C55EE56",
+"i": "4FFF079F",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+-38.71,
+5.27,
+-47.5
+]
+},
+{
+"e": "1C55EE56",
+"i": "86CD0791",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+-38.77,
+5.27,
+-47.5
+]
+},
+{
+"e": "1C55EE56",
+"i": "55ED8C78",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+-26.02,
+6.28,
+-85.01
+]
+},
+{
+"e": "1C55EE56",
+"i": "A4336124",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+-26.02,
+6.28,
+-84.96
+]
+},
+{
+"e": "1C55EE56",
+"i": "AC888348",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+-1.25,
+7.71,
+-49.28
+]
+},
+{
+"e": "1C55EE56",
+"i": "48BAA790",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+-1.24,
+7.71,
+-49.23
+]
+},
+{
+"e": "1C55EE56",
+"i": "D5953C9F",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+-25.02,
+8.25,
+-35.53
+]
+},
+{
+"e": "1C55EE56",
+"i": "52547FC6",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+-25.01,
+8.25,
+-35.47
+]
+},
+{
+"e": "1C55EE56",
+"i": "F1FA9D29",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+10.53,
+8.25,
+-62.25
+]
+},
+{
+"e": "1C55EE56",
+"i": "6980C91F",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+10.47,
+8.25,
+-62.25
+]
+},
+{
+"e": "1C55EE56",
+"i": "2C73B075",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+-26.47,
+8.25,
+-33.0
+]
+},
+{
+"e": "1C55EE56",
+"i": "6DC418EF",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+-26.52,
+8.25,
+-33.0
+]
+},
+{
+"e": "1C55EE56",
+"i": "40798EB1",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+17.75,
+8.25,
+-70.53
+]
+},
+{
+"e": "1C55EE56",
+"i": "2AE87CA0",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+17.75,
+8.25,
+-70.47
+]
+},
+{
+"e": "1C55EE56",
+"i": "5BD4FC5B",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+10.48,
+9.22,
+-58.29
+]
+},
+{
+"e": "1C55EE56",
+"i": "5062FDAA",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+10.53,
+9.22,
+-58.29
+]
+},
+{
+"e": "195DF3D9",
+"i": "C7846665",
+"name": "Reception_Section_1 / Lift_logic_1 / Zone_bottomfloorlift",
+"pos": [
+22.9,
+9.25,
+-55.0
+]
+},
+{
+"e": "9CA4255D",
+"i": "C7846665",
+"name": "Reception_Section_1 / Lift_logic_1 / Zone_topfloorlift",
+"pos": [
+22.9,
+9.25,
+-55.0
+]
+},
+{
+"e": "26A42E8C",
+"i": "C7846665",
+"name": "Reception_Section_1 / Lift_logic_1 / Zone_bottomfloorlift_1",
+"pos": [
+22.9,
+9.25,
+-55.0
+]
+},
+{
+"e": "D717DF8D",
+"i": "C7846665",
+"name": "Reception_Section_1 / Lift_logic_1 / Zone_bottomfloorlift_2",
+"pos": [
+22.9,
+9.25,
+-55.0
+]
+},
+{
+"e": "1C55EE56",
+"i": "526BCAB9",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+29.25,
+9.25,
+-36.52
+]
+},
+{
+"e": "1C55EE56",
+"i": "586E9F91",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+29.25,
+9.25,
+-36.46
+]
+},
+{
+"e": "DF2E8D16",
+"i": "2ACF4245",
+"name": "Hiding_logic_shared_1 / Hiding_logic_common_1 / LowAnims",
+"pos": [
+-11.95,
+10.53,
+-46.2
+]
+},
+{
+"e": "67C62A08",
+"i": "2ACF4245",
+"name": "Hiding_logic_shared_1 / Hiding_logic_common_1 / HighAnims",
+"pos": [
+-11.95,
+10.53,
+-46.2
+]
+},
+{
+"e": "1C55EE56",
+"i": "D86674F3",
+"name": "Terminal_Interaction_1 / KeyPadHacking_1 / Zone_Animations",
+"pos": [
+-40.44,
+5.49,
+-85.85
+]
+},
+{
+"e": "DF2E8D16",
+"i": "D18B37C5",
+"name": "Hiding_Door / Hiding_logic_common_1 / LowAnims",
+"pos": [
+-0.05,
+14.75,
+-24.08
+]
+},
+{
+"e": "67C62A08",
+"i": "D18B37C5",
+"name": "Hiding_Door / Hiding_logic_common_1 / HighAnims",
+"pos": [
+-0.05,
+14.75,
+-24.08
+]
+},
+{
+"e": "DF2E8D16",
+"i": "E2856621",
+"name": "Hiding_Door / Hiding_logic_common_1 / LowAnims",
+"pos": [
+7.61,
+14.69,
+-18.72
+]
+},
+{
+"e": "67C62A08",
+"i": "E2856621",
+"name": "Hiding_Door / Hiding_logic_common_1 / HighAnims",
+"pos": [
+7.61,
+14.69,
+-18.72
+]
+},
+{
+"e": "DF2E8D16",
+"i": "804A1601",
+"name": "Hiding_Door / Hiding_logic_common_1 / LowAnims",
+"pos": [
+-19.0,
+9.76,
+-35.03
+]
+},
+{
+"e": "67C62A08",
+"i": "804A1601",
+"name": "Hiding_Door / Hiding_logic_common_1 / HighAnims",
+"pos": [
+-19.0,
+9.76,
+-35.03
+]
+},
+{
+"e": "DF2E8D16",
+"i": "A52E42B8",
+"name": "Hiding_Door / Hiding_logic_common_1 / LowAnims",
+"pos": [
+-15.99,
+13.74,
+0.29
+]
+},
+{
+"e": "67C62A08",
+"i": "A52E42B8",
+"name": "Hiding_Door / Hiding_logic_common_1 / HighAnims",
+"pos": [
+-15.99,
+13.74,
+0.29
+]
+},
+{
+"e": "DF2E8D16",
+"i": "E6BE51E9",
+"name": "Hiding_Door / Hiding_logic_common_1 / LowAnims",
+"pos": [
+-15.99,
+13.74,
+-1.64
+]
+},
+{
+"e": "67C62A08",
+"i": "E6BE51E9",
+"name": "Hiding_Door / Hiding_logic_common_1 / HighAnims",
+"pos": [
+-15.99,
+13.74,
+-1.64
+]
+},
+{
+"e": "DF2E8D16",
+"i": "8D3EEC44",
+"name": "Hiding_Door / Hiding_logic_common_1 / LowAnims",
+"pos": [
+-0.05,
+14.75,
+-20.08
+]
+},
+{
+"e": "67C62A08",
+"i": "8D3EEC44",
+"name": "Hiding_Door / Hiding_logic_common_1 / HighAnims",
+"pos": [
+-0.05,
+14.75,
+-20.08
+]
+},
+{
+"e": "DF2E8D16",
+"i": "CE5162BE",
+"name": "Hiding_Door / Hiding_logic_common_1 / LowAnims",
+"pos": [
+-0.05,
+14.75,
+-21.08
+]
+},
+{
+"e": "67C62A08",
+"i": "CE5162BE",
+"name": "Hiding_Door / Hiding_logic_common_1 / HighAnims",
+"pos": [
+-0.05,
+14.75,
+-21.08
+]
+},
+{
+"e": "DF2E8D16",
+"i": "1628CBC1",
+"name": "Hiding_Door / Hiding_logic_common_1 / LowAnims",
+"pos": [
+-0.05,
+14.75,
+-23.08
+]
+},
+{
+"e": "67C62A08",
+"i": "1628CBC1",
+"name": "Hiding_Door / Hiding_logic_common_1 / HighAnims",
+"pos": [
+-0.05,
+14.75,
+-23.08
+]
+},
+{
+"e": "DF2E8D16",
+"i": "6925EDD7",
+"name": "Hiding_Door / Hiding_logic_common_1 / LowAnims",
+"pos": [
+-0.05,
+14.75,
+-22.08
+]
+},
+{
+"e": "67C62A08",
+"i": "6925EDD7",
+"name": "Hiding_Door / Hiding_logic_common_1 / HighAnims",
+"pos": [
+-0.05,
+14.75,
+-22.08
+]
+},
+{
+"e": "DF2E8D16",
+"i": "C66CBC2B",
+"name": "Hiding_Door / Hiding_logic_common_1 / LowAnims",
+"pos": [
+-1.67,
+14.75,
+-18.8
+]
+},
+{
+"e": "67C62A08",
+"i": "C66CBC2B",
+"name": "Hiding_Door / Hiding_logic_common_1 / HighAnims",
+"pos": [
+-1.67,
+14.75,
+-18.8
+]
+},
+{
+"e": "DF2E8D16",
+"i": "BDC968DC",
+"name": "Hiding_Door / Hiding_logic_common_1 / LowAnims",
+"pos": [
+-23.66,
+13.76,
+-43.4
+]
+},
+{
+"e": "67C62A08",
+"i": "BDC968DC",
+"name": "Hiding_Door / Hiding_logic_common_1 / HighAnims",
+"pos": [
+-23.66,
+13.76,
+-43.4
+]
+},
+{
+"e": "DF2E8D16",
+"i": "662DE903",
+"name": "Hiding_Door / Hiding_logic_common_1 / LowAnims",
+"pos": [
+7.61,
+14.69,
+-16.72
+]
+},
+{
+"e": "67C62A08",
+"i": "662DE903",
+"name": "Hiding_Door / Hiding_logic_common_1 / HighAnims",
+"pos": [
+7.61,
+14.69,
+-16.72
+]
+},
+{
+"e": "DF2E8D16",
+"i": "900B1D9B",
+"name": "Hiding_Door / Hiding_logic_common_1 / LowAnims",
+"pos": [
+7.61,
+14.69,
+-17.72
+]
+},
+{
+"e": "67C62A08",
+"i": "900B1D9B",
+"name": "Hiding_Door / Hiding_logic_common_1 / HighAnims",
+"pos": [
+7.61,
+14.69,
+-17.72
+]
+},
+{
+"e": "1C55EE56",
+"i": "8FB23D01",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+-5.8,
+13.24,
+-18.24
+]
+},
+{
+"e": "1C55EE56",
+"i": "E53F2FF8",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+-5.85,
+13.24,
+-18.24
+]
+},
+{
+"e": "1C55EE56",
+"i": "57F1FD1C",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+-24.96,
+12.23,
+-40.0
+]
+},
+{
+"e": "1C55EE56",
+"i": "F27AE6AF",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+-24.96,
+12.23,
+-40.05
+]
+},
+{
+"e": "04EC3038",
+"i": "36B2CDBE",
+"name": "Security_Checkpoint_Section_1 / Lift_logic_Large_1 / Zone_bottomfloorlift",
+"pos": [
+-5.75,
+12.75,
+13.97
+]
+},
+{
+"e": "18520AD0",
+"i": "36B2CDBE",
+"name": "Security_Checkpoint_Section_1 / Lift_logic_Large_1 / Zone_bottomfloorlift_1",
+"pos": [
+-5.75,
+12.75,
+13.97
+]
+},
+{
+"e": "73DCAA48",
+"i": "36B2CDBE",
+"name": "Security_Checkpoint_Section_1 / Lift_logic_Large_1 / Zone_topfloorlift",
+"pos": [
+-5.75,
+12.75,
+13.97
+]
+},
+{
+"e": "FCC9834D",
+"i": "36B2CDBE",
+"name": "Security_Checkpoint_Section_1 / Lift_logic_Large_1 / Zone_bottomfloorlift_2",
+"pos": [
+-5.75,
+12.75,
+13.97
+]
+},
+{
+"e": "DF2E8D16",
+"i": "0316FCA9",
+"name": "Hiding_Trolley_1 / Hiding_logic_common_1 / LowAnims",
+"pos": [
+-12.88,
+13.78,
+-26.14
+]
+},
+{
+"e": "67C62A08",
+"i": "0316FCA9",
+"name": "Hiding_Trolley_1 / Hiding_logic_common_1 / HighAnims",
+"pos": [
+-12.88,
+13.78,
+-26.14
+]
+},
+{
+"e": "DF2E8D16",
+"i": "1A6F8596",
+"name": "Hiding_Trolley_2 / Hiding_logic_common_1 / LowAnims",
+"pos": [
+-29.72,
+13.78,
+-47.27
+]
+},
+{
+"e": "67C62A08",
+"i": "1A6F8596",
+"name": "Hiding_Trolley_2 / Hiding_logic_common_1 / HighAnims",
+"pos": [
+-29.72,
+13.78,
+-47.27
+]
+},
+{
+"e": "1C55EE56",
+"i": "E887E7CC",
+"name": "Terminal_Interaction_1 / KeyPadHacking_1 / Zone_Animations",
+"pos": [
+-12.69,
+12.26,
+1.22
+]
+},
+{
+"e": "1C55EE56",
+"i": "3A5460D1",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+4.53,
+12.25,
+-25.53
+]
+},
+{
+"e": "1C55EE56",
+"i": "13B41998",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+4.47,
+12.25,
+-25.53
+]
+},
+{
+"e": "1C55EE56",
+"i": "5E583685",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+-9.27,
+12.25,
+-4.03
+]
+},
+{
+"e": "1C55EE56",
+"i": "9CBD819C",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+-9.27,
+12.25,
+-3.97
+]
+},
+{
+"e": "1C55EE56",
+"i": "2FF83B72",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+-30.99,
+12.25,
+-44.28
+]
+},
+{
+"e": "1C55EE56",
+"i": "BD05BF04",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+-30.99,
+12.25,
+-44.22
+]
+},
+{
+"e": "1C55EE56",
+"i": "B0124BED",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+-21.48,
+12.25,
+-25.51
+]
+},
+{
+"e": "1C55EE56",
+"i": "3A8BE8D1",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+-21.53,
+12.25,
+-25.51
+]
+},
+{
+"e": "1C55EE56",
+"i": "76AE20C6",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+2.5,
+12.25,
+-31.47
+]
+},
+{
+"e": "1C55EE56",
+"i": "EE92F50E",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+2.55,
+12.25,
+-31.47
+]
+},
+{
+"e": "1C55EE56",
+"i": "53F0A426",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+-27.27,
+12.23,
+-51.8
+]
+},
+{
+"e": "1C55EE56",
+"i": "D43F436E",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+-27.32,
+12.23,
+-51.79
+]
+},
+{
+"e": "DF2E8D16",
+"i": "A5A8FF59",
+"name": "Hiding_Door / Hiding_logic_common_1 / LowAnims",
+"pos": [
+81.72,
+24.75,
+29.21
+]
+},
+{
+"e": "67C62A08",
+"i": "A5A8FF59",
+"name": "Hiding_Door / Hiding_logic_common_1 / HighAnims",
+"pos": [
+81.72,
+24.75,
+29.21
+]
+},
+{
+"e": "DF2E8D16",
+"i": "431E832A",
+"name": "Hiding_Door / Hiding_logic_common_1 / LowAnims",
+"pos": [
+81.72,
+24.75,
+28.21
+]
+},
+{
+"e": "67C62A08",
+"i": "431E832A",
+"name": "Hiding_Door / Hiding_logic_common_1 / HighAnims",
+"pos": [
+81.72,
+24.75,
+28.21
+]
+},
+{
+"e": "DF2E8D16",
+"i": "462EED8F",
+"name": "Hiding_Door / Hiding_logic_common_1 / LowAnims",
+"pos": [
+19.09,
+26.77,
+45.1
+]
+},
+{
+"e": "67C62A08",
+"i": "462EED8F",
+"name": "Hiding_Door / Hiding_logic_common_1 / HighAnims",
+"pos": [
+19.09,
+26.77,
+45.1
+]
+},
+{
+"e": "DF2E8D16",
+"i": "F1DFDDBE",
+"name": "Hiding_Door / Hiding_logic_common_1 / LowAnims",
+"pos": [
+45.21,
+24.25,
+30.87
+]
+},
+{
+"e": "67C62A08",
+"i": "F1DFDDBE",
+"name": "Hiding_Door / Hiding_logic_common_1 / HighAnims",
+"pos": [
+45.21,
+24.25,
+30.87
+]
+},
+{
+"e": "DF2E8D16",
+"i": "797C7D55",
+"name": "Hiding_Door / Hiding_logic_common_1 / LowAnims",
+"pos": [
+45.79,
+23.26,
+46.9
+]
+},
+{
+"e": "67C62A08",
+"i": "797C7D55",
+"name": "Hiding_Door / Hiding_logic_common_1 / HighAnims",
+"pos": [
+45.79,
+23.26,
+46.9
+]
+},
+{
+"e": "DF2E8D16",
+"i": "BE7CDD93",
+"name": "Hiding_Trolley_4 / Hiding_logic_common_1 / LowAnims",
+"pos": [
+71.68,
+23.79,
+42.98
+]
+},
+{
+"e": "67C62A08",
+"i": "BE7CDD93",
+"name": "Hiding_Trolley_4 / Hiding_logic_common_1 / HighAnims",
+"pos": [
+71.68,
+23.79,
+42.98
+]
+},
+{
+"e": "DF2E8D16",
+"i": "84A1E0B9",
+"name": "Hiding_Trolley_6 / Hiding_logic_common_1 / LowAnims",
+"pos": [
+19.95,
+25.78,
+33.57
+]
+},
+{
+"e": "67C62A08",
+"i": "84A1E0B9",
+"name": "Hiding_Trolley_6 / Hiding_logic_common_1 / HighAnims",
+"pos": [
+19.95,
+25.78,
+33.57
+]
+},
+{
+"e": "DF2E8D16",
+"i": "B7292BEA",
+"name": "Hiding_Trolley_2 / Hiding_logic_common_1 / LowAnims",
+"pos": [
+76.58,
+23.79,
+49.65
+]
+},
+{
+"e": "67C62A08",
+"i": "B7292BEA",
+"name": "Hiding_Trolley_2 / Hiding_logic_common_1 / HighAnims",
+"pos": [
+76.58,
+23.79,
+49.65
+]
+},
+{
+"e": "DF2E8D16",
+"i": "AC4668F1",
+"name": "Hiding_Trolley_3 / Hiding_logic_common_1 / LowAnims",
+"pos": [
+60.0,
+23.79,
+53.33
+]
+},
+{
+"e": "67C62A08",
+"i": "AC4668F1",
+"name": "Hiding_Trolley_3 / Hiding_logic_common_1 / HighAnims",
+"pos": [
+60.0,
+23.79,
+53.33
+]
+},
+{
+"e": "DF2E8D16",
+"i": "AF12B0E1",
+"name": "Hiding_Trolley_5 / Hiding_logic_common_1 / LowAnims",
+"pos": [
+36.47,
+25.78,
+31.34
+]
+},
+{
+"e": "67C62A08",
+"i": "AF12B0E1",
+"name": "Hiding_Trolley_5 / Hiding_logic_common_1 / HighAnims",
+"pos": [
+36.47,
+25.78,
+31.34
+]
+},
+{
+"e": "1C55EE56",
+"i": "AF136305",
+"name": "Terminal_Interaction_1 / KeyPadHacking_1 / Zone_Animations",
+"pos": [
+70.67,
+22.33,
+55.34
+]
+},
+{
+"e": "1C55EE56",
+"i": "F28DA36B",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+18.53,
+24.25,
+35.82
+]
+},
+{
+"e": "1C55EE56",
+"i": "3AFE204B",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+18.52,
+24.25,
+35.76
+]
+},
+{
+"e": "1C55EE56",
+"i": "E45307EF",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+38.0,
+24.25,
+35.77
+]
+},
+{
+"e": "1C55EE56",
+"i": "30852A34",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+38.0,
+24.25,
+35.82
+]
+},
+{
+"e": "1C55EE56",
+"i": "23ED4EA7",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+21.0,
+25.25,
+43.02
+]
+},
+{
+"e": "1C55EE56",
+"i": "E52506B3",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+21.05,
+25.25,
+43.02
+]
+},
+{
+"e": "1C55EE56",
+"i": "CDB2E4C0",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+35.5,
+25.25,
+43.02
+]
+},
+{
+"e": "1C55EE56",
+"i": "B92F2D33",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+35.55,
+25.25,
+43.01
+]
+},
+{
+"e": "1C55EE56",
+"i": "C8B9F860",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+52.02,
+21.75,
+46.02
+]
+},
+{
+"e": "1C55EE56",
+"i": "A2F96B63",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+52.02,
+21.75,
+46.07
+]
+},
+{
+"e": "1C55EE56",
+"i": "419C0B45",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+59.02,
+22.26,
+43.07
+]
+},
+{
+"e": "1C55EE56",
+"i": "63F03E83",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+59.02,
+22.26,
+43.02
+]
+},
+{
+"e": "1C55EE56",
+"i": "6E09B957",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+66.02,
+22.25,
+51.52
+]
+},
+{
+"e": "1C55EE56",
+"i": "11675A1F",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+66.02,
+22.25,
+51.57
+]
+},
+{
+"e": "1C55EE56",
+"i": "B7E3399F",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+52.02,
+22.75,
+28.49
+]
+},
+{
+"e": "1C55EE56",
+"i": "2237F129",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+52.02,
+22.75,
+28.54
+]
+},
+{
+"e": "1C55EE56",
+"i": "2845E666",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+45.03,
+23.75,
+38.54
+]
+},
+{
+"e": "1C55EE56",
+"i": "3B4AC721",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+45.03,
+23.75,
+38.59
+]
+},
+{
+"e": "1C55EE56",
+"i": "2D903A1F",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+18.53,
+25.25,
+49.54
+]
+},
+{
+"e": "1C55EE56",
+"i": "3AE2C9D3",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+18.53,
+25.25,
+49.49
+]
+},
+{
+"e": "1C55EE56",
+"i": "863BCEEC",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+36.25,
+9.29,
+-27.39
+]
+},
+{
+"e": "1C55EE56",
+"i": "899DA01F",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+36.25,
+9.29,
+-27.33
+]
+},
+{
+"e": "1C55EE56",
+"i": "2D136ED0",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+0.45,
+12.21,
+188.37
+]
+},
+{
+"e": "1C55EE56",
+"i": "41865105",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+0.41,
+12.21,
+188.33
+]
+},
+{
+"e": "1C55EE56",
+"i": "3539302C",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+4.17,
+12.2,
+188.13
+]
+},
+{
+"e": "1C55EE56",
+"i": "C3BB1E74",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+4.12,
+12.2,
+188.16
+]
+},
+{
+"e": "1C55EE56",
+"i": "5166936C",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+6.06,
+12.2,
+187.16
+]
+},
+{
+"e": "1C55EE56",
+"i": "3E75E38E",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+6.01,
+12.2,
+187.19
+]
+},
+{
+"e": "1C55EE56",
+"i": "F7DE5B1D",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+2.27,
+12.2,
+189.12
+]
+},
+{
+"e": "1C55EE56",
+"i": "53AE88B6",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+2.23,
+12.2,
+189.14
+]
+},
+{
+"e": "1C55EE56",
+"i": "59225C0D",
+"name": "Door_Mechanism_Front / KeyPadHacking / Zone_Animations",
+"pos": [
+-33.2,
+16.0,
+58.4
+]
+},
+{
+"e": "1C55EE56",
+"i": "D2F2FB53",
+"name": "Door_Mechanism_Back / KeyPadHacking / Zone_Animations",
+"pos": [
+-33.25,
+16.0,
+58.4
+]
+}
+]

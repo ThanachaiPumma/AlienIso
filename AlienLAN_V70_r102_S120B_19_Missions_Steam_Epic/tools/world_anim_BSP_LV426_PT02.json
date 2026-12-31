@@ -1,0 +1,178 @@
+{
+  "level": "BSP_LV426_PT02",
+  "pool": "REMOTE_B_ANIM_000..101 (Mission 4 pool, 102 pairs)",
+  "player_cmd_rows": 25,
+  "player_cmds": 17,
+  "anim_cmd_guids": [
+    "0F4ACC56",
+    "4B140314",
+    "63C31255",
+    "99446DBB",
+    "D812B6C2"
+  ],
+  "by_guid": {
+    "0F4ACC56": 51,
+    "4B140314": 7,
+    "63C31255": 6,
+    "99446DBB": 5,
+    "D812B6C2": 76
+  },
+  "by_guid_inst": {
+    "4B140314_3ED9D190": 7,
+    "4B140314_688B363F": 10,
+    "63C31255_3ED9D190": 6,
+    "63C31255_688B363F": 9,
+    "99446DBB_3ED9D190": 5,
+    "99446DBB_688B363F": 8
+  },
+  "unsupported": [
+    {
+      "set": "1ST_PERSON_SPACESUIT",
+      "anim": "m13_pt2_scene03",
+      "kind": "cinematic",
+      "cmds": [
+        "5D02553F"
+      ],
+      "composites": [
+        "SCRIPT_STORYMISSION\\M13_LV426\\M13_PART_02\\M13_PT02"
+      ]
+    },
+    {
+      "set": "1ST_PERSON_SPACESUIT",
+      "anim": "m13_pt2_scene03_beacon_switchoff",
+      "kind": "cinematic",
+      "cmds": [
+        "3D607D1D",
+        "DD9287DC"
+      ],
+      "composites": [
+        "SCRIPT_STORYMISSION\\M13_LV426\\M13_PART_02\\M13_PT02"
+      ]
+    },
+    {
+      "set": "1ST_PERSON_SPACESUIT",
+      "anim": "m13_pt2_scene03_pos2",
+      "kind": "cinematic",
+      "cmds": [
+        "5C273B29"
+      ],
+      "composites": [
+        "SCRIPT_STORYMISSION\\M13_LV426\\M13_PART_02\\M13_PT02"
+      ]
+    },
+    {
+      "set": "1ST_PERSON_SPACESUIT",
+      "anim": "m13_pt2_scene03_pos3",
+      "kind": "cinematic",
+      "cmds": [
+        "092BBA76"
+      ],
+      "composites": [
+        "SCRIPT_STORYMISSION\\M13_LV426\\M13_PART_02\\M13_PT02"
+      ]
+    },
+    {
+      "set": "1ST_PERSON_SPACESUIT",
+      "anim": "m13_pt2_scene03_pos4",
+      "kind": "cinematic",
+      "cmds": [
+        "19DF7570"
+      ],
+      "composites": [
+        "SCRIPT_STORYMISSION\\M13_LV426\\M13_PART_02\\M13_PT02"
+      ]
+    },
+    {
+      "set": "1ST_PERSON_SPACESUIT",
+      "anim": "m13_pt2_scene03_pos_end",
+      "kind": "cinematic",
+      "cmds": [
+        "7DA49276"
+      ],
+      "composites": [
+        "SCRIPT_STORYMISSION\\M13_LV426\\M13_PART_02\\M13_PT02"
+      ]
+    },
+    {
+      "set": "1ST_PERSON",
+      "anim": "kill_fp_hiding_locker_001",
+      "kind": "death",
+      "cmds": [
+        "0860D7B8",
+        "90B415FF",
+        "C26471EA",
+        "CFA0720C"
+      ],
+      "composites": [
+        "ARCHETYPES\\MISC_SUBARCHETYPES\\HIDING_LOGIC"
+      ]
+    },
+    {
+      "set": "1ST_PERSON",
+      "anim": "kill_fp_hiding_locker_low_001",
+      "kind": "death",
+      "cmds": [
+        "0860D7B8"
+      ],
+      "composites": [
+        "ARCHETYPES\\MISC_SUBARCHETYPES\\HIDING_LOGIC"
+      ]
+    },
+    {
+      "set": "1ST_PERSON",
+      "anim": "kill_fp_hiding_locker_low_002",
+      "kind": "death",
+      "cmds": [
+        "90B415FF"
+      ],
+      "composites": [
+        "ARCHETYPES\\MISC_SUBARCHETYPES\\HIDING_LOGIC"
+      ]
+    },
+    {
+      "set": "1ST_PERSON",
+      "anim": "kill_fp_hiding_locker_low_003",
+      "kind": "death",
+      "cmds": [
+        "C26471EA"
+      ],
+      "composites": [
+        "ARCHETYPES\\MISC_SUBARCHETYPES\\HIDING_LOGIC"
+      ]
+    },
+    {
+      "set": "1ST_PERSON",
+      "anim": "kill_fp_hiding_locker_low_004",
+      "kind": "death",
+      "cmds": [
+        "CFA0720C"
+      ],
+      "composites": [
+        "ARCHETYPES\\MISC_SUBARCHETYPES\\HIDING_LOGIC"
+      ]
+    },
+    {
+      "set": "1ST_PERSON",
+      "anim": "player_hiding_draggedout_android",
+      "kind": "death",
+      "cmds": [
+        "B5B56238"
+      ],
+      "composites": [
+        "ARCHETYPES\\MISC_SUBARCHETYPES\\HIDING_LOGIC"
+      ]
+    },
+    {
+      "set": "1ST_PERSON",
+      "anim": "player_hiding_low_draggedout_android",
+      "kind": "death",
+      "cmds": [
+        "B5B56238"
+      ],
+      "composites": [
+        "ARCHETYPES\\MISC_SUBARCHETYPES\\HIDING_LOGIC"
+      ]
+    }
+  ],
+  "partly_mapped": []
+}

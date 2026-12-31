@@ -1,0 +1,101 @@
+{
+ "level": "SCI_HOSPITALUPPER",
+ "blueprints": [
+  {
+   "id": "ENVIRONMENT_HospitalUpper_1/UpperDeck_SectionA_1/Blueprint_Medikit_Tier_1",
+   "archetype": "BLUEPRINT_MEDIKIT_TIER1",
+   "recipe": "medikit_recipe",
+   "tier": 1,
+   "inst": [
+    "44EC4112",
+    "6316521A"
+   ],
+   "sbi": [
+    "09EAE789",
+    "1419256F"
+   ],
+   "pos": [
+    34.641,
+    8.173,
+    4.798
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_HospitalUpper_1/UpperDeck_SectionA_1/Blueprint_PipeBomb_Tier1_1",
+   "archetype": "BLUEPRINT_PIPEBOMB_TIER1",
+   "recipe": "explosive_IED_recipe",
+   "tier": 1,
+   "inst": [
+    "39C2B2CD",
+    "6316521A"
+   ],
+   "sbi": [
+    "3471F7DD",
+    "14A0BC9D"
+   ],
+   "pos": [
+    41.071,
+    6.789,
+    -40.897
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_HospitalUpper_1/UpperDeck_SectionA_1/Blueprint_PipeBomb_Tier_1",
+   "archetype": "BLUEPRINT_PIPEBOMB_TIER1",
+   "recipe": "explosive_IED_recipe",
+   "tier": 1,
+   "inst": [
+    "54463320",
+    "6316521A"
+   ],
+   "sbi": [
+    "3471F7DD",
+    "6B8E5472"
+   ],
+   "pos": [
+    28.186,
+    6.725,
+    -68.622
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_HospitalUpper_1/UpperDeck_SectionA_1/Blueprint_EMP_Tier1_1",
+   "archetype": "BLUEPRINT_EMP_TIER1",
+   "recipe": "EMP_IED_recipe",
+   "tier": 1,
+   "inst": [
+    "3087F7E6",
+    "6316521A"
+   ],
+   "sbi": [
+    "B59DD3A7",
+    "C6AA0CD4"
+   ],
+   "pos": [
+    29.413,
+    7.725,
+    -27.89
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_HospitalUpper_1/UpperDeck_SectionA_1/Blueprint_Noisemaker_Tier1_1",
+   "archetype": "BLUEPRINT_NOISEMAKER_TIER1",
+   "recipe": "noisemaker_device_recipe",
+   "tier": 1,
+   "inst": [
+    "164341FB",
+    "6316521A"
+   ],
+   "sbi": [
+    "CD31600E",
+    "E5FD8988"
+   ],
+   "pos": [
+    -0.294,
+    7.894,
+    -68.733
+   ]
+  }
+ ],
+ "tools": []
+}

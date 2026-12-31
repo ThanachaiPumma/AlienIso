@@ -1,0 +1,502 @@
+{
+ "level": "HAB_SHOPPINGCENTRE",
+ "transitions": [
+  {
+   "id": "MISSIONS_ShoppingCentre_1/M12_Pt03/SwitchLevel_1",
+   "start": [
+    "83E894C3",
+    "51019C3E"
+   ],
+   "switch": [
+    "92D9160A",
+    "69BFEB6B"
+   ],
+   "dest": "",
+   "spawn": 0,
+   "save": false,
+   "movie": null,
+   "lift": null
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/SwitchLevel_LV246_AfterCutscene",
+   "start": [
+    "8180073D",
+    "85024BF9"
+   ],
+   "switch": [
+    "92D9160A",
+    "9D8DACBB"
+   ],
+   "dest": "Production\\BSP_LV426_Pt01",
+   "spawn": 0,
+   "save": false,
+   "movie": null,
+   "lift": null
+  },
+  {
+   "id": "ENVIRONMENT_ShoppingCentre_1/Transit_Station_1/To_TECH_HUB/SwitchLevel_2",
+   "start": [
+    "F76EB076",
+    "7E929C4E"
+   ],
+   "switch": [
+    "92D9160A",
+    "766BC821"
+   ],
+   "dest": "Production/TECH_Hub",
+   "spawn": 5,
+   "save": false,
+   "movie": "TECH_HUB_AmbientLoad",
+   "lift": null
+  },
+  {
+   "id": "ENVIRONMENT_ShoppingCentre_1/Transit_Station_1/Suicide_Barriers03/SwitchLevel_2",
+   "start": [
+    "F76EB076",
+    "A359CA3F"
+   ],
+   "switch": [
+    "92D9160A",
+    "DD7BD31F"
+   ],
+   "dest": "NULL_STRING",
+   "spawn": 0,
+   "save": false,
+   "movie": "default_playlist",
+   "lift": null
+  },
+  {
+   "id": "ENVIRONMENT_ShoppingCentre_1/Transit_Station_1/Suicide_Barriers01/SwitchLevel_2",
+   "start": [
+    "F76EB076",
+    "5999526F"
+   ],
+   "switch": [
+    "92D9160A",
+    "8F54379F"
+   ],
+   "dest": "Production/SCI_Hub",
+   "spawn": 6,
+   "save": false,
+   "movie": "SCI_HUB_AmbientLoad",
+   "lift": null
+  },
+  {
+   "id": "ENVIRONMENT_ShoppingCentre_1/Transit_Station_1/To_REACTOR CORE/SwitchLevel_2",
+   "start": [
+    "F76EB076",
+    "DEE14020"
+   ],
+   "switch": [
+    "92D9160A",
+    "5352DC35"
+   ],
+   "dest": "Production/ENG_ReactorCore",
+   "spawn": 4,
+   "save": false,
+   "movie": "REACTOR_CORE_AmbientLoad",
+   "lift": null
+  },
+  {
+   "id": "ENVIRONMENT_ShoppingCentre_1/Lift_logic_Large_1/SwitchLevel_2",
+   "start": [
+    "44AD3C5A",
+    "BBB57DAF"
+   ],
+   "switch": [
+    "92D9160A",
+    "61067DA5"
+   ],
+   "dest": "Production\\HAB_Airport",
+   "spawn": 2,
+   "save": true,
+   "movie": "AIRPORT_AmbientLoad",
+   "lift": "ENVIRONMENT_ShoppingCentre_1/Lift_logic_Large_1"
+  },
+  {
+   "id": "ENVIRONMENT_ShoppingCentre_1/Lift_logic_Large_1/SwitchLevel_1",
+   "start": [
+    "ED934D2C",
+    "BBB57DAF"
+   ],
+   "switch": [
+    "92D9160A",
+    "FD14DAFD"
+   ],
+   "dest": null,
+   "spawn": 0,
+   "save": false,
+   "movie": null,
+   "lift": "ENVIRONMENT_ShoppingCentre_1/Lift_logic_Large_1"
+  },
+  {
+   "id": "ENVIRONMENT_ShoppingCentre_1/To_Engineering",
+   "start": [
+    "B893ACA2",
+    "DED22E11"
+   ],
+   "switch": [
+    "92D9160A",
+    "F2D46E8B"
+   ],
+   "dest": "Production\\ENG_ReactorCore",
+   "spawn": 4,
+   "save": false,
+   "movie": null,
+   "lift": null
+  },
+  {
+   "id": "ENVIRONMENT_ShoppingCentre_1/SWITCHLVL_ToAirport",
+   "start": [
+    "30EBF1F1",
+    "DED22E11"
+   ],
+   "switch": [
+    "92D9160A",
+    "3602E4AF"
+   ],
+   "dest": "Production\\HAB_Airport",
+   "spawn": 2,
+   "save": false,
+   "movie": null,
+   "lift": null
+  },
+  {
+   "id": "ENVIRONMENT_ShoppingCentre_1/SWITCHLVL_ToCorporatePent",
+   "start": [
+    "842EB16F",
+    "DED22E11"
+   ],
+   "switch": [
+    "92D9160A",
+    "C4FD730D"
+   ],
+   "dest": "Production\\HAB_CorporatePent",
+   "spawn": 2,
+   "save": false,
+   "movie": null,
+   "lift": null
+  },
+  {
+   "id": "ENVIRONMENT_ShoppingCentre_1/SWITCHLVL_ToDryDocks",
+   "start": [
+    "ADF46FB3",
+    "DED22E11"
+   ],
+   "switch": [
+    "92D9160A",
+    "690DF37A"
+   ],
+   "dest": "Production\\ENG_DryDock",
+   "spawn": 2,
+   "save": false,
+   "movie": null,
+   "lift": null
+  },
+  {
+   "id": "ENVIRONMENT_ShoppingCentre_1/Lorenz Systech Tower",
+   "start": [
+    "1961B512",
+    "DED22E11"
+   ],
+   "switch": [
+    "92D9160A",
+    "EDF3C769"
+   ],
+   "dest": "Production\\TECH_Hub",
+   "spawn": 1,
+   "save": false,
+   "movie": null,
+   "lift": null
+  },
+  {
+   "id": "ENVIRONMENT_ShoppingCentre_1/SciMed Tower",
+   "start": [
+    "138470D8",
+    "DED22E11"
+   ],
+   "switch": [
+    "92D9160A",
+    "CBFB5E39"
+   ],
+   "dest": "Production\\SCI_Hub",
+   "spawn": 3,
+   "save": false,
+   "movie": null,
+   "lift": null
+  }
+ ],
+ "spawns": [
+  {
+   "id": "MISSIONS_ShoppingCentre_1/Spawn_FromTechHub",
+   "inst": "F3D77BE7",
+   "spawn": 3,
+   "position": "<86,3651\u202f 1,72237\u202f -76,2859>, <-5,139781E-12\u202f 45\u202f 1,3012E-06>"
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/Spawn_FromCorporate",
+   "inst": "BCFE4A6E",
+   "spawn": 0,
+   "position": "<15,4531\u202f 7,17027\u202f -58,4931>, <-2,98275E-06\u202f -0,0338607\u202f -6,00322E-06>"
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/Spawn_FromExCorporate",
+   "inst": "C02E7570",
+   "spawn": 6,
+   "position": "<-58,885\u202f 8,51004\u202f -77,7283>, <6,362401E-07\u202f 45\u202f 1,93263E-06>"
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/Spawn_FromMarshallHQ",
+   "inst": "A95B82F2",
+   "spawn": 7,
+   "position": "<55,4321\u202f 5,4091\u202f 28,9032>, <-2,24896E-06\u202f 91,0731\u202f 2,607849E-06>"
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/Spawn_FromReactorCore",
+   "inst": "7E68510E",
+   "spawn": 2,
+   "position": "<93,5816\u202f 1,72771\u202f -83,5607>, <-5,139781E-12\u202f 45\u202f 1,3012E-06>"
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/Spawn_FromAirport",
+   "inst": "74EBCBC3",
+   "spawn": 1,
+   "position": "<-59,6882\u202f 7,6679\u202f -51,6401>, <1,681E-06\u202f -178,812\u202f 2,57902E-06>"
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/Spawn_MHQSurveillance",
+   "inst": "72519AB8",
+   "spawn": 8,
+   "position": "<71,3122\u202f 5,40847\u202f 33,7373>, <2,34819E-06\u202f 90\u202f 6,40416E-07>"
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/Spawn_FromSciHub",
+   "inst": "08B68C18",
+   "spawn": 4,
+   "position": "<103,621\u202f 1,71178\u202f -59,0362>, <-5,139781E-12\u202f -135\u202f 1,3012E-06>"
+  }
+ ],
+ "mission_complete": [
+  {
+   "id": "MISSIONS_ShoppingCentre_1/MissionComplete_M12_Pt03",
+   "next": 13.100000381469727,
+   "key": [
+    "A3836D2E",
+    "85024BF9"
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/MissionComplete_M14_Pt01",
+   "next": 14.199999809265137,
+   "key": [
+    "A198EE6E",
+    "85024BF9"
+   ]
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/MissionComplete_M16_Pt02",
+   "next": 21.100000381469727,
+   "key": [
+    "05E522C8",
+    "85024BF9"
+   ]
+  }
+ ],
+ "mission_select": [
+  {
+   "id": "MISSIONS_ShoppingCentre_1/M14_Pt01/Mission_14_01_ItemDistribution_1/GCIP_DifficultyLevelSetup_1",
+   "type": "GCIP_DIFFICULTYLEVELSETUP",
+   "mission": 14.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/M16_Part_02_1/Mission_16_02_ItemDistribution_1/GCIP_DifficultyLevelSetup_1",
+   "type": "GCIP_DIFFICULTYLEVELSETUP",
+   "mission": 16.200000762939453,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/SM_M14Pt01_FromMarshallHQ",
+   "type": "STARTMISSION",
+   "mission": 14.100000381469727,
+   "name": "M14Pt01_MlHQ_Surveillance",
+   "spawn": 8
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/SM_AMB01_Precinct",
+   "type": "STARTMISSION",
+   "mission": 0.0,
+   "name": "DEBUG_AMB_01_Precinct",
+   "spawn": 0
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/SM_M12Pt03_FromTrans",
+   "type": "STARTMISSION",
+   "mission": 12.300000190734863,
+   "name": "M12Pt03_FromTrans",
+   "spawn": 4
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/SM_M16_Pt02_FromAirport",
+   "type": "STARTMISSION",
+   "mission": 16.200000762939453,
+   "name": "M16Pt02_FromAirport",
+   "spawn": 1
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/MissionSelect_AMB_01",
+   "type": "MISSIONSELECT",
+   "mission": null,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/MissionSelect_M14Pt_01",
+   "type": "MISSIONSELECT",
+   "mission": 14.100000381469727,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/MissionSelect_M12Pt_03",
+   "type": "MISSIONSELECT",
+   "mission": 12.300000190734863,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/MissionSelect_M16Pt02",
+   "type": "MISSIONSELECT",
+   "mission": 16.200000762939453,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/M12_Pt03/Mission_12_03_ItemDistribution_1/GCIP_DifficultyLevelSetup_1",
+   "type": "GCIP_DIFFICULTYLEVELSETUP",
+   "mission": 12.300000190734863,
+   "name": null,
+   "spawn": null
+  },
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/Mission_ShoppingCentre_Ambient_1/GCIP_DifficultyLevelSetup_1",
+   "type": "GCIP_DIFFICULTYLEVELSETUP",
+   "mission": 1.100000023841858,
+   "name": null,
+   "spawn": null
+  }
+ ],
+ "xenomorphs": [
+  {
+   "id": "MISSIONS_ShoppingCentre_1/AMB_01_SCRIPT/BackstagePlayerDetection/BackstageAlien",
+   "key": [
+    "B360341C",
+    "EDEE9A4B"
+   ],
+   "mission": null,
+   "type": "ARCHETYPES\\NPCS\\ALIEN\\XENOMORPH_NPC"
+  }
+ ],
+ "lifts": [
+  {
+   "id": "ENVIRONMENT_ShoppingCentre_1/Lift_logic_Large_1",
+   "kind": "large",
+   "level_load": true,
+   "level": "Production\\HAB_Airport",
+   "floors": [
+    {
+     "name": "Bottom_Floor",
+     "in_lift": [
+      -109.624,
+      20.27,
+      -10.064
+     ],
+     "r": 1.8,
+     "panel": [
+      "8388A937",
+      "B39E5A84"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "B39E5A84"
+     ],
+     "calls": [
+      [
+       "3F29EB8E",
+       "0AF3424F"
+      ],
+      [
+       "25E9614B",
+       "0AF3424F"
+      ],
+      [
+       "38E78FCC",
+       "0AF3424F"
+      ]
+     ]
+    },
+    {
+     "name": "Top Floor",
+     "in_lift": [
+      -109.624,
+      30.27,
+      -10.064
+     ],
+     "r": 1.8,
+     "panel": [
+      "8388A937",
+      "94125CA7"
+     ],
+     "panel_box": [
+      "05B02FCA",
+      "94125CA7"
+     ],
+     "calls": [
+      [
+       "3F29EB8E",
+       "4057C740"
+      ],
+      [
+       "25E9614B",
+       "4057C740"
+      ],
+      [
+       "38E78FCC",
+       "4057C740"
+      ]
+     ]
+    }
+   ],
+   "commit_up": [
+    "6A4E56DE",
+    "BBB57DAF"
+   ],
+   "commit_down": [
+    "53B5CEEC",
+    "BBB57DAF"
+   ],
+   "at_top": [
+    "D6DA5AE6",
+    "BBB57DAF"
+   ],
+   "finish": [
+    "F098326A",
+    "BBB57DAF"
+   ],
+   "finish_upflag": [
+    "8C00EFC1",
+    "BBB57DAF"
+   ]
+  }
+ ],
+ "secs": 88.3,
+ "transit_doors": [
+  "D11C160BD62EF81CF",
+  "D11C160BD80CCE217",
+  "D11C160BDEDDF6CC4",
+  "D11C160BDFF0F8EB4"
+ ],
+ "transit_doors_note": "section 77 tools/build_transit_doors.py: DOOR_PACKAGE doors inside the composite holding a transit SwitchLevel (no lift)"
+}

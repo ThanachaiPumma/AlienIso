@@ -1,0 +1,115 @@
+{
+ "level": "TECH_HUB",
+ "source": "section 98 tools/build_campaign_catalogue.py (generated, no hand-written mission list)",
+ "phases": {
+  "M06": {
+   "campaign_mission": 3,
+   "systems": [
+    "human_ai",
+    "xenomorph_ai",
+    "b_noise",
+    "scripted_actors",
+    "native_cinematics",
+    "dialogues",
+    "objectives",
+    "progress_volumes",
+    "native_interactions"
+   ],
+   "humans_ai": 5,
+   "androids_ai": 0,
+   "xenomorphs_ai": 5,
+   "facehuggers": 0,
+   "actors_human": 0,
+   "actors_android": 0,
+   "helpers": 0,
+   "cinematics": 6,
+   "videos": 0,
+   "dialogues": 37,
+   "objectives": 15,
+   "keycards": 2,
+   "player_volumes": 34,
+   "ui_interactions": 34,
+   "scripted_commands": 374,
+   "actor_names": []
+  },
+  "M07": {
+   "campaign_mission": 4,
+   "systems": [
+    "human_ai",
+    "android_ai",
+    "scripted_actors",
+    "objectives",
+    "progress_volumes"
+   ],
+   "humans_ai": 5,
+   "androids_ai": 2,
+   "xenomorphs_ai": 0,
+   "facehuggers": 0,
+   "actors_human": 0,
+   "actors_android": 0,
+   "helpers": 1,
+   "cinematics": 0,
+   "videos": 0,
+   "dialogues": 0,
+   "objectives": 2,
+   "keycards": 0,
+   "player_volumes": 7,
+   "ui_interactions": 0,
+   "scripted_commands": 176,
+   "actor_names": []
+  },
+  "M29": {
+   "campaign_mission": null,
+   "systems": [
+    "scripted_actors",
+    "objectives"
+   ],
+   "humans_ai": 0,
+   "androids_ai": 0,
+   "xenomorphs_ai": 0,
+   "facehuggers": 0,
+   "actors_human": 0,
+   "actors_android": 0,
+   "helpers": 0,
+   "cinematics": 0,
+   "videos": 0,
+   "dialogues": 0,
+   "objectives": 8,
+   "keycards": 0,
+   "player_volumes": 0,
+   "ui_interactions": 0,
+   "scripted_commands": 9,
+   "actor_names": []
+  },
+  "M14": {
+   "campaign_mission": 10,
+   "systems": [
+    "human_ai",
+    "android_ai",
+    "scripted_actors",
+    "dialogues",
+    "objectives",
+    "progress_volumes",
+    "native_interactions"
+   ],
+   "humans_ai": 7,
+   "androids_ai": 1,
+   "xenomorphs_ai": 0,
+   "facehuggers": 0,
+   "actors_human": 1,
+   "actors_android": 0,
+   "helpers": 1,
+   "cinematics": 0,
+   "videos": 0,
+   "dialogues": 52,
+   "objectives": 16,
+   "keycards": 1,
+   "player_volumes": 38,
+   "ui_interactions": 1,
+   "scripted_commands": 231,
+   "actor_names": [
+    "RICARDO"
+   ]
+  }
+ }
+}

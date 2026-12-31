@@ -1,0 +1,354 @@
+{
+ "level": "BSP_LV426_PT02",
+ "source": "section 98 tools/build_actor_catalogue.py (CathodeLib walk from the entry point, Steam original)",
+ "actors": [
+  {
+   "id": "ENVIRONMENT_LV426_Pt2_1/cutscene_25_1/SPACESUIT_HEYST_1",
+   "key": [
+    "B360341C",
+    "B8CBF159"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\SPACESUIT_HEYST",
+   "category": "human",
+   "control": "actor",
+   "mission": null,
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "SPACESUIT_HEYST",
+     "anim_set": "SPACESUIT_HEYST",
+     "attribute_set": "CIVILIAN",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    -70.829,
+    -40.903,
+    1.979
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_LV426_Pt2_1/cutscene_25_1/SPACESUIT_HEYST_2",
+   "key": [
+    "B360341C",
+    "82B5BB3A"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\SPACESUIT_HEYST",
+   "category": "human",
+   "control": "actor",
+   "mission": null,
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "SPACESUIT_HEYST",
+     "anim_set": "SPACESUIT_HEYST",
+     "attribute_set": "CIVILIAN",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    -70.829,
+    -40.903,
+    0.96
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_LV426_Pt2_1/cutscene_25_1/Facehugger_1",
+   "key": [
+    "B360341C",
+    "1059718C"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ALIEN\\FACEHUGGER",
+   "category": "facehugger",
+   "control": "ai",
+   "mission": null,
+   "characters": [],
+   "pos": [
+    -69.574,
+    -40.894,
+    0.46
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_LV426_Pt2_1/cutscene_25_1/Facehugger_2",
+   "key": [
+    "B360341C",
+    "6DD8BF00"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ALIEN\\FACEHUGGER",
+   "category": "facehugger",
+   "control": "ai",
+   "mission": null,
+   "characters": [],
+   "pos": [
+    -69.545,
+    -40.894,
+    -1.467
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_LV426_Pt2_1/cutscene_25_1/Facehugger_3",
+   "key": [
+    "B360341C",
+    "5463E6C0"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ALIEN\\FACEHUGGER",
+   "category": "facehugger",
+   "control": "ai",
+   "mission": null,
+   "characters": [],
+   "pos": [
+    -69.574,
+    -40.894,
+    1.64
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_LV426_Pt2_1/cutscene_25_1/SPACESUIT_MEEKS_1",
+   "key": [
+    "B360341C",
+    "0DB59B22"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\SPACESUIT_MEEKS",
+   "category": "human",
+   "control": "actor",
+   "mission": null,
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "SPACESUIT_MEEKS",
+     "anim_set": "SPACESUIT_MEEKS",
+     "attribute_set": "CIVILIAN",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    -73.657,
+    -40.894,
+    0.191
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_LV426_Pt2_1/cutscene_25_1/SPACESUIT_MEEKS_2",
+   "key": [
+    "B360341C",
+    "EC5D00E4"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\SPACESUIT_MEEKS",
+   "category": "human",
+   "control": "actor",
+   "mission": null,
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "SPACESUIT_MEEKS",
+     "anim_set": "SPACESUIT_MEEKS",
+     "attribute_set": "CIVILIAN",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    -73.657,
+    -40.894,
+    1.268
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_LV426_Pt2_1/cutscene_25_1/SPACESUIT_MARLOW_1",
+   "key": [
+    "B360341C",
+    "3D804CF3"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\SPACESUIT_MARLOW",
+   "category": "human",
+   "control": "actor",
+   "mission": null,
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "SPACESUIT_MARLOW",
+     "anim_set": "SPACESUIT_MARLOW",
+     "attribute_set": "CUTSCENE",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    -71.95,
+    -40.894,
+    4.38
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_LV426_Pt2_1/cutscene_25_1/SPACESUIT_MARLOW_3",
+   "key": [
+    "B360341C",
+    "BF0282BC"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\SPACESUIT_MARLOW",
+   "category": "human",
+   "control": "actor",
+   "mission": null,
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "SPACESUIT_MARLOW",
+     "anim_set": "SPACESUIT_MARLOW",
+     "attribute_set": "CUTSCENE",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    -73.05,
+    -40.894,
+    4.38
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_LV426_Pt2_1/cutscene_25_1/SPACESUIT_MARLOW_2",
+   "key": [
+    "B360341C",
+    "680769DB"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\SPACESUIT_MARLOW",
+   "category": "human",
+   "control": "actor",
+   "mission": null,
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "SPACESUIT_MARLOW",
+     "anim_set": "SPACESUIT_MARLOW",
+     "attribute_set": "CUTSCENE",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    -71.95,
+    -40.894,
+    3.313
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_LV426_Pt2_1/cutscene_25_1/SPACESUIT_FOSTER_4",
+   "key": [
+    "B360341C",
+    "4219E03B"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\SPACESUIT_FOSTER",
+   "category": "human",
+   "control": "actor",
+   "mission": null,
+   "characters": [],
+   "pos": [
+    -69.403,
+    -40.995,
+    3.383
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_LV426_Pt2_1/cutscene_25_1/SPACESUIT_FOSTER_3",
+   "key": [
+    "B360341C",
+    "20586253"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\SPACESUIT_FOSTER",
+   "category": "human",
+   "control": "actor",
+   "mission": null,
+   "characters": [],
+   "pos": [
+    -70.789,
+    -41.022,
+    3.571
+   ]
+  },
+  {
+   "id": "MISSIONS_LV426_Pt2_1/M13_Pt02/SPACESUIT_HEYST",
+   "key": [
+    "B360341C",
+    "E1127D0F"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\SPACESUIT_HEYST",
+   "category": "human",
+   "control": "actor",
+   "mission": "M13_Pt02",
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "SPACESUIT_HEYST",
+     "anim_set": "SPACESUIT_HEYST",
+     "attribute_set": "CIVILIAN",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    -113.881,
+    -1.591,
+    122.873
+   ]
+  },
+  {
+   "id": "MISSIONS_LV426_Pt2_1/M13_Pt02/SPACESUIT_MEEKS",
+   "key": [
+    "B360341C",
+    "10D02134"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\SPACESUIT_MEEKS",
+   "category": "human",
+   "control": "actor",
+   "mission": "M13_Pt02",
+   "characters": [
+    {
+     "character_type": "HUMAN_FACTION_1",
+     "display_model": "SPACESUIT_MEEKS",
+     "anim_set": "SPACESUIT_MEEKS",
+     "attribute_set": "CIVILIAN",
+     "alliance_group": "ALLIANCE_GROUP -> 0"
+    }
+   ],
+   "pos": [
+    -107.413,
+    -3.955,
+    115.639
+   ]
+  },
+  {
+   "id": "MISSIONS_LV426_Pt2_1/M13_Pt02/SPACESUIT_FOSTER",
+   "key": [
+    "B360341C",
+    "A8E9988C"
+   ],
+   "alt_keys": [],
+   "archetype": "ARCHETYPES\\NPCS\\ACTORS\\SPACESUIT_FOSTER",
+   "category": "human",
+   "control": "actor",
+   "mission": "M13_Pt02",
+   "characters": [],
+   "pos": [
+    -110.904,
+    -2.407,
+    118.994
+   ]
+  }
+ ],
+ "summary": {
+  "M13_Pt02|human|actor": 3,
+  "None|facehugger|ai": 3,
+  "None|human|actor": 9
+ },
+ "secs": 3.2
+}

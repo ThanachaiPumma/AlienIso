@@ -1,0 +1,102 @@
+{
+ "level": "TECH_HUB",
+ "mission": "M06_Pt02 (our Mission 3)",
+ "humans": [
+  {
+   "id": "NPC_HackerPistol/NPC_Logic_1/NPC_LOGIC_DUDE",
+   "key": [
+    "B360341C",
+    "4346EA70"
+   ],
+   "character_type": "S(CIVILIAN)",
+   "display_model": "S(WORKER)",
+   "anim_set": "S(MALE)",
+   "attribute_set": "S(CIVILIAN)",
+   "alliance": "E(ALLIANCE_GROUP:5)",
+   "weapon_hint": "MISSIONS_TechHub_1"
+  },
+  {
+   "id": "NPC_HackerReturned/NPC_Logic_1/NPC_LOGIC_DUDE",
+   "key": [
+    "B360341C",
+    "8096F41C"
+   ],
+   "character_type": "S(CIVILIAN)",
+   "display_model": "S(WORKER)",
+   "anim_set": "S(MALE)",
+   "attribute_set": "S(CIVILIAN)",
+   "alliance": "E(ALLIANCE_GROUP:5)",
+   "weapon_hint": "MISSIONS_TechHub_1"
+  },
+  {
+   "id": "NPC_Civ_HackerBuddy/NPC_Logic_1/NPC_LOGIC_DUDE",
+   "key": [
+    "B360341C",
+    "EF70DCDF"
+   ],
+   "character_type": "S(CIVILIAN)",
+   "display_model": "S(WORKER)",
+   "anim_set": "S(MALE)",
+   "attribute_set": "S(CIVILIAN)",
+   "alliance": "E(ALLIANCE_GROUP:5)",
+   "weapon_hint": "MISSIONS_TechHub_1"
+  },
+  {
+   "id": "NPC_Civ_PistExtraHacker_A/NPC_Logic_1/NPC_LOGIC_DUDE",
+   "key": [
+    "B360341C",
+    "9FF6D527"
+   ],
+   "character_type": "S(CIVILIAN)",
+   "display_model": "S(WORKER)",
+   "anim_set": "S(MALE)",
+   "attribute_set": "S(CIVILIAN)",
+   "alliance": "E(ALLIANCE_GROUP:5)",
+   "weapon_hint": "MISSIONS_TechHub_1"
+  },
+  {
+   "id": "NPC_CivPistHackerExtra_B/NPC_Logic_1/NPC_LOGIC_DUDE",
+   "key": [
+    "B360341C",
+    "DBD01512"
+   ],
+   "character_type": "S(CIVILIAN)",
+   "display_model": "S(WORKER)",
+   "anim_set": "S(MALE)",
+   "attribute_set": "S(CIVILIAN)",
+   "alliance": "E(ALLIANCE_GROUP:5)",
+   "weapon_hint": "MISSIONS_TechHub_1"
+  }
+ ],
+ "npc_command_types": {
+  "CMD_HolsterWeapon": 107,
+  "CMD_PlayAnimation": 94,
+  "CMD_Idle": 39,
+  "NPC_Gain_Aggression_In_Radius": 30,
+  "CMD_GoTo": 13,
+  "NPC_behaviour_monitor": 12,
+  "NPC_SetAlertness": 10,
+  "NPC_Coordinator": 10,
+  "NPC_ambush_monitor": 10,
+  "NPC_SuspiciousItem": 9,
+  "NPC_Squad_DialogueMonitor": 9,
+  "NPC_multi_behaviour_monitor": 5,
+  "NPC_navmesh_type_monitor": 5,
+  "NPC_Highest_Awareness_Monitor": 4,
+  "NPC_ForceNextJob": 4,
+  "NPC_set_behaviour_tree_flags": 4,
+  "NPC_SetPursuitArea": 3,
+  "NPC_AreaBox": 3,
+  "NPC_WithdrawAlien": 2,
+  "NPC_FakeSense": 2,
+  "CMD_StopScript": 2,
+  "NPC_Group_Death_Monitor": 2,
+  "NPC_AllSensesLimiter": 1,
+  "NPC_TriggerShootRequest": 1,
+  "NPC_TriggerAimRequest": 1,
+  "NPC_ForceCombatTarget": 1,
+  "NPC_DynamicDialogue": 1,
+  "CMD_ModifyCombatBehaviour": 1,
+  "NPC_StopAiming": 1
+ }
+}

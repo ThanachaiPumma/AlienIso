@@ -1,0 +1,190 @@
+{
+ "level": "TECH_HUB",
+ "blueprints": [
+  {
+   "id": "ENVIRONMENT_TechHub_1/Tech_Support_2/Blueprint_SmokeBomb_Tier1_1",
+   "archetype": "BLUEPRINT_SMOKEBOMB_TIER1",
+   "recipe": "smoke_device_recipe",
+   "tier": 1,
+   "inst": [
+    "42912DD6",
+    "C0259E12"
+   ],
+   "sbi": [
+    "4B99D1EA",
+    "996A479C"
+   ],
+   "pos": [
+    36.25,
+    16.766,
+    -58.558
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Tech_Support_2/Blueprint_Flashbang_Tier1_1",
+   "archetype": "BLUEPRINT_FLASHBANG_TIER1",
+   "recipe": "flashbang_device_recipe",
+   "tier": 1,
+   "inst": [
+    "E036FEBC",
+    "C0259E12"
+   ],
+   "sbi": [
+    "BDF7BCE8",
+    "3AF8DA28"
+   ],
+   "pos": [
+    50.612,
+    16.978,
+    -62.019
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Tech_Support_2/Blueprint_Medikit_Tier1_1",
+   "archetype": "BLUEPRINT_MEDIKIT_TIER1",
+   "recipe": "medikit_recipe",
+   "tier": 1,
+   "inst": [
+    "6EE81F1A",
+    "C0259E12"
+   ],
+   "sbi": [
+    "09EAE789",
+    "60E46434"
+   ],
+   "pos": [
+    49.251,
+    14.576,
+    -8.784
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Blueprint_Medikit_Tier2_1",
+   "archetype": "BLUEPRINT_MEDIKIT_TIER2",
+   "recipe": "medikit_recipe",
+   "tier": 2,
+   "inst": [
+    "666E110D",
+    "E1C06776"
+   ],
+   "sbi": [
+    "2D74BAA7",
+    "112F5533"
+   ],
+   "pos": [
+    14.295,
+    17.929,
+    17.466
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Blueprint_Molotov_Tier3_1",
+   "archetype": "BLUEPRINT_MOLOTOV_TIER3",
+   "recipe": "incendiary_IED_recipe",
+   "tier": 3,
+   "inst": [
+    "18EFEC36",
+    "E1C06776"
+   ],
+   "sbi": [
+    "9BEC1AB4",
+    "B4DDA085"
+   ],
+   "pos": [
+    13.97,
+    21.449,
+    16.47
+   ]
+  },
+  {
+   "id": "ENVIRONMENT_TechHub_1/Blueprint_Noisemaker_Tier2_1",
+   "archetype": "BLUEPRINT_NOISEMAKER_TIER2",
+   "recipe": "noisemaker_device_recipe",
+   "tier": 2,
+   "inst": [
+    "CCEB08C7",
+    "E1C06776"
+   ],
+   "sbi": [
+    "2A93E82E",
+    "868B3F1E"
+   ],
+   "pos": [
+    87.511,
+    19.662,
+    -34.911
+   ]
+  }
+ ],
+ "tools": [
+  {
+   "id": "MISSIONS_TechHub_1/M06_Pt02/WEAPON_GiveToPlayer_1",
+   "archetype": "WEAPON_GiveToPlayer",
+   "type": "Weapon",
+   "observe": [
+    "EF644DF5",
+    "1B12AF8C"
+   ],
+   "starting_ammo": "6",
+   "apply": [
+    {
+     "key": [
+      "EF644DF5",
+      "1B12AF8C"
+     ],
+     "input": "trigger"
+    },
+    {
+     "key": [
+      "23C95415",
+      "1B12AF8C"
+     ],
+     "input": "hide"
+    },
+    {
+     "key": [
+      "AE0DC662",
+      "1B12AF8C"
+     ],
+     "input": "disable"
+    }
+   ],
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "MISSIONS_TechHub_1/M06_Pt02/hacking_tool_1",
+   "archetype": "HACKING_TOOL",
+   "tool_type": "GATING_TOOL_TYPE -> 5",
+   "level": "0",
+   "observe": [
+    "655AEB12",
+    "EAFF29B0"
+   ],
+   "apply": [
+    {
+     "key": [
+      "271EB3A2",
+      "EAFF29B0"
+     ],
+     "input": "trigger"
+    },
+    {
+     "key": [
+      "BC87308B",
+      "EAFF29B0"
+     ],
+     "input": "hide"
+    }
+   ],
+   "pos": [
+    47.418,
+    19.263,
+    -0.69
+   ]
+  }
+ ]
+}
