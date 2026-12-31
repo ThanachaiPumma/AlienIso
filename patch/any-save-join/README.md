@@ -1,4 +1,4 @@
-# AlienLAN V70.2 any-save host join + checkpoint spawn detection — Patch A + Patch C tooling
+# AlienLAN V70.2 any-save host join + checkpoint spawn detection + teleport — Patch A + Patch C + Patch D tooling
 
 Patch A makes the AlienLAN V70.2 host leave `WAITING_FOR_MISSION` and become joinable
 after loading **any** save (Continue / checkpoint `CHSVxx.ais` / own saves), not only the
@@ -8,10 +8,19 @@ Patch C makes the driver's mission detector emit `B_FOUND` on checkpoint-spawn s
 where the player character and the row NPC are separate character ids, so the host's
 `B_FOUND` -> `PRECONDITIONS` -> `NET_LEVEL` chain runs instead of looping until abort.
 
+Patch D adds **teleport local player to the other player**: the driver watches the run
+directory for a key-press file written by the patched overlay (`bin\alienlan-overlay.exe`,
+ALIA-17) and moves the local player next to the remote avatar with the driver's own
+`place_local_player` helper.
+
 ## What it changes
 
-Target: `bin\alienlan-driver.exe` (16,181,760 bytes; image base `0x140000000`, file offset
-= RVA - `0xC00`).
+Targets:
+
+- `bin\alienlan-driver.exe` (original 16,181,760 bytes; image base `0x140000000`, file
+  offset = RVA - `0xC00`; patched build 16,184,320 bytes with a new `.aliad` section).
+- `bin\alienlan-overlay.exe` (518,144 bytes; image base `0x140000000`, `.text` VA
+  `0x140001000` <-> file `0x400`, `.rdata` VA `0x140064000` <-> file `0x62a00`).
 
 ### Patch A — session state machine guards
 
@@ -66,22 +75,123 @@ created-character ring holds the same `0x30A66052:0x2E4BC649` row NPC from more 
 reload epoch (observed: two entries after a checkpoint reload, `[rsp+0x258] == 0`,
 `rbx == 2`). `B_FOUND` then reports the newest (current-epoch) row character.
 
-### Driver hashes
+### Patch D — teleport local player to the other player (ALIA-16)
 
-| State | SHA-256 |
-|---|---|
-| original | `2539F7F5D243FFE881F7B7BBBACDF738E59AEBD002E78869D1FF92851FC706E5` |
-| Patch A only (previous build) | `D571B018B6ECD6436E9F8E93D9DF37A0F61BDA3B17CC3F257F7A528D6CAFC521` |
-| Patch A + Patch C (current) | `BD8B91789191EF7DB6AB40576C3FC21EAC02BAAD29C7FE2346F072BB0FA22188` |
+| Site | VA | File offset | Old bytes | New bytes |
+|---|---|---|---|---|
+| net tick entry hook | `0x140acb000` | `0xACA400` | `41 57 41 56 41 55 41 54` (push r15/r14/r13/r12) | `E9 FB 80 4A 00 90 90 90` (`jmp 0x140f73100` + 3 nop) |
+| new section `.aliad` | `0x140f73000` | `0xF6EA00` (appended, `0xA00` bytes) | (end of file) | cave code + data |
+| PE header `NumberOfSections` | header `0x7E` | `0x7E` | `07 00` | `08 00` |
+| PE header `SizeOfImage` | header `0xC8` | `0xC8` | `00 30 F7 00` (`0xF73000`) | `00 40 F7 00` (`0xF74000`) |
+| PE section table entry 8 | header `0x298` | `0x298` | 40 zero bytes | `.aliad`, vsize `0xA00`, RVA `0xF73000`, raw `0xA00` @ `0xF6EA00`, characteristics `0xE0000060` |
+
+The new section is appended at the end of the file and mapped executable/readable/writable
+(`0xE0000060`). All code in it is position independent: internal calls are `rel32`,
+Win32 calls go through the driver's own IAT with RIP-relative `call qword ptr [rip+disp]`,
+and the hook is a `jmp rel32`, so the patch survives image rebasing (DYNAMIC_BASE) and
+needs no relocations.
+
+How the cave works (runs at the top of the driver's net tick `0x140acb000`, which is
+called from the net worker `0x140107d40` at `0x140108bb6`):
+
+1. Prologue: the four original pushes (`r15 r14 r13 r12`) are replicated, then flags and
+   `rax rcx rdx r8 r9 r10 r11 rbx rbp rdi rsi` are saved; the stack frame is 0x448 bytes
+   with the first 0x40 bytes reserved for outgoing stack arguments. At the end everything
+   is restored and control resumes at `0x140acb008`.
+2. Fast path: `rdx` is the pointer to the session slot (`S = *rdx`, `ctx = S + 0x10`).
+   Every 4th tick the cave reads the run directory from the session state
+   (`S+0x48` pointer, `S+0x50` length), converts it to UTF-16 (`MultiByteToWideChar`,
+   CP_UTF8) and appends `\v70_tp_key.json`.
+3. It opens that file (`CreateFileW` GENERIC_READ / share 7 / OPEN_EXISTING), reads up to
+   128 bytes (`NtReadFile`), closes it, and parses the compact JSON `{"n":<u64>,"t":<f64>}`
+   for the `"n"` value. If the file is missing, unreadable, `n == 0`, or `n` equals the
+   last seen value (kept in the `.aliad` data area), the tick continues untouched.
+4. On a new `n` it reads the game positions through the driver's own process wrapper:
+   wrapper `W = [S+0xb0]`, process handle `[[W+0x78]+0x48]`, remote avatar base
+   `[S+0x102c]` (offsets `+0x70/+0x74/+0x78` = x/y/z, `+0x174` = yaw) and local player
+   base `[S+0x1030]` (`+0x70/+0x78`). The reads are direct `ReadProcessMemory` calls
+   (validated base ranges `0x10000..0x7FFF0000`) so a stale base can never reach the
+   driver's panicking read helper.
+5. Target = remote position + 0.8 m horizontally toward the local player
+   (`0.8 * (A-B)/|A-B|`, same y as the remote avatar, yaw = remote yaw); if the two
+   players are within 5 cm the offset falls back to `B + (0.8, 0, 0)`.
+6. It calls the driver's own `place_local_player` (`0x140a85550`, `rcx = ctx`,
+   `rdx = &{x,y,z,yaw}`), the same helper the driver's `NET_LAN_PARK` and spawn paths use
+   to move the local player, then reads the local player position back and computes the
+   residual error in cm.
+7. It writes one line to the driver's stdout (which the launcher records in
+   `driver_<pid>.log.gz`):
+
+```
+V70_TP_REMOTE ok=1 why=0 tx_cm=1080 ty_cm=100 tz_cm=2000 err_cm=0 n=1
+```
+
+   `ok=1` means `place_local_player` ran and the read-back succeeded (`err_cm` is the
+   distance from the target in cm). `ok=0 why=1` means the session was not ready (no
+   wrapper/handle, no remote position, invalid base) and nothing was moved; `ok=0 why=4`
+   means the read-back after the write failed. `n` is the overlay press counter.
+   `last_n` is updated even on failure, so one key press produces exactly one attempt.
+
+The cave was verified statically (capstone disassembly of every instruction, byte-level
+checks of every site) and by emulating the real hook entry with Unicorn against stubbed
+Win32/driver functions: 4 m offset toward the local player, diagonal offset, coincident
+fallback, repeated `n` (no second teleport), missing file, missing `n`, missing wrapper
+(logged `ok=0 why=1`), large `n`, plus register/stack restoration on every tick. It has
+not been exercised in a live game session yet (see Caveats).
+
+### Overlay patch — teleport key trigger (ALIA-17)
+
+The patched overlay writes `<run dir>\v70_tp_key.json` when the teleport key is pressed
+inside a live session. `<run dir>` is the same directory the overlay already uses for
+`v97_spec_key.json` / `v70_overlay.json` (the kit run directory).
+
+| # | Site | VA | File offset | Old bytes | New bytes |
+|---|---|---|---|---|---|
+| 1 | env parse hook | `0x140002562` | `0x1962` | `BA 0D 00 00 00` | `E9 4F 0F 06 00` |
+| 2 | name1 call | `0x140005915` | `0x4D15` | `48 8D 15 46 EA 05 00` | `E8 0E DC 05 00 90 90` |
+| 3 | name1 length | `0x140005921` | `0x4D21` | `41 B8 11 00 00 00` | `90 90 90 90 90 90` |
+| 4 | name2 call | `0x14000598F` | `0x4D8F` | `48 8D 15 DD E9 05 00` | `E8 1C DC 05 00 90 90` |
+| 5 | name2 length | `0x14000599B` | `0x4D9B` | `41 B8 15 00 00 00` | `90 90 90 90 90 90` |
+| 6 | key dispatcher check | `0x14001410B` | `0x1350B` | `0F B6 84 24 C8 00 00 00 44 8B 94 24 C0 00 00 00` | `E9 18 F4 04 00` + 11 nop |
+| 7 | spectator key branch | `0x1400141A9` | `0x135A9` | `44 3B 4A 04 74 14` | `E9 DA F3 04 00 90` |
+| 8 | code cave | `0x1400634B6` | `0x628B6` | 327 bytes of `CC` | cave code (327 bytes) |
+| 9 | new strings/globals | `0x14007C380` | `0x7AD80` | 69 zero bytes | `v70_tp_key.json`, `v70_tp_key.json.tmp`, `ALIENLAN_TP_KEY` (UTF-16) |
+
+Behavior:
+
+- `ALIENLAN_TP_KEY` is read once at overlay init; first UTF-16 code unit, uppercased if
+  `a`-`z`, accepted only if `0`-`9`/`A`-`Z`; default `'T'` (0x54).
+- The key fires only when the game window is foreground, chat input is not active, and it
+  is a fresh keydown (edge-detected); the keystroke is swallowed by the overlay.
+- On trigger the shared press counter `State+0x30` is incremented and the overlay's 150 ms
+  writer switches from `v97_spec_key.json` to `v70_tp_key.json`: compact JSON
+  `{"n":<u64>,"t":<unix seconds f64>}` written atomically (`.tmp` + rename). The
+  spectator key keeps writing `v97_spec_key.json` and clears the teleport flag.
+- No file is written until the first teleport key press; `n` starts at 1.
+- The overlay patch is position independent as well (all RIP-relative / `rel32`, no new
+  relocations, same file size 518,144 bytes).
+
+### Driver and overlay hashes
+
+| File | State | SHA-256 |
+|---|---|---|
+| driver | original | `2539F7F5D243FFE881F7B7BBBACDF738E59AEBD002E78869D1FF92851FC706E5` |
+| driver | Patch A only | `D571B018B6ECD6436E9F8E93D9DF37A0F61BDA3B17CC3F257F7A528D6CAFC521` |
+| driver | Patch A + Patch C | `BD8B91789191EF7DB6AB40576C3FC21EAC02BAAD29C7FE2346F072BB0FA22188` |
+| driver | Patch A + Patch C + Patch D (current) | `B5E4BE28D3705287F12809B0C39770D193AFB7142B1B891A59320F7D24EB56B2` (16,184,320 bytes) |
+| overlay | original | `20BB72C0CF805FDB022578A162C8A4A5843E6F265F792D4993CAB17866E1BCF9` |
+| overlay | teleport key trigger patch (current) | `FE193D0A1E1926E62B53AFADE3B9C19BDEEA448A5D4E4632D0CA857B4E1D4F25` (518,144 bytes) |
 
 ### Launcher kit identity
 
 The script also keeps the launcher's kit identity check green:
 
-- Updates the `bin/alienlan-driver.exe` entry (size + SHA-256) in `ALIENLAN_PACKAGE.json`.
-- Removes stale `bin\alienlan-driver.exe` entries from `kit_state\*\hash_cache.json`
-  (the cache key is `sha256|<path>|<size>|<mtime_ns>`; rewriting the driver changes the
-  mtime, and purging also covers any preserved-timestamp copy).
+- Updates the `bin/alienlan-driver.exe` and `bin/alienlan-overlay.exe` entries
+  (size + SHA-256) in `ALIENLAN_PACKAGE.json`.
+- Removes stale `bin\alienlan-driver.exe` and `bin\alienlan-overlay.exe` entries from
+  `kit_state\*\hash_cache.json` (the cache key is `sha256|<path>|<size>|<mtime_ns>`;
+  rewriting a file changes the mtime, and purging also covers any preserved-timestamp
+  copy).
 - Recomputes the launcher's kit/build identifier and stores it in the manifest's
   `kit_id` field (see below).
 
@@ -90,8 +200,8 @@ The launcher's check (`AlienLAN.exe` `0x1400c4f00`, called from `0x1400da920`) v
 prefixes (`game_delta/AI.exe`, `tools/world_manifest_TECH_COMMS.json`,
 `candidate/TECH_COMMS/WORLD/COMMANDS.PAK`, `tools/scene_catalog_TECH_COMMS.json`,
 `tools/eyes_catalog_TECH_COMMS.json`, `tools/c3_android_catalog_TECH_COMMS.json`). The
-driver is not one of those 6, and `ALIENLAN_PACKAGE.json` itself is not checked against a
-hardcoded digest.
+driver and overlay are not one of those 6, and `ALIENLAN_PACKAGE.json` itself is not
+checked against a hardcoded digest.
 
 ### Kit identifier (`kit_id`)
 
@@ -104,22 +214,23 @@ with an identifier computed in `0x14022bd10`. That computed id is:
            with the top-level "kit_id" member removed, keys in file order, no whitespace)
 ```
 
-Because updating the driver's manifest entry changes those hashed bytes, the computed id
+Because updating the manifest entries changes those hashed bytes, the computed id
 changes too:
 
-| State | `kit_id` |
-|---|---|
-| original | `lanv2-6940a9d801a3` |
-| Patch A only | `lanv2-69d0b150bebb` |
-| Patch A + Patch C | `lanv2-d6b893db194b` |
+| State | `kit_id` | manifest SHA-256 |
+|---|---|---|
+| original | `lanv2-6940a9d801a3` | `AA0FD1218B68A7FBD886F3B5408A2FEBB568945AD059A78CF81376F7616D7155` |
+| Patch A only | `lanv2-69d0b150bebb` | |
+| Patch A + Patch C | `lanv2-d6b893db194b` | `5F2B0AA576C73E0D51AE4B11053B7C11689A45622E5D1765419FEF4BC36A1921` |
+| Patch A + C + D + overlay patch (current) | `lanv2-7a2ced3e50fb` | `A5D473B3850E464B4935A4B5B7B27183994E2BEC4D4190437F01EBEB16421B15` |
 
 The script rewrites `kit_id` in `ALIENLAN_PACKAGE.json` to the new value. `kit_id` itself
 is not part of the hash, so the value is stable. `AlienLAN.exe` is **not** modified.
 
 The advertised HOST/JOIN compatibility id (`Compatibilité HOST / JOIN` and `Identifiant
-du kit` in `launcher.log`) becomes `lanv2-d6b893db194b` with Patch A + Patch C applied.
-Both PCs must run the same patched kit (same driver + same manifest entry) for their ids
-to match.
+du kit` in `launcher.log`) becomes `lanv2-7a2ced3e50fb` with all patches applied. Both PCs
+must run the same patched kit (same driver + overlay + manifest entries) for their ids to
+match.
 
 The script's `status` action prints the stored and computed ids and whether they match.
 
@@ -145,53 +256,82 @@ powershell -NoProfile -ExecutionPolicy Bypass -File patch\any-save-join\apply_pa
   -KitRoot "<kit root>" -Action rollback
 ```
 
-`-KitRoot` is the folder containing `AlienLAN.exe`, `ALIENLAN_PACKAGE.json` and
-`bin\alienlan-driver.exe`. On IAMANIGGER that is `E:\Games\AlienIsolation`; on v3yr it is
+`-KitRoot` is the folder containing `AlienLAN.exe`, `ALIENLAN_PACKAGE.json`,
+`bin\alienlan-driver.exe` and `bin\alienlan-overlay.exe`. On IAMANIGGER that is
+`E:\Games\AlienIsolation`; on v3yr it is
 `C:\Users\v3y\Downloads\AlienLAN_V70_r102_S120B_19_Missions_Steam_Epic`. The script
-auto-detects `kit_state\*\hash_cache.json` under the kit root. Optional `-BackupDir` and
-`-StateRoot` override the defaults.
+auto-detects `kit_state\*\hash_cache.json` / `kit_state\*\patch_backup` under the kit
+root. Optional `-BackupDir` and `-StateRoot` override the defaults.
 
-Apply is idempotent and accepts three known driver states: original (applies Patch A + C),
-Patch A only (applies Patch C), and Patch A + C (no-op). It refuses to patch an unknown
-driver build or a driver whose patch-site bytes are mixed. It requires a pristine backup
-of the original driver and manifest in `kit_state\<PC>\patch_backup\`
-(`alienlan-driver.exe.orig`, `ALIENLAN_PACKAGE.json.orig`, `patch_meta.json`) before
-changing anything: if the backup is missing and the installed driver is not the original,
-apply refuses and tells you to pass `-BackupDir` pointing at a folder that holds the
-pristine backups (or to restore the original driver first). Re-running apply on a kit that
-already has the driver patch and the manifest driver entry (e.g. one patched by the
-earlier script that left the old `kit_id`) only updates `kit_id` and purges driver
-hash-cache entries.
+Apply is idempotent and accepts four known driver states (original -> Patch A + C + D,
+Patch A only -> Patch C + D, Patch A + C -> Patch D, final -> no-op) and two overlay
+states (original -> patched, patched -> no-op). It refuses to patch any other driver or
+overlay build, or a file whose patch-site bytes are mixed. It requires pristine backups
+of the original driver, overlay and manifest in `kit_state\<PC>\patch_backup\`
+(`alienlan-driver.exe.orig`, `alienlan-overlay.exe.orig`,
+`ALIENLAN_PACKAGE.json.orig`, `patch_meta.json`) before changing anything: if a backup is
+missing and the installed file is not the original, apply refuses and tells you to pass
+`-BackupDir` pointing at a folder that holds the pristine backups (or to restore the
+originals first). Re-running apply on an already patched kit only refreshes the manifest
+entries / `kit_id` if needed and purges stale hash-cache entries.
 
 ## Rollback
 
-`-Action rollback` restores both backups (which also restores the original `kit_id`
-`lanv2-6940a9d801a3` and removes Patch A and Patch C), verifies the original driver
-SHA-256, the restored manifest entry and that the restored `kit_id` matches its computed
-id, and purges driver entries from `hash_cache.json`. Manual fallback: copy
-`kit_state\<PC>\patch_backup\alienlan-driver.exe.orig` over `bin\alienlan-driver.exe`
-and `ALIENLAN_PACKAGE.json.orig` over `ALIENLAN_PACKAGE.json`, then delete the driver
-key(s) from `kit_state\<PC>\hash_cache.json` (or delete the cache file; it is rebuilt).
+`-Action rollback` restores the three backups (driver, overlay, manifest), which also
+restores the original `kit_id` `lanv2-6940a9d801a3` and removes Patch A, Patch C, Patch D
+and the overlay patch; it verifies the original driver and overlay SHA-256, the restored
+manifest entries and that the restored `kit_id` matches its computed id (and the original
+`lanv2-6940a9d801a3`), and purges driver/overlay entries from `hash_cache.json`. Manual
+fallback: copy `kit_state\<PC>\patch_backup\alienlan-driver.exe.orig` over
+`bin\alienlan-driver.exe`, `alienlan-overlay.exe.orig` over `bin\alienlan-overlay.exe`
+and `ALIENLAN_PACKAGE.json.orig` over `ALIENLAN_PACKAGE.json`, then delete the
+driver/overlay keys from `kit_state\<PC>\hash_cache.json` (or delete the cache file; it is
+rebuilt).
+
+## Testing the teleport in game
+
+1. Apply the script on both PCs (kit id must read `lanv2-7a2ced3e50fb` on both), start a
+   LAN host/join session until both players are in the level (driver log shows
+   `NET_BOOT_APPLIED` / the launcher shows the session running).
+2. Optional: set `ALIENLAN_TP_KEY` (e.g. `ALIENLAN_TP_KEY=G`) in the environment that
+   launches the overlay; default is `T`.
+3. In game, press the key once. The overlay writes
+   `kit_state\<PC>\runs\<stamp>_<role>\v70_tp_key.json` with `{"n":1,...}`.
+4. Within one net tick the driver reads it, teleports the local player next to the other
+   player and appends one line to the driver log:
+
+```
+V70_TP_REMOTE ok=1 why=0 tx_cm=... ty_cm=... tz_cm=... err_cm=... n=1
+```
+
+   The local character should now stand 0.8 m from the other player, facing the same
+   direction. Pressing again increments `n` and teleports again to the other player's
+   current position. If the session is not live (no remote avatar / no game handle yet),
+   the log shows `ok=0 why=1` and nothing moves.
 
 ## Caveats
 
 - `AlienLAN.exe` is not modified. The only files touched are `bin\alienlan-driver.exe`,
-  `ALIENLAN_PACKAGE.json` (the driver's size/SHA-256 entry and `kit_id`), and the
-  driver's stale entries in `kit_state\*\hash_cache.json`.
-- Patch C is verified statically (byte sites, disassembly, script round-trip on copies)
-  and installed on IAMANIGGER; the in-game checkpoint run is still to be confirmed by
-  Thana. Expected driver log on a checkpoint HOST: `V98_B_NEAREST` (nearest row, distance)
-  -> `B_FOUND` -> `LEVEL_CTX` -> `NET_HIDE` -> `PRECONDITIONS` -> `NET_LEVEL` ->
-  `NET_LEVEL_PROFILE` -> `NET_ROLE` -> `NET_LAN_WAIT`, and the launcher leaves
-  `En attente du chargement de la mission`.
-- Site 2 changes one behavior: when the created-character ring holds more than one match
-  for the row NPC, the driver now takes the newest match and emits `B_FOUND` instead of
-  logging `ABORT ... duplicate B creations` and stopping. Mission-start saves (single
-  match) are unaffected.
-- Both PCs must run the same patched kit (`lanv2-d6b893db194b`) for the HOST/JOIN
+  `bin\alienlan-overlay.exe`, `ALIENLAN_PACKAGE.json` (the two size/SHA-256 entries and
+  `kit_id`), and the driver/overlay entries in `kit_state\*\hash_cache.json`.
+- Patches C and D are verified statically (byte sites, disassembly, script round-trip on
+  copies; Patch D also emulated end to end with Unicorn) and installed on IAMANIGGER. The
+  in-game behaviour of the teleport (whether the game accepts a target 0.8 m from the
+  remote avatar without a physics/navmesh correction, and whether a single
+  `place_local_player` call is enough outside the spawn/park paths) is still to be
+  confirmed live by Thana with the key press described above.
+- The teleport target is the remote avatar's *current* game position (read from the same
+  base the driver uses for its `B_after_apply` diagnostics), so it follows the other
+  player as they move; it is not the last received network snapshot.
+- Patch C: site 2 changes one behavior: when the created-character ring holds more than
+  one match for the row NPC, the driver now takes the newest match and emits `B_FOUND`
+  instead of logging `ABORT ... duplicate B creations` and stopping. Mission-start saves
+  (single match) are unaffected.
+- Both PCs must run the same patched kit (`lanv2-7a2ced3e50fb`) for the HOST/JOIN
   compatibility ids to match.
 - The pristine kit copy in this repository (`AlienLAN_V70_r102_S120B_19_Missions_Steam_Epic\`)
   is **not** modified; only the installed kit root is patched.
-- Launcher "Repair" / "Restore" actions may reinstall the original driver and manifest;
-  re-run `-Action apply` afterwards.
-- Do not commit binaries or game files; this folder contains text tooling only.
+- Launcher "Repair" / "Restore" actions may reinstall the original driver, overlay and
+  manifest; re-run `-Action apply` afterwards.
+- Do not commit binaries or game files; this folder contains text tooling only (the
+  patcher carries the Patch D cave and overlay patch bytes as hex constants).
