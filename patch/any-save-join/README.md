@@ -279,6 +279,18 @@ Behavior:
   from the writer instead of returning the file name and length. The fixed build calls
   `cave_name1` / `cave_name2`; `-Action apply` repairs an installed broken build in
   place (the other sites and the cave are identical).
+- ALIA-21 fix: the teleport filename lengths in the cave included the trailing NUL
+  byte. `cave_name1` passed `0x10` for the 15-char `v70_tp_key.json` and `cave_name2`
+  passed `0x14` for the 19-char `v70_tp_key.json.tmp`. The overlay's Rust std rejects
+  NULs in WinAPI path strings (`strings passed to WinAPI cannot contain NULs`), so the
+  writer failed with `InvalidInput` and `v70_tp_key.json` was never created — the
+  teleport key appeared dead even though the key was swallowed. The two `mov r8d`
+  immediates in the cave are now `0x0F` and `0x13` (file offsets `0x629D0` and
+  `0x629F8`; the instruction sites are `0x629CE` and `0x629F6`). `-Action apply`
+  repairs an installed ALIA-20 build (`6D415A19...`, call targets fixed, lengths still
+  wrong) and an installed ALIA-17 build (`FE193D0A...`, call targets and lengths wrong)
+  in place by fixing the call targets if needed and then the two filename lengths, with
+  byte asserts on `0x629D0`/`0x629F8` before and after.
 
 ### Driver and overlay hashes
 
@@ -290,8 +302,9 @@ Behavior:
 | driver | Patch A + Patch C + Patch D | `B5E4BE28D3705287F12809B0C39770D193AFB7142B1B891A59320F7D24EB56B2` (16,184,320 bytes) |
 | driver | Patch A + Patch C + Patch D + Patch E (current) | `0DD80E0ECE2D798C2DAC2E4FC6ED75DDB1FBEDD5CAFB5EBDE13B1C15961914CE` (16,186,368 bytes) |
 | overlay | original | `20BB72C0CF805FDB022578A162C8A4A5843E6F265F792D4993CAB17866E1BCF9` |
-| overlay | teleport key trigger patch, broken ALIA-17 build (writer call targets wrong) | `FE193D0A1E1926E62B53AFADE3B9C19BDEEA448A5D4E4632D0CA857B4E1D4F25` (518,144 bytes) |
-| overlay | teleport key trigger patch, fixed (current, ALIA-20) | `6D415A191C3D27ADE472C20335B76177C6B4C23500845B30AAD70FF6098DFE8E` (518,144 bytes) |
+| overlay | teleport key trigger patch, broken ALIA-17 build (writer call targets and filename lengths wrong) | `FE193D0A1E1926E62B53AFADE3B9C19BDEEA448A5D4E4632D0CA857B4E1D4F25` (518,144 bytes) |
+| overlay | teleport key trigger patch, broken ALIA-20 build (writer calls fixed, filename lengths include NUL) | `6D415A191C3D27ADE472C20335B76177C6B4C23500845B30AAD70FF6098DFE8E` (518,144 bytes) |
+| overlay | teleport key trigger patch, fixed (current, ALIA-20 calls + ALIA-21 lengths) | `25AB035716E8E004977B006642A9011AB765A467D9355533BA54057AD5CBF76D` (518,144 bytes) |
 
 ### Launcher kit identity
 
@@ -335,13 +348,14 @@ changes too:
 | Patch A + Patch C | `lanv2-d6b893db194b` | `5F2B0AA576C73E0D51AE4B11053B7C11689A45622E5D1765419FEF4BC36A1921` |
 | Patch A + C + D + broken ALIA-17 overlay | `lanv2-7a2ced3e50fb` | `A5D473B3850E464B4935A4B5B7B27183994E2BEC4D4190437F01EBEB16421B15` |
 | Patch A + C + D + fixed overlay patch | `lanv2-0496bd85fc12` | `75AC0955F8EF77D0C2D8D433DFBB22938C148FC9619BD667E54FCF7060E27DFF` |
-| Patch A + C + D + E + fixed overlay patch (current) | `lanv2-1cdd1d1d03d1` | `BCE64B8C4E68893518859761A8C356CCA943D0112F5951414D8589446FBC19C1` |
+| Patch A + C + D + E + ALIA-20 overlay patch (filename lengths include NUL) | `lanv2-1cdd1d1d03d1` | `BCE64B8C4E68893518859761A8C356CCA943D0112F5951414D8589446FBC19C1` |
+| Patch A + C + D + E + ALIA-21 overlay patch (current) | `lanv2-0e7db60fbf08` | `4140EB098129004F20816542DC6C2BD7C50496390F11B155D89E5CA4E36F2080` |
 
 The script rewrites `kit_id` in `ALIENLAN_PACKAGE.json` to the new value. `kit_id` itself
 is not part of the hash, so the value is stable. `AlienLAN.exe` is **not** modified.
 
 The advertised HOST/JOIN compatibility id (`Compatibilité HOST / JOIN` and `Identifiant
-du kit` in `launcher.log`) becomes `lanv2-1cdd1d1d03d1` with all patches applied. Both PCs
+du kit` in `launcher.log`) becomes `lanv2-0e7db60fbf08` with all patches applied. Both PCs
 must run the same patched kit (same driver + overlay + manifest entries) for their ids to
 match.
 
@@ -378,9 +392,10 @@ root. Optional `-BackupDir` and `-StateRoot` override the defaults.
 
 Apply is idempotent and accepts five known driver states (original -> Patch A + C + D + E,
 Patch A only -> Patch C + D + E, Patch A + C -> Patch D + E, Patch A + C + D -> Patch E,
-final -> no-op) and three overlay states (original -> patched, fixed -> no-op, broken ALIA-17 build -> writer call targets
-repaired in place). It refuses to patch any other driver or overlay build, or a file
-whose patch-site bytes are mixed. It requires pristine backups
+final -> no-op) and four overlay states (original -> patched, fixed -> no-op, broken ALIA-20 build -> filename lengths
+repaired in place, broken ALIA-17 build -> writer call targets and filename lengths repaired in place).
+It refuses to patch any other driver or overlay build, or a file whose patch-site bytes
+are mixed. It requires pristine backups
 of the original driver, overlay and manifest in `kit_state\<PC>\patch_backup\`
 (`alienlan-driver.exe.orig`, `alienlan-overlay.exe.orig`,
 `ALIENLAN_PACKAGE.json.orig`, `patch_meta.json`) before changing anything: if a backup is
@@ -404,7 +419,7 @@ rebuilt).
 
 ## Testing the teleport in game
 
-1. Apply the script on both PCs (kit id must read `lanv2-1cdd1d1d03d1` on both), start a
+1. Apply the script on both PCs (kit id must read `lanv2-0e7db60fbf08` on both), start a
    LAN host/join session until both players are in the level (driver log shows
    `NET_BOOT_APPLIED` / the launcher shows the session running).
 2. Optional: set `ALIENLAN_TP_KEY` (e.g. `ALIENLAN_TP_KEY=G`) in the environment that
@@ -425,7 +440,7 @@ V70_TP_REMOTE ok=1 why=0 tx_cm=... ty_cm=... tz_cm=... err_cm=... n=1
 
 ## Testing the crash fix (Patch E)
 
-1. Apply the script on both PCs (kit id `lanv2-1cdd1d1d03d1` on both). The driver log of
+1. Apply the script on both PCs (kit id `lanv2-0e7db60fbf08` on both). The driver log of
    every run should contain one line near the top:
    `V70_FOLLOW_GUARD ok=1 site=0x0045dbb0 stub=0x...` (Epic: `site=0x0045dbb0`, Steam:
    `site=0x00a1d8b0`). If that line is missing, the hook did not install (unknown
@@ -466,7 +481,7 @@ V70_TP_REMOTE ok=1 why=0 tx_cm=... ty_cm=... tz_cm=... err_cm=... n=1
   one match for the row NPC, the driver now takes the newest match and emits `B_FOUND`
   instead of logging `ABORT ... duplicate B creations` and stopping. Mission-start saves
   (single match) are unaffected.
-- Both PCs must run the same patched kit (`lanv2-1cdd1d1d03d1`) for the HOST/JOIN
+- Both PCs must run the same patched kit (`lanv2-0e7db60fbf08`) for the HOST/JOIN
   compatibility ids to match.
 - A+C-only state (no Patch D, original overlay, for isolating load crashes): restore
   the pristine driver, overlay and manifest from `kit_state\<PC>\patch_backup\`

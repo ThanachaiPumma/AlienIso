@@ -3,7 +3,7 @@
   Apply or roll back ALIA Patch A + Patch C + Patch D + Patch E on AlienLAN V70.2
   (any-save host join, checkpoint-spawn mission detection, teleport to the other
   player, AI.exe CMD_FollowUsingJobs null follow-data guard) and the matching
-  overlay trigger patch (ALIA-17).
+  overlay trigger patch (ALIA-17, fixed ALIA-20/ALIA-21).
 
 .DESCRIPTION
   Patch A NOPs the two conditional skips around the driver's session state machine
@@ -57,8 +57,12 @@
   original ALIA-17 build called cave_entry (0x140063528) instead of cave_name1
   (0x1400635b0) for the base name and cave_name1 instead of cave_name2
   (0x1400635d8) for the .tmp name, which would jump into the key dispatcher on the
-  first teleport/spectator key press. Apply also repairs an installed ALIA-17
-  build (SHA-256 FE193D0A...) in place.
+  first teleport/spectator key press. ALIA-21 fixed the two teleport filename lengths
+  in the cave: they included the trailing NUL (0x10 for the 15-char "v70_tp_key.json",
+  0x14 for the 19-char "v70_tp_key.json.tmp"), which the overlay's Rust std rejects
+  ("strings passed to WinAPI cannot contain NULs"), so the writer failed and the key
+  file was never created. They are now 0x0f and 0x13. Apply also repairs an installed
+  ALIA-17 build (SHA-256 FE193D0A...) or ALIA-20 build (SHA-256 6D415A19...) in place.
 
   The script also updates the driver and overlay [size, SHA-256] entries in
   ALIENLAN_PACKAGE.json so the launcher's "Identite du kit" check stays green, and
@@ -76,8 +80,9 @@
   The script accepts the pristine driver, the Patch A-only driver, the Patch A + Patch C
   driver, the Patch A + C + D driver and the final Patch A + C + D + E driver (apply
   is idempotent); for the overlay it
-  accepts the original, the fixed patch build and the broken ALIA-17 build (repaired in
-  place). Any other driver or overlay build is refused. Rollback restores the pristine
+  accepts the original, the fixed patch build, the broken ALIA-20 build (lengths repaired
+  in place) and the broken ALIA-17 build (call targets and lengths repaired in place).
+  Any other driver or overlay build is refused. Rollback restores the pristine
   driver, overlay and manifest from the backup directory, removing all patches.
 
   Works for any kit root that contains AlienLAN.exe, ALIENLAN_PACKAGE.json,
@@ -131,11 +136,12 @@ $PatchACDriverSha = "BD8B91789191EF7DB6AB40576C3FC21EAC02BAAD29C7FE2346F072BB0FA
 $PatchACDDriverSha = "B5E4BE28D3705287F12809B0C39770D193AFB7142B1B891A59320F7D24EB56B2"
 $FinalDriverSha = "0DD80E0ECE2D798C2DAC2E4FC6ED75DDB1FBEDD5CAFB5EBDE13B1C15961914CE"
 $OrigOverlaySha = "20BB72C0CF805FDB022578A162C8A4A5843E6F265F792D4993CAB17866E1BCF9"
-$PatchedOverlaySha = "6D415A191C3D27ADE472C20335B76177C6B4C23500845B30AAD70FF6098DFE8E"
+$PatchedOverlaySha = "25AB035716E8E004977B006642A9011AB765A467D9355533BA54057AD5CBF76D"
 $BrokenOverlaySha = "FE193D0A1E1926E62B53AFADE3B9C19BDEEA448A5D4E4632D0CA857B4E1D4F25"
+$BrokenLenOverlaySha = "6D415A191C3D27ADE472C20335B76177C6B4C23500845B30AAD70FF6098DFE8E"
 $OrigManifestSha = "AA0FD1218B68A7FBD886F3B5408A2FEBB568945AD059A78CF81376F7616D7155"
 $OrigKitId = "lanv2-6940a9d801a3"
-$PatchDescription = "ALIA Patch A (NOP 0x0FB2C4, 0x0FB2D9) + Patch C (0x2E799B 74 48 to EB 48, 0x2E7A32 0F 87 88 15 00 00 to 0F 87 09 14 00 00) + Patch D (hook 0xACA400 -> .aliad cave at 0xF6EA00) + Patch E (hook 0x2E41C5 -> .aliae cave at 0xF6F400; AI.exe CMD_FollowUsingJobs null follow-data guard) in bin/alienlan-driver.exe; overlay teleport key trigger patch (ALIA-17, writer call targets fixed in ALIA-20) in bin/alienlan-overlay.exe"
+$PatchDescription = "ALIA Patch A (NOP 0x0FB2C4, 0x0FB2D9) + Patch C (0x2E799B 74 48 to EB 48, 0x2E7A32 0F 87 88 15 00 00 to 0F 87 09 14 00 00) + Patch D (hook 0xACA400 -> .aliad cave at 0xF6EA00) + Patch E (hook 0x2E41C5 -> .aliae cave at 0xF6F400; AI.exe CMD_FollowUsingJobs null follow-data guard) in bin/alienlan-driver.exe; overlay teleport key trigger patch (ALIA-17, writer call targets fixed in ALIA-20, teleport filename lengths fixed in ALIA-21) in bin/alienlan-overlay.exe"
 
 $PatchASites = @(
     @{ Offset = 0x0FB2C4; Old = '0F8599060000'; New = '909090909090' },
@@ -172,12 +178,16 @@ $OverlaySites = @(
     @{ Offset = 0x4D9B; Old = '41B815000000'; New = '909090909090' },
     @{ Offset = 0x1350B; Old = '0FB68424C8000000448B9424C0000000'; New = 'E918F404009090909090909090909090' },
     @{ Offset = 0x135A9; Old = '443B4A047414'; New = 'E9DAF3040090' },
-    @{ Offset = 0x628B6; Old = ('CC' * 327); New = '4881EC00010000488D0DE48E01004889E241B840000000E8DEFCFFFFBA5400000085C074280FB70C2480F961720880F97A770380E92080F930721280F939760A80F941720880F95A77030FB6D18915F7AA01004881C400010000BA0D000000488B742440488D0D650C0000E946F0F9FF90900FB68424C8000000443B0DC9AA010075424584C0743684C07439807944007533803DB6AA0100007512C605ADAA010001C605A5AA01000148FF4130B8010000004883C4705B5F5E415E415FC3C6058AAA010000448B9424C0000000E9930BFBFF443B4A04740C8B420885C074104139C2750BC60563AA01000048FF4130E91D0CFBFF909090909090803D4DAA010000750E488D15A20D000041B811000000C3488D15B28D010041B810000000C3909090803D25AA010000750E488D158B0D000041B815000000C3488D159A8D010041B814000000C3' },
+    @{ Offset = 0x628B6; Old = ('CC' * 327); New = '4881EC00010000488D0DE48E01004889E241B840000000E8DEFCFFFFBA5400000085C074280FB70C2480F961720880F97A770380E92080F930721280F939760A80F941720880F95A77030FB6D18915F7AA01004881C400010000BA0D000000488B742440488D0D650C0000E946F0F9FF90900FB68424C8000000443B0DC9AA010075424584C0743684C07439807944007533803DB6AA0100007512C605ADAA010001C605A5AA01000148FF4130B8010000004883C4705B5F5E415E415FC3C6058AAA010000448B9424C0000000E9930BFBFF443B4A04740C8B420885C074104139C2750BC60563AA01000048FF4130E91D0CFBFF909090909090803D4DAA010000750E488D15A20D000041B811000000C3488D15B28D010041B80F000000C3909090803D25AA010000750E488D158B0D000041B815000000C3488D159A8D010041B813000000C3' },
     @{ Offset = 0x7AD80; Old = ('00' * 69); New = '7637305F74705F6B65792E6A736F6E007637305F74705F6B65792E6A736F6E2E746D70000000000041004C00490045004E004C0041004E005F00540050005F004B00450059' }
 )
 $OverlayFixSites = @(
     @{ Offset = 0x4D15; Old = 'E80EDC05009090'; New = 'E896DC05009090' },
     @{ Offset = 0x4D8F; Old = 'E81CDC05009090'; New = 'E844DC05009090' }
+)
+$OverlayLenFixSites = @(
+    @{ Offset = 0x629D0; Old = '10'; New = '0F' },
+    @{ Offset = 0x629F8; Old = '14'; New = '13' }
 )
 
 $Utf8NoBom = New-Object System.Text.UTF8Encoding($false)
@@ -451,8 +461,9 @@ function Get-DriverStateName {
 function Get-OverlayStateName {
     param([string]$Sha)
     if ($Sha -eq $OrigOverlaySha) { return "original (unpatched)" }
-    if ($Sha -eq $PatchedOverlaySha) { return "teleport key trigger patch (ALIA-17, fixed ALIA-20)" }
-    if ($Sha -eq $BrokenOverlaySha) { return "BROKEN ALIA-17 build (writer call targets wrong; run -Action apply to fix)" }
+    if ($Sha -eq $PatchedOverlaySha) { return "teleport key trigger patch (ALIA-17, writer calls fixed ALIA-20, filename lengths fixed ALIA-21)" }
+    if ($Sha -eq $BrokenLenOverlaySha) { return "BROKEN ALIA-20 build (teleport filename lengths include the trailing NUL; run -Action apply to fix)" }
+    if ($Sha -eq $BrokenOverlaySha) { return "BROKEN ALIA-17 build (writer call targets wrong and filename lengths include the trailing NUL; run -Action apply to fix)" }
     return "UNKNOWN build"
 }
 
@@ -504,7 +515,9 @@ if ($Action -eq "status") {
     $osha = Get-Sha256Hex $overlayPath
     $obytes = [System.IO.File]::ReadAllBytes($overlayPath)
     if ($osha -eq $BrokenOverlaySha) {
-        $oState = "broken-calls=" + (Get-SiteGroupState $obytes $OverlayFixSites)
+        $oState = "broken-calls=" + (Get-SiteGroupState $obytes $OverlayFixSites) + " broken-len=" + (Get-SiteGroupState $obytes $OverlayLenFixSites)
+    } elseif ($osha -eq $BrokenLenOverlaySha) {
+        $oState = "calls=fixed len=" + (Get-SiteGroupState $obytes $OverlayLenFixSites)
     } else {
         $oState = Get-SiteGroupState $obytes $OverlaySites
     }
@@ -657,7 +670,7 @@ if ($curSha -eq $OrigDriverSha) {
 $obytes = [System.IO.File]::ReadAllBytes($overlayPath)
 $curOverlaySha = Get-Sha256Hex $overlayPath
 $needOverlay = $false
-$needOverlayFix = $false
+$needOverlayRepair = $false
 $knownOverlaySource = $false
 
 if ($curOverlaySha -eq $OrigOverlaySha) {
@@ -672,15 +685,25 @@ if ($curOverlaySha -eq $OrigOverlaySha) {
     if ($oState -ne "patched") {
         throw "Overlay matches the patched SHA-256 but patch-site bytes are $oState; refusing to continue"
     }
-    Write-Host "Overlay already patched (teleport key trigger, fixed writer calls)."
+    Write-Host "Overlay already patched (teleport key trigger, fixed writer calls and filename lengths)."
+} elseif ($curOverlaySha -eq $BrokenLenOverlaySha) {
+    $fixState = Get-SiteGroupState $obytes $OverlayFixSites
+    $lenState = Get-SiteGroupState $obytes $OverlayLenFixSites
+    if ($fixState -ne "patched" -or $lenState -ne "original") {
+        throw "Overlay matches the broken ALIA-20 SHA-256 but its writer call-site bytes are $fixState and filename-length bytes are $lenState; refusing to continue"
+    }
+    $needOverlayRepair = $true
+    $knownOverlaySource = $true
+    Write-Host "Overlay is the broken ALIA-20 build (teleport filename lengths include the trailing NUL); fixing the two filename lengths."
 } elseif ($curOverlaySha -eq $BrokenOverlaySha) {
     $fixState = Get-SiteGroupState $obytes $OverlayFixSites
-    if ($fixState -ne "original") {
-        throw "Overlay matches the broken ALIA-17 SHA-256 but its writer call-site bytes are $fixState; refusing to continue"
+    $lenState = Get-SiteGroupState $obytes $OverlayLenFixSites
+    if ($fixState -ne "original" -or $lenState -ne "original") {
+        throw "Overlay matches the broken ALIA-17 SHA-256 but its writer call-site bytes are $fixState and filename-length bytes are $lenState; refusing to continue"
     }
-    $needOverlayFix = $true
+    $needOverlayRepair = $true
     $knownOverlaySource = $true
-    Write-Host "Overlay is the broken ALIA-17 build (writer call targets wrong); fixing the two call sites."
+    Write-Host "Overlay is the broken ALIA-17 build (writer call targets wrong and filename lengths include the trailing NUL); fixing the call sites and the filename lengths."
 } else {
     $oState = Get-SiteGroupState $obytes $OverlaySites
     throw "Overlay is not a known build (SHA-256 $curOverlaySha, sites $oState); refusing to patch"
@@ -826,8 +849,17 @@ $newSize = (Get-Item -LiteralPath $driverPath).Length
 if ($needOverlay) {
     Invoke-PatchGroup $obytes $OverlaySites
     [System.IO.File]::WriteAllBytes($overlayPath, $obytes)
-} elseif ($needOverlayFix) {
-    Invoke-PatchGroup $obytes $OverlayFixSites
+} elseif ($needOverlayRepair) {
+    if ($curOverlaySha -eq $BrokenOverlaySha) {
+        Invoke-PatchGroup $obytes $OverlayFixSites
+    }
+    if ($obytes[0x629D0] -ne 0x10 -or $obytes[0x629F8] -ne 0x14) {
+        throw ("Overlay filename-length byte assert failed before repair: 0x629D0=0x{0:X2} 0x629F8=0x{1:X2} (expected 0x10 / 0x14)" -f $obytes[0x629D0], $obytes[0x629F8])
+    }
+    Invoke-PatchGroup $obytes $OverlayLenFixSites
+    if ($obytes[0x629D0] -ne 0x0F -or $obytes[0x629F8] -ne 0x13) {
+        throw ("Overlay filename-length byte assert failed after repair: 0x629D0=0x{0:X2} 0x629F8=0x{1:X2} (expected 0x0F / 0x13)" -f $obytes[0x629D0], $obytes[0x629F8])
+    }
     [System.IO.File]::WriteAllBytes($overlayPath, $obytes)
 }
 $newOverlaySha = Get-Sha256Hex $overlayPath
